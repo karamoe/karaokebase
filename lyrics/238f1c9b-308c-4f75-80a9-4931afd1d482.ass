@@ -1,0 +1,161 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Somebody Told Me
+Original Timing: NikoNikoD
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:22.04,0:00:23.30,Sample KM [Up],,0,0,0,karaoke,{\k24}Brea{\k22}kin' {\k38}my {\k42}back
+Comment: 0,0:00:23.30,0:00:25.13,Sample KM [Up],,0,0,0,karaoke,{\k24}Just {\k20}to {\k24}know {\k42}your {\k73}name
+Comment: 0,0:00:25.47,0:00:26.76,Sample KM [Up],,0,0,0,karaoke,{\k26}Se{\k21}ven{\k41}teen {\k41}tracks
+Comment: 0,0:00:26.76,0:00:30.14,Sample KM [Up],,0,0,0,karaoke,{\k29}And {\k21}I've {\k27}had {\k39}it {\k44}with {\k42}this {\kf136}game
+Comment: 0,0:00:32.25,0:00:33.76,Sample KM [Up],,0,0,0,karaoke,{\k22}I'm {\k23}brea{\k20}kin' {\k44}my {\k42}back
+Comment: 0,0:00:33.76,0:00:35.49,Sample KM [Up],,0,0,0,karaoke,{\k22}Just {\k18}to {\k27}know {\k45}your {\k61}name
+Comment: 0,0:00:35.76,0:00:37.23,Sample KM [Up],,0,0,0,karaoke,{\k21}But {\k23}Hea{\k20}ven {\k37}ain't {\k46}close
+Comment: 0,0:00:37.23,0:00:39.15,Sample KM [Up],,0,0,0,karaoke,{\k24}In {\k23}a {\k24}place {\k41}like {\k80}this
+Comment: 0,0:00:39.43,0:00:40.75,Sample KM [Up],,0,0,0,karaoke,{\k21}A{\k23}ny{\k43}thing {\k45}goes
+Comment: 0,0:00:40.75,0:00:44.86,Sample KM [Up],,0,0,0,karaoke,{\k17}But {\k47}don't {\k40}blink {\k46}you {\k47}might {\kf214}miss
+Comment: 0,0:00:46.15,0:00:47.67,Sample KM [Up],,0,0,0,karaoke,{\k25}'Cause {\k23}Hea{\k21}ven {\k38}ain't {\k45}close
+Comment: 0,0:00:47.67,0:00:49.05,Sample KM [Up],,0,0,0,karaoke,{\k23}In {\k21}a {\k25}place {\k44}like {\k25}this
+Comment: 0,0:00:49.22,0:00:51.12,Sample KM [Up],,0,0,0,karaoke,{\k22}I {\k24}said {\k20}oh {\k23}Hea{\k20}ven {\k39}ain't {\k42}close
+Comment: 0,0:00:51.12,0:00:53.24,Sample KM [Up],,0,0,0,karaoke,{\k26}In {\k22}a {\k24}place {\k41}like {\kf99}this
+Comment: 0,0:00:53.75,0:00:55.07,Sample KM [Up],,0,0,0,karaoke,{\k26}Bring {\k23}it {\k38}back {\k45}down
+Comment: 0,0:00:55.07,0:00:57.75,Sample KM [Up],,0,0,0,karaoke,{\k23}Bring {\k23}it {\k39}back {\k45}down {\k24}to{\kf114}night
+Comment: 0,0:00:58.09,0:01:00.27,Sample KM [Choir],,0,0,0,karaoke,{\k47}hoo {\kf171}hoo
+Comment: 0,0:01:00.27,0:01:02.72,Sample KM [Up],,0,0,0,karaoke,{\k22}Ne{\k24}ver {\k43}thought {\k46}I'd {\k24}let {\k20}a {\k22}ru{\k44}mor
+Comment: 0,0:01:02.72,0:01:05.47,Sample KM [Up],,0,0,0,karaoke,{\k44}Ru{\k40}in {\k43}my {\k43}moon{\kf105}light
+Comment: 0,0:01:06.18,0:01:07.93,Sample KM [Up],,0,0,0,karaoke,{\k18}Well {\k25}some{\k28}bo{\k16}dy {\k47}told {\k41}me
+Comment: 0,0:01:08.14,0:01:09.58,Sample KM [Up],,0,0,0,karaoke,{\k24}You {\k22}had {\k21}a {\k42}boy{\k35}friend
+Comment: 0,0:01:09.66,0:01:11.32,Sample KM [Up],,0,0,0,karaoke,{\k21}Who {\k21}looked {\k23}like {\k21}a {\k43}girl{\k37}friend
+Comment: 0,0:01:11.42,0:01:14.79,Sample KM [Up],,0,0,0,karaoke,{\k20}That {\k21}I {\k22}had {\k22}in {\k43}Fe{\k43}bru{\k44}a{\k23}ry {\k18}of {\k43}last {\k38}year
+Comment: 0,0:01:14.90,0:01:16.55,Sample KM [Up],,0,0,0,karaoke,{\k18}It's {\k23}not {\k22}con{\k23}fi{\k36}den{\k43}tial
+Comment: 0,0:01:16.79,0:01:18.54,Sample KM [Up],,0,0,0,karaoke,{\k23}I've {\k22}got {\k22}po{\k34}ten{\k74}tial
+Comment: 0,0:01:21.18,0:01:24.24,Sample KM [Up],,0,0,0,karaoke,{\k24}Rea{\k20}dy {\k40}let's {\k45}roll {\k21}on{\k20}to {\k23}some{\k43}thin' {\k70}new
+Comment: 0,0:01:24.61,0:01:25.92,Sample KM [Up],,0,0,0,karaoke,{\k24}Ta{\k22}kin' {\k37}it's {\k48}toll
+Comment: 0,0:01:25.92,0:01:29.45,Sample KM [Up],,0,0,0,karaoke,{\k23}Then {\k21}I'm {\k22}lea{\k44}ving {\k43}with{\k44}out {\kf156}you
+Comment: 0,0:01:31.37,0:01:32.87,Sample KM [Up],,0,0,0,karaoke,{\k23}'Cause {\k25}Hea{\k21}ven {\k38}ain't {\k43}close
+Comment: 0,0:01:32.87,0:01:34.31,Sample KM [Up],,0,0,0,karaoke,{\k25}In {\k23}a {\k23}place {\k42}like {\k31}this
+Comment: 0,0:01:34.44,0:01:36.37,Sample KM [Up],,0,0,0,karaoke,{\k18}I {\k27}said {\k22}oh {\k22}Hea{\k20}ven {\k37}ain't {\k47}close
+Comment: 0,0:01:36.37,0:01:38.53,Sample KM [Up],,0,0,0,karaoke,{\k23}In {\k22}a {\k24}place {\k42}like {\kf105}this
+Comment: 0,0:01:38.99,0:01:40.31,Sample KM [Up],,0,0,0,karaoke,{\k23}Bring {\k21}it {\k43}back {\k45}down
+Comment: 0,0:01:40.31,0:01:43.77,Sample KM [Up],,0,0,0,karaoke,{\k23}Bring {\k20}it {\k44}back {\k42}down {\k26}to{\kf191}night
+Comment: 0,0:01:43.32,0:01:45.50,Sample KM [Choir],,0,0,0,karaoke,{\k45}hoo {\kf173}hoo
+Comment: 0,0:01:45.50,0:01:47.94,Sample KM [Up],,0,0,0,karaoke,{\k23}Ne{\k22}ver {\k40}thought {\k48}I'd {\k24}let {\k20}a {\k21}ru{\k46}mor
+Comment: 0,0:01:47.94,0:01:50.89,Sample KM [Up],,0,0,0,karaoke,{\k45}Ru{\k39}in {\k43}my {\k45}moon{\kf123}light
+Comment: 0,0:01:51.40,0:01:53.16,Sample KM [Up],,0,0,0,karaoke,{\k19}Well {\k25}some{\k25}bo{\k17}dy {\k48}told {\k42}me
+Comment: 0,0:01:53.36,0:01:54.80,Sample KM [Up],,0,0,0,karaoke,{\k23}You {\k22}had {\k19}a {\k40}boy{\k40}friend
+Comment: 0,0:01:54.87,0:01:56.51,Sample KM [Up],,0,0,0,karaoke,{\k23}Who {\k21}looked {\k22}like {\k18}a {\k43}girl{\k37}friend
+Comment: 0,0:01:56.62,0:01:59.98,Sample KM [Up],,0,0,0,karaoke,{\k21}That {\k23}I {\k22}had {\k19}in {\k43}Fe{\k45}bru{\k42}a{\k19}ry {\k23}of {\k37}last {\k42}year
+Comment: 0,0:02:00.11,0:02:01.75,Sample KM [Up],,0,0,0,karaoke,{\k19}It's {\k21}not {\k23}con{\k24}fi{\k34}den{\k43}tial
+Comment: 0,0:02:02.01,0:02:03.40,Sample KM [Up],,0,0,0,karaoke,{\k23}I've {\k21}got {\k21}po{\k38}ten{\k36}tial
+Comment: 0,0:02:03.56,0:02:05.67,Sample KM [Up],,0,0,0,karaoke,{\k21}A-{\k20}ru{\k23}shin' {\k20}a-{\k21}ru{\k25}shin' {\k22}a{\k59}round
+Comment: 0,0:02:06.34,0:02:12.14,Sample KM [Up],,0,0,0,karaoke,{\k92}Pace {\k81}your{\k91}self {\k48}for {\kf268}me
+Comment: 0,0:02:10.76,0:02:12.14,Sample KM [Choir],,0,0,0,karaoke,{\k40}For {\kf98}me
+Comment: 0,0:02:12.46,0:02:18.16,Sample KM [Up],,0,0,0,karaoke,{\k37}I {\k48}said {\k68}may{\kf110}be {\k67}ba{\kf105}by {\kf135}please
+Comment: 0,0:02:17.70,0:02:18.77,Sample KM [Choir],,0,0,0,karaoke,{\kf107}Please
+Comment: 0,0:02:18.77,0:02:24.22,Sample KM [Up],,0,0,0,karaoke,{\k24}But {\k39}I {\k44}just {\k46}don't {\k68}know {\kf324}now
+Comment: 0,0:02:23.78,0:02:27.71,Sample KM [Choir],,0,0,0,karaoke,{\k64}Ba{\kf108}by {\k69}ba{\kf152}by
+Comment: 0,0:02:27.04,0:02:29.91,Sample KM [Up],,0,0,0,karaoke,{\k22}When {\k24}all {\k21}I {\k22}wan{\k20}na {\k22}do {\k42}is {\kf114}try
+Comment: 0,0:02:31.42,0:02:33.14,Sample KM [Up],,0,0,0,karaoke,{\k17}Well {\k25}some{\k26}bo{\k16}dy {\k42}told {\k46}me
+Comment: 0,0:02:33.35,0:02:34.82,Sample KM [Up],,0,0,0,karaoke,{\k25}You {\k19}had {\k22}a {\k43}boy{\k38}friend
+Comment: 0,0:02:34.89,0:02:36.52,Sample KM [Up],,0,0,0,karaoke,{\k19}Who {\k21}looked {\k23}like {\k22}a {\k38}girl{\k40}friend
+Comment: 0,0:02:36.62,0:02:40.01,Sample KM [Up],,0,0,0,karaoke,{\k22}That {\k21}I {\k23}had {\k20}in {\k44}Fe{\k42}bru{\k47}a{\k19}ry {\k21}of {\k46}last {\k34}year
+Comment: 0,0:02:40.12,0:02:41.80,Sample KM [Up],,0,0,0,karaoke,{\k18}It's {\k23}not {\k20}con{\k26}fi{\k34}den{\k47}tial
+Comment: 0,0:02:42.03,0:02:43.38,Sample KM [Up],,0,0,0,karaoke,{\k21}I've {\k23}got {\k21}po{\k35}ten{\k35}tial
+Comment: 0,0:02:43.55,0:02:45.27,Sample KM [Up],,0,0,0,karaoke,{\k21}A-{\k18}ru{\k27}shin' {\k19}a-{\k20}ru{\k27}shin' {\k17}a{\k23}round
+Comment: 0,0:02:45.27,0:02:47.03,Sample KM [Up],,0,0,0,karaoke,{\k19}Now {\k26}some{\k23}bo{\k19}dy {\k45}told {\k44}me
+Comment: 0,0:02:47.27,0:02:48.69,Sample KM [Up],,0,0,0,karaoke,{\k23}You {\k22}had {\k20}a {\k41}boy{\k36}friend
+Comment: 0,0:02:48.80,0:02:50.44,Sample KM [Up],,0,0,0,karaoke,{\k18}Who {\k22}looked {\k23}like {\k21}a {\k42}girl{\k38}friend
+Comment: 0,0:02:50.54,0:02:53.83,Sample KM [Up],,0,0,0,karaoke,{\k21}That {\k21}I {\k23}had {\k21}in {\k43}Fe{\k45}bru{\k43}a{\k20}ry {\k18}of {\k45}last {\k29}year
+Comment: 0,0:02:54.01,0:02:55.68,Sample KM [Up],,0,0,0,karaoke,{\k19}It's {\k22}not {\k22}con{\k24}fi{\k32}den{\k48}tial
+Comment: 0,0:02:55.92,0:02:57.28,Sample KM [Up],,0,0,0,karaoke,{\k20}I've {\k24}got {\k19}po{\k35}ten{\k38}tial
+Comment: 0,0:02:57.47,0:02:59.30,Sample KM [Up],,0,0,0,karaoke,{\k20}A-{\k21}ru{\k23}shin' {\k20}a-{\k20}ru{\k27}shin' {\k21}a{\k31}round
+Comment: 0,0:02:59.39,0:03:00.95,Sample KM [Up],,0,0,0,karaoke,{\k23}Some{\k26}bo{\k18}dy {\k47}told {\k42}me
+Comment: 0,0:03:01.16,0:03:02.59,Sample KM [Up],,0,0,0,karaoke,{\k24}You {\k21}had {\k22}a {\k42}boy{\k34}friend
+Comment: 0,0:03:02.68,0:03:04.34,Sample KM [Up],,0,0,0,karaoke,{\k21}Who {\k21}looked {\k24}like {\k20}a {\k45}girl{\k35}friend
+Comment: 0,0:03:04.44,0:03:07.87,Sample KM [Up],,0,0,0,karaoke,{\k22}That {\k24}I {\k21}had {\k19}in {\k47}Fe{\k41}bru{\k43}a{\k20}ry {\k19}of {\k47}last {\k40}year
+Comment: 0,0:03:07.92,0:03:09.62,Sample KM [Up],,0,0,0,karaoke,{\k21}It's {\k29}not {\k34}con{\k26}fi{\k21}den{\k39}tial
+Comment: 0,0:03:09.86,0:03:11.27,Sample KM [Up],,0,0,0,karaoke,{\k29}I've {\k32}got {\k22}po{\k25}ten{\k33}tial
+Comment: 0,0:03:11.38,0:03:14.19,Sample KM [Up],,0,0,0,karaoke,{\k19}A-{\k19}ru{\k23}shin' {\k19}a-{\k22}ru{\k25}shin' {\k21}a{\kf133}round
+Dialogue: 0,0:00:21.14,0:00:23.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Brea{\k22}kin' {\k38}my {\k42}back
+Dialogue: 0,0:00:22.40,0:00:25.33,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Just {\k20}to {\k24}know {\k42}your {\k73}name
+Dialogue: 0,0:00:24.57,0:00:26.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Se{\k21}ven{\k41}teen {\k41}tracks
+Dialogue: 0,0:00:25.86,0:00:30.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}And {\k21}I've {\k27}had {\k39}it {\k44}with {\k42}this {\kf136}game
+Dialogue: 0,0:00:31.35,0:00:33.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}I'm {\k23}brea{\k20}kin' {\k44}my {\k42}back
+Dialogue: 0,0:00:32.86,0:00:35.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Just {\k18}to {\k27}know {\k45}your {\k61}name
+Dialogue: 0,0:00:34.86,0:00:37.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}But {\k23}Hea{\k20}ven {\k37}ain't {\k46}close
+Dialogue: 0,0:00:36.33,0:00:39.35,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}In {\k23}a {\k24}place {\k41}like {\k80}this
+Dialogue: 0,0:00:38.53,0:00:40.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}A{\k23}ny{\k43}thing {\k45}goes
+Dialogue: 0,0:00:39.85,0:00:45.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}But {\k47}don't {\k40}blink {\k46}you {\k47}might {\kf214}miss
+Dialogue: 0,0:00:45.25,0:00:47.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}'Cause {\k23}Hea{\k21}ven {\k38}ain't {\k45}close
+Dialogue: 0,0:00:46.77,0:00:49.25,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}In {\k21}a {\k25}place {\k44}like {\k25}this
+Dialogue: 0,0:00:48.32,0:00:51.32,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}I {\k24}said {\k20}oh {\k23}Hea{\k20}ven {\k39}ain't {\k42}close
+Dialogue: 0,0:00:50.22,0:00:53.44,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}In {\k22}a {\k24}place {\k41}like {\kf99}this
+Dialogue: 0,0:00:52.85,0:00:55.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Bring {\k23}it {\k38}back {\k45}down
+Dialogue: 0,0:00:54.17,0:00:57.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Bring {\k23}it {\k39}back {\k45}down {\k24}to{\kf114}night
+Dialogue: 0,0:00:57.19,0:01:00.47,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k47}hoo {\kf171}hoo
+Dialogue: 0,0:00:59.37,0:01:02.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Ne{\k24}ver {\k43}thought {\k46}I'd {\k24}let {\k20}a {\k22}ru{\k44}mor
+Dialogue: 0,0:01:01.82,0:01:05.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Ru{\k40}in {\k43}my {\k43}moon{\kf105}light
+Dialogue: 0,0:01:05.28,0:01:08.13,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Well {\k25}some{\k28}bo{\k16}dy {\k47}told {\k41}me
+Dialogue: 0,0:01:07.24,0:01:09.78,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}You {\k22}had {\k21}a {\k42}boy{\k35}friend
+Dialogue: 0,0:01:08.76,0:01:11.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Who {\k21}looked {\k23}like {\k21}a {\k43}girl{\k37}friend
+Dialogue: 0,0:01:10.52,0:01:14.99,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}That {\k21}I {\k22}had {\k22}in {\k43}Fe{\k43}bru{\k44}a{\k23}ry {\k18}of {\k43}last {\k38}year
+Dialogue: 0,0:01:14.00,0:01:16.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}It's {\k23}not {\k22}con{\k23}fi{\k36}den{\k43}tial
+Dialogue: 0,0:01:15.89,0:01:18.74,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}I've {\k22}got {\k22}po{\k34}ten{\k74}tial
+Dialogue: 0,0:01:20.28,0:01:24.44,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Rea{\k20}dy {\k40}let's {\k45}roll {\k21}on{\k20}to {\k23}some{\k43}thin' {\k70}new
+Dialogue: 0,0:01:23.71,0:01:26.12,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Ta{\k22}kin' {\k37}it's {\k48}toll
+Dialogue: 0,0:01:25.02,0:01:29.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Then {\k21}I'm {\k22}lea{\k44}ving {\k43}with{\k44}out {\kf156}you
+Dialogue: 0,0:01:30.47,0:01:33.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}'Cause {\k25}Hea{\k21}ven {\k38}ain't {\k43}close
+Dialogue: 0,0:01:31.97,0:01:34.51,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}In {\k23}a {\k23}place {\k42}like {\k31}this
+Dialogue: 0,0:01:33.54,0:01:36.57,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}I {\k27}said {\k22}oh {\k22}Hea{\k20}ven {\k37}ain't {\k47}close
+Dialogue: 0,0:01:35.47,0:01:38.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}In {\k22}a {\k24}place {\k42}like {\kf105}this
+Dialogue: 0,0:01:38.09,0:01:40.51,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Bring {\k21}it {\k43}back {\k45}down
+Dialogue: 0,0:01:39.41,0:01:43.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Bring {\k20}it {\k44}back {\k42}down {\k26}to{\kf191}night
+Dialogue: 0,0:01:42.42,0:01:45.70,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k45}hoo {\kf173}hoo
+Dialogue: 0,0:01:44.60,0:01:48.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Ne{\k22}ver {\k40}thought {\k48}I'd {\k24}let {\k20}a {\k21}ru{\k46}mor
+Dialogue: 0,0:01:47.04,0:01:51.09,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k45}Ru{\k39}in {\k43}my {\k45}moon{\kf123}light
+Dialogue: 0,0:01:50.50,0:01:53.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Well {\k25}some{\k25}bo{\k17}dy {\k48}told {\k42}me
+Dialogue: 0,0:01:52.46,0:01:55.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}You {\k22}had {\k19}a {\k40}boy{\k40}friend
+Dialogue: 0,0:01:53.97,0:01:56.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Who {\k21}looked {\k22}like {\k18}a {\k43}girl{\k37}friend
+Dialogue: 0,0:01:55.72,0:02:00.18,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}That {\k23}I {\k22}had {\k19}in {\k43}Fe{\k45}bru{\k42}a{\k19}ry {\k23}of {\k37}last {\k42}year
+Dialogue: 0,0:01:59.21,0:02:01.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}It's {\k21}not {\k23}con{\k24}fi{\k34}den{\k43}tial
+Dialogue: 0,0:02:01.11,0:02:03.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}I've {\k21}got {\k21}po{\k38}ten{\k36}tial
+Dialogue: 0,0:02:02.66,0:02:05.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}A-{\k20}ru{\k23}shin' {\k20}a-{\k21}ru{\k25}shin' {\k22}a{\k59}round
+Dialogue: 0,0:02:05.44,0:02:12.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k92}Pace {\k81}your{\k91}self {\k48}for {\kf268}me
+Dialogue: 0,0:02:09.86,0:02:12.34,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k40}For {\kf98}me
+Dialogue: 0,0:02:11.56,0:02:18.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k37}I {\k48}said {\k68}may{\kf110}be {\k67}ba{\kf105}by {\kf135}please
+Dialogue: 0,0:02:16.80,0:02:18.97,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf107}Please
+Dialogue: 0,0:02:17.87,0:02:24.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}But {\k39}I {\k44}just {\k46}don't {\k68}know {\kf324}now
+Dialogue: 0,0:02:22.88,0:02:27.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k64}Ba{\kf108}by {\k69}ba{\kf152}by
+Dialogue: 0,0:02:26.14,0:02:30.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}When {\k24}all {\k21}I {\k22}wan{\k20}na {\k22}do {\k42}is {\kf114}try
+Dialogue: 0,0:02:30.52,0:02:33.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Well {\k25}some{\k26}bo{\k16}dy {\k42}told {\k46}me
+Dialogue: 0,0:02:32.45,0:02:35.02,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}You {\k19}had {\k22}a {\k43}boy{\k38}friend
+Dialogue: 0,0:02:33.99,0:02:36.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Who {\k21}looked {\k23}like {\k22}a {\k38}girl{\k40}friend
+Dialogue: 0,0:02:35.72,0:02:40.21,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}That {\k21}I {\k23}had {\k20}in {\k44}Fe{\k42}bru{\k47}a{\k19}ry {\k21}of {\k46}last {\k34}year
+Dialogue: 0,0:02:39.22,0:02:42.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}It's {\k23}not {\k20}con{\k26}fi{\k34}den{\k47}tial
+Dialogue: 0,0:02:41.13,0:02:43.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}I've {\k23}got {\k21}po{\k35}ten{\k35}tial
+Dialogue: 0,0:02:42.65,0:02:45.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}A-{\k18}ru{\k27}shin' {\k19}a-{\k20}ru{\k27}shin' {\k17}a{\k23}round
+Dialogue: 0,0:02:44.37,0:02:47.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Now {\k26}some{\k23}bo{\k19}dy {\k45}told {\k44}me
+Dialogue: 0,0:02:46.37,0:02:48.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}You {\k22}had {\k20}a {\k41}boy{\k36}friend
+Dialogue: 0,0:02:47.90,0:02:50.64,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Who {\k22}looked {\k23}like {\k21}a {\k42}girl{\k38}friend
+Dialogue: 0,0:02:49.64,0:02:54.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}That {\k21}I {\k23}had {\k21}in {\k43}Fe{\k45}bru{\k43}a{\k20}ry {\k18}of {\k45}last {\k29}year
+Dialogue: 0,0:02:53.11,0:02:55.88,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}It's {\k22}not {\k22}con{\k24}fi{\k32}den{\k48}tial
+Dialogue: 0,0:02:55.02,0:02:57.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}I've {\k24}got {\k19}po{\k35}ten{\k38}tial
+Dialogue: 0,0:02:56.57,0:02:59.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}A-{\k21}ru{\k23}shin' {\k20}a-{\k20}ru{\k27}shin' {\k21}a{\k31}round
+Dialogue: 0,0:02:58.49,0:03:01.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Some{\k26}bo{\k18}dy {\k47}told {\k42}me
+Dialogue: 0,0:03:00.26,0:03:02.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}You {\k21}had {\k22}a {\k42}boy{\k34}friend
+Dialogue: 0,0:03:01.78,0:03:04.54,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Who {\k21}looked {\k24}like {\k20}a {\k45}girl{\k35}friend
+Dialogue: 0,0:03:03.54,0:03:08.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}That {\k24}I {\k21}had {\k19}in {\k47}Fe{\k41}bru{\k43}a{\k20}ry {\k19}of {\k47}last {\k40}year
+Dialogue: 0,0:03:07.02,0:03:09.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}It's {\k29}not {\k34}con{\k26}fi{\k21}den{\k39}tial
+Dialogue: 0,0:03:08.96,0:03:11.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}I've {\k32}got {\k22}po{\k25}ten{\k33}tial
+Dialogue: 0,0:03:10.48,0:03:14.39,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}A-{\k19}ru{\k23}shin' {\k19}a-{\k22}ru{\k25}shin' {\k21}a{\kf133}round
