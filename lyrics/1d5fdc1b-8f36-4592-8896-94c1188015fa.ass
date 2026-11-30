@@ -6,36 +6,48 @@ ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.601
 PlayResX: 0
 PlayResY: 0
-Last Style Storage: Default
-Collisions: Normal
 Video Aspect Ratio: 0
 Video Zoom: 8
-Video Position: 1579
-Audio File: ?video
-Video File: ..\medias\JPN - X BOMBER - OP - Soldier in the Space.mp4
 Original Timing: Psoushi
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sample Karaoke Mugen [Up],Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,15,15,20,1
+Style: Sample Karaoke Mugen [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,15,15,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 0,0:00:07.78,0:00:09.78,Sample Karaoke Mugen [Up],,0000,0000,0000,template pre-line all keeptags,!retime("line",($lstart<1000) and -$lstart or -1000,100)!{\fade(255,0,255,0,!($lstart<1000) and ($lstart-150) or 850!,!1000 + $ldur!,!1100 + $ldur!)\k!($lstart<1000) and ($lstart-100)/10 or 90!}
-Dialogue: 0,0:00:09.78,0:00:14.02,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k47}SOL{\k162}DIER {\k24}IN {\k33}THE {\k158}SPACE
-Dialogue: 0,0:00:14.86,0:00:17.47,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k45}GOOD{\k216}BYE
-Dialogue: 0,0:00:17.47,0:00:19.80,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k28}NE{\k13}VER {\k15}NE{\k23}VER {\k20}FOR{\k36}GET {\k18}MY {\k80}LOVE
-Dialogue: 0,0:00:20.44,0:00:24.87,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k53}SOL{\k169}DIER {\k26}IN {\k23}THE {\k172}SPACE
-Dialogue: 0,0:00:25.71,0:00:28.35,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k40}GOOD{\k224}BYE
-Dialogue: 0,0:00:28.35,0:00:30.38,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k28}NE{\k19}VER {\k12}NE{\k18}VER {\k23}FOR{\k33}GET {\k20}MY {\k50}LOVE
-Dialogue: 0,0:00:34.56,0:00:37.42,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k14}fu{\k16}ne {\k16}wo {\k21}no{\k19}ri{\k17}da{\k15}se {\k19}u{\k31}mi {\k118}e
-Dialogue: 0,0:00:37.42,0:00:39.80,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k35}gin{\k23}ga {\k33}no {\k14}u{\k32}mi {\k101}e
-Dialogue: 0,0:00:39.93,0:00:42.30,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k11}i{\k22}ma {\k17}da {\k23}ta{\k14}bi{\k19}da{\k12}tsu {\k21}to{\k28}ki {\k70}wa
-Dialogue: 0,0:00:42.30,0:00:44.20,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k63}ONE {\k33}IN {\k18}MY {\k76}LIFE
-Dialogue: 0,0:00:44.80,0:00:50.20,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k26}ma{\k22}ke{\k60}ru {\k76}na {\k100}yo {\k21}ta{\k20}bi {\k37}no {\k19}tsu{\k38}ra{\k35}sa {\k86}ni
-Dialogue: 0,0:00:50.60,0:00:55.76,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k9}mo{\k19}e{\k67}ru {\k78}no {\k100}wa {\k16}i{\k224}ma
-Dialogue: 0,0:00:55.81,0:00:58.24,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k55}JUST {\k199}NOW
-Dialogue: 0,0:00:58.31,0:00:59.43,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k43}X {\k21}BOM{\k48}BER
-Dialogue: 0,0:00:59.43,0:01:03.68,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k39}SOL{\k183}DIER {\k20}IN {\k29}THE {\k154}SPACE
-Dialogue: 0,0:01:04.67,0:01:07.44,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k46}GOOD{\k231}BYE
-Dialogue: 0,0:01:07.44,0:01:09.44,Sample Karaoke Mugen [Up],,0000,0000,0000,,{\k28}NE{\k18}VER {\k23}NEV{\k12}ER {\k15}FOR{\k35}GET {\k18}MY {\k51}LOVE
+Comment: 0,0:00:00.00,0:00:00.00,Sample Karaoke Mugen [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\kf90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:09.78,0:00:14.02,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k47}SOL{\kf162}DIER {\k24}IN {\k33}THE {\kf158}SPACE
+Comment: 0,0:00:14.86,0:00:17.47,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k45}GOOD{\kf216}BYE
+Comment: 0,0:00:17.47,0:00:19.80,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k28}NE{\k13}VER {\k15}NE{\k23}VER {\k20}FOR{\k36}GET {\k18}MY {\k80}LOVE
+Comment: 0,0:00:20.66,0:00:24.46,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k29}SOL{\kf169}DIER {\k26}IN {\k23}THE {\kf133}SPACE
+Comment: 0,0:00:25.71,0:00:28.06,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k40}GOOD{\kf195}BYE
+Comment: 0,0:00:28.35,0:00:30.38,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k28}NE{\k19}VER {\k12}NE{\k18}VER {\k23}FOR{\k33}GET {\k20}MY {\k50}LOVE
+Comment: 0,0:00:34.56,0:00:36.79,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k14}fu{\k16}ne {\k16}wo {\k21}no{\k19}ri{\k17}da{\k15}se {\k19}u{\k31}mi {\k55}he
+Comment: 0,0:00:37.42,0:00:39.57,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k35}gin{\k23}ga {\k33}no {\k14}u{\k32}mi {\k78}he
+Comment: 0,0:00:39.93,0:00:42.10,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k11}i{\k22}ma {\k17}da {\k23}ta{\k14}bi{\k19}da{\k12}tsu {\k21}to{\k28}ki {\k50}wa
+Comment: 0,0:00:42.30,0:00:44.20,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k63}ONE {\k33}IN {\k18}MY {\k76}LIFE
+Comment: 0,0:00:44.80,0:00:50.20,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k26}ma{\k22}ke{\k60}ru {\k76}na {\kf100}yo {\k21}ta{\k20}bi {\k37}no {\k19}tsu{\k38}ra{\k35}sa {\k86}ni
+Comment: 0,0:00:50.60,0:00:55.54,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k9}mo{\k19}e{\k67}ru {\k78}no {\kf100}wa {\k16}i{\kf205}ma
+Comment: 0,0:00:56.05,0:00:57.06,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k55}JUST {\k46}NOW
+Comment: 0,0:00:58.31,0:00:59.43,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k43}X {\k21}BOM{\k48}BER
+Comment: 0,0:00:59.43,0:01:03.30,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k39}SOL{\kf183}DIER {\k20}IN {\k29}THE {\kf116}SPACE
+Comment: 0,0:01:04.67,0:01:07.44,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k46}GOOD{\kf231}BYE
+Comment: 0,0:01:07.44,0:01:09.44,Sample Karaoke Mugen [Up],,0,0,0,karaoke,{\k28}NE{\k18}VER {\k23}NEV{\k12}ER {\k15}FOR{\k35}GET {\k18}MY {\k51}LOVE
+Dialogue: 0,0:00:08.88,0:00:14.22,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k47}SOL{\kf162}DIER {\k24}IN {\k33}THE {\kf158}SPACE
+Dialogue: 0,0:00:13.96,0:00:17.67,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k45}GOOD{\kf216}BYE
+Dialogue: 0,0:00:16.57,0:00:20.00,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k28}NE{\k13}VER {\k15}NE{\k23}VER {\k20}FOR{\k36}GET {\k18}MY {\k80}LOVE
+Dialogue: 0,0:00:19.76,0:00:24.66,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k29}SOL{\kf169}DIER {\k26}IN {\k23}THE {\kf133}SPACE
+Dialogue: 0,0:00:24.81,0:00:28.26,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k40}GOOD{\kf195}BYE
+Dialogue: 0,0:00:27.45,0:00:30.58,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k28}NE{\k19}VER {\k12}NE{\k18}VER {\k23}FOR{\k33}GET {\k20}MY {\k50}LOVE
+Dialogue: 0,0:00:33.66,0:00:36.99,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k14}fu{\k16}ne {\k16}wo {\k21}no{\k19}ri{\k17}da{\k15}se {\k19}u{\k31}mi {\k55}he
+Dialogue: 0,0:00:36.52,0:00:39.77,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k35}gin{\k23}ga {\k33}no {\k14}u{\k32}mi {\k78}he
+Dialogue: 0,0:00:39.03,0:00:42.30,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k11}i{\k22}ma {\k17}da {\k23}ta{\k14}bi{\k19}da{\k12}tsu {\k21}to{\k28}ki {\k50}wa
+Dialogue: 0,0:00:41.40,0:00:44.40,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k63}ONE {\k33}IN {\k18}MY {\k76}LIFE
+Dialogue: 0,0:00:43.90,0:00:50.40,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k26}ma{\k22}ke{\k60}ru {\k76}na {\kf100}yo {\k21}ta{\k20}bi {\k37}no {\k19}tsu{\k38}ra{\k35}sa {\k86}ni
+Dialogue: 0,0:00:49.70,0:00:55.74,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k9}mo{\k19}e{\k67}ru {\k78}no {\kf100}wa {\k16}i{\kf205}ma
+Dialogue: 0,0:00:55.15,0:00:57.26,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k55}JUST {\k46}NOW
+Dialogue: 0,0:00:57.41,0:00:59.63,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k43}X {\k21}BOM{\k48}BER
+Dialogue: 0,0:00:58.53,0:01:03.50,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k39}SOL{\kf183}DIER {\k20}IN {\k29}THE {\kf116}SPACE
+Dialogue: 0,0:01:03.77,0:01:07.64,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k46}GOOD{\kf231}BYE
+Dialogue: 0,0:01:06.54,0:01:09.64,Sample Karaoke Mugen [Up],,0,0,0,fx,{\kf90\fad(300,200)}{\k28}NE{\k18}VER {\k23}NEV{\k12}ER {\k15}FOR{\k35}GET {\k18}MY {\k51}LOVE
