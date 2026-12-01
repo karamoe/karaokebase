@@ -1,0 +1,82 @@
+﻿[Script Info]
+Title: Hinaki Yano, Sayumi Suzushiro, Nene Hieda - Suki Kirai mo Oikoshite
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default - Group,Arial,24,&H00FFFFFF,&H0018A8EB,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Akane,Arial,24,&H00FFFFFF,&H005757FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Himari,Arial,24,&H00FFFFFF,&H0035DCF5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Shisei,Arial,24,&H00FFFFFF,&H00FFB858,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+Style: Akane Symbol,Arial,24,&H005757FF,&H005757FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Himari Symbol,Arial,24,&H0035DCF5,&H0035DCF5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Shisei Symbol,Arial,24,&H00FFB858,&H00FFB858,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default - Group,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:00.00,Akane,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rAkane Symbol\\fs30}♥{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Himari,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rHimari Symbol\\fs30}♦{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Shisei,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rShisei Symbol\\fs30}●{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,COLOR CODE,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&H5757FF&}♥ Akane{\c} | {\c&H35DCF5&}♦ Himari{\c} | {\c&HFFB858&}● Shisei{\c}\N\N{\c&H18A8EB&\i1}All{\i0}
+Comment: 0,0:00:00.51,0:00:03.23,Default - Group,,0,0,0,karaoke,{\k20}su{\k21}ki {\k23}ki{\k40}ra{\k22}i {\k20}mo {\k42}oi{\k43}kosh’{\k41}te
+Comment: 0,0:00:03.86,0:00:09.62,Default - Group,,0,0,0,karaoke,{\k19}is{\k22}se {\k19}no{\k44}se{\k20}de {\k21}se{\k42}ka{\k21}i{\k21}chu{\k20}u {\k19}ga {\k24}sa{\k38}wa{\kf246}gu
+Comment: 0,0:00:20.71,0:00:22.05,Akane,,0,0,0,karaoke,{\k23}ish’{\k10}ko{\k11}ro {\k21}ke{\k21}to{\k19}ba{\k29}shi
+Comment: 0,0:00:22.08,0:00:23.71,Akane,,0,0,0,karaoke,{\k11}ka{\k10}ke{\k10}da{\k12}shi{\k8}ta {\k10}kyo{\k13}u {\k21}wa {\k19}chou{\k22}sei{\k27}ten
+Comment: 0,0:00:23.75,0:00:26.11,Himari,,0,0,0,karaoke,{\k9}na{\k23}ya{\k21}mi {\k20}nan{\k21}ka {\k21}zen{\k19}bu {\k23}ki{\k42}e{\k37}te
+Comment: 0,0:00:27.37,0:00:29.78,Shisei,,0,0,0,karaoke,{\k24}ka{\k20}ne {\k22}no {\k21}o{\k20}to {\k21}to {\k42}to{\k41}mo {\k30}ni
+Comment: 0,0:00:29.90,0:00:32.94,Shisei,,0,0,0,karaoke,{\k21}chi{\k20}kyuu {\k21}ga {\kf126}ma{\k21}wa{\kf95}ru
+Comment: 0,0:00:34.07,0:00:35.34,Himari,,0,0,0,karaoke,{\k21}CUR{\k21}TAIN {\k20}ga {\k21}yu{\k21}re{\k23}ru
+Comment: 0,0:00:35.41,0:00:37.06,Shisei,,0,0,0,karaoke,{\k11}hi{\k13}ra{\k8}i{\k11}ta {\k10}kyo{\k12}u{\k11}ka{\k9}sho {\k10}no {\k23}mo{\k18}ji {\k29}ga
+Comment: 0,0:00:37.12,0:00:39.66,Akane,,0,0,0,karaoke,{\k8}o{\k21}do{\k20}ri {\k21}da{\k21}su {\k21}ko{\k21}ko{\k21}ro {\k39}i{\k61}ki
+Comment: 0,0:00:40.72,0:00:46.31,Default - Group,,0,0,0,karaoke,{\k21}S{\k22}TE{\k20}P {\k22}fun{\k20}de {\k22}yu{\k41}me {\k41}no {\k41}na{\k22}ka {\k23}he {\k19}hi{\kf110}tot{\k15}{\k20}to{\kf100}bi
+Comment: 0,0:00:47.53,0:00:49.38,Himari,,0,0,0,karaoke,{\k47}mi{\k44}ra{\k43}i {\k51}wa
+Comment: 0,0:00:49.87,0:00:52.30,Himari,,0,0,0,karaoke,{\k24}ki{\k13}ma{\k26}t{\k25}te {\k20}i{\k19}ru {\k20}wa{\k23}ke {\k20}ja {\k23}na{\k30}i
+Comment: 0,0:00:52.35,0:00:54.81,Default - Group,Shisei / Himari,0,0,0,karaoke,{\rShisei\k46}ki{\k43}ra{\k21}ri {\k20}ne{\k42}gau {\rHimari}{\k23}do{\k17}n{\k34}na
+Comment: 0,0:00:54.87,0:00:57.94,Akane,,0,0,0,karaoke,{\k24}ki{\k21}bou {\k21}mo {\k23}{\k17}tsu{\k22}ka{\k42}me{\k21}ru {\k31}haz’ {\k85}sa
+Comment: 0,0:00:58.24,0:01:00.39,Default - Group,,0,0,0,karaoke,{\k20}i{\k19}ma {\k43}ka{\k22}o {\k19}wo {\k20}a{\k42}ge{\k30}te
+Comment: 0,0:01:00.51,0:01:03.28,Default - Group,,0,0,0,karaoke,{\k20}su{\k20}ki {\k24}ki{\k43}ra{\k19}i {\k20}mo {\k42}oi{\k43}kosh’{\k46}te
+Comment: 0,0:01:03.85,0:01:07.09,Default - Group,Shisei / Himari / Akane,0,0,0,karaoke,{\rShisei\k22}a{\k20}ma{\k22}no{\k41}ja{\k20}ku {\rHimari\k19}u{\k45}ra{\k20}ga{\k22}e{\k19}shi {\rAkane\k44}GET {\k30}YOU
+Comment: 0,0:01:07.39,0:01:08.62,Default - Group,,0,0,0,karaoke,{\k21}te {\k22}wo {\k9}no{\k22}ba{\k8}su {\k12}sa{\k12}ki {\k17}ni
+Comment: 0,0:01:08.62,0:01:10.25,Default - Group,,0,0,0,karaoke,{\k15}a{\k9}tsu{\k21}i {\k9}to{\k12}ke{\k20}ru {\k10}you {\k11}na {\k21}o{\k21}mo{\k14}i
+Comment: 0,0:01:10.32,0:01:14.26,Akane,,0,0,0,karaoke,{\k40}to{\k22}ki{\k22}ha{\k41}nat{\k20}te {\k20}ko{\k44}ko{\k21}ro {\k21}ni {\k20}ni{\k21}ji {\k18}e{\k44}ga{\k40}kou
+Comment: 0,0:01:13.84,0:01:16.60,Default - Group,,0,0,0,karaoke,{\k21}su{\k20}ki {\k22}ki{\k43}ra{\k20}i {\k21}mo {\k43}sei{\k41}chou{\k45}tsuu
+Comment: 0,0:01:17.15,0:01:20.40,Default - Group,,0,0,0,karaoke,{\k27}nic{\k19}chi {\k18}mo {\k44}sac{\k21}chi {\k8}mo {\k11}i{\k44}ka{\k19}na{\k22}ku{\k21}te {\k42}oo{\k29}rai
+Comment: 0,0:01:20.50,0:01:23.36,Default - Group,,0,0,0,karaoke,{\k25}ki{\k17}mi {\k22}no {\k43}sei {\k20}de {\k21}mu{\k63}ga {\k42}mu{\k33}chuu
+Comment: 0,0:01:23.44,0:01:27.53,Default - Group,,0,0,0,karaoke,{\k22}mo{\k41}do{\k20}ra{\k22}na{\k43}i {\k20}hi{\k19}bi {\kf101}wo {\k23}{\k21}ki{\k42}za{\k35}mou
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&H5757FF&}♥ Akane{\c} | {\c&H35DCF5&}♦ Himari{\c} | {\c&HFFB858&}● Shisei{\c}\N\N{\c&H18A8EB&\i1}All{\i0}
+Dialogue: 0,0:00:00.00,0:00:03.43,Default - Group,,0,0,0,fx,{\k51\fad(510,200)}{\k20}su{\k21}ki {\k23}ki{\k40}ra{\k22}i {\k20}mo {\k42}oi{\k43}kosh’{\k41}te
+Dialogue: 0,0:00:02.96,0:00:09.82,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k19}is{\k22}se {\k19}no{\k44}se{\k20}de {\k21}se{\k42}ka{\k21}i{\k21}chu{\k20}u {\k19}ga {\k24}sa{\k38}wa{\kf246}gu
+Dialogue: 0,0:00:19.81,0:00:22.25,Akane,,0,0,0,fx,{\k90\fad(300,200)}{\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\k23}ish’{\k10}ko{\k11}ro {\k21}ke{\k21}to{\k19}ba{\k29}shi
+Dialogue: 0,0:00:21.18,0:00:23.91,Akane,,0,0,0,fx,{\k90\fad(300,200)}{\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\k11}ka{\k10}ke{\k10}da{\k12}shi{\k8}ta {\k10}kyo{\k13}u {\k21}wa {\k19}chou{\k22}sei{\k27}ten
+Dialogue: 0,0:00:22.85,0:00:26.31,Himari,,0,0,0,fx,{\k90\fad(300,200)}{\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&} {\k9}na{\k23}ya{\k21}mi {\k20}nan{\k21}ka {\k21}zen{\k19}bu {\k23}ki{\k42}e{\k37}te
+Dialogue: 0,0:00:26.47,0:00:29.98,Shisei,,0,0,0,fx,{\k90\fad(300,200)}{\rShisei Symbol\fs30}●{\r\fs\4a&HFF&} {\k24}ka{\k20}ne {\k22}no {\k21}o{\k20}to {\k21}to {\k42}to{\k41}mo {\k30}ni
+Dialogue: 0,0:00:29.00,0:00:33.14,Shisei,,0,0,0,fx,{\k90\fad(300,200)}{\rShisei Symbol\fs30}●{\r\fs\4a&HFF&} {\k21}chi{\k20}kyuu {\k21}ga {\kf126}ma{\k21}wa{\kf95}ru
+Dialogue: 0,0:00:33.17,0:00:35.54,Himari,,0,0,0,fx,{\k90\fad(300,200)}{\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&} {\k21}CUR{\k21}TAIN {\k20}ga {\k21}yu{\k21}re{\k23}ru
+Dialogue: 0,0:00:34.51,0:00:37.26,Shisei,,0,0,0,fx,{\k90\fad(300,200)}{\rShisei Symbol\fs30}●{\r\fs\4a&HFF&} {\k11}hi{\k13}ra{\k8}i{\k11}ta {\k10}kyo{\k12}u{\k11}ka{\k9}sho {\k10}no {\k23}mo{\k18}ji {\k29}ga
+Dialogue: 0,0:00:36.22,0:00:39.86,Akane,,0,0,0,fx,{\k90\fad(300,200)}{\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\k8}o{\k21}do{\k20}ri {\k21}da{\k21}su {\k21}ko{\k21}ko{\k21}ro {\k39}i{\k61}ki
+Dialogue: 0,0:00:39.82,0:00:46.51,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k21}S{\k22}TE{\k20}P {\k22}fun{\k20}de {\k22}yu{\k41}me {\k41}no {\k41}na{\k22}ka {\k23}he {\k19}hi{\kf110}tot{\k15}{\k20}to{\kf100}bi
+Dialogue: 0,0:00:46.63,0:00:49.58,Himari,,0,0,0,fx,{\k90\fad(300,200)}{\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&} {\k47}mi{\k44}ra{\k43}i {\k51}wa
+Dialogue: 0,0:00:48.97,0:00:52.50,Himari,,0,0,0,fx,{\k90\fad(300,200)}{\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&} {\k24}ki{\k13}ma{\k26}t{\k25}te {\k20}i{\k19}ru {\k20}wa{\k23}ke {\k20}ja {\k23}na{\k30}i
+Dialogue: 0,0:00:51.45,0:00:55.01,Default - Group,Shisei / Himari,0,0,0,fx,{\k90\fad(300,200)}{\rShisei Symbol\fs30}●{\r\fs\4a&HFF&} {\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&}  {\rShisei\k46}ki{\k43}ra{\k21}ri {\k20}ne{\k42}gau {\rHimari}{\k23}do{\k17}n{\k34}na
+Dialogue: 0,0:00:53.97,0:00:58.14,Akane,,0,0,0,fx,{\k90\fad(300,200)}{\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\k24}ki{\k21}bou {\k21}mo {\k23}{\k17}tsu{\k22}ka{\k42}me{\k21}ru {\k31}haz’ {\k85}sa
+Dialogue: 0,0:00:57.34,0:01:00.59,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k20}i{\k19}ma {\k43}ka{\k22}o {\k19}wo {\k20}a{\k42}ge{\k30}te
+Dialogue: 0,0:00:59.61,0:01:03.48,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k20}su{\k20}ki {\k24}ki{\k43}ra{\k19}i {\k20}mo {\k42}oi{\k43}kosh’{\k46}te
+Dialogue: 0,0:01:02.95,0:01:07.29,Default - Group,Shisei / Akane,0,0,0,fx,{\k90\fad(300,200)}{\rShisei Symbol\fs30}●{\r\fs\4a&HFF&} {\rHimari Symbol\fs30}♦{\r\fs\4a&HFF&} {\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\rShisei\k22}a{\k20}ma{\k22}no{\k41}ja{\k20}ku {\rHimari\k19}u{\k45}ra{\k20}ga{\k22}e{\k19}shi {\rAkane\k44}GET {\k30}YOU
+Dialogue: 0,0:01:06.49,0:01:08.82,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k21}te {\k22}wo {\k9}no{\k22}ba{\k8}su {\k12}sa{\k12}ki {\k17}ni
+Dialogue: 0,0:01:07.72,0:01:10.45,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k15}a{\k9}tsu{\k21}i {\k9}to{\k12}ke{\k20}ru {\k10}you {\k11}na {\k21}o{\k21}mo{\k14}i
+Dialogue: 0,0:01:09.42,0:01:14.46,Akane,,0,0,0,fx,{\k90\fad(300,200)}{\rAkane Symbol\fs30}♥{\r\fs\4a&HFF&} {\k40}to{\k22}ki{\k22}ha{\k41}nat{\k20}te {\k20}ko{\k44}ko{\k21}ro {\k21}ni {\k20}ni{\k21}ji {\k18}e{\k44}ga{\k40}kou
+Dialogue: 0,0:01:12.94,0:01:16.80,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k21}su{\k20}ki {\k22}ki{\k43}ra{\k20}i {\k21}mo {\k43}sei{\k41}chou{\k45}tsuu
+Dialogue: 0,0:01:16.25,0:01:20.60,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k27}nic{\k19}chi {\k18}mo {\k44}sac{\k21}chi {\k8}mo {\k11}i{\k44}ka{\k19}na{\k22}ku{\k21}te {\k42}oo{\k29}rai
+Dialogue: 0,0:01:19.60,0:01:23.56,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ki{\k17}mi {\k22}no {\k43}sei {\k20}de {\k21}mu{\k63}ga {\k42}mu{\k33}chuu
+Dialogue: 0,0:01:22.54,0:01:27.73,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k22}mo{\k41}do{\k20}ra{\k22}na{\k43}i {\k20}hi{\k19}bi {\kf101}wo {\k23}{\k21}ki{\k42}za{\k35}mou
