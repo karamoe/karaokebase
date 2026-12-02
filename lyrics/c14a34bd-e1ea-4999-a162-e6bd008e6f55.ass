@@ -1,0 +1,62 @@
+﻿[Script Info]
+Title: DALALA
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+Original Timing: Naruse
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+Style: jap,Arial,24,&H00FFFFFF,&H00FFB858,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: eng,Arial,24,&H00FFFFFF,&H005757FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:04.48,0:00:04.78,Sample KM [Choir],,0,0,0,karaoke,{\k30}Turn!
+Comment: 0,0:00:20.96,0:00:23.29,eng,,0,0,0,karaoke,{\k24}PUT{\k14}T {\rjap}{\k14}ma{\k24}e {\k6}fu{\k9}re{\k11}ru {\k5}mo {\k36}nak' {\k26}sen{\k19}ka{\k7}ku {\k16}mo {\k22}nak'
+Comment: 0,0:00:23.42,0:00:25.46,jap,,0,0,0,karaoke,{\k16}ka{\k22}ta {\k16}ta{\k13}tak' {\k10}a{\k8}ku{\k10}ma {\k22}na{\k15}ma {\k24}a{\k15}ta{\k21}ta{\k12}kak'
+Comment: 0,0:00:25.50,0:00:27.38,jap,,0,0,0,karaoke,{\k28}hon{\k13}no {\k25}hi'{\k25}kad' {\k17}so{\k24}ko {\k13}ma{\k10}da {\k15}fu{\k18}kak'
+Comment: 0,0:00:27.47,0:00:29.63,jap,,0,0,0,karaoke,{\k13}so{\k20}ko {\k19}wa {\k14}ka{\k13}to{\k45}nak' {\k14}shuu{\k32}mak' {\k11}chi{\k35}kak'
+Comment: 0,0:00:29.68,0:00:31.64,eng,,0,0,0,karaoke,{\k28}Brace {\k13}for {\k25}im{\k24}pact, {\k12}you're {\k30}un{\k26}der {\k14}at{\k24}tack
+Comment: 0,0:00:31.76,0:00:33.68,eng,,0,0,0,karaoke,{\k13}By {\k26}what {\k28}you've {\k39}stacked, {\k24}what {\k28}you've {\k34}lacked
+Comment: 0,0:00:33.72,0:00:35.93,eng,,0,0,0,karaoke,{\k38}Fuck {\k13}the {\k26}con{\k26}tract, {\k17}you {\k26}pick {\k21}how {\k19}you {\k35}act
+Comment: 0,0:00:36.22,0:00:38.52,eng,,0,0,0,karaoke,{\k18}Now {\k17}you {\k25}deal {\k29}with {\k16}what {\k21}you {\k14}at{\k90}tract
+Comment: 0,0:00:40.27,0:00:42.40,eng,,0,0,0,karaoke,{\k26}Boom {\k13}bid{\k13}dy {\k25}bye{\k41}-bye, {\k22}van{\k16}da{\k31}lize {\k26}it
+Comment: 0,0:00:42.52,0:00:44.44,eng,,0,0,0,karaoke,{\k20}Do {\k15}you {\k14}know {\k19}what {\k15}the {\k21}hell {\k18}man{\k17}da{\k27}la {\k26}is？
+Comment: 0,0:00:44.69,0:00:46.23,Sample KM [Up],,0,0,0,karaoke,{\k39}MAM{\k40}MA {\k39}MI{\k36}A!
+Comment: 0,0:00:46.44,0:00:48.32,eng,,0,0,0,karaoke,{\k48}Fris{\k26}bee {\k25}a {\k89}scythe!
+Comment: 0,0:00:48.53,0:00:52.07,eng,,0,0,0,karaoke,{\k65}Leap {\k44}in{\k30}to {\k20}the {\k58}un{\kf137}known
+Comment: 0,0:00:52.24,0:00:52.74,eng,,0,0,0,karaoke,{\k23}Go{\k27}ing
+Comment: 0,0:00:52.78,0:00:55.74,Sample KM [Choir],,0,0,0,karaoke,{\k23}DA {\k29}LA {\k23}LA {\k27}LA {\k54}DA {\k53}LA {\k87}LA
+Comment: 0,0:00:56.87,0:01:00.66,eng,,0,0,0,karaoke,{\k58}Skip {\k27}through {\k22}the {\k55}how{\k53}ling {\kf164}groans
+Comment: 0,0:01:01.12,0:01:04.11,Sample KM [Choir],,0,0,0,karaoke,{\k27}DA {\k26}LA {\k22}LA {\k29}LA {\k52}DA {\k53}LA {\k90}LA
+Comment: 0,0:01:05.29,0:01:08.25,Sample KM [Choir],,0,0,0,karaoke,{\k27}DA {\k27}LA {\k25}LA {\k25}LA {\k52}DA {\k53}LA {\k92}LA
+Comment: 0,0:01:09.47,0:01:12.43,Sample KM [Choir],,0,0,0,karaoke,{\k25}DA {\k27}LA {\k27}LA {\k25}LA {\k52}DA {\k53}LA {\k87}LA
+Comment: 0,0:01:13.80,0:01:19.19,Sample KM [Choir],,0,0,0,karaoke,{\k33}DA {\k29}LA {\k28}LA {\k31}LA {\k72}DA {\k79}LA {\kf267}LA
+Dialogue: 0,0:00:03.58,0:00:04.98,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Turn!
+Dialogue: 0,0:00:20.06,0:00:23.49,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k24}PUT{\k14}T {\rjap}{\k14}ma{\k24}e {\k6}fu{\k9}re{\k11}ru {\k5}mo {\k36}nak' {\k26}sen{\k19}ka{\k7}ku {\k16}mo {\k22}nak'
+Dialogue: 0,0:00:22.52,0:00:25.66,jap,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ka{\k22}ta {\k16}ta{\k13}tak' {\k10}a{\k8}ku{\k10}ma {\k22}na{\k15}ma {\k24}a{\k15}ta{\k21}ta{\k12}kak'
+Dialogue: 0,0:00:24.60,0:00:27.58,jap,,0,0,0,fx,{\k90\fad(300,200)}{\k28}hon{\k13}no {\k25}hi'{\k25}kad' {\k17}so{\k24}ko {\k13}ma{\k10}da {\k15}fu{\k18}kak'
+Dialogue: 0,0:00:26.57,0:00:29.83,jap,,0,0,0,fx,{\k90\fad(300,200)}{\k13}so{\k20}ko {\k19}wa {\k14}ka{\k13}to{\k45}nak' {\k14}shuu{\k32}mak' {\k11}chi{\k35}kak'
+Dialogue: 0,0:00:28.78,0:00:31.84,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Brace {\k13}for {\k25}im{\k24}pact, {\k12}you're {\k30}un{\k26}der {\k14}at{\k24}tack
+Dialogue: 0,0:00:30.86,0:00:33.88,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k13}By {\k26}what {\k28}you've {\k39}stacked, {\k24}what {\k28}you've {\k34}lacked
+Dialogue: 0,0:00:32.82,0:00:36.13,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k38}Fuck {\k13}the {\k26}con{\k26}tract, {\k17}you {\k26}pick {\k21}how {\k19}you {\k35}act
+Dialogue: 0,0:00:35.32,0:00:38.72,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Now {\k17}you {\k25}deal {\k29}with {\k16}what {\k21}you {\k14}at{\k90}tract
+Dialogue: 0,0:00:39.37,0:00:42.60,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k26}Boom {\k13}bid{\k13}dy {\k25}bye{\k41}-bye, {\k22}van{\k16}da{\k31}lize {\k26}it
+Dialogue: 0,0:00:41.62,0:00:44.64,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Do {\k15}you {\k14}know {\k19}what {\k15}the {\k21}hell {\k18}man{\k17}da{\k27}la {\k26}is？
+Dialogue: 0,0:00:43.79,0:00:46.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}MAM{\k40}MA {\k39}MI{\k36}A!
+Dialogue: 0,0:00:45.54,0:00:48.52,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Fris{\k26}bee {\k25}a {\k89}scythe!
+Dialogue: 0,0:00:47.63,0:00:52.27,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k65}Leap {\k44}in{\k30}to {\k20}the {\k58}un{\kf137}known
+Dialogue: 0,0:00:51.34,0:00:52.94,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Go{\k27}ing
+Dialogue: 0,0:00:51.88,0:00:55.94,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k23}DA {\k29}LA {\k23}LA {\k27}LA {\k54}DA {\k53}LA {\k87}LA
+Dialogue: 0,0:00:55.97,0:01:00.86,eng,,0,0,0,fx,{\k90\fad(300,200)}{\k58}Skip {\k27}through {\k22}the {\k55}how{\k53}ling {\kf164}groans
+Dialogue: 0,0:01:00.22,0:01:04.31,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}DA {\k26}LA {\k22}LA {\k29}LA {\k52}DA {\k53}LA {\k90}LA
+Dialogue: 0,0:01:04.39,0:01:08.45,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}DA {\k27}LA {\k25}LA {\k25}LA {\k52}DA {\k53}LA {\k92}LA
+Dialogue: 0,0:01:08.57,0:01:12.63,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}DA {\k27}LA {\k27}LA {\k25}LA {\k52}DA {\k53}LA {\k87}LA
+Dialogue: 0,0:01:12.90,0:01:19.39,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k33}DA {\k29}LA {\k28}LA {\k31}LA {\k72}DA {\k79}LA {\kf267}LA
