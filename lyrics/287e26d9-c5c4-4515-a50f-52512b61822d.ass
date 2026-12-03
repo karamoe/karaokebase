@@ -1,0 +1,169 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Title: Hyper Jumpin'
+Original Timing: Cygfir
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Choir],Arial,24,&H00FFFFFF,&H001CD1FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,3,1.5,0,8,2,2,80,1
+Style: Polka,Arial,24,&H00FFFFFF,&H006D69FD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,1.5,0,8,2,2,20,1
+Style: Lamy,Arial,24,&H00FFFFFF,&H00FDDD69,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,1.5,0,8,2,2,20,1
+Style: Botan,Arial,24,&H00FFFFFF,&H0069DD5A,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,1.5,0,8,2,2,20,1
+Style: Nene,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,1.5,0,8,2,2,20,1
+Style: NEPOLABO,Arial,24,&H00FFFFFF,&H00F87BEE,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,3,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_Sample KM [Choir]", "")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_Nene", "♥")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_Polka", "♦")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_Botan", "●")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_NEPOLABO", "")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,remember("symbols_Lamy", "♣")
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,code once,function make_pre(style_name) local result = ""; for singer in string.gmatch(style_name, "[^-]+") do local symbol = recall("symbols_" .. singer, ""); if symbol ~= "" then result = result .. "{\\r" .. singer .. "\\kt9999\\k0}" .. symbol .. " " end end; return result .. "{\\r" .. style_name .. "\\kt0}" end
+Comment: 0,0:00:00.00,0:00:00.00,NEPOLABO,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{\fad(!$start < 900 and $start or 300!,200)}!make_pre(line.style)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!}
+Comment: 0,0:00:00.00,0:00:10.36,NEPOLABO,,0,0,220,karaoke,{\k1500}{\k0}{\rNEPOLABO}NEPOLABO   {\r}{\rSample KM [Choir]}Choir
+Comment: 0,0:00:00.00,0:00:10.36,NEPOLABO,,0,0,220,karaoke,{\k1500}{\k0}{\rNene}♥ Nene  {\r}{\rPolka}♦ Polka  {\r}{\rLamy}♣ Lamy  {\r}{\rBotan}● Botan{\r}
+Comment: 0,0:00:01.61,0:00:03.74,NEPOLABO,,0,0,0,karaoke,{\k44}HY{\k39}PER {\k46}JUM{\k39}PIN' {\k45}NOW
+Comment: 0,0:00:08.24,0:00:10.36,NEPOLABO,,0,0,0,karaoke,{\k44}HY{\k39}PER {\k46}JUM{\k38}PIN' {\k45}NOW
+Comment: 0,0:00:14.91,0:00:16.56,Sample KM [Choir],,0,0,0,karaoke,{\k16}Ho{\k24}lo{\k37}live {\k40}FIFTH {\k48}STARS
+Comment: 0,0:00:16.51,0:00:19.34,NEPOLABO,,0,0,0,karaoke,{\k47}HY{\k18}PE{\k21}R {\k33}JUM{\k31}PIN' {\k40}to{\k21}bi{\k12}da{\k19}so{\k41}u
+Comment: 0,0:00:19.45,0:00:21.10,NEPOLABO,,0,0,0,karaoke,{\k11}COME {\k20}ON {\k31}BA{\k20}BY {\k10}ka{\k18}ga{\k24}ya{\k12}i{\k19}te
+Comment: 0,0:00:21.10,0:00:22.61,NEPOLABO,,0,0,0,karaoke,{\k22}HEAR{\k20}T {\k21}kyun {\k21}tte {\k21}PUMP {\k10}IT {\k36}UP
+Comment: 0,0:00:23.18,0:00:26.28,NEPOLABO,,0,0,0,karaoke,{\k42}HY{\k17}PE{\k21}R {\k34}JUM{\k30}PIN' {\k41}yu{\k21}me {\k12}no {\k19}sa{\k31}ki {\k22}ma{\k20}de
+Comment: 0,0:00:26.28,0:00:27.64,NEPOLABO,,0,0,0,karaoke,{\k22}mot{\k61}to {\k21}mot{\k32}to
+Comment: 0,0:00:27.91,0:00:30.23,NEPOLABO,,0,0,0,karaoke,{\k20}shi{\k34}ge{\k32}ki {\k19}ga {\k20}ho{\k22}shi{\k40}i {\k45}no
+Comment: 0,0:00:34.75,0:00:36.84,NEPOLABO,,0,0,0,karaoke,{\k41}HY{\k41}PER {\k41}JUM{\k40}PIN' {\k46}NOW
+Comment: 0,0:00:41.37,0:00:43.05,NEPOLABO,,0,0,0,karaoke,{\k41}HY{\k41}PER {\k43}JUM{\k43}PIN'
+Comment: 0,0:00:43.23,0:00:47.39,Nene,,0,0,0,karaoke,{\k23}ko{\k19}do{\k21}mo {\k63}k'rai {\k18}ha{\k23}sha{\k21}gu {\k21}ho{\k20}u {\k21}ga {\k21}o{\k21}to{\k20}ku {\k39}de{\k65}sho
+Comment: 0,0:00:49.87,0:00:53.81,Polka,,0,0,0,karaoke,{\k21}te{\k20}i{\k21}ki{\k62}ats' {\k20}ka{\k20}ra {\k21}ha{\k22}i{\k20}a{\k22}gat{\k20}te {\k21}i{\k21}ku {\k36}TEN{\k47}SION
+Comment: 0,0:00:56.49,0:01:00.42,Lamy,,0,0,0,karaoke,{\k21}yo{\k20}i {\k21}na{\k62}ga{\k21}ra {\k19}u{\k22}chi{\k21}ka{\k18}e{\k22}shi {\k22}ma{\k21}ku{\k20}ru {\k41}MEN{\k42}TION
+Comment: 0,0:01:03.11,0:01:07.05,Botan,,0,0,0,karaoke,{\k21}CA{\k21}R{\k20}T {\k62}wo {\k21}no{\k21}ri{\k20}ko{\k21}na{\k20}shi{\k20}te {\k18}su{\k24}su{\k21}mu {\k40}MIS{\k44}SION
+Comment: 0,0:01:09.50,0:01:12.42,Nene,,0,0,0,karaoke,{\k13}ko{\k31}no {\k10}ma{\k27}ma {\k14}S{\k31}PE{\k15}E{\k27}D {\k13}ka{\k28}so{\k11}ku {\k20}shi{\k52}te
+Comment: 0,0:01:12.84,0:01:16.15,Polka,,0,0,0,karaoke,{\k11}ta{\k30}do{\k11}ri{\k29}tsu{\k9}ku {\k31}sa{\k14}ki {\k50}ni {\k21}na{\k42}ni {\k20}ga {\k11}a{\k22}run {\k9}da{\k21}rou
+Comment: 0,0:01:16.15,0:01:19.03,Lamy,,0,0,0,karaoke,{\k9}to{\k32}ma{\k10}ra{\k31}nai {\k10}ki{\k28}mo{\k16}chi {\k28}wa {\k13}jo{\k30}sou {\k11}tsu{\k20}ke{\k50}te
+Comment: 0,0:01:19.41,0:01:21.43,Botan,,0,0,0,karaoke,{\k15}ji{\k27}ge{\k13}n {\k32}wo {\k10}ko{\k21}e{\k20}te {\k23}yu{\k41}kou
+Comment: 0,0:01:21.91,0:01:22.68,NEPOLABO,,0,0,0,karaoke,{\k44}sa{\k33}a
+Comment: 0,0:01:22.77,0:01:25.66,NEPOLABO,,0,0,0,karaoke,{\k40}HY{\k22}PE{\k20}R {\k31}JUM{\k31}PIN' {\k42}to{\k21}bi{\k10}ha{\k20}ne{\k52}you
+Comment: 0,0:01:25.66,0:01:27.65,NEPOLABO,,0,0,0,karaoke,{\k21}hai {\k11}ni {\k31}nat{\k19}te {\k21}hai {\k12}ni {\k31}na{\k20}ru {\k20}ma{\k13}de
+Comment: 0,0:01:27.73,0:01:28.87,NEPOLABO,,0,0,0,karaoke,{\k21}DA{\k21}SHING {\k20}SHAKE {\k11}IT {\k41}UP
+Comment: 0,0:01:29.37,0:01:32.69,NEPOLABO,,0,0,0,karaoke,{\k43}HY{\k14}PE{\k24}R {\k35}JUM{\k29}PIN' {\k42}so{\k21}ra {\k11}no {\k20}mu{\k32}ko{\k20}u {\k20}ma{\k21}de
+Comment: 0,0:01:32.69,0:01:34.28,NEPOLABO,,0,0,0,karaoke,{\k63}mot{\k20}to {\k62}mot{\k14}to
+Comment: 0,0:01:34.32,0:01:36.52,NEPOLABO,,0,0,0,karaoke,{\k33}chi{\k32}ka{\k18}zu{\k24}ki{\k20}ta{\k42}i {\k51}no
+Comment: 0,0:01:36.39,0:01:39.17,Sample KM [Choir],,0,0,0,karaoke,{\k44}WO-{\k40}AH {\k43}WOAH {\k31}WO-{\k31}O-{\k42}O-{\k47}AH
+Comment: 0,0:01:39.32,0:01:40.50,NEPOLABO,,0,0,0,karaoke,{\k11}do{\k30}ki{\k10}do{\k28}ki {\k39}sh'tai
+Comment: 0,0:01:40.56,0:01:42.35,NEPOLABO,,0,0,0,karaoke,{\k11}GIM{\k30}ME {\k11}GIM{\k30}ME {\k11}GIM{\k31}ME {\k55}ai
+Comment: 0,0:01:43.01,0:01:45.72,Sample KM [Choir],,0,0,0,karaoke,{\k44}WO-{\k40}AH {\k43}WOAH {\k31}WO-{\k31}O-{\k42}O-{\k40}AH
+Comment: 0,0:01:45.92,0:01:47.53,NEPOLABO,,0,0,0,karaoke,{\k64}mot{\k20}to {\k63}mot{\k14}to
+Comment: 0,0:01:47.58,0:01:49.83,NEPOLABO,,0,0,0,karaoke,{\k30}ta{\k31}ka{\k22}ku {\k21}to{\k22}bi{\k40}tai {\k59}no
+Comment: 0,0:01:54.22,0:01:56.36,NEPOLABO,,0,0,0,karaoke,{\k39}HY{\k41}PER {\k43}JUM{\k39}PIN' {\k52}NOW
+Comment: 0,0:02:00.83,0:02:02.49,NEPOLABO,,0,0,0,karaoke,{\k41}HY{\k39}PER {\k45}JUM{\k41}PIN'
+Comment: 0,0:02:02.68,0:02:06.84,Nene,,0,0,0,karaoke,{\k22}na{\k21}na{\k21}me {\k62}ka{\k17}ra {\k24}se{\k21}me{\k21}te {\k19}ka{\k20}i{\k21}ke{\k22}tsu {\k21}QU{\k41}ES{\k63}TION
+Comment: 0,0:02:09.32,0:02:13.35,Polka,,0,0,0,karaoke,{\k21}NE{\k20}GA{\k21}TI{\k62}VE {\k20}wo {\k21}ki{\k19}ri{\k23}sa{\k20}i{\k19}te {\k23}ku{\k20}re{\k19}ru {\k41}CHAIN{\k54}SAW
+Comment: 0,0:02:15.93,0:02:19.87,Lamy,,0,0,0,karaoke,{\k22}na{\k21}ga{\k20}re{\k62}ru {\k21}COM{\k21}ME{\k20}N{\k20}T {\k21}to {\k21}ka{\k20}ke{\k21}a{\k19}i {\k42}SES{\k43}SION
+Comment: 0,0:02:22.56,0:02:26.46,Botan,,0,0,0,karaoke,{\k19}A{\k22}I{\k21}M {\k62}wo {\k21}ki{\k21}ta{\k20}e{\k21}te {\k21}ne{\k20}ra{\k21}i{\k20}u{\k21}tsu {\k41}FLICK {\k39}SHOT
+Comment: 0,0:02:28.54,0:02:28.93,Sample KM [Choir],,0,0,0,karaoke,{\k39}YO
+Comment: 0,0:02:28.98,0:02:30.18,Nene,,0,0,0,karaoke,{\k41}THIS {\k20}wa {\k21}NO {\k38}NO
+Comment: 0,0:02:30.21,0:02:31.86,Polka,,0,0,0,karaoke,{\k21}su{\k21}ki {\k27}na{\k15}ra {\k19}MORE {\k22}MORE {\k40}MORE
+Comment: 0,0:02:31.86,0:02:33.43,Lamy,,0,0,0,karaoke,{\k18}ja{\k26}ma {\k11}su{\k29}ru {\k40}NOI{\k18}SE {\k15}wa
+Comment: 0,0:02:33.52,0:02:35.14,Botan,,0,0,0,karaoke,{\k21}u{\k21}chi {\k28}ke{\k13}se {\k21}BANG {\k21}BANG {\k37}BANG
+Comment: 0,0:02:35.17,0:02:36.72,Nene,,0,0,0,karaoke,{\k19}a{\k23}so{\k31}bi{\k11}ta{\k20}i {\k21}da{\k30}ke
+Comment: 0,0:02:36.84,0:02:38.29,Polka,,0,0,0,karaoke,{\k19}AN{\k22}TI {\k30}wa {\k10}mu{\k18}shi {\k24}shi{\k22}te
+Comment: 0,0:02:38.47,0:02:39.59,Lamy,,0,0,0,karaoke,{\k17}wa{\k26}rai{\k16}to{\k13}ba{\k13}shi{\k27}te
+Comment: 0,0:02:39.73,0:02:40.32,Botan,,0,0,0,karaoke,{\k11}ke{\k10}to{\k17}ba{\k21}se
+Comment: 0,0:02:40.56,0:02:41.11,NEPOLABO,,0,0,0,karaoke,{\k21}KICK {\k34}IT
+Comment: 0,0:02:41.16,0:02:42.49,NEPOLABO,,0,0,0,karaoke,{\k13}JUMP {\k10}A{\k20}ROUND {\k11}JUMP {\k9}A{\k70}ROUND
+Comment: 0,0:02:45.49,0:02:48.48,Nene,,0,0,0,karaoke,{\k13}ko{\k32}no {\k10}ma{\k32}ma {\k9}bo{\k33}ku{\k12}ra {\k28}wa {\k12}ta{\k30}bi {\k9}wo {\k22}shi{\k57}te
+Comment: 0,0:02:48.84,0:02:52.15,Polka,,0,0,0,karaoke,{\k11}ta{\k30}do{\k11}ri{\k29}tsu{\k12}ku {\k31}sa{\k11}ki {\k49}ni {\k22}na{\k42}ni {\k20}ga {\k11}a{\k22}run {\k9}da{\k21}rou
+Comment: 0,0:02:52.15,0:02:54.92,Lamy,,0,0,0,karaoke,{\k14}shi{\k26}n{\k12}ji{\k30}ta {\k10}mi{\k32}ra{\k10}i {\k32}to {\k10}LI{\k30}N{\k12}K {\k20}shi{\k39}te
+Comment: 0,0:02:55.45,0:02:57.39,Botan,,0,0,0,karaoke,{\k12}ji{\k25}ge{\k15}n {\k31}wo {\k8}ko{\k24}e{\k15}te {\k27}yu{\k37}kou
+Comment: 0,0:02:57.90,0:02:58.93,NEPOLABO,,0,0,0,karaoke,{\k45}sa{\k58}a
+Comment: 0,0:03:00.42,0:03:03.20,NEPOLABO,,0,0,0,karaoke,{\k40}HY{\k22}PE{\k20}R {\k32}JUM{\k31}PIN' {\k41}to{\k21}bi{\k10}ko{\k20}e{\k41}you
+Comment: 0,0:03:03.32,0:03:05.32,NEPOLABO,,0,0,0,karaoke,{\k20}hai {\k11}ni {\k31}nat{\k20}te {\k21}hai {\k11}ni {\k31}na{\k20}ru {\k21}ma{\k14}de
+Comment: 0,0:03:05.39,0:03:06.58,NEPOLABO,,0,0,0,karaoke,{\k20}DA{\k20}SHING {\k22}SHAKE {\k8}IT {\k49}UP
+Comment: 0,0:03:07.04,0:03:10.34,NEPOLABO,,0,0,0,karaoke,{\k41}HY{\k16}PE{\k24}R {\k33}JUM{\k31}PIN' {\k41}u{\k19}mi {\k13}no {\k20}mu{\k31}ko{\k21}u {\k21}ma{\k19}de
+Comment: 0,0:03:10.34,0:03:11.93,NEPOLABO,,0,0,0,karaoke,{\k63}mot{\k20}to {\k63}mot{\k13}to
+Comment: 0,0:03:12.00,0:03:14.29,NEPOLABO,,0,0,0,karaoke,{\k31}chi{\k30}ka{\k20}zu{\k24}ki{\k20}ta{\k40}i {\k64}no
+Comment: 0,0:03:14.05,0:03:16.76,Sample KM [Choir],,0,0,0,karaoke,{\k44}WO-{\k40}O-{\k43}AH {\k31}WO-{\k31}O-{\k42}O-{\k40}AH
+Comment: 0,0:03:16.97,0:03:18.08,NEPOLABO,,0,0,0,karaoke,{\k11}do{\k30}ki{\k10}do{\k27}ki {\k33}sh'tai
+Comment: 0,0:03:18.22,0:03:19.99,NEPOLABO,,0,0,0,karaoke,{\k11}GIM{\k30}ME {\k11}GIM{\k30}ME {\k11}GIM{\k31}ME {\k53}ai
+Comment: 0,0:03:20.67,0:03:23.50,Sample KM [Choir],,0,0,0,karaoke,{\k44}WO-{\k40}O-{\k43}AH {\k31}WO-{\k31}O-{\k42}O-{\k52}AH
+Comment: 0,0:03:23.50,0:03:25.19,NEPOLABO,,0,0,0,karaoke,{\k72}mot{\k19}to {\k64}mot{\k14}to
+Comment: 0,0:03:25.25,0:03:27.52,NEPOLABO,,0,0,0,karaoke,{\k30}ta{\k33}ka{\k20}ku {\k21}to{\k20}bi{\k41}tai {\k62}no
+Comment: 0,0:03:31.86,0:03:34.03,NEPOLABO,,0,0,0,karaoke,{\k41}HY{\k40}PER {\k42}JUM{\k40}PIN' {\k54}NOW
+Comment: 0,0:03:38.45,0:03:40.64,NEPOLABO,,0,0,0,karaoke,{\k44}HY{\k39}PER {\k44}JUM{\k39}PIN' {\k53}NOW
+Dialogue: 0,0:00:00.00,0:00:10.56,NEPOLABO,,0,0,220,fx,{\fad(0,200)}{\rNEPOLABO\kt0}{\k0}{\k1500}{\k0}{\rNEPOLABO}NEPOLABO   {\r}{\rSample KM [Choir]}Choir
+Dialogue: 0,0:00:00.00,0:00:10.56,NEPOLABO,,0,0,220,fx,{\fad(0,200)}{\rNEPOLABO\kt0}{\k0}{\k1500}{\k0}{\rNene}♥ Nene  {\r}{\rPolka}♦ Polka  {\r}{\rLamy}♣ Lamy  {\r}{\rBotan}● Botan{\r}
+Dialogue: 0,0:00:00.71,0:00:03.94,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k44}HY{\k39}PER {\k46}JUM{\k39}PIN' {\k45}NOW
+Dialogue: 0,0:00:07.34,0:00:10.56,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k44}HY{\k39}PER {\k46}JUM{\k38}PIN' {\k45}NOW
+Dialogue: 0,0:00:14.01,0:00:16.76,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k16}Ho{\k24}lo{\k37}live {\k40}FIFTH {\k48}STARS
+Dialogue: 0,0:00:15.61,0:00:19.54,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k47}HY{\k18}PE{\k21}R {\k33}JUM{\k31}PIN' {\k40}to{\k21}bi{\k12}da{\k19}so{\k41}u
+Dialogue: 0,0:00:18.55,0:00:21.30,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k11}COME {\k20}ON {\k31}BA{\k20}BY {\k10}ka{\k18}ga{\k24}ya{\k12}i{\k19}te
+Dialogue: 0,0:00:20.20,0:00:22.81,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k22}HEAR{\k20}T {\k21}kyun {\k21}tte {\k21}PUMP {\k10}IT {\k36}UP
+Dialogue: 0,0:00:22.28,0:00:26.48,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k42}HY{\k17}PE{\k21}R {\k34}JUM{\k30}PIN' {\k41}yu{\k21}me {\k12}no {\k19}sa{\k31}ki {\k22}ma{\k20}de
+Dialogue: 0,0:00:25.38,0:00:27.84,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k22}mot{\k61}to {\k21}mot{\k32}to
+Dialogue: 0,0:00:27.01,0:00:30.43,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k20}shi{\k34}ge{\k32}ki {\k19}ga {\k20}ho{\k22}shi{\k40}i {\k45}no
+Dialogue: 0,0:00:33.85,0:00:37.04,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k41}HY{\k41}PER {\k41}JUM{\k40}PIN' {\k46}NOW
+Dialogue: 0,0:00:40.47,0:00:43.25,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k41}HY{\k41}PER {\k43}JUM{\k43}PIN'
+Dialogue: 0,0:00:42.33,0:00:47.59,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k23}ko{\k19}do{\k21}mo {\k63}k'rai {\k18}ha{\k23}sha{\k21}gu {\k21}ho{\k20}u {\k21}ga {\k21}o{\k21}to{\k20}ku {\k39}de{\k65}sho
+Dialogue: 0,0:00:48.97,0:00:54.01,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k21}te{\k20}i{\k21}ki{\k62}ats' {\k20}ka{\k20}ra {\k21}ha{\k22}i{\k20}a{\k22}gat{\k20}te {\k21}i{\k21}ku {\k36}TEN{\k47}SION
+Dialogue: 0,0:00:55.59,0:01:00.62,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k21}yo{\k20}i {\k21}na{\k62}ga{\k21}ra {\k19}u{\k22}chi{\k21}ka{\k18}e{\k22}shi {\k22}ma{\k21}ku{\k20}ru {\k41}MEN{\k42}TION
+Dialogue: 0,0:01:02.21,0:01:07.25,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k21}CA{\k21}R{\k20}T {\k62}wo {\k21}no{\k21}ri{\k20}ko{\k21}na{\k20}shi{\k20}te {\k18}su{\k24}su{\k21}mu {\k40}MIS{\k44}SION
+Dialogue: 0,0:01:08.60,0:01:12.62,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k13}ko{\k31}no {\k10}ma{\k27}ma {\k14}S{\k31}PE{\k15}E{\k27}D {\k13}ka{\k28}so{\k11}ku {\k20}shi{\k52}te
+Dialogue: 0,0:01:11.94,0:01:16.35,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k11}ta{\k30}do{\k11}ri{\k29}tsu{\k9}ku {\k31}sa{\k14}ki {\k50}ni {\k21}na{\k42}ni {\k20}ga {\k11}a{\k22}run {\k9}da{\k21}rou
+Dialogue: 0,0:01:15.25,0:01:19.23,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k9}to{\k32}ma{\k10}ra{\k31}nai {\k10}ki{\k28}mo{\k16}chi {\k28}wa {\k13}jo{\k30}sou {\k11}tsu{\k20}ke{\k50}te
+Dialogue: 0,0:01:18.51,0:01:21.63,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k15}ji{\k27}ge{\k13}n {\k32}wo {\k10}ko{\k21}e{\k20}te {\k23}yu{\k41}kou
+Dialogue: 0,0:01:21.01,0:01:22.88,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k44}sa{\k33}a
+Dialogue: 0,0:01:21.87,0:01:25.86,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k40}HY{\k22}PE{\k20}R {\k31}JUM{\k31}PIN' {\k42}to{\k21}bi{\k10}ha{\k20}ne{\k52}you
+Dialogue: 0,0:01:24.76,0:01:27.85,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k21}hai {\k11}ni {\k31}nat{\k19}te {\k21}hai {\k12}ni {\k31}na{\k20}ru {\k20}ma{\k13}de
+Dialogue: 0,0:01:26.83,0:01:29.07,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k21}DA{\k21}SHING {\k20}SHAKE {\k11}IT {\k41}UP
+Dialogue: 0,0:01:28.47,0:01:32.89,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k43}HY{\k14}PE{\k24}R {\k35}JUM{\k29}PIN' {\k42}so{\k21}ra {\k11}no {\k20}mu{\k32}ko{\k20}u {\k20}ma{\k21}de
+Dialogue: 0,0:01:31.79,0:01:34.48,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k63}mot{\k20}to {\k62}mot{\k14}to
+Dialogue: 0,0:01:33.42,0:01:36.72,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k33}chi{\k32}ka{\k18}zu{\k24}ki{\k20}ta{\k42}i {\k51}no
+Dialogue: 0,0:01:35.49,0:01:39.37,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k44}WO-{\k40}AH {\k43}WOAH {\k31}WO-{\k31}O-{\k42}O-{\k47}AH
+Dialogue: 0,0:01:38.42,0:01:40.70,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k11}do{\k30}ki{\k10}do{\k28}ki {\k39}sh'tai
+Dialogue: 0,0:01:39.66,0:01:42.55,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k11}GIM{\k30}ME {\k11}GIM{\k30}ME {\k11}GIM{\k31}ME {\k55}ai
+Dialogue: 0,0:01:42.11,0:01:45.92,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k44}WO-{\k40}AH {\k43}WOAH {\k31}WO-{\k31}O-{\k42}O-{\k40}AH
+Dialogue: 0,0:01:45.02,0:01:47.73,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k64}mot{\k20}to {\k63}mot{\k14}to
+Dialogue: 0,0:01:46.68,0:01:50.03,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k30}ta{\k31}ka{\k22}ku {\k21}to{\k22}bi{\k40}tai {\k59}no
+Dialogue: 0,0:01:53.32,0:01:56.56,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k39}HY{\k41}PER {\k43}JUM{\k39}PIN' {\k52}NOW
+Dialogue: 0,0:01:59.93,0:02:02.69,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k41}HY{\k39}PER {\k45}JUM{\k41}PIN'
+Dialogue: 0,0:02:01.78,0:02:07.04,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k22}na{\k21}na{\k21}me {\k62}ka{\k17}ra {\k24}se{\k21}me{\k21}te {\k19}ka{\k20}i{\k21}ke{\k22}tsu {\k21}QU{\k41}ES{\k63}TION
+Dialogue: 0,0:02:08.42,0:02:13.55,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k21}NE{\k20}GA{\k21}TI{\k62}VE {\k20}wo {\k21}ki{\k19}ri{\k23}sa{\k20}i{\k19}te {\k23}ku{\k20}re{\k19}ru {\k41}CHAIN{\k54}SAW
+Dialogue: 0,0:02:15.03,0:02:20.07,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k22}na{\k21}ga{\k20}re{\k62}ru {\k21}COM{\k21}ME{\k20}N{\k20}T {\k21}to {\k21}ka{\k20}ke{\k21}a{\k19}i {\k42}SES{\k43}SION
+Dialogue: 0,0:02:21.66,0:02:26.66,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k19}A{\k22}I{\k21}M {\k62}wo {\k21}ki{\k21}ta{\k20}e{\k21}te {\k21}ne{\k20}ra{\k21}i{\k20}u{\k21}tsu {\k41}FLICK {\k39}SHOT
+Dialogue: 0,0:02:27.64,0:02:29.13,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k39}YO
+Dialogue: 0,0:02:28.08,0:02:30.38,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k41}THIS {\k20}wa {\k21}NO {\k38}NO
+Dialogue: 0,0:02:29.31,0:02:32.06,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k21}su{\k21}ki {\k27}na{\k15}ra {\k19}MORE {\k22}MORE {\k40}MORE
+Dialogue: 0,0:02:30.96,0:02:33.63,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k18}ja{\k26}ma {\k11}su{\k29}ru {\k40}NOI{\k18}SE {\k15}wa
+Dialogue: 0,0:02:32.62,0:02:35.34,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k21}u{\k21}chi {\k28}ke{\k13}se {\k21}BANG {\k21}BANG {\k37}BANG
+Dialogue: 0,0:02:34.27,0:02:36.92,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k19}a{\k23}so{\k31}bi{\k11}ta{\k20}i {\k21}da{\k30}ke
+Dialogue: 0,0:02:35.94,0:02:38.49,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k19}AN{\k22}TI {\k30}wa {\k10}mu{\k18}shi {\k24}shi{\k22}te
+Dialogue: 0,0:02:37.57,0:02:39.79,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k17}wa{\k26}rai{\k16}to{\k13}ba{\k13}shi{\k27}te
+Dialogue: 0,0:02:38.83,0:02:40.52,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k11}ke{\k10}to{\k17}ba{\k21}se
+Dialogue: 0,0:02:39.66,0:02:41.31,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k21}KICK {\k34}IT
+Dialogue: 0,0:02:40.26,0:02:42.69,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k13}JUMP {\k10}A{\k20}ROUND {\k11}JUMP {\k9}A{\k70}ROUND
+Dialogue: 0,0:02:44.59,0:02:48.68,Nene,,0,0,0,fx,{\fad(300,200)}{\rNene\kt9999\k0}♥ {\rNene\kt0}{\k90}{\k13}ko{\k32}no {\k10}ma{\k32}ma {\k9}bo{\k33}ku{\k12}ra {\k28}wa {\k12}ta{\k30}bi {\k9}wo {\k22}shi{\k57}te
+Dialogue: 0,0:02:47.94,0:02:52.35,Polka,,0,0,0,fx,{\fad(300,200)}{\rPolka\kt9999\k0}♦ {\rPolka\kt0}{\k90}{\k11}ta{\k30}do{\k11}ri{\k29}tsu{\k12}ku {\k31}sa{\k11}ki {\k49}ni {\k22}na{\k42}ni {\k20}ga {\k11}a{\k22}run {\k9}da{\k21}rou
+Dialogue: 0,0:02:51.25,0:02:55.12,Lamy,,0,0,0,fx,{\fad(300,200)}{\rLamy\kt9999\k0}♣ {\rLamy\kt0}{\k90}{\k14}shi{\k26}n{\k12}ji{\k30}ta {\k10}mi{\k32}ra{\k10}i {\k32}to {\k10}LI{\k30}N{\k12}K {\k20}shi{\k39}te
+Dialogue: 0,0:02:54.55,0:02:57.59,Botan,,0,0,0,fx,{\fad(300,200)}{\rBotan\kt9999\k0}● {\rBotan\kt0}{\k90}{\k12}ji{\k25}ge{\k15}n {\k31}wo {\k8}ko{\k24}e{\k15}te {\k27}yu{\k37}kou
+Dialogue: 0,0:02:57.00,0:02:59.13,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k45}sa{\k58}a
+Dialogue: 0,0:02:59.52,0:03:03.40,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k40}HY{\k22}PE{\k20}R {\k32}JUM{\k31}PIN' {\k41}to{\k21}bi{\k10}ko{\k20}e{\k41}you
+Dialogue: 0,0:03:02.42,0:03:05.52,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k20}hai {\k11}ni {\k31}nat{\k20}te {\k21}hai {\k11}ni {\k31}na{\k20}ru {\k21}ma{\k14}de
+Dialogue: 0,0:03:04.49,0:03:06.78,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k20}DA{\k20}SHING {\k22}SHAKE {\k8}IT {\k49}UP
+Dialogue: 0,0:03:06.14,0:03:10.54,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k41}HY{\k16}PE{\k24}R {\k33}JUM{\k31}PIN' {\k41}u{\k19}mi {\k13}no {\k20}mu{\k31}ko{\k21}u {\k21}ma{\k19}de
+Dialogue: 0,0:03:09.44,0:03:12.13,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k63}mot{\k20}to {\k63}mot{\k13}to
+Dialogue: 0,0:03:11.10,0:03:14.49,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k31}chi{\k30}ka{\k20}zu{\k24}ki{\k20}ta{\k40}i {\k64}no
+Dialogue: 0,0:03:13.15,0:03:16.96,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k44}WO-{\k40}O-{\k43}AH {\k31}WO-{\k31}O-{\k42}O-{\k40}AH
+Dialogue: 0,0:03:16.07,0:03:18.28,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k11}do{\k30}ki{\k10}do{\k27}ki {\k33}sh'tai
+Dialogue: 0,0:03:17.32,0:03:20.19,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k11}GIM{\k30}ME {\k11}GIM{\k30}ME {\k11}GIM{\k31}ME {\k53}ai
+Dialogue: 0,0:03:19.77,0:03:23.70,Sample KM [Choir],,0,0,0,fx,{\fad(300,200)}{\rSample KM [Choir]\kt0}{\k90}{\k44}WO-{\k40}O-{\k43}AH {\k31}WO-{\k31}O-{\k42}O-{\k52}AH
+Dialogue: 0,0:03:22.60,0:03:25.39,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k72}mot{\k19}to {\k64}mot{\k14}to
+Dialogue: 0,0:03:24.35,0:03:27.72,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k30}ta{\k33}ka{\k20}ku {\k21}to{\k20}bi{\k41}tai {\k62}no
+Dialogue: 0,0:03:30.96,0:03:34.23,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k41}HY{\k40}PER {\k42}JUM{\k40}PIN' {\k54}NOW
+Dialogue: 0,0:03:37.55,0:03:40.84,NEPOLABO,,0,0,0,fx,{\fad(300,200)}{\rNEPOLABO\kt0}{\k90}{\k44}HY{\k39}PER {\k44}JUM{\k39}PIN' {\k53}NOW
