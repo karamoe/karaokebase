@@ -1,0 +1,134 @@
+﻿[Script Info]
+Title: OVER THE BLAZE
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 0
+PlayResY: 0
+Original Timing: TenmaWorks
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Zeal,Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H00FFB858,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.15,0:00:00.15,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:19.16,0:00:21.92,Zeal,,0,0,0,karaoke,{\k58}saa {\k12}ut{\k7}su{\k22}ku{\k17}shi{\k19}i {\k20}se{\k57}ka{\k19}i {\k45}de
+Comment: 0,0:00:22.25,0:00:24.95,Zeal,,0,0,0,karaoke,{\k30}yu{\k9}me {\k20}wo {\k39}o{\k18}i{\k39}ka{\k58}ke{\k19}te {\k38}ku
+Comment: 0,0:00:25.34,0:00:28.13,Zeal,,0,0,0,karaoke,{\k59}saa {\k11}ka{\k29}ga{\k19}ya{\k18}i{\k20}te {\k58}i{\k19}ku {\k46}no
+Comment: 0,0:00:28.45,0:00:31.33,Zeal,,0,0,0,karaoke,{\k29}mi{\k9}n{\k20}na {\k39}no {\k18}ba{\k40}sho {\k55}da{\k24}ka{\k54}ra
+Comment: 0,0:00:31.53,0:00:37.32,Zeal,,0,0,0,karaoke,{\k40}ko{\k20}ko{\k39}ro {\k36}no {\k60}ka{\k39}ke{\k38}ra {\k39}wo {\k37}ma{\k40}mo{\k38}ru {\k40}ta{\kf113}me
+Comment: 0,0:00:37.52,0:00:38.87,Zeal,,0,0,0,karaoke,{\k25}at{\k18}su{\k38}i {\k18}o{\k36}moi
+Comment: 0,0:00:39.08,0:00:41.99,Zeal,,0,0,0,karaoke,{\k21}mi{\k38}bu{\k29}shi{\k10}na{\k30}wa{\k30}zu {\kf133}ni
+Comment: 0,0:00:41.21,0:00:43.15,Sample KM [Choir],,0,0,0,karaoke,{\k39}BE{\k39}LIE{\k19}VE {\k40}IN {\k19}MY {\k38}HEART
+Comment: 0,0:00:43.15,0:00:46.08,Zeal,,0,0,0,karaoke,{\k20}i{\k23}ku{\k16}tsu{\k19}mo {\k38}no {\k30}hi{\k11}ka{\k17}ri {\k38}te{\k67}ra{\k14}shi
+Comment: 0,0:00:46.26,0:00:49.72,Zeal,,0,0,0,karaoke,{\k19}u{\k19}ba{\k19}wa{\k21}re{\k37}nai {\k39}you {\k23}ni {\k36}tsu{\k38}ka{\k20}n{\k17}de{\k12}ku {\k46}no
+Comment: 0,0:00:49.91,0:00:53.12,Zeal,,0,0,0,karaoke,{\k21}i{\k57}ma {\k12}ni{\k8}gi{\k22}ri{\k17}shi{\k19}me{\k21}ta {\k37}yu{\k35}u{\k72}ki
+Comment: 0,0:00:53.43,0:00:56.35,Zeal,,0,0,0,karaoke,{\k21}mu{\k36}ne {\k30}ni {\k29}da{\k21}ki{\k27}shi{\k28}me{\kf100}te
+Comment: 0,0:00:56.31,0:00:57.25,Sample KM [Choir],,0,0,0,karaoke,{\k26}VEI{\k14}L {\k13}wo {\k12}nu{\k13}i{\k16}de
+Comment: 0,0:00:57.32,0:00:59.80,Zeal,,0,0,0,karaoke,{\k16}ze{\k20}t{\k19}ta{\k37}i {\k38}ma{\k14}ke{\k27}ta{\k20}ku{\k57}nai
+Comment: 0,0:00:59.99,0:01:01.35,Zeal,,0,0,0,karaoke,{\k9}ma{\k11}ke{\k29}ra{\k29}re{\k21}na{\k37}i
+Comment: 0,0:01:01.54,0:01:03.73,Zeal,,0,0,0,karaoke,{\k10}ha{\k12}na{\k28}sa{\k26}na{\k24}i {\kf119}ZEAL
+Comment: 0,0:01:04.07,0:01:06.77,Zeal,,0,0,0,karaoke,{\k20}u{\k17}tsu{\k19}ku{\k40}shii {\k19}ji{\k20}yu{\k18}u {\k39}no {\k40}ba{\k38}sho
+Comment: 0,0:01:06.96,0:01:09.81,Zeal,,0,0,0,karaoke,{\k19}da{\k59}re {\k20}ni {\k56}mo{\k21} ja{\k29}ma{\k28}sa{\k20}se{\k33}nai
+Comment: 0,0:01:10.25,0:01:12.17,Zeal,,0,0,0,karaoke,{\k39}u{\k37}mi{\k14}da{\k17}sa{\k29}re{\k56}ru
+Comment: 0,0:01:12.37,0:01:16.04,Zeal,,0,0,0,karaoke,{\k6}shi{\k16}a{\k28}wa{\k29}s{\k17}e {\k58}no{\k12} i{\k10}ta{\k29}mi {\k29}dat{\k9}ta {\k10}na{\kf114}ra
+Comment: 0,0:01:16.44,0:01:19.16,Zeal,,0,0,0,karaoke,{\k21}na{\k19}n{\k20}do {\k37}dat{\k20}te {\k19}ta{\k20}e{\k39}te {\k38}i{\k39}ku
+Comment: 0,0:01:19.33,0:01:22.09,Zeal,,0,0,0,karaoke,{\k22}u{\k57}ta{\k20}u {\k57}no {\k20}da{\k17}re{\k21}ka {\k21}no {\k19}ta{\k22}me
+Comment: 0,0:01:22.42,0:01:27.25,Zeal,,0,0,0,karaoke,{\k22}ka{\k60}na{\k21}ra{\k54}zu{\k20} to{\k18}do{\k20}ku{\k20} to {\k20}shi{\k40}n{\k36}ji{\kf152}te
+Comment: 0,0:01:36.57,0:01:39.33,Zeal,,0,0,0,karaoke,{\k59}nee {\k9}mi {\k11}wa{\k18}ta{\k20}su {\k19}kei {\k19}shi{\k57}ki {\k25}ka{\k39}ra
+Comment: 0,0:01:39.65,0:01:42.39,Zeal,,0,0,0,karaoke,{\k31}ka{\k11}wa{\k20}ra{\k37}na{\k20}i{\k37}de{\k58}i{\k21}te {\k39}to
+Comment: 0,0:01:42.77,0:01:45.52,Zeal,,0,0,0,karaoke,{\k57}nee {\k10}i{\k10}no{\k18}ru {\k20}da{\k21}ke{\k19}ja {\k58}da{\k18}me {\k44}to
+Comment: 0,0:01:45.90,0:01:48.62,Zeal,,0,0,0,karaoke,{\k26}shi{\k9}t{\k19}te{\k38}shi {\k20}ma{\k38}t{\k58}ta{\k21}ka{\k43}ra
+Comment: 0,0:01:48.94,0:01:54.72,Zeal,,0,0,0,karaoke,{\k41}ho{\k20}n{\k38}to{\k39}u {\k57}no {\k39}wa{\k40}ta{\k39}shi {\k37}ga {\k39}me {\k39}sa{\k38}me{\kf112}ru
+Comment: 0,0:01:54.96,0:01:59.60,Zeal,,0,0,0,karaoke,{\k24}at{\k13}su{\k41}i {\k19}ko{\k58}do {\k20}na{\k38}ra{\k23}shi{\k16}ha{\k28}ji{\k30}me{\kf154}te
+Comment: 0,0:01:58.64,0:02:00.62,Sample KM [Choir],,0,0,0,karaoke,{\k39}BE{\k39}LIE{\k19}VE {\k39}IN {\k20}MY {\k42}HEART
+Comment: 0,0:02:00.56,0:02:03.38,Zeal,,0,0,0,karaoke,{\k21}ka{\k22}na{\k16}shi{\k20}mi {\k38}ga {\k20}fu{\k20}t{\k18}ta {\k40}bu{\k67}n
+Comment: 0,0:02:03.69,0:02:07.06,Zeal,,0,0,0,karaoke,{\k17}tsu{\k20}yo {\k20}sa {\k18}wa {\k38}wo {\k22}ki{\k18}ku {\k18}fu{\k40}ku{\k36}ra{\k21}n{\k19}de{\k12}ku{\k38}no
+Comment: 0,0:02:07.33,0:02:10.56,Zeal,,0,0,0,karaoke,{\k21}i{\k58}ma {\k10}o{\k10}mo{\k19}i{\k20}da{\k17}su {\k20}e{\k39}ga{\k40}o {\k69}wo
+Comment: 0,0:02:10.85,0:02:13.74,Zeal,,0,0,0,karaoke,{\k18}me {\k39}ni {\k28}ya{\k31}kit{\k18}su{\k30}ke{\k28}ta{\k97}ra
+Comment: 0,0:02:13.72,0:02:14.67,Sample KM [Choir],,0,0,0,karaoke,{\k16}ko{\k11}e {\k13}wo {\k13}hi{\k14}bi{\k15}ka{\k13}se
+Comment: 0,0:02:14.72,0:02:17.25,Zeal,,0,0,0,karaoke,{\k18}ze{\k18}t{\k21}ta{\k37}i {\k37}a{\k11}ki{\k22}ra{\k28}me{\k61}nai {\k0}
+Comment: 0,0:02:17.41,0:02:18.79,Zeal,,0,0,0,karaoke,{\k12}a{\k8}ki{\k29}ra{\k29}me{\k19}zu {\k41}ni
+Comment: 0,0:02:18.95,0:02:21.12,Zeal,,0,0,0,karaoke,{\k11}yu{\k11}ru{\k29}ma{\k29}na{\k22}i {\kf115}ZEAL
+Comment: 0,0:02:21.47,0:02:24.22,Zeal,,0,0,0,karaoke,{\k20}ta{\k19}da {\k20}ki{\k36}ra {\k22}ki{\k19}ra {\k20}ki{\k38}ra {\k38}me{\k43}ku
+Comment: 0,0:02:24.40,0:02:27.20,Zeal,,0,0,0,karaoke,{\k18}mi{\k58}rai {\k18}da{\k58}ke {\k20}so{\k30}ma{\k28}ra{\k21}zu {\k29}ni
+Comment: 0,0:02:27.67,0:02:29.60,Zeal,,0,0,0,karaoke,{\k38}tsu{\k39}ra{\k14}nu{\k16}i{\k30}te{\k56}ku
+Comment: 0,0:02:29.80,0:02:33.48,Zeal,,0,0,0,karaoke,{\k11}da{\k9}ka{\k31}ra {\k27}zu{\k18}t{\k59}to {\k11}ma{\k9}yo{\k28}wa{\k27}na{\k12}i{\k11}ka{\kf115}ra
+Comment: 0,0:02:33.86,0:02:36.61,Zeal,,0,0,0,karaoke,{\k20}na{\k20}mi{\k18}da {\k40}na{\k18}n{\k21}te {\k21}mi {\k36}se{\k38}na{\k43}i
+Comment: 0,0:02:36.78,0:02:39.53,Zeal,,0,0,0,karaoke,{\k18}u{\k58}ta{\k20}u {\k58}no {\k19}da{\k19}re{\k20}ka {\k18}no {\k20}ta{\k25}me
+Comment: 0,0:02:39.86,0:02:44.68,Zeal,,0,0,0,karaoke,{\k20}do{\k58}ko {\k20}ma{\k56}de {\k19}mo {\k20}ki{\k21}ka{\k20}se{\k18}te {\k38}a{\k39}ge{\kf153}ru
+Comment: 0,0:03:09.51,0:03:12.05,Sample KM [Choir],,0,0,0,karaoke,{\k10}wa{\k13}ta{\k12}shi {\k13}no {\k13}na{\k13}ka {\k78}no {\k12}wa{\k13}ta{\k13}shi {\k14}wo {\k12}ko{\k13}e{\k25}te
+Comment: 0,0:03:12.97,0:03:16.08,Zeal,,0,0,0,karaoke,{\k37}ze{\k38}t{\k40}ta{\k38}i {\k37}ma{\k15}ke{\k16}ta{\k30}ku{\k60}nai
+Comment: 0,0:03:16.24,0:03:17.62,Zeal,,0,0,0,karaoke,{\k11}ma{\k11}ke{\k24}ra{\k33}re{\k20}na{\k39}i
+Comment: 0,0:03:17.80,0:03:19.89,Zeal,,0,0,0,karaoke,{\k9}ha{\k13}na{\k28}sa{\k27}na{\k22}i {\kf110}ZEAL
+Comment: 0,0:03:20.28,0:03:23.05,Zeal,,0,0,0,karaoke,{\k23}u{\k18}tsu{\k21}ku{\k41}shii {\k18}ji{\k18}yu{\k20}u {\k37}no {\k41}ba{\k40}sho
+Comment: 0,0:03:23.21,0:03:26.29,Zeal,,0,0,0,karaoke,{\k21}da{\k57}re {\k20}ni {\k59}mo {\k23}ja{\k24}ma {\k26}sa{\k23}se{\k55}nai
+Comment: 0,0:03:26.50,0:03:28.37,Zeal,,0,0,0,karaoke,{\k39}ko{\k39}no {\k14}shi{\k14}me{\k10}i {\k15}ga {\k18}it{\k7}su{\k31}ka
+Comment: 0,0:03:28.64,0:03:32.30,Zeal,,0,0,0,karaoke,{\k8}shi{\k11}a{\k29}wa{\k30}se {\k20}he {\k58}to {\k8}tsu{\k10}na{\k29}ga{\k29}ru {\k11}no{\k9}na{\kf114}ra
+Comment: 0,0:03:32.69,0:03:35.41,Zeal,,0,0,0,karaoke,{\k26}na{\k13}n{\k22}do {\k38}dat{\k19}te {\k20}ta{\k18}e{\k38}te {\k37}i{\k41}ku
+Comment: 0,0:03:35.60,0:03:38.36,Zeal,,0,0,0,karaoke,{\k20}u{\k57}ta{\k20}u {\k58}no {\k20}da{\k20}re{\k18}ka {\k20}no {\k19}ta{\k24}me
+Comment: 0,0:03:38.68,0:03:41.51,Zeal,,0,0,0,karaoke,{\k23}ka{\k57}na{\k23}ra{\k53}zu {\k22}to{\k17}do{\k21}ke{\k17}ru{\k22}ka{\k28}ra
+Comment: 0,0:03:41.79,0:03:46.57,Zeal,,0,0,0,karaoke,{\k21}do{\k58}ko {\k19}ma{\k57}de {\k21}mo {\k19}ki{\k20}ka{\k19}se{\k18}te {\k40}a{\k40}ge{\kf146}ru
+Dialogue: 0,0:00:18.26,0:00:22.12,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k58}saa {\k12}ut{\k7}su{\k22}ku{\k17}shi{\k19}i {\k20}se{\k57}ka{\k19}i {\k45}de
+Dialogue: 0,0:00:21.35,0:00:25.15,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k30}yu{\k9}me {\k20}wo {\k39}o{\k18}i{\k39}ka{\k58}ke{\k19}te {\k38}ku
+Dialogue: 0,0:00:24.44,0:00:28.33,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k59}saa {\k11}ka{\k29}ga{\k19}ya{\k18}i{\k20}te {\k58}i{\k19}ku {\k46}no
+Dialogue: 0,0:00:27.55,0:00:31.53,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k29}mi{\k9}n{\k20}na {\k39}no {\k18}ba{\k40}sho {\k55}da{\k24}ka{\k54}ra
+Dialogue: 0,0:00:30.63,0:00:37.52,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k40}ko{\k20}ko{\k39}ro {\k36}no {\k60}ka{\k39}ke{\k38}ra {\k39}wo {\k37}ma{\k40}mo{\k38}ru {\k40}ta{\kf113}me
+Dialogue: 0,0:00:36.62,0:00:39.07,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k25}at{\k18}su{\k38}i {\k18}o{\k36}moi
+Dialogue: 0,0:00:38.18,0:00:42.19,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mi{\k38}bu{\k29}shi{\k10}na{\k30}wa{\k30}zu {\kf133}ni
+Dialogue: 0,0:00:40.31,0:00:43.35,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k39}BE{\k39}LIE{\k19}VE {\k40}IN {\k19}MY {\k38}HEART
+Dialogue: 0,0:00:42.25,0:00:46.28,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}i{\k23}ku{\k16}tsu{\k19}mo {\k38}no {\k30}hi{\k11}ka{\k17}ri {\k38}te{\k67}ra{\k14}shi
+Dialogue: 0,0:00:45.36,0:00:49.92,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k19}u{\k19}ba{\k19}wa{\k21}re{\k37}nai {\k39}you {\k23}ni {\k36}tsu{\k38}ka{\k20}n{\k17}de{\k12}ku {\k46}no
+Dialogue: 0,0:00:49.01,0:00:53.32,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k57}ma {\k12}ni{\k8}gi{\k22}ri{\k17}shi{\k19}me{\k21}ta {\k37}yu{\k35}u{\k72}ki
+Dialogue: 0,0:00:52.53,0:00:56.55,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mu{\k36}ne {\k30}ni {\k29}da{\k21}ki{\k27}shi{\k28}me{\kf100}te
+Dialogue: 0,0:00:55.41,0:00:57.45,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k26}VEI{\k14}L {\k13}wo {\k12}nu{\k13}i{\k16}de
+Dialogue: 0,0:00:56.42,0:01:00.00,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ze{\k20}t{\k19}ta{\k37}i {\k38}ma{\k14}ke{\k27}ta{\k20}ku{\k57}nai
+Dialogue: 0,0:00:59.09,0:01:01.55,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k9}ma{\k11}ke{\k29}ra{\k29}re{\k21}na{\k37}i
+Dialogue: 0,0:01:00.64,0:01:03.93,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ha{\k12}na{\k28}sa{\k26}na{\k24}i {\kf119}ZEAL
+Dialogue: 0,0:01:03.17,0:01:06.97,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}u{\k17}tsu{\k19}ku{\k40}shii {\k19}ji{\k20}yu{\k18}u {\k39}no {\k40}ba{\k38}sho
+Dialogue: 0,0:01:06.06,0:01:10.01,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k19}da{\k59}re {\k20}ni {\k56}mo{\k21} ja{\k29}ma{\k28}sa{\k20}se{\k33}nai
+Dialogue: 0,0:01:09.35,0:01:12.37,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k39}u{\k37}mi{\k14}da{\k17}sa{\k29}re{\k56}ru
+Dialogue: 0,0:01:11.47,0:01:16.24,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k6}shi{\k16}a{\k28}wa{\k29}s{\k17}e {\k58}no{\k12} i{\k10}ta{\k29}mi {\k29}dat{\k9}ta {\k10}na{\kf114}ra
+Dialogue: 0,0:01:15.54,0:01:19.36,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}na{\k19}n{\k20}do {\k37}dat{\k20}te {\k19}ta{\k20}e{\k39}te {\k38}i{\k39}ku
+Dialogue: 0,0:01:18.43,0:01:22.29,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k22}u{\k57}ta{\k20}u {\k57}no {\k20}da{\k17}re{\k21}ka {\k21}no {\k19}ta{\k22}me
+Dialogue: 0,0:01:21.52,0:01:27.45,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ka{\k60}na{\k21}ra{\k54}zu{\k20} to{\k18}do{\k20}ku{\k20} to {\k20}shi{\k40}n{\k36}ji{\kf152}te
+Dialogue: 0,0:01:35.67,0:01:39.53,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k59}nee {\k9}mi {\k11}wa{\k18}ta{\k20}su {\k19}kei {\k19}shi{\k57}ki {\k25}ka{\k39}ra
+Dialogue: 0,0:01:38.75,0:01:42.59,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k31}ka{\k11}wa{\k20}ra{\k37}na{\k20}i{\k37}de{\k58}i{\k21}te {\k39}to
+Dialogue: 0,0:01:41.87,0:01:45.72,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k57}nee {\k10}i{\k10}no{\k18}ru {\k20}da{\k21}ke{\k19}ja {\k58}da{\k18}me {\k44}to
+Dialogue: 0,0:01:45.00,0:01:48.82,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k26}shi{\k9}t{\k19}te{\k38}shi {\k20}ma{\k38}t{\k58}ta{\k21}ka{\k43}ra
+Dialogue: 0,0:01:48.04,0:01:54.92,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ho{\k20}n{\k38}to{\k39}u {\k57}no {\k39}wa{\k40}ta{\k39}shi {\k37}ga {\k39}me {\k39}sa{\k38}me{\kf112}ru
+Dialogue: 0,0:01:54.06,0:01:59.80,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k24}at{\k13}su{\k41}i {\k19}ko{\k58}do {\k20}na{\k38}ra{\k23}shi{\k16}ha{\k28}ji{\k30}me{\kf154}te
+Dialogue: 0,0:01:57.74,0:02:00.82,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k39}BE{\k39}LIE{\k19}VE {\k39}IN {\k20}MY {\k42}HEART
+Dialogue: 0,0:01:59.66,0:02:03.58,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ka{\k22}na{\k16}shi{\k20}mi {\k38}ga {\k20}fu{\k20}t{\k18}ta {\k40}bu{\k67}n
+Dialogue: 0,0:02:02.79,0:02:07.26,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k17}tsu{\k20}yo {\k20}sa {\k18}wa {\k38}wo {\k22}ki{\k18}ku {\k18}fu{\k40}ku{\k36}ra{\k21}n{\k19}de{\k12}ku{\k38}no
+Dialogue: 0,0:02:06.43,0:02:10.76,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k58}ma {\k10}o{\k10}mo{\k19}i{\k20}da{\k17}su {\k20}e{\k39}ga{\k40}o {\k69}wo
+Dialogue: 0,0:02:09.95,0:02:13.94,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k18}me {\k39}ni {\k28}ya{\k31}kit{\k18}su{\k30}ke{\k28}ta{\k97}ra
+Dialogue: 0,0:02:12.82,0:02:14.87,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k16}ko{\k11}e {\k13}wo {\k13}hi{\k14}bi{\k15}ka{\k13}se
+Dialogue: 0,0:02:13.82,0:02:17.45,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ze{\k18}t{\k21}ta{\k37}i {\k37}a{\k11}ki{\k22}ra{\k28}me{\k61}nai {\k0}
+Dialogue: 0,0:02:16.51,0:02:18.99,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k12}a{\k8}ki{\k29}ra{\k29}me{\k19}zu {\k41}ni
+Dialogue: 0,0:02:18.05,0:02:21.32,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k11}yu{\k11}ru{\k29}ma{\k29}na{\k22}i {\kf115}ZEAL
+Dialogue: 0,0:02:20.57,0:02:24.42,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ta{\k19}da {\k20}ki{\k36}ra {\k22}ki{\k19}ra {\k20}ki{\k38}ra {\k38}me{\k43}ku
+Dialogue: 0,0:02:23.50,0:02:27.40,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k18}mi{\k58}rai {\k18}da{\k58}ke {\k20}so{\k30}ma{\k28}ra{\k21}zu {\k29}ni
+Dialogue: 0,0:02:26.77,0:02:29.80,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k38}tsu{\k39}ra{\k14}nu{\k16}i{\k30}te{\k56}ku
+Dialogue: 0,0:02:28.90,0:02:33.68,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k11}da{\k9}ka{\k31}ra {\k27}zu{\k18}t{\k59}to {\k11}ma{\k9}yo{\k28}wa{\k27}na{\k12}i{\k11}ka{\kf115}ra
+Dialogue: 0,0:02:32.96,0:02:36.81,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}na{\k20}mi{\k18}da {\k40}na{\k18}n{\k21}te {\k21}mi {\k36}se{\k38}na{\k43}i
+Dialogue: 0,0:02:35.88,0:02:39.73,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k18}u{\k58}ta{\k20}u {\k58}no {\k19}da{\k19}re{\k20}ka {\k18}no {\k20}ta{\k25}me
+Dialogue: 0,0:02:38.96,0:02:44.88,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}do{\k58}ko {\k20}ma{\k56}de {\k19}mo {\k20}ki{\k21}ka{\k20}se{\k18}te {\k38}a{\k39}ge{\kf153}ru
+Dialogue: 0,0:03:08.61,0:03:12.25,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k10}wa{\k13}ta{\k12}shi {\k13}no {\k13}na{\k13}ka {\k78}no {\k12}wa{\k13}ta{\k13}shi {\k14}wo {\k12}ko{\k13}e{\k25}te
+Dialogue: 0,0:03:12.07,0:03:16.28,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k37}ze{\k38}t{\k40}ta{\k38}i {\k37}ma{\k15}ke{\k16}ta{\k30}ku{\k60}nai
+Dialogue: 0,0:03:15.34,0:03:17.82,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k11}ma{\k11}ke{\k24}ra{\k33}re{\k20}na{\k39}i
+Dialogue: 0,0:03:16.90,0:03:20.09,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k9}ha{\k13}na{\k28}sa{\k27}na{\k22}i {\kf110}ZEAL
+Dialogue: 0,0:03:19.38,0:03:23.25,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k23}u{\k18}tsu{\k21}ku{\k41}shii {\k18}ji{\k18}yu{\k20}u {\k37}no {\k41}ba{\k40}sho
+Dialogue: 0,0:03:22.31,0:03:26.49,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}da{\k57}re {\k20}ni {\k59}mo {\k23}ja{\k24}ma {\k26}sa{\k23}se{\k55}nai
+Dialogue: 0,0:03:25.60,0:03:28.57,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k39}ko{\k39}no {\k14}shi{\k14}me{\k10}i {\k15}ga {\k18}it{\k7}su{\k31}ka
+Dialogue: 0,0:03:27.74,0:03:32.50,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k8}shi{\k11}a{\k29}wa{\k30}se {\k20}he {\k58}to {\k8}tsu{\k10}na{\k29}ga{\k29}ru {\k11}no{\k9}na{\kf114}ra
+Dialogue: 0,0:03:31.79,0:03:35.61,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k26}na{\k13}n{\k22}do {\k38}dat{\k19}te {\k20}ta{\k18}e{\k38}te {\k37}i{\k41}ku
+Dialogue: 0,0:03:34.70,0:03:38.56,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k20}u{\k57}ta{\k20}u {\k58}no {\k20}da{\k20}re{\k18}ka {\k20}no {\k19}ta{\k24}me
+Dialogue: 0,0:03:37.78,0:03:41.71,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ka{\k57}na{\k23}ra{\k53}zu {\k22}to{\k17}do{\k21}ke{\k17}ru{\k22}ka{\k28}ra
+Dialogue: 0,0:03:40.89,0:03:46.77,Zeal,,0,0,0,fx,{\k90\fad(300,200)}{\k21}do{\k58}ko {\k19}ma{\k57}de {\k21}mo {\k19}ki{\k20}ka{\k19}se{\k18}te {\k40}a{\k40}ge{\kf146}ru
