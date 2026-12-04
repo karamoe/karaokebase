@@ -1,0 +1,248 @@
+﻿[Script Info]
+Title: NAIWA
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: Sodachi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Juo Sena,Arial,24,&H00FFFFFF,&H0079C0F8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Tsubame Amaya,Arial,24,&H00FFFFFF,&H00EE3D86,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Rinami Himesaki,Arial,24,&H00FFFFFF,&H00DC86FD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Mao Arimura,Arial,24,&H00FFFFFF,&H00FA75CA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Gakumas,Arial,24,&H00FFFFFF,&H000098F3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Down,Arial,24,&H00FFFFFF,&H000100FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+Style: Juo Sena Symbol,Arial,24,&H0079C0F8,&H0079C0F8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Tsubame Amaya Symbol,Arial,24,&H00EE3D86,&H00EE3D86,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Rinami Himesaki Symbol,Arial,24,&H00DC86FD,&H00DC86FD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Mao Arimura Symbol,Arial,24,&H00FA75CA,&H00FA75CA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Juo Sena,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rJuo Sena Symbol\\fs30}♥{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Tsubame Amaya,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rTsubame Amaya Symbol\\fs30}♣{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Rinami Himesaki,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rRinami Himesaki Symbol\\fs30}♦{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Mao Arimura,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rMao Arimura Symbol\\fs30}♠{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Gakumas,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:00.00,Down,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:00.00,COLOR CODE,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&H0098F3&}Gakumas{\c}\N | {\c&HEE3D86&}♣ Tsubame{\c} | {\c&H79C0F8&}♥ Sena{\c} | {\c&HDC86FD&}♦ Rinami{\c} | {\c&HFA75CA&}♠ Mao
+Comment: 0,0:00:02.19,0:00:03.99,Down,,0,0,0,karaoke,{\k31}na{\k19}i{\k44}wa {\k26}na{\k20}i{\k41}wa
+Comment: 0,0:00:08.64,0:00:10.47,Gakumas,,0,0,0,karaoke,{\k24}ii {\k24}see {\k45}no {\k80}se!
+Comment: 0,0:00:10.55,0:00:12.52,Rinami Himesaki,,0,0,0,karaoke,{\k16}ha{\k7}mi{\k12}da{\k8}sou {\k21}mon{\k11}na{\k13}ra {\k10}yo{\k11}ko {\k10}ka{\k14}ra {\k24}DON'T {\k40}SAY
+Comment: 0,0:00:12.57,0:00:14.52,Juo Sena,,0,0,0,karaoke,{\k8}de{\k9}ki{\k8}ru {\k23}mon {\k11}na{\k21}ra {\k14}sh'te {\k8}mi{\k13}na {\k23}kan{\k14}sei {\k21}tou{\k22}sei
+Comment: 0,0:00:14.52,0:00:16.28,Juo Sena,,0,0,0,karaoke,{\k34}koch'{\k9}to{\k16}ra {\k22}sai{\k10}kyou {\k14}no {\k22}it{\k14}tou{\k35}sei
+Comment: 0,0:00:16.25,0:00:18.34,Tsubame Amaya,,0,0,0,karaoke,{\k25}sen {\k15}to {\k23}sen {\k9}ni {\k11}na{\k11}ru {\k13}you {\k11}ni {\k10}tsu{\k13}na{\k12}gu {\k22}TEN {\k12}to {\k22}TEN
+Comment: 0,0:00:18.35,0:00:20.19,Tsubame Amaya,,0,0,0,karaoke,{\k13}o{\k22}ten{\k11}dou {\k13}mo {\k21}ten{\k13}tou {\k12}su{\k11}ru {\k11}ho{\k11}do {\k23}man{\k23}ten
+Comment: 0,0:00:20.19,0:00:21.81,Mao Arimura,,0,0,0,karaoke,{\k22}gen{\k24}ten {\k25}kaik' {\k8}su{\k14}ra {\k22}hits'{\k13}you{\k34}nai
+Comment: 0,0:00:21.81,0:00:23.16,Mao Arimura,,0,0,0,karaoke,{\k18}its'{\k13}dat{\k16}te {\k5}i{\k15}ma {\k26}ga {\k20}shun {\k22}des'
+Comment: 0,0:00:23.18,0:00:23.95,Mao Arimura,,0,0,0,karaoke,{\k10}Sing {\k12}it {\k24}for {\k21}now!
+Comment: 0,0:00:23.88,0:00:25.72,Gakumas,,0,0,0,karaoke,{\k25}na {\k11}na {\k12}na {\k23}na {\k12}na {\k24}na {\k10}na {\k22}na {\k24}na{\k21} na
+Comment: 0,0:00:25.73,0:00:27.54,Gakumas,,0,0,0,karaoke,{\k23}na {\k13}na {\k11}na {\k23}na {\k12}na {\k23}na {\k11}na {\k23}na {\k42}na
+Comment: 0,0:00:27.35,0:00:28.95,Tsubame Amaya,,0,0,0,karaoke,{\k23}HEY {\k22}MAN{\k10}NER {\k12}mo {\k23}ma{\k12}ma {\k26}na{\k11}ra{\k24}nu
+Comment: 0,0:00:28.96,0:00:31.24,Tsubame Amaya,,0,0,0,karaoke,{\k23}naa{\k24}naa {\k19}na {\k12}ma{\k14}ma {\k23}no {\k13}on{\k21}na {\k12}wa {\k25}FADE {\k42}OUT
+Comment: 0,0:00:31.04,0:00:32.79,Rinami Himesaki,,0,0,0,karaoke,{\k35}doush'{\k24}tat{\k11}te {\k11}sa{\k11}na{\k10}ga{\k14}ra {\k36}DAN{\k23}CING
+Comment: 0,0:00:32.88,0:00:34.66,Rinami Himesaki,,0,0,0,karaoke,{\k36}STEP {\k12}fu{\k12}mu {\k10}da{\k12}ke {\k11}yo{\k10}yuu {\k16}no {\k32}zen{\k27}shin
+Comment: 0,0:00:34.73,0:00:35.56,Mao Arimura,,0,0,0,karaoke,{\k23}Yes {\k23}yes {\k37}y’all
+Comment: 0,0:00:35.56,0:00:37.39,Mao Arimura,,0,0,0,karaoke,{\k13}AND {\k10}WE {\k31}DON'T {\k40}STOP {\k8}fu{\k9}tsuu {\k10}ni {\k27}zen{\k35}shou
+Comment: 0,0:00:37.40,0:00:38.71,Mao Arimura,,0,0,0,karaoke,{\k13}We're {\k9}gon{\k12}na {\k23}get {\k16}the {\k58}star
+Comment: 0,0:00:38.42,0:00:41.91,Juo Sena,,0,0,0,karaoke,{\k25}sou {\k22}jin{\k22}sei {\k24}no {\k22}sen{\k37}pai {\k52}mo {\k27}kou{\k12}hai {\k12}mo {\k23}kan{\k22}kei{\k49}nai
+Comment: 0,0:00:42.12,0:00:45.11,Tsubame Amaya,,0,0,0,karaoke,{\k12}ta{\k11}da {\k23}sei{\k23}kai {\k12}to {\k11}fu{\k23}sei{\k36}kai {\k34}wo {\k22}ta{\k24}dash' {\k22}e{\k24}ra{\k12}be{\k10}ru
+Comment: 0,0:00:45.11,0:00:46.06,Tsubame Amaya,,0,0,0,karaoke,{\k13}do{\k11}ryo{\k11}ku {\k10}no {\k50}ch'gai
+Comment: 0,0:00:46.26,0:00:47.65,Juo Sena,,0,0,0,karaoke,{\k25}I {\k22}don't {\k21}want {\k25}your {\k22}de{\k24}feat
+Comment: 0,0:00:47.65,0:00:49.35,Juo Sena,,0,0,0,karaoke,{\k47}Try{\k23}na {\k21}beat {\k45}my{\k34}self
+Comment: 0,0:00:49.50,0:00:50.89,Gakumas,,0,0,0,karaoke,{\k11}do{\k12}ko {\k13}ni {\k11}i{\k22}tat{\k11}te {\k12}i{\k23}tat{\k11}te{\k13}ru
+Comment: 0,0:00:51.01,0:00:51.95,Gakumas,,0,0,0,karaoke,{\k10}i{\k15}ma {\k9}ko{\k11}no {\k11}ba{\k38}sho
+Comment: 0,0:00:52.25,0:00:53.41,Gakumas,,0,0,0,karaoke,{\k11}ho{\k14}ra {\k21}gen{\k26}kai {\k22}nan{\k22}te
+Comment: 0,0:00:53.43,0:00:54.24,Down,,0,0,0,karaoke,{\k24}na{\k23}i{\k34}wa
+Comment: 0,0:00:54.08,0:00:55.27,Gakumas,,0,0,0,karaoke,{\k27}chou{\k24}jou {\k11}ni {\k23}te{\k12}ki {\k22}wa
+Comment: 0,0:00:55.28,0:00:56.15,Down,,0,0,0,karaoke,{\k22}na{\k23}i{\k42}wa
+Comment: 0,0:00:55.95,0:00:57.10,Gakumas,,0,0,0,karaoke,{\k23}nan{\k24}kai {\k10}ki{\k34}tat{\k24}te
+Comment: 0,0:00:57.12,0:00:58.87,Down,,0,0,0,karaoke,{\k25}na{\k23}i{\k45}wa {\k21}na{\k26}i{\k35}wa
+Comment: 0,0:00:58.74,0:01:01.04,Tsubame Amaya,,0,0,0,karaoke,{\k23}ki{\k23}mi {\k10}ni {\k26}ka{\k10}chi{\k12}me {\k12}wa {\k23}na{\k22}i{\k26}wa{\k43}~
+Comment: 0,0:01:00.82,0:01:01.65,Down,,0,0,0,karaoke,{\k24}na{\k22}i{\k37}wa
+Comment: 0,0:01:01.47,0:01:02.81,Gakumas,,0,0,0,karaoke,{\k23}ma{\k27}yoi {\k11}ya {\k32}jak'{\k41}ten
+Comment: 0,0:01:02.66,0:01:03.45,Down,,0,0,0,karaoke,{\k23}na{\k23}i{\k31}wa
+Comment: 0,0:01:03.33,0:01:05.79,Mao Arimura,,0,0,0,karaoke,{\k23}mas{\k34}sug' {\k32}su{\k20}su{\k30}mu {\k21}i{\kf86}gai
+Comment: 0,0:01:05.89,0:01:08.20,Mao Arimura,,0,0,0,karaoke,{\k21}wa{\k48}rui {\k19}ke{\k33}do {\k15}hi{\k23}tsu{\k23}you{\k49}nai
+Comment: 0,0:01:08.40,0:01:09.72,Tsubame Amaya,,0,0,0,karaoke,{\k13}ta{\k10}da {\k10}ko{\k13}no {\k12}ma{\k14}ma {\k24}RUN{\k36}NING
+Comment: 0,0:01:10.03,0:01:11.87,Tsubame Amaya,,0,0,0,karaoke,{\k17}sh'te{\k31}rya {\k13}ii {\k33}wa {\k12}i{\k34}ya {\k13}i{\k31}na
+Comment: 0,0:01:12.13,0:01:13.35,Juo Sena,,0,0,0,karaoke,{\k13}a{\k9}ta{\k20}ma {\k27}nak' {\k22}PLAN{\k31}NING
+Comment: 0,0:01:13.75,0:01:15.36,Juo Sena,,0,0,0,karaoke,{\k14}sh'te {\k17}ko{\k11}so {\k34}kyou{\k14}sou {\k16}tte {\k16}mon {\k14}de{\k33}shou?
+Comment: 0,0:01:15.86,0:01:17.00,Rinami Himesaki,,0,0,0,karaoke,{\k21}hai{\k20}sha {\k13}a{\k10}ji {\k23}TAS{\k27}TING
+Comment: 0,0:01:17.38,0:01:19.17,Rinami Himesaki,,0,0,0,karaoke,{\k12}sa{\k12}se{\k15}te {\k22}chou{\k24}dai {\k12}e{\k11}ra{\k21}ber' {\k23}shou{\k27}hai
+Comment: 0,0:01:19.28,0:01:20.71,Mao Arimura,,0,0,0,karaoke,{\k46}hmm {\k23}OD{\k11}DS {\k12}wa {\k22}tou{\k29}bai
+Comment: 0,0:01:20.75,0:01:22.95,Mao Arimura,,0,0,0,karaoke,{\k15}ha{\k21}gesh' {\k24}kou{\k24}bai {\k21}dat{\k21}te {\k24}gen{\k25}kai {\k22}nan{\k23}te
+Comment: 0,0:01:22.95,0:01:24.69,Juo Sena,,0,0,0,karaoke,{\k25}na{\k23}i{\k45}wa {\k22}IT'S {\k12}MY {\k47}WORLD!
+Comment: 0,0:01:24.45,0:01:26.41,Rinami Himesaki,,0,0,0,karaoke,{\k13}ka{\k11}ko {\k10}mo {\k16}mi{\k19}rai {\k13}mo {\k11}ko{\k11}no {\k13}te {\k11}de {\k13}ka{\k11}ki{\k12}ma{\k32}was'
+Comment: 0,0:01:26.45,0:01:28.57,Tsubame Amaya,,0,0,0,karaoke,{\k15}sa{\k10}ki{\k11}ma{\k25}war' {\k8}shi{\k21}nak'{\k13}tat{\k11}te {\k16}ka{\k5}chi {\k14}wa {\k21}ka{\k12}wa{\k16}ra{\k14}nai
+Comment: 0,0:01:28.44,0:01:30.08,Rinami Himesaki,,0,0,0,karaoke,{\k25}tash'{\k13}ka {\k18}na {\k16}ip{\k11}po {\k13}de {\k22}'gak' {\k26}sei{\k20}za
+Comment: 0,0:01:30.09,0:01:30.71,Down,,0,0,0,karaoke,{\k22}{\rGakumas}Say {\k40}what!?
+Comment: 0,0:01:30.58,0:01:31.45,Tsubame Amaya,,0,0,0,karaoke,{\k23}dok'{\k23}dan{\k41}jou
+Comment: 0,0:01:31.45,0:01:32.14,Down,,0,0,0,karaoke,{\k0}{\k69}Ho!
+Comment: 0,0:01:31.95,0:01:33.78,Juo Sena,,0,0,0,karaoke,{\k24}gen{\k22}jou {\k11}'jou {\k14}ja{\k24}nai {\k9}ya{\k13}tsua {\k24}gai{\k12}ya {\k30}SIDE
+Comment: 0,0:01:33.81,0:01:35.64,Rinami Himesaki,,0,0,0,karaoke,{\k34}BYE {\k35}BYE {\k11}a{\k13}ta{\k10}shi {\k12}ga {\k24}GUI{\k11}DE{\k33}LINE
+Comment: 0,0:01:35.60,0:01:37.73,Rinami Himesaki,,0,0,0,karaoke,{\k12}te{\k13}no{\k11}hi{\k14}ra {\k10}de {\k11}o{\k10}do{\k24}ru {\k36}sh'ka {\rGakumas}{\k36}nai{\k36}nai
+Comment: 0,0:01:37.74,0:01:38.57,Down,,0,0,0,karaoke,{\k25}na{\k21}i{\k36}wa
+Comment: 0,0:01:38.40,0:01:39.60,Gakumas,,0,0,0,karaoke,{\k26}chou{\k24}jou {\k10}ni {\k26}te{\k8}ki {\k26}wa
+Comment: 0,0:01:39.60,0:01:40.42,Down,,0,0,0,karaoke,{\k21}na{\k24}i{\k37}wa
+Comment: 0,0:01:40.26,0:01:41.41,Gakumas,,0,0,0,karaoke,{\k21}nan{\k26}kai {\k10}ki{\k33}tat{\k25}te
+Comment: 0,0:01:41.43,0:01:43.20,Down,,0,0,0,karaoke,{\k26}na{\k20}i{\k46}wa {\k24}na{\k23}i{\k38}wa
+Comment: 0,0:01:43.02,0:01:45.12,Rinami Himesaki,,0,0,0,karaoke,{\k24}ki{\k21}mi {\k13}ni {\k26}ka{\k10}chi{\k11}me {\k13}wa {\k24}na{\k22}i{\k22}wa{\k24}~
+Comment: 0,0:01:45.13,0:01:45.95,Down,,0,0,0,karaoke,{\k24}na{\k22}i{\k35}wa
+Comment: 0,0:01:45.81,0:01:46.97,Gakumas,,0,0,0,karaoke,{\k23}ma{\k21}yoi {\k13}ya {\k35}jak'{\k24}ten
+Comment: 0,0:01:46.98,0:01:47.84,Down,,0,0,0,karaoke,{\k22}na{\k23}i{\k41}wa
+Comment: 0,0:01:47.64,0:01:49.96,Juo Sena,,0,0,0,karaoke,{\k23}mas{\k24}su{\k11}gu {\k32}su{\k26}su{\k25}mu {\k23}i{\k68}gai
+Comment: 0,0:01:50.16,0:01:54.18,Juo Sena,,0,0,0,karaoke,{\k25}wa{\k55}rui {\k15}ke{\k33}do {\k14}hi{\k22}tsu{\k22}yo{\k24}u {\k47}nai{\kf145}wa
+Comment: 0,0:01:59.89,0:02:01.96,Mao Arimura,,0,0,0,karaoke,{\k26}sui {\k25}kin {\k9}chi{\k11}ka {\k13}mo{\k14}ku{\k20}do {\k21}ten{\k48}kai {\k20}ne
+Comment: 0,0:02:01.96,0:02:03.79,Mao Arimura,,0,0,0,karaoke,{\k24}ten {\k9}su{\k14}ra {\k23}seis' {\k21}LIKE {\k24}ten{\k47}nou{\k21}sei
+Comment: 0,0:02:03.80,0:02:05.75,Mao Arimura,,0,0,0,karaoke,{\k22}his{\k13}shuu {\k10}ka{\k14}mo{\k10}ku {\k22}nash' {\k26}ten{\k45}sai {\k33}des'
+Comment: 0,0:02:06.11,0:02:07.15,Mao Arimura,,0,0,0,karaoke,{\k24}nai{\k23}wa {\k24}nai{\k33}wa
+Comment: 0,0:02:07.26,0:02:09.32,Rinami Himesaki,,0,0,0,karaoke,{\k24}WE'RE {\k24}KINGS {\k10}shi{\k12}ba{\k22}rak' {\k24}kei{\k23}shou {\k47}nai {\k20}ne
+Comment: 0,0:02:09.34,0:02:11.19,Rinami Himesaki,,0,0,0,karaoke,{\k11}jaa {\k12}su{\k12}be{\k10}ka{\k13}ra{\k12}ku {\k23}do{\k23}ryok' {\k46}sh't' oi{\k23}de
+Comment: 0,0:02:11.20,0:02:13.11,Rinami Himesaki,,0,0,0,karaoke,{\k23}un{\k11}ma{\k13}ka{\k10}se {\k11}ja{\k25}nak' {\k23}STEP {\k45}BY {\k30}STEP
+Comment: 0,0:02:13.47,0:02:14.60,Gakumas,,0,0,0,karaoke,{\k26}mou {\k22}ich'{\k24}do {\k39}iou
+Comment: 0,0:02:14.65,0:02:16.70,Juo Sena,,0,0,0,karaoke,{\k24}sui {\k25}kin {\k9}chi{\k12}ka {\k13}mo{\k10}ku{\k22}do {\k20}ten{\k51}kai {\k19}ne
+Comment: 0,0:02:16.72,0:02:18.53,Juo Sena,,0,0,0,karaoke,{\k24}ten {\k9}su{\k14}ra {\k23}seis' {\k24}LIKE {\k22}ten{\k44}nou{\k21}sei
+Comment: 0,0:02:18.57,0:02:20.20,Tsubame Amaya,,0,0,0,karaoke,{\k25}koo{\k11}ri {\k10}no {\k11}you {\k11}ni {\k23}rei{\k24}sei {\k48}kats'
+Comment: 0,0:02:20.41,0:02:23.60,Tsubame Amaya,,0,0,0,karaoke,{\k24}shi{\k34}zu{\k13}ka {\k23}ni {\k12}hi{\k12}ka{\k22}ru {\k44}wa{\k135}~
+Comment: 0,0:02:22.26,0:02:23.59,Juo Sena,,0,0,0,karaoke,{\k24}I {\k24}don't {\k22}want {\k24}your {\k21}de{\k18}feat
+Comment: 0,0:02:23.64,0:02:25.49,Gakumas,,0,0,0,karaoke,{\k48}Try{\k23}na {\k22}beat {\k47}my{\k45}self
+Comment: 0,0:02:25.49,0:02:26.94,Gakumas,,0,0,0,karaoke,{\k12}do{\k13}ko {\k12}ni {\k9}i{\k23}tat{\k10}te {\k13}i{\k23}tat{\k12}te{\k17}ru
+Comment: 0,0:02:27.00,0:02:28.13,Gakumas,,0,0,0,karaoke,{\k13}i{\k12}ma {\k10}ko{\k10}no {\k13}ba{\k55}sho
+Comment: 0,0:02:28.22,0:02:29.53,Juo Sena,,0,0,0,karaoke,{\k13}zen{\k11}gen {\k22}tek{\k26}kai {\k20}nan{\k39}te
+Comment: 0,0:02:30.06,0:02:31.27,Tsubame Amaya,,0,0,0,karaoke,{\k13}ho{\k12}ra {\k22}gen{\k25}kai {\k24}nan{\k25}te
+Comment: 0,0:02:31.28,0:02:32.12,Down,,0,0,0,karaoke,{\k25}na{\k22}i{\k37}wa
+Comment: 0,0:02:31.96,0:02:33.11,Rinami Himesaki,,0,0,0,karaoke,{\k24}chou{\k22}jou {\k12}ni {\k25}te{\k9}ki {\k23}wa
+Comment: 0,0:02:33.12,0:02:33.98,Down,,0,0,0,karaoke,{\k22}na{\k23}i{\k40}wa
+Comment: 0,0:02:33.80,0:02:34.95,Mao Arimura,,0,0,0,karaoke,{\k22}nan{\k25}kai {\k9}ki{\k32}tat{\k27}te
+Comment: 0,0:02:34.95,0:02:36.64,Down,,0,0,0,karaoke,{\k27}na{\k21}i{\k45}wa {\k20}na{\k25}i{\k31}wa
+Comment: 0,0:02:36.54,0:02:38.67,Gakumas,,0,0,0,karaoke,{\k27}ki{\k22}mi {\k13}ni {\k27}ka{\k7}chi{\k13}me {\k11}wa {\k20}na{\k25}i{\k25}wa{\k23}~
+Comment: 0,0:02:38.66,0:02:39.47,Down,,0,0,0,karaoke,{\k24}na{\k21}i{\k35}wa
+Comment: 0,0:02:39.35,0:02:40.52,Gakumas,,0,0,0,karaoke,{\k21}ma{\k22}yoi {\k15}ya {\k22}ja{\k11}ku{\k25}ten
+Comment: 0,0:02:40.47,0:02:41.21,Down,,0,0,0,karaoke,{\k26}na{\k22}i{\k26}wa
+Comment: 0,0:02:41.20,0:02:43.74,Gakumas,,0,0,0,karaoke,{\k21}mas{\k25}su{\k11}gu {\k32}su{\k26}su{\k20}mu {\k25}i{\k94}gai
+Comment: 0,0:02:43.74,0:02:46.04,Gakumas,,0,0,0,karaoke,{\k21}wa{\k57}rui {\k14}ke{\k32}do {\k12}hi{\k25}tsu{\k21}you{\k48}nai
+Comment: 0,0:02:46.05,0:02:47.29,Down,,0,0,0,karaoke,{\k23}na{\k21}i{\k27}ya{\k20}i{\k33}ya
+Comment: 0,0:02:47.19,0:02:47.92,Rinami Himesaki,,0,0,0,karaoke,{\k13}ko{\k20}ron{\k11}de{\k12}te {\k17}mo
+Comment: 0,0:02:47.88,0:02:49.07,Down,,0,0,0,karaoke,{\k23}na{\k23}i{\k24}ya{\k22}i{\k25}ya
+Comment: 0,0:02:49.01,0:02:49.77,Tsubame Amaya,,0,0,0,karaoke,{\k16}ku{\k23}ran{\k10}de{\k9}te {\k18}mo
+Comment: 0,0:02:49.74,0:02:51.44,Down,,0,0,0,karaoke,{\k24}na{\k22}i{\k46}wa {\k23}na{\k23}i{\k32}wa
+Comment: 0,0:02:51.30,0:02:53.43,Mao Arimura,,0,0,0,karaoke,{\k12}ta{\k13}da {\k25}ja {\k11}o{\k29}ki{\k26}gar' {\k21}na{\k13}i {\k63}wa
+Comment: 0,0:02:53.42,0:02:54.58,Down,,0,0,0,karaoke,{\k24}na{\k21}i{\k21}ya{\k25}i{\k25}ya
+Comment: 0,0:02:54.54,0:02:55.49,Juo Sena,,0,0,0,karaoke,{\k13}to{\k24}mat{\k11}te{\k13}te {\k34}mo
+Comment: 0,0:02:55.26,0:02:56.51,Down,,0,0,0,karaoke,{\k23}na{\k23}i{\k25}ya{\k23}i{\k30}ya
+Comment: 0,0:02:56.39,0:02:58.54,Gakumas,,0,0,0,karaoke,{\k26}ka{\k21}chi{\k25}bo{\k25}shi {\k16}i{\k99}gai
+Comment: 0,0:02:58.48,0:03:02.92,Tsubame Amaya,,0,0,0,karaoke,{\k25}wa{\k61}rui {\k9}ke{\k32}do {\k13}hi{\k23}tsu{\k24}yo{\k22}u {\k47}nai{\kf188}wa
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&H0098F3&}Gakumas{\c}\N | {\c&HEE3D86&}♣ Tsubame{\c} | {\c&H79C0F8&}♥ Sena{\c} | {\c&HDC86FD&}♦ Rinami{\c} | {\c&HFA75CA&}♠ Mao
+Dialogue: 0,0:00:01.29,0:00:04.19,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k31}na{\k19}i{\k44}wa {\k26}na{\k20}i{\k41}wa
+Dialogue: 0,0:00:07.74,0:00:10.67,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ii {\k24}see {\k45}no {\k80}se!
+Dialogue: 0,0:00:09.65,0:00:12.72,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k16}ha{\k7}mi{\k12}da{\k8}sou {\k21}mon{\k11}na{\k13}ra {\k10}yo{\k11}ko {\k10}ka{\k14}ra {\k24}DON'T {\k40}SAY
+Dialogue: 0,0:00:11.67,0:00:14.72,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k8}de{\k9}ki{\k8}ru {\k23}mon {\k11}na{\k21}ra {\k14}sh'te {\k8}mi{\k13}na {\k23}kan{\k14}sei {\k21}tou{\k22}sei
+Dialogue: 0,0:00:13.62,0:00:16.48,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k34}koch'{\k9}to{\k16}ra {\k22}sai{\k10}kyou {\k14}no {\k22}it{\k14}tou{\k35}sei
+Dialogue: 0,0:00:15.35,0:00:18.54,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k25}sen {\k15}to {\k23}sen {\k9}ni {\k11}na{\k11}ru {\k13}you {\k11}ni {\k10}tsu{\k13}na{\k12}gu {\k22}TEN {\k12}to {\k22}TEN
+Dialogue: 0,0:00:17.45,0:00:20.39,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k13}o{\k22}ten{\k11}dou {\k13}mo {\k21}ten{\k13}tou {\k12}su{\k11}ru {\k11}ho{\k11}do {\k23}man{\k23}ten
+Dialogue: 0,0:00:19.29,0:00:22.01,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k22}gen{\k24}ten {\k25}kaik' {\k8}su{\k14}ra {\k22}hits'{\k13}you{\k34}nai
+Dialogue: 0,0:00:20.91,0:00:23.36,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k18}its'{\k13}dat{\k16}te {\k5}i{\k15}ma {\k26}ga {\k20}shun {\k22}des'
+Dialogue: 0,0:00:22.28,0:00:24.15,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k10}Sing {\k12}it {\k24}for {\k21}now!
+Dialogue: 0,0:00:22.98,0:00:25.92,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k25}na {\k11}na {\k12}na {\k23}na {\k12}na {\k24}na {\k10}na {\k22}na {\k24}na{\k21} na
+Dialogue: 0,0:00:24.83,0:00:27.74,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na {\k13}na {\k11}na {\k23}na {\k12}na {\k23}na {\k11}na {\k23}na {\k42}na
+Dialogue: 0,0:00:26.45,0:00:29.15,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k23}HEY {\k22}MAN{\k10}NER {\k12}mo {\k23}ma{\k12}ma {\k26}na{\k11}ra{\k24}nu
+Dialogue: 0,0:00:28.06,0:00:31.44,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k23}naa{\k24}naa {\k19}na {\k12}ma{\k14}ma {\k23}no {\k13}on{\k21}na {\k12}wa {\k25}FADE {\k42}OUT
+Dialogue: 0,0:00:30.14,0:00:32.99,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k35}doush'{\k24}tat{\k11}te {\k11}sa{\k11}na{\k10}ga{\k14}ra {\k36}DAN{\k23}CING
+Dialogue: 0,0:00:31.98,0:00:34.86,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k36}STEP {\k12}fu{\k12}mu {\k10}da{\k12}ke {\k11}yo{\k10}yuu {\k16}no {\k32}zen{\k27}shin
+Dialogue: 0,0:00:33.83,0:00:35.76,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k23}Yes {\k23}yes {\k37}y’all
+Dialogue: 0,0:00:34.66,0:00:37.59,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k13}AND {\k10}WE {\k31}DON'T {\k40}STOP {\k8}fu{\k9}tsuu {\k10}ni {\k27}zen{\k35}shou
+Dialogue: 0,0:00:36.50,0:00:38.91,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k13}We're {\k9}gon{\k12}na {\k23}get {\k16}the {\k58}star
+Dialogue: 0,0:00:37.52,0:00:42.11,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k25}sou {\k22}jin{\k22}sei {\k24}no {\k22}sen{\k37}pai {\k52}mo {\k27}kou{\k12}hai {\k12}mo {\k23}kan{\k22}kei{\k49}nai
+Dialogue: 0,0:00:41.22,0:00:45.31,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k12}ta{\k11}da {\k23}sei{\k23}kai {\k12}to {\k11}fu{\k23}sei{\k36}kai {\k34}wo {\k22}ta{\k24}dash' {\k22}e{\k24}ra{\k12}be{\k10}ru
+Dialogue: 0,0:00:44.21,0:00:46.26,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k13}do{\k11}ryo{\k11}ku {\k10}no {\k50}ch'gai
+Dialogue: 0,0:00:45.36,0:00:47.85,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k25}I {\k22}don't {\k21}want {\k25}your {\k22}de{\k24}feat
+Dialogue: 0,0:00:46.75,0:00:49.55,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k47}Try{\k23}na {\k21}beat {\k45}my{\k34}self
+Dialogue: 0,0:00:48.60,0:00:51.09,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k11}do{\k12}ko {\k13}ni {\k11}i{\k22}tat{\k11}te {\k12}i{\k23}tat{\k11}te{\k13}ru
+Dialogue: 0,0:00:50.11,0:00:52.15,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k10}i{\k15}ma {\k9}ko{\k11}no {\k11}ba{\k38}sho
+Dialogue: 0,0:00:51.35,0:00:53.61,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k11}ho{\k14}ra {\k21}gen{\k26}kai {\k22}nan{\k22}te
+Dialogue: 0,0:00:52.53,0:00:54.44,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k23}i{\k34}wa
+Dialogue: 0,0:00:53.18,0:00:55.47,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k27}chou{\k24}jou {\k11}ni {\k23}te{\k12}ki {\k22}wa
+Dialogue: 0,0:00:54.38,0:00:56.35,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k22}na{\k23}i{\k42}wa
+Dialogue: 0,0:00:55.05,0:00:57.30,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k23}nan{\k24}kai {\k10}ki{\k34}tat{\k24}te
+Dialogue: 0,0:00:56.22,0:00:59.07,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k25}na{\k23}i{\k45}wa {\k21}na{\k26}i{\k35}wa
+Dialogue: 0,0:00:57.84,0:01:01.24,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k23}ki{\k23}mi {\k10}ni {\k26}ka{\k10}chi{\k12}me {\k12}wa {\k23}na{\k22}i{\k26}wa{\k43}~
+Dialogue: 0,0:00:59.92,0:01:01.85,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k22}i{\k37}wa
+Dialogue: 0,0:01:00.57,0:01:03.01,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k27}yoi {\k11}ya {\k32}jak'{\k41}ten
+Dialogue: 0,0:01:01.76,0:01:03.65,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na{\k23}i{\k31}wa
+Dialogue: 0,0:01:02.43,0:01:05.99,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k23}mas{\k34}sug' {\k32}su{\k20}su{\k30}mu {\k21}i{\kf86}gai
+Dialogue: 0,0:01:04.99,0:01:08.40,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k21}wa{\k48}rui {\k19}ke{\k33}do {\k15}hi{\k23}tsu{\k23}you{\k49}nai
+Dialogue: 0,0:01:07.50,0:01:09.92,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k13}ta{\k10}da {\k10}ko{\k13}no {\k12}ma{\k14}ma {\k24}RUN{\k36}NING
+Dialogue: 0,0:01:09.13,0:01:12.07,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k17}sh'te{\k31}rya {\k13}ii {\k33}wa {\k12}i{\k34}ya {\k13}i{\k31}na
+Dialogue: 0,0:01:11.23,0:01:13.55,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k13}a{\k9}ta{\k20}ma {\k27}nak' {\k22}PLAN{\k31}NING
+Dialogue: 0,0:01:12.85,0:01:15.56,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k14}sh'te {\k17}ko{\k11}so {\k34}kyou{\k14}sou {\k16}tte {\k16}mon {\k14}de{\k33}shou?
+Dialogue: 0,0:01:14.96,0:01:17.20,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k21}hai{\k20}sha {\k13}a{\k10}ji {\k23}TAS{\k27}TING
+Dialogue: 0,0:01:16.48,0:01:19.37,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k12}sa{\k12}se{\k15}te {\k22}chou{\k24}dai {\k12}e{\k11}ra{\k21}ber' {\k23}shou{\k27}hai
+Dialogue: 0,0:01:18.38,0:01:20.91,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k46}hmm {\k23}OD{\k11}DS {\k12}wa {\k22}tou{\k29}bai
+Dialogue: 0,0:01:19.85,0:01:23.15,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k15}ha{\k21}gesh' {\k24}kou{\k24}bai {\k21}dat{\k21}te {\k24}gen{\k25}kai {\k22}nan{\k23}te
+Dialogue: 0,0:01:22.05,0:01:24.89,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k25}na{\k23}i{\k45}wa {\k22}IT'S {\k12}MY {\k47}WORLD!
+Dialogue: 0,0:01:23.55,0:01:26.61,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k13}ka{\k11}ko {\k10}mo {\k16}mi{\k19}rai {\k13}mo {\k11}ko{\k11}no {\k13}te {\k11}de {\k13}ka{\k11}ki{\k12}ma{\k32}was'
+Dialogue: 0,0:01:25.55,0:01:28.77,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k15}sa{\k10}ki{\k11}ma{\k25}war' {\k8}shi{\k21}nak'{\k13}tat{\k11}te {\k16}ka{\k5}chi {\k14}wa {\k21}ka{\k12}wa{\k16}ra{\k14}nai
+Dialogue: 0,0:01:27.54,0:01:30.28,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k25}tash'{\k13}ka {\k18}na {\k16}ip{\k11}po {\k13}de {\k22}'gak' {\k26}sei{\k20}za
+Dialogue: 0,0:01:29.19,0:01:30.91,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k22}{\rGakumas}Say {\k40}what!?
+Dialogue: 0,0:01:29.68,0:01:31.65,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k23}dok'{\k23}dan{\k41}jou
+Dialogue: 0,0:01:30.55,0:01:32.34,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k69}Ho!
+Dialogue: 0,0:01:31.05,0:01:33.98,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k24}gen{\k22}jou {\k11}'jou {\k14}ja{\k24}nai {\k9}ya{\k13}tsua {\k24}gai{\k12}ya {\k30}SIDE
+Dialogue: 0,0:01:32.91,0:01:35.84,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k34}BYE {\k35}BYE {\k11}a{\k13}ta{\k10}shi {\k12}ga {\k24}GUI{\k11}DE{\k33}LINE
+Dialogue: 0,0:01:34.70,0:01:37.93,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k12}te{\k13}no{\k11}hi{\k14}ra {\k10}de {\k11}o{\k10}do{\k24}ru {\k36}sh'ka {\rGakumas}{\k36}nai{\k36}nai
+Dialogue: 0,0:01:36.84,0:01:38.77,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k25}na{\k21}i{\k36}wa
+Dialogue: 0,0:01:37.50,0:01:39.80,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k26}chou{\k24}jou {\k10}ni {\k26}te{\k8}ki {\k26}wa
+Dialogue: 0,0:01:38.70,0:01:40.62,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k21}na{\k24}i{\k37}wa
+Dialogue: 0,0:01:39.36,0:01:41.61,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k21}nan{\k26}kai {\k10}ki{\k33}tat{\k25}te
+Dialogue: 0,0:01:40.53,0:01:43.40,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k26}na{\k20}i{\k46}wa {\k24}na{\k23}i{\k38}wa
+Dialogue: 0,0:01:42.12,0:01:45.32,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k24}ki{\k21}mi {\k13}ni {\k26}ka{\k10}chi{\k11}me {\k13}wa {\k24}na{\k22}i{\k22}wa{\k24}~
+Dialogue: 0,0:01:44.23,0:01:46.15,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k22}i{\k35}wa
+Dialogue: 0,0:01:44.91,0:01:47.17,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k21}yoi {\k13}ya {\k35}jak'{\k24}ten
+Dialogue: 0,0:01:46.08,0:01:48.04,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k22}na{\k23}i{\k41}wa
+Dialogue: 0,0:01:46.74,0:01:50.16,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k23}mas{\k24}su{\k11}gu {\k32}su{\k26}su{\k25}mu {\k23}i{\k68}gai
+Dialogue: 0,0:01:49.26,0:01:54.38,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k25}wa{\k55}rui {\k15}ke{\k33}do {\k14}hi{\k22}tsu{\k22}yo{\k24}u {\k47}nai{\kf145}wa
+Dialogue: 0,0:01:58.99,0:02:02.16,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k26}sui {\k25}kin {\k9}chi{\k11}ka {\k13}mo{\k14}ku{\k20}do {\k21}ten{\k48}kai {\k20}ne
+Dialogue: 0,0:02:01.06,0:02:03.99,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k24}ten {\k9}su{\k14}ra {\k23}seis' {\k21}LIKE {\k24}ten{\k47}nou{\k21}sei
+Dialogue: 0,0:02:02.90,0:02:05.95,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k22}his{\k13}shuu {\k10}ka{\k14}mo{\k10}ku {\k22}nash' {\k26}ten{\k45}sai {\k33}des'
+Dialogue: 0,0:02:05.21,0:02:07.35,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k24}nai{\k23}wa {\k24}nai{\k33}wa
+Dialogue: 0,0:02:06.36,0:02:09.52,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k24}WE'RE {\k24}KINGS {\k10}shi{\k12}ba{\k22}rak' {\k24}kei{\k23}shou {\k47}nai {\k20}ne
+Dialogue: 0,0:02:08.44,0:02:11.39,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k11}jaa {\k12}su{\k12}be{\k10}ka{\k13}ra{\k12}ku {\k23}do{\k23}ryok' {\k46}sh't' oi{\k23}de
+Dialogue: 0,0:02:10.30,0:02:13.31,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k23}un{\k11}ma{\k13}ka{\k10}se {\k11}ja{\k25}nak' {\k23}STEP {\k45}BY {\k30}STEP
+Dialogue: 0,0:02:12.57,0:02:14.80,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k26}mou {\k22}ich'{\k24}do {\k39}iou
+Dialogue: 0,0:02:13.75,0:02:16.90,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k24}sui {\k25}kin {\k9}chi{\k12}ka {\k13}mo{\k10}ku{\k22}do {\k20}ten{\k51}kai {\k19}ne
+Dialogue: 0,0:02:15.82,0:02:18.73,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k24}ten {\k9}su{\k14}ra {\k23}seis' {\k24}LIKE {\k22}ten{\k44}nou{\k21}sei
+Dialogue: 0,0:02:17.67,0:02:20.40,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k25}koo{\k11}ri {\k10}no {\k11}you {\k11}ni {\k23}rei{\k24}sei {\k48}kats'
+Dialogue: 0,0:02:19.51,0:02:23.80,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k24}shi{\k34}zu{\k13}ka {\k23}ni {\k12}hi{\k12}ka{\k22}ru {\k44}wa{\k135}~
+Dialogue: 0,0:02:21.36,0:02:23.79,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k24}I {\k24}don't {\k22}want {\k24}your {\k21}de{\k18}feat
+Dialogue: 0,0:02:22.74,0:02:25.69,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Try{\k23}na {\k22}beat {\k47}my{\k45}self
+Dialogue: 0,0:02:24.59,0:02:27.14,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k12}do{\k13}ko {\k12}ni {\k9}i{\k23}tat{\k10}te {\k13}i{\k23}tat{\k12}te{\k17}ru
+Dialogue: 0,0:02:26.10,0:02:28.33,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k13}i{\k12}ma {\k10}ko{\k10}no {\k13}ba{\k55}sho
+Dialogue: 0,0:02:27.32,0:02:29.73,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k13}zen{\k11}gen {\k22}tek{\k26}kai {\k20}nan{\k39}te
+Dialogue: 0,0:02:29.16,0:02:31.47,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k13}ho{\k12}ra {\k22}gen{\k25}kai {\k24}nan{\k25}te
+Dialogue: 0,0:02:30.38,0:02:32.32,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k25}na{\k22}i{\k37}wa
+Dialogue: 0,0:02:31.06,0:02:33.31,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k24}chou{\k22}jou {\k12}ni {\k25}te{\k9}ki {\k23}wa
+Dialogue: 0,0:02:32.22,0:02:34.18,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k22}na{\k23}i{\k40}wa
+Dialogue: 0,0:02:32.90,0:02:35.15,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k22}nan{\k25}kai {\k9}ki{\k32}tat{\k27}te
+Dialogue: 0,0:02:34.05,0:02:36.84,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k27}na{\k21}i{\k45}wa {\k20}na{\k25}i{\k31}wa
+Dialogue: 0,0:02:35.64,0:02:38.87,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k27}ki{\k22}mi {\k13}ni {\k27}ka{\k7}chi{\k13}me {\k11}wa {\k20}na{\k25}i{\k25}wa{\k23}~
+Dialogue: 0,0:02:37.76,0:02:39.67,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k21}i{\k35}wa
+Dialogue: 0,0:02:38.45,0:02:40.72,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ma{\k22}yoi {\k15}ya {\k22}ja{\k11}ku{\k25}ten
+Dialogue: 0,0:02:39.57,0:02:41.41,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k26}na{\k22}i{\k26}wa
+Dialogue: 0,0:02:40.30,0:02:43.94,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mas{\k25}su{\k11}gu {\k32}su{\k26}su{\k20}mu {\k25}i{\k94}gai
+Dialogue: 0,0:02:42.84,0:02:46.24,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k21}wa{\k57}rui {\k14}ke{\k32}do {\k12}hi{\k25}tsu{\k21}you{\k48}nai
+Dialogue: 0,0:02:45.15,0:02:47.49,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na{\k21}i{\k27}ya{\k20}i{\k33}ya
+Dialogue: 0,0:02:46.29,0:02:48.12,Rinami Himesaki,,0,0,0,fx,{\k90\fad(300,200)}{\rRinami Himesaki Symbol\fs30}♦{\r\fs\4a&HFF&} {\k13}ko{\k20}ron{\k11}de{\k12}te {\k17}mo
+Dialogue: 0,0:02:46.98,0:02:49.27,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na{\k23}i{\k24}ya{\k22}i{\k25}ya
+Dialogue: 0,0:02:48.11,0:02:49.97,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k16}ku{\k23}ran{\k10}de{\k9}te {\k18}mo
+Dialogue: 0,0:02:48.84,0:02:51.64,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k22}i{\k46}wa {\k23}na{\k23}i{\k32}wa
+Dialogue: 0,0:02:50.40,0:02:53.63,Mao Arimura,,0,0,0,fx,{\k90\fad(300,200)}{\rMao Arimura Symbol\fs30}♠{\r\fs\4a&HFF&} {\k12}ta{\k13}da {\k25}ja {\k11}o{\k29}ki{\k26}gar' {\k21}na{\k13}i {\k63}wa
+Dialogue: 0,0:02:52.52,0:02:54.78,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k21}i{\k21}ya{\k25}i{\k25}ya
+Dialogue: 0,0:02:53.64,0:02:55.69,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k13}to{\k24}mat{\k11}te{\k13}te {\k34}mo
+Dialogue: 0,0:02:54.36,0:02:56.71,Down,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na{\k23}i{\k25}ya{\k23}i{\k30}ya
+Dialogue: 0,0:02:55.49,0:02:58.74,Gakumas,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ka{\k21}chi{\k25}bo{\k25}shi {\k16}i{\k99}gai
+Dialogue: 0,0:02:57.58,0:03:03.12,Tsubame Amaya,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Amaya Symbol\fs30}♣{\r\fs\4a&HFF&} {\k25}wa{\k61}rui {\k9}ke{\k32}do {\k13}hi{\k23}tsu{\k24}yo{\k22}u {\k47}nai{\kf188}wa
