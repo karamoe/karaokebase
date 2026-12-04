@@ -1,0 +1,112 @@
+﻿[Script Info]
+Title: Yukidoke ni
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: MiKao
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Gakuen,Arial,24,&H00FFFFFF,&H000098F3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Tsubame,Arial,24,&H00FFFFFF,&H00EE3D86,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Juo Sena,Arial,24,&H00FFFFFF,&H0079C0F8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Misuzu,Arial,24,&H00FFFFFF,&H00CF997A,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Tsubame Symbol,Arial,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Juo Sena Symbol,Arial,24,&H0079C0F8,&H0079C0F8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Misuzu Symbol,Arial,24,&H00CF997A,&H00CF997A,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Gakuen,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:00.00,Tsubame,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rTsubame Symbol\\fs30}♣{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Juo Sena,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rJuo Sena Symbol\\fs30}♥{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Misuzu,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rMisuzu Symbol\\fs30}♦{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,COLOR CODE,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&H0098F3&}Gakumas{\c} \N| {\c&HEE3D86&}♣ Tsubame{\c} | {\c&H79C0F8&}♥ Sena{\c} | {\c&HCF997A&}♦ Misuzu
+Comment: 0,0:00:01.01,0:00:07.84,Misuzu,,0,0,0,karaoke,{\k35}i{\k30}wa{\k45}zu{\k11}ka{\k10}ta{\k24}ra{\k30}zu {\k44}ho{\k19}ho{\k32}e{\k28}mi {\k62}wo {\k32}ta{\k14}ta{\kf267}e
+Comment: 0,0:00:21.22,0:00:23.54,Tsubame,,0,0,0,karaoke,{\k22}sa{\k46}za{\k15}me{\k47}ku {\k15}ta{\k29}so{\k33}ga{\k25}re
+Comment: 0,0:00:23.75,0:00:26.37,Tsubame,,0,0,0,karaoke,{\k17}ha{\k45}ya{\k15}shi {\k45}ga {\k17}a{\k32}ka{\k31}ri {\k60}ga
+Comment: 0,0:00:26.70,0:00:30.90,Tsubame,,0,0,0,karaoke,{\k33}ha{\k28}ya{\k32}sa{\k30}me {\k32}wo {\k30}u{\k31}re{\k31}e{\k15}te {\kf158}mo
+Comment: 0,0:00:31.19,0:00:34.72,Juo Sena,,0,0,0,karaoke,{\k14}ta{\k45}ma{\k15}sa{\k48}ka {\k16}ka{\k30}wa{\k35}shi{\k46}ta {\k13}hi{\k46}to{\k16}mi {\k29}wa
+Comment: 0,0:00:34.89,0:00:40.76,Juo Sena,,0,0,0,karaoke,{\k18}a{\k28}ki{\k32}ra{\k30}me {\k60}ni {\k32}nu{\k32}re{\k15}ru {\k47}ko{\k31}to {\k30}wo {\k16}shi{\k88}ra{\k20}{\k16}na{\k92}i
+Comment: 0,0:00:40.61,0:00:45.42,Misuzu,,0,0,0,karaoke,{\k15}ta{\k16}me{\k14}i{\k18}ki {\k30}no {\k30}ha{\k31}na{\k17}bi{\k77}ra {\k22}a{\k10}tsu{\k15}me{\k17}ta {\k32}ha{\k28}na{\k25}i{\k22}ka{\k62}da
+Comment: 0,0:00:45.84,0:00:49.99,Misuzu,,0,0,0,karaoke,{\k19}mi{\k13}o{\k35}ku{\k16}re{\k35}ba {\k10}tsu{\k15}ki {\k16}ga {\k31}te{\k30}ra{\k28}su {\k19}ka{\kf148}ra
+Comment: 0,0:00:50.51,0:00:55.42,Gakuen,,0,0,0,karaoke,{\k14}yu{\k17}ki{\k11}do{\k20}ke {\k34}ni {\k27}i{\k31}ro{\k15}zu{\k78}ki {\k13}fu{\k16}ku{\k18}ra{\k15}n{\k30}da {\k32}ka{\k30}n{\k16}jo{\k74}u
+Comment: 0,0:00:55.76,0:00:59.70,Gakuen,,0,0,0,karaoke,{\k15}ji{\k17}yu{\k28}u {\k17}he {\k29}to {\k17}ha{\k16}ba{\k32}ta{\k14}i{\k29}te {\k18}yu{\k29}ku {\kf133}no
+Comment: 0,0:01:00.17,0:01:02.56,Gakuen,,0,0,0,karaoke,{\k36}ha{\k16}ra{\k31}ha{\k49}ra {\k30}ha{\k16}ra{\k31}ha{\k30}ra
+Comment: 0,0:01:02.73,0:01:05.55,Gakuen,,0,0,0,karaoke,{\k44}so{\k31}ra {\k31}ni {\k33}shi{\k30}ra{\k31}re{\k31}zu {\k16}to{\k35}mo
+Comment: 0,0:01:05.66,0:01:09.85,Tsubame,,0,0,0,karaoke,{\k17}o{\k13}do{\k32}ru {\k16}you {\k29}ni {\k17}me{\k17}gu{\k29}ri{\k16}a{\k30}u {\k31}ko{\k15}ko{\kf157}ro
+Comment: 0,0:01:10.12,0:01:14.90,Gakuen,,0,0,0,karaoke,{\k33}a{\k15}na{\k32}ta {\k46}ga {\k31}a{\k16}ra{\k29}ta {\k47}na {\k47}yo{\k29}ro{\k33}ko{\k28}bi {\k34}wo {\k30}shi{\k28}ri
+Comment: 0,0:01:15.09,0:01:19.92,Misuzu,,0,0,0,karaoke,{\k31}ta{\k14}re{\k16}sa{\k17}ga{\k46}ru {\k31}ni{\k15}bi {\k15}no {\k16}ku{\k45}mo {\k32}ha{\k15}ra{\k14}su {\k18}ma{\kf158}de
+Comment: 0,0:01:20.03,0:01:26.00,Juo Sena,,0,0,0,karaoke,{\k16}i{\k30}no{\k29}ri {\k48}wa {\k15}ta{\k17}da {\k14}ko{\k17}ko {\k62}ni {\rGakuen\k32}a{\k15}ru {\k32}ka{\kf270}ra
+Comment: 0,0:01:33.08,0:01:35.36,Juo Sena,,0,0,0,karaoke,{\k11}sa{\k48}me{\k16}za{\k45}me {\k16}ko{\k32}ko{\k28}ro {\k32}ne
+Comment: 0,0:01:35.54,0:01:42.46,Juo Sena,,0,0,0,karaoke,{\k13}na{\k46}mi{\k18}da {\k49}no {\k15}i{\k29}ro {\k28}na{\k88}ra {\k35}to{\k32}u {\k32}ni {\k29}a{\k31}se{\k30}te {\k32}shi{\k32}ma{\k15}t{\kf138}ta
+Comment: 0,0:01:42.94,0:01:45.24,Misuzu,,0,0,0,karaoke,{\k15}o{\k46}mo{\k19}i {\k43}wa {\k15}sa{\k31}ka{\k32}shi{\k29}ma
+Comment: 0,0:01:45.44,0:01:48.02,Misuzu,,0,0,0,karaoke,{\k12}tsu{\k46}mu{\k17}i{\k43}da {\k18}ko{\k30}to{\k31}no{\k31}ha {\k30}wa
+Comment: 0,0:01:48.36,0:01:52.24,Misuzu,,0,0,0,karaoke,{\k29}na{\k31}o{\k16}sa{\k45}ra {\k31}ne{\k31}tsu {\k16}wo {\kf109}o{\k16}bi{\k64}te
+Comment: 0,0:01:52.36,0:01:57.24,Tsubame,,0,0,0,karaoke,{\k16}tsu{\k16}ma{\k14}mi{\k17}to{\k28}ru {\k33}ha{\k31}na{\k14}bi{\k78}ra {\k19}ka{\k13}zo{\k15}e{\k16}te {\k32}u{\k29}ra{\k31}nai{\k16}e{\k70}ba
+Comment: 0,0:01:57.58,0:02:02.16,Tsubame,,0,0,0,karaoke,{\k16}ha{\k19}na{\k31}bi{\k13}e {\k34}no {\k15}ya{\k16}mi {\k14}ga {\k32}wa{\k30}ra{\k26}u {\k19}ka{\kf193}ra
+Comment: 0,0:02:02.25,0:02:07.15,Gakuen,,0,0,0,karaoke,{\k16}yu{\k15}ki{\k13}do{\k19}ke {\k33}ga {\k29}ka{\k31}na{\k15}de{\k73}ru {\k17}ki{\k16}yo{\k14}ra{\k19}ka {\k32}na {\k31}ne{\k28}i{\k18}ro {\k71}ni
+Comment: 0,0:02:07.48,0:02:11.54,Gakuen,,0,0,0,karaoke,{\k18}a{\k16}ke{\k31}te {\k13}yu{\k32}ku {\k16}hi{\k15}bi {\k33}wo {\k14}ka{\k27}sa{\k17}ne{\k29}ru {\kf145}no
+Comment: 0,0:02:11.92,0:02:14.32,Gakuen,,0,0,0,karaoke,{\k31}ha{\k16}ra{\k34}ha{\k49}ra {\k33}ha{\k15}ra{\k31}ha{\k31}ra
+Comment: 0,0:02:14.48,0:02:17.23,Gakuen,,0,0,0,karaoke,{\k46}u{\k29}ki{\k32}ta{\k32}tsu {\k30}hi{\k31}to{\k31}i{\k15}ki{\k29}re
+Comment: 0,0:02:17.41,0:02:21.48,Juo Sena,,0,0,0,karaoke,{\k15}i{\k17}to{\k30}na{\k16}mi {\k31}ni {\k15}fu{\k17}ki{\k27}ka{\k17}e{\k33}su {\k29}ko{\k17}ko{\kf143}ro
+Comment: 0,0:02:21.88,0:02:26.70,Gakuen,,0,0,0,karaoke,{\k30}no{\k17}ba{\k32}shi{\k46}ta {\k32}e{\k14}da{\k31}ha {\k47}no {\k46}sa{\k32}ki {\k30}de {\k29}fu{\k30}ru{\k31}e{\k35}ru
+Comment: 0,0:02:26.84,0:02:31.62,Tsubame,,0,0,0,karaoke,{\k32}so{\k15}no {\k16}yu{\k15}me {\k46}wa {\k32}ta{\k13}o{\k16}ra{\k17}re{\k42}ru {\k29}ko{\k16}to {\k18}wa {\k18}na{\kf153}i
+Comment: 0,0:02:31.77,0:02:37.62,Misuzu,,0,0,0,karaoke,{\k18}wa{\k31}ta{\k31}shi {\k46}wa {\k16}ta{\k14}da {\k13}ko{\k19}ko {\k56}ni {\rGakuen\k37}a{\k14}ru {\k32}ma{\kf258}ma
+Comment: 0,0:02:39.22,0:02:42.42,Gakuen,,0,0,0,karaoke,{\k31}ma{\k13}i{\k18}o{\k16}do{\kf242}re
+Comment: 0,0:02:57.94,0:03:04.12,Juo Sena,,0,0,0,karaoke,{\k29}ta{\k31}to{\k49}e {\k11}ka{\k11}ta{\k26}ru {\k28}ni {\k45}o{\k16}chi{\k32}re{\k31}ba {\k62}rak'{\k30}da {\k16}to{\kf201}te
+Comment: 0,0:03:07.82,0:03:14.53,Tsubame,,0,0,0,karaoke,{\k31}i{\k31}wa{\k46}zu{\k14}ka{\k8}ta{\k25}ra{\k32}zu {\k46}ho{\k15}ho{\k31}e{\k29}mi {\k63}wo {\k28}ta{\k19}ta{\kf253}e
+Comment: 0,0:03:14.93,0:03:19.67,Gakuen,,0,0,0,karaoke,{\k17}mu{\k15}ne {\k30}ni {\k16}so{\k41}ba{\k33}e{\k12}ru {\k35}ka{\kf275}ze
+Comment: 0,0:03:20.01,0:03:22.31,Gakuen,,0,0,0,karaoke,{\k32}ha{\k14}ra{\k32}ha{\k47}ra {\k32}ha{\k16}ra{\k31}ha{\k26}ra
+Comment: 0,0:03:22.52,0:03:25.30,Gakuen,,0,0,0,karaoke,{\k43}ta{\k33}ma{\k30}yu{\k29}ra {\k33}yo{\k32}mo{\k30}su{\k15}ga{\k33}ra
+Comment: 0,0:03:25.43,0:03:29.56,Misuzu,,0,0,0,karaoke,{\k16}o{\k17}do{\k31}ri{\k13}ma{\k34}shou {\k15}me{\k17}gu{\k30}ri {\k13}yu{\k33}ku {\k30}to{\k16}ki {\kf148}to
+Comment: 0,0:03:29.92,0:03:34.70,Gakuen,,0,0,0,karaoke,{\k33}ha{\k13}ru{\k32}ka {\k46}na {\k31}so{\k14}ra {\k33}ka{\k47}ra {\k46}sa{\k30}ku {\k32}ka{\k30}gi{\k31}ro{\k29}i {\k23}ga
+Comment: 0,0:03:34.89,0:03:39.68,Juo Sena,,0,0,0,karaoke,{\k31}a{\k14}ri{\k16}na{\k15}shi {\k47}no {\k32}ni{\k15}bi {\k13}no {\k17}ku{\k46}mo {\k32}ha{\k14}ra{\k15}su {\k17}ma{\kf155}de
+Comment: 0,0:03:39.81,0:03:45.73,Tsubame,,0,0,0,karaoke,{\k16}i{\k31}no{\k32}ri {\k46}wa {\k17}ta{\k13}da {\k13}ko{\k20}ko {\k56}ni {\rGakuen\k37}a{\k13}ru {\k33}ka{\kf265}ra
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&H0098F3&}Gakumas{\c} \N| {\c&HEE3D86&}♣ Tsubame{\c} | {\c&H79C0F8&}♥ Sena{\c} | {\c&HCF997A&}♦ Misuzu
+Dialogue: 0,0:00:00.11,0:00:08.04,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k35}i{\k30}wa{\k45}zu{\k11}ka{\k10}ta{\k24}ra{\k30}zu {\k44}ho{\k19}ho{\k32}e{\k28}mi {\k62}wo {\k32}ta{\k14}ta{\kf267}e
+Dialogue: 0,0:00:20.32,0:00:23.74,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k22}sa{\k46}za{\k15}me{\k47}ku {\k15}ta{\k29}so{\k33}ga{\k25}re
+Dialogue: 0,0:00:22.85,0:00:26.57,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k17}ha{\k45}ya{\k15}shi {\k45}ga {\k17}a{\k32}ka{\k31}ri {\k60}ga
+Dialogue: 0,0:00:25.80,0:00:31.10,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k33}ha{\k28}ya{\k32}sa{\k30}me {\k32}wo {\k30}u{\k31}re{\k31}e{\k15}te {\kf158}mo
+Dialogue: 0,0:00:30.29,0:00:34.92,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k14}ta{\k45}ma{\k15}sa{\k48}ka {\k16}ka{\k30}wa{\k35}shi{\k46}ta {\k13}hi{\k46}to{\k16}mi {\k29}wa
+Dialogue: 0,0:00:33.99,0:00:40.96,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k18}a{\k28}ki{\k32}ra{\k30}me {\k60}ni {\k32}nu{\k32}re{\k15}ru {\k47}ko{\k31}to {\k30}wo {\k16}shi{\k88}ra{\k20}{\k16}na{\k92}i
+Dialogue: 0,0:00:39.71,0:00:45.62,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k15}ta{\k16}me{\k14}i{\k18}ki {\k30}no {\k30}ha{\k31}na{\k17}bi{\k77}ra {\k22}a{\k10}tsu{\k15}me{\k17}ta {\k32}ha{\k28}na{\k25}i{\k22}ka{\k62}da
+Dialogue: 0,0:00:44.94,0:00:50.19,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k19}mi{\k13}o{\k35}ku{\k16}re{\k35}ba {\k10}tsu{\k15}ki {\k16}ga {\k31}te{\k30}ra{\k28}su {\k19}ka{\kf148}ra
+Dialogue: 0,0:00:49.61,0:00:55.62,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k14}yu{\k17}ki{\k11}do{\k20}ke {\k34}ni {\k27}i{\k31}ro{\k15}zu{\k78}ki {\k13}fu{\k16}ku{\k18}ra{\k15}n{\k30}da {\k32}ka{\k30}n{\k16}jo{\k74}u
+Dialogue: 0,0:00:54.86,0:00:59.90,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ji{\k17}yu{\k28}u {\k17}he {\k29}to {\k17}ha{\k16}ba{\k32}ta{\k14}i{\k29}te {\k18}yu{\k29}ku {\kf133}no
+Dialogue: 0,0:00:59.27,0:01:02.76,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k36}ha{\k16}ra{\k31}ha{\k49}ra {\k30}ha{\k16}ra{\k31}ha{\k30}ra
+Dialogue: 0,0:01:01.83,0:01:05.75,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k44}so{\k31}ra {\k31}ni {\k33}shi{\k30}ra{\k31}re{\k31}zu {\k16}to{\k35}mo
+Dialogue: 0,0:01:04.76,0:01:10.05,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k17}o{\k13}do{\k32}ru {\k16}you {\k29}ni {\k17}me{\k17}gu{\k29}ri{\k16}a{\k30}u {\k31}ko{\k15}ko{\kf157}ro
+Dialogue: 0,0:01:09.22,0:01:15.10,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k33}a{\k15}na{\k32}ta {\k46}ga {\k31}a{\k16}ra{\k29}ta {\k47}na {\k47}yo{\k29}ro{\k33}ko{\k28}bi {\k34}wo {\k30}shi{\k28}ri
+Dialogue: 0,0:01:14.19,0:01:20.12,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k31}ta{\k14}re{\k16}sa{\k17}ga{\k46}ru {\k31}ni{\k15}bi {\k15}no {\k16}ku{\k45}mo {\k32}ha{\k15}ra{\k14}su {\k18}ma{\kf158}de
+Dialogue: 0,0:01:19.13,0:01:26.20,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k16}i{\k30}no{\k29}ri {\k48}wa {\k15}ta{\k17}da {\k14}ko{\k17}ko {\k62}ni {\rGakuen\k32}a{\k15}ru {\k32}ka{\kf270}ra
+Dialogue: 0,0:01:32.18,0:01:35.56,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k11}sa{\k48}me{\k16}za{\k45}me {\k16}ko{\k32}ko{\k28}ro {\k32}ne
+Dialogue: 0,0:01:34.64,0:01:42.66,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k13}na{\k46}mi{\k18}da {\k49}no {\k15}i{\k29}ro {\k28}na{\k88}ra {\k35}to{\k32}u {\k32}ni {\k29}a{\k31}se{\k30}te {\k32}shi{\k32}ma{\k15}t{\kf138}ta
+Dialogue: 0,0:01:42.04,0:01:45.44,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k15}o{\k46}mo{\k19}i {\k43}wa {\k15}sa{\k31}ka{\k32}shi{\k29}ma
+Dialogue: 0,0:01:44.54,0:01:48.22,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k12}tsu{\k46}mu{\k17}i{\k43}da {\k18}ko{\k30}to{\k31}no{\k31}ha {\k30}wa
+Dialogue: 0,0:01:47.46,0:01:52.44,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k29}na{\k31}o{\k16}sa{\k45}ra {\k31}ne{\k31}tsu {\k16}wo {\kf109}o{\k16}bi{\k64}te
+Dialogue: 0,0:01:51.46,0:01:57.44,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k16}tsu{\k16}ma{\k14}mi{\k17}to{\k28}ru {\k33}ha{\k31}na{\k14}bi{\k78}ra {\k19}ka{\k13}zo{\k15}e{\k16}te {\k32}u{\k29}ra{\k31}nai{\k16}e{\k70}ba
+Dialogue: 0,0:01:56.68,0:02:02.36,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k16}ha{\k19}na{\k31}bi{\k13}e {\k34}no {\k15}ya{\k16}mi {\k14}ga {\k32}wa{\k30}ra{\k26}u {\k19}ka{\kf193}ra
+Dialogue: 0,0:02:01.35,0:02:07.35,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k16}yu{\k15}ki{\k13}do{\k19}ke {\k33}ga {\k29}ka{\k31}na{\k15}de{\k73}ru {\k17}ki{\k16}yo{\k14}ra{\k19}ka {\k32}na {\k31}ne{\k28}i{\k18}ro {\k71}ni
+Dialogue: 0,0:02:06.58,0:02:11.74,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k18}a{\k16}ke{\k31}te {\k13}yu{\k32}ku {\k16}hi{\k15}bi {\k33}wo {\k14}ka{\k27}sa{\k17}ne{\k29}ru {\kf145}no
+Dialogue: 0,0:02:11.02,0:02:14.52,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k31}ha{\k16}ra{\k34}ha{\k49}ra {\k33}ha{\k15}ra{\k31}ha{\k31}ra
+Dialogue: 0,0:02:13.58,0:02:17.43,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k46}u{\k29}ki{\k32}ta{\k32}tsu {\k30}hi{\k31}to{\k31}i{\k15}ki{\k29}re
+Dialogue: 0,0:02:16.51,0:02:21.68,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k15}i{\k17}to{\k30}na{\k16}mi {\k31}ni {\k15}fu{\k17}ki{\k27}ka{\k17}e{\k33}su {\k29}ko{\k17}ko{\kf143}ro
+Dialogue: 0,0:02:20.98,0:02:26.90,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k30}no{\k17}ba{\k32}shi{\k46}ta {\k32}e{\k14}da{\k31}ha {\k47}no {\k46}sa{\k32}ki {\k30}de {\k29}fu{\k30}ru{\k31}e{\k35}ru
+Dialogue: 0,0:02:25.94,0:02:31.82,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k32}so{\k15}no {\k16}yu{\k15}me {\k46}wa {\k32}ta{\k13}o{\k16}ra{\k17}re{\k42}ru {\k29}ko{\k16}to {\k18}wa {\k18}na{\kf153}i
+Dialogue: 0,0:02:30.87,0:02:37.82,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k18}wa{\k31}ta{\k31}shi {\k46}wa {\k16}ta{\k14}da {\k13}ko{\k19}ko {\k56}ni {\rGakuen\k37}a{\k14}ru {\k32}ma{\kf258}ma
+Dialogue: 0,0:02:38.32,0:02:42.62,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k31}ma{\k13}i{\k18}o{\k16}do{\kf242}re
+Dialogue: 0,0:02:57.04,0:03:04.32,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k29}ta{\k31}to{\k49}e {\k11}ka{\k11}ta{\k26}ru {\k28}ni {\k45}o{\k16}chi{\k32}re{\k31}ba {\k62}rak'{\k30}da {\k16}to{\kf201}te
+Dialogue: 0,0:03:06.92,0:03:14.73,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k31}i{\k31}wa{\k46}zu{\k14}ka{\k8}ta{\k25}ra{\k32}zu {\k46}ho{\k15}ho{\k31}e{\k29}mi {\k63}wo {\k28}ta{\k19}ta{\kf253}e
+Dialogue: 0,0:03:14.03,0:03:19.87,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k17}mu{\k15}ne {\k30}ni {\k16}so{\k41}ba{\k33}e{\k12}ru {\k35}ka{\kf275}ze
+Dialogue: 0,0:03:19.11,0:03:22.51,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k32}ha{\k14}ra{\k32}ha{\k47}ra {\k32}ha{\k16}ra{\k31}ha{\k26}ra
+Dialogue: 0,0:03:21.62,0:03:25.50,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k43}ta{\k33}ma{\k30}yu{\k29}ra {\k33}yo{\k32}mo{\k30}su{\k15}ga{\k33}ra
+Dialogue: 0,0:03:24.53,0:03:29.76,Misuzu,,0,0,0,fx,{\k90\fad(300,200)}{\rMisuzu Symbol\fs30}♦{\r\fs\4a&HFF&} {\k16}o{\k17}do{\k31}ri{\k13}ma{\k34}shou {\k15}me{\k17}gu{\k30}ri {\k13}yu{\k33}ku {\k30}to{\k16}ki {\kf148}to
+Dialogue: 0,0:03:29.02,0:03:34.90,Gakuen,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ha{\k13}ru{\k32}ka {\k46}na {\k31}so{\k14}ra {\k33}ka{\k47}ra {\k46}sa{\k30}ku {\k32}ka{\k30}gi{\k31}ro{\k29}i {\k23}ga
+Dialogue: 0,0:03:33.99,0:03:39.88,Juo Sena,,0,0,0,fx,{\k90\fad(300,200)}{\rJuo Sena Symbol\fs30}♥{\r\fs\4a&HFF&} {\k31}a{\k14}ri{\k16}na{\k15}shi {\k47}no {\k32}ni{\k15}bi {\k13}no {\k17}ku{\k46}mo {\k32}ha{\k14}ra{\k15}su {\k17}ma{\kf155}de
+Dialogue: 0,0:03:38.91,0:03:45.93,Tsubame,,0,0,0,fx,{\k90\fad(300,200)}{\rTsubame Symbol\fs30}♣{\r\fs\4a&HFF&} {\k16}i{\k31}no{\k32}ri {\k46}wa {\k17}ta{\k13}da {\k13}ko{\k20}ko {\k56}ni {\rGakuen\k37}a{\k13}ru {\k33}ka{\kf265}ra
