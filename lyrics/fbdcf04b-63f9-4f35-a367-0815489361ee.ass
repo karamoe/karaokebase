@@ -1,0 +1,36 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Private Eye
+Original Timing: NikoNikoD
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.50,0:00:04.35,Sample KM [Up],,0,0,0,karaoke,{\kf156}Ahhh {\k33}and {\k40}kiss {\k30}Win{\k48}dy {\k39}Ci{\k39}ty
+Comment: 0,0:00:08.16,0:00:11.76,Sample KM [Up],,0,0,0,karaoke,{\k36}Are {\k42}you {\k28}rea{\k27}dy {\k16}the {\k42}sto{\k41}ry {\k23}be{\kf105}gins
+Comment: 0,0:00:24.73,0:00:25.83,Sample KM [Up],,0,0,0,karaoke,{\k27}Five {\k29}six {\k18}se{\k10}ven {\k26}eight
+Comment: 0,0:00:44.36,0:00:46.48,Sample KM [Up],,0,0,0,karaoke,{\k35}Pri{\k16}vate {\k22}Eye {\k12}dan{\k25}cing {\k22}with {\k20}the {\k60}wind
+Comment: 0,0:00:48.45,0:00:50.51,Sample KM [Up],,0,0,0,karaoke,{\k32}In {\k15}your {\k23}heart {\k15}tou{\k25}ching {\k24}a {\k20}st{\k52}ring
+Comment: 0,0:00:52.52,0:00:54.67,Sample KM [Up],,0,0,0,karaoke,{\k36}Hi{\k12}ding {\k60}truth {\k29}they {\k11}will {\k67}find
+Comment: 0,0:01:06.83,0:01:08.89,Sample KM [Up],,0,0,0,karaoke,{\k34}Pri{\k16}vate {\k22}Eye {\k11}dan{\k25}cing {\k24}with {\k18}the {\k56}wind
+Comment: 0,0:01:10.92,0:01:12.92,Sample KM [Up],,0,0,0,karaoke,{\k32}A{\k17}na{\k20}lyze {\k14}here's {\k26}some{\k23}thing {\k16}frea{\k52}ky
+Comment: 0,0:01:15.02,0:01:20.12,Sample KM [Up],,0,0,0,karaoke,{\k31}God{\k19}dess {\k55}please {\k22}gives {\k22}a {\k23}good {\kf338}luck
+Comment: 0,0:01:19.68,0:01:28.70,Sample KM [Up],,0,0,0,karaoke,{\kf584}Ahhh{\k27} {\k38}and {\k39}kiss {\k27}Win{\k66}dy {\k38}Ci{\k83}ty
+Dialogue: 0,0:00:00.00,0:00:04.55,Sample KM [Up],,0,0,0,fx,{\k50\fad(500,200)}{\kf156}Ahhh {\k33}and {\k40}kiss {\k30}Win{\k48}dy {\k39}Ci{\k39}ty
+Dialogue: 0,0:00:07.26,0:00:11.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}Are {\k42}you {\k28}rea{\k27}dy {\k16}the {\k42}sto{\k41}ry {\k23}be{\kf105}gins
+Dialogue: 0,0:00:23.83,0:00:26.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Five {\k29}six {\k18}se{\k10}ven {\k26}eight
+Dialogue: 0,0:00:43.46,0:00:46.68,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}Pri{\k16}vate {\k22}Eye {\k12}dan{\k25}cing {\k22}with {\k20}the {\k60}wind
+Dialogue: 0,0:00:47.55,0:00:50.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}In {\k15}your {\k23}heart {\k15}tou{\k25}ching {\k24}a {\k20}st{\k52}ring
+Dialogue: 0,0:00:51.62,0:00:54.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}Hi{\k12}ding {\k60}truth {\k29}they {\k11}will {\k67}find
+Dialogue: 0,0:01:05.93,0:01:09.09,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Pri{\k16}vate {\k22}Eye {\k11}dan{\k25}cing {\k24}with {\k18}the {\k56}wind
+Dialogue: 0,0:01:10.02,0:01:13.12,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}A{\k17}na{\k20}lyze {\k14}here's {\k26}some{\k23}thing {\k16}frea{\k52}ky
+Dialogue: 0,0:01:14.12,0:01:20.32,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k31}God{\k19}dess {\k55}please {\k22}gives {\k22}a {\k23}good {\kf338}luck
+Dialogue: 0,0:01:18.78,0:01:28.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\kf584}Ahhh{\k27} {\k38}and {\k39}kiss {\k27}Win{\k66}dy {\k38}Ci{\k83}ty
