@@ -1,0 +1,163 @@
+﻿[Script Info]
+Title: Kami Kawaii
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: Sodachi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Fujita Kotone,Arial,24,&H0013C1F6,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:05.35,0:00:06.06,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:05.35,0:00:08.65,Fujita Kotone,,0,0,0,karaoke,{\k19}kyu{\k17}u{\k16}kyo{\k18}ku {\k19}LE{\k17}VE{\k33}L {\k18}se{\k18}ka{\k18}i {\k17}ic{\k18}hi {\k17}ja {\k35}ta{\k17}ri{\k18}na{\k15}i
+Comment: 0,0:00:08.82,0:00:11.01,Fujita Kotone,,0,0,0,karaoke,{\k19}ka{\k18}mi {\k17}ka{\k17}wa{\k34}ii {\k18}ka{\k17}mi {\k18}ka{\k17}wa{\k44}ii
+Comment: 0,0:00:11.40,0:00:14.25,Fujita Kotone,,0,0,0,karaoke,{\k37}han{\k19}pa {\k34}nai {\k18}yu{\k18}i{\k16}i{\k18}tsu {\k17}de {\k18}mu{\k34}ni{\k18}mu{\k17}ni {\k21}na
+Comment: 0,0:00:14.53,0:00:17.15,Fujita Kotone,,0,0,0,karaoke,{\k20}ka{\k16}mi {\k18}ka{\k17}wa{\k17}i{\k89}i{\k32} {\k53}BANG
+Comment: 0,0:00:19.40,0:00:19.90,Fujita Kotone,,0,0,0,karaoke,{\k0}{\k50}YEAH
+Comment: 0,0:00:24.95,0:00:25.46,Fujita Kotone,,0,0,0,karaoke,{\k0}{\k51}YEAH
+Comment: 0,0:00:28.08,0:00:30.63,Fujita Kotone,,0,0,0,karaoke,{\k17}BU{\k18}SI{\k17}NES{\k18}S {\k17}ko{\k16}a{\k19}ku{\k33}ma{\k14}te{\k21}ki {\k18}shu{\k47}hou
+Comment: 0,0:00:30.86,0:00:32.30,Fujita Kotone,,0,0,0,karaoke,{\k18}a{\k15}ma{\k36}en{\k18}bo {\k16}na {\k18}kya{\k23}ra
+Comment: 0,0:00:32.58,0:00:35.70,Fujita Kotone,,0,0,0,karaoke,{\k37}ze{\k34}n{\k33}bu {\k53}chot{\k18}to {\k51}no {\k34}tsu{\k18}yo{\k18}ga{\k16}ri
+Comment: 0,0:00:35.87,0:00:38.54,Fujita Kotone,,0,0,0,karaoke,{\k16}su{\k21}ki {\k17}ni {\k34}nat{\k18}te {\k17}ho{\k18}shi{\k16}i{\k18}ka{\k92}ra
+Comment: 0,0:00:39.18,0:00:41.78,Fujita Kotone,,0,0,0,karaoke,{\k23}ji{\k33}n{\k14}se{\k34}i {\k23}ze{\k35}n{\k11}bu {\k22}ka{\k13}ke{\k21}cha{\k31}u
+Comment: 0,0:00:41.80,0:00:43.98,Fujita Kotone,,0,0,0,karaoke,{\k16}ka{\k36}wai{\k22}i {\k12}ni {\k23}FUL{\k12}L {\k21}BE{\k76}~T
+Comment: 0,0:00:43.86,0:00:44.24,Sample KM [Choir],,0,0,0,karaoke,{\k17}ga{\k21}cha
+Comment: 0,0:00:44.38,0:00:47.16,Fujita Kotone,,0,0,0,karaoke,{\k61}waa {\k21}JA{\k14}CK{\k17}PO{\k33}T {\k28}ka{\k23}mi {\k18}hi{\k63}ki
+Comment: 0,0:00:47.16,0:00:49.22,Fujita Kotone,,0,0,0,karaoke,{\k34}mo{\k24}shi {\k22}ka {\k24}shi{\k23}te {\k23}da{\k24}ke{\k32}do
+Comment: 0,0:00:49.94,0:00:52.49,Fujita Kotone,,0,0,0,karaoke,{\k34}wa{\k22}ta{\k24}shi {\k23}no {\k23}ko{\k24}to {\k22}su{\k52}ki {\k31}BANG
+Comment: 0,0:00:52.52,0:00:53.78,Fujita Kotone,,0,0,0,karaoke,{\k16}V{\k20}e{\k18}nu{\k16}s {\k19}mo {\k17}shit{\k20}to
+Comment: 0,0:00:53.92,0:00:55.95,Fujita Kotone,,0,0,0,karaoke,{\k18}shi{\k17}n{\k17}wa {\k17}ko{\k17}u{\k18}shi{\k35}n {\k17}F{\k17}~ {\k30}go
+Comment: 0,0:00:55.99,0:00:58.25,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k17}mi {\k18}ka{\k18}wa{\k34}ii {\k18}ka{\k17}mi {\k17}ka{\k19}wa{\k50}ii
+Comment: 0,0:00:58.60,0:01:01.48,Fujita Kotone,,0,0,0,karaoke,{\k18}ki{\k17}ka{\k17}ku{\k35}gai {\k17}bu{\k18}c{\k17}chi {\k18}gi{\k17}ri{\k17}gi{\k35}ri {\k17}L{\k17}I{\k28}FE
+Comment: 0,0:01:01.72,0:01:03.46,Fujita Kotone,,0,0,0,karaoke,{\k19}ka{\k15}mi {\k18}ka{\k18}wa{\k17}i{\k87}i
+Comment: 0,0:01:03.64,0:01:04.97,Fujita Kotone,,0,0,0,karaoke,{\k16}a{\k18}i {\k17}no {\k18}sho{\k17}u{\k18}cho{\k29}u
+Comment: 0,0:01:05.02,0:01:06.93,Fujita Kotone,,0,0,0,karaoke,{\k17}u {\k18}hi{\k16}hi {\k18}mi{\k17}ta{\k18}i {\k34}na {\k18}ko{\k18}to {\k17}ne
+Comment: 0,0:01:07.09,0:01:09.12,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k18}mi {\k17}ka{\k18}wa{\k34}ii {\k17}ka{\k18}mi {\k17}ka{\k18}wa{\k28}ii
+Comment: 0,0:01:09.14,0:01:12.47,Fujita Kotone,,0,0,0,karaoke,{\k21}ku{\k18}u{\k17}ze{\k17}n {\k18}ze{\k18}tsu{\k34}go {\k17}cho{\k18}u{\k17}do{\k17}to{\k18}u {\k17}no {\k35}I{\k16}~{\k18}DO{\k17}L
+Comment: 0,0:01:12.80,0:01:15.40,Fujita Kotone,,0,0,0,karaoke,{\k20}ka{\k17}mi {\k18}ka{\k17}wa{\k17}i{\kf103}i{\k18} {\k50}BANG
+Comment: 0,0:01:15.57,0:01:19.51,Fujita Kotone,,0,0,0,karaoke,{\k20}ki{\k18}mi {\k17}ga {\k16}ho{\k35}shi{\kf226}i{\k15} {\k47}YEAH
+Comment: 0,0:01:24.57,0:01:25.12,Fujita Kotone,,0,0,0,karaoke,{\k0}{\k55}YEAH
+Comment: 0,0:01:27.73,0:01:29.99,Fujita Kotone,,0,0,0,karaoke,{\k34}hon{\k35}tou {\k15}wa {\k21}ki{\k18}n{\k33}da{\k18}n {\k16}no {\k19}ko{\k17}i
+Comment: 0,0:01:30.33,0:01:31.96,Fujita Kotone,,0,0,0,karaoke,{\k18}koi {\k18}ni {\k17}ki{\k18}n{\k17}shi {\k16}to {\k18}ka {\k17}na{\k24}i
+Comment: 0,0:01:32.24,0:01:35.35,Fujita Kotone,,0,0,0,karaoke,{\k36}mi{\k33}tsu{\k35}ke{\k52}ra{\k17}re{\k52}chat{\k19}ta{\k16}ra {\k18}sa{\k16}i{\k17}go
+Comment: 0,0:01:35.53,0:01:38.39,Fujita Kotone,,0,0,0,karaoke,{\k19}su{\k18}ki {\k17}ni {\k34}nat{\k17}te {\k18}shi{\k34}mau {\k18}no {\kf111}des'
+Comment: 0,0:01:38.81,0:01:41.27,Fujita Kotone,,0,0,0,karaoke,{\k20}ji{\k38}n{\k14}se{\k35}i {\k57}wo {\k13}AL{\k20}L {\k13}I{\k36}N
+Comment: 0,0:01:41.47,0:01:43.90,Fujita Kotone,,0,0,0,karaoke,{\k14}yu{\k23}me {\k12}ka{\k22}ke{\k13}ru {\k35}GAM{\k22}B{\kf102}LER
+Comment: 0,0:01:43.68,0:01:44.38,Fujita Kotone,,0,0,0,karaoke,{\k23}KIN{\k13}G{\k34}S
+Comment: 0,0:01:44.46,0:01:46.81,Fujita Kotone,,0,0,0,karaoke,{\k19}ka{\k18}wa{\k21}ii {\k21}no {\k41}K {\k32}ki{\k83}cha
+Comment: 0,0:01:46.81,0:01:49.13,Fujita Kotone,,0,0,0,karaoke,{\k35}i{\k22}no{\k25}chi{\k21}ga{\k25}ke {\k22}I{\k24}~{\k58}DOL
+Comment: 0,0:01:49.59,0:01:52.16,Fujita Kotone,,0,0,0,karaoke,{\k34}o{\k24}shi{\k23}te {\k22}mi{\k23}ma{\k23}se{\k22}n {\k54}ka {\k32}BANG
+Comment: 0,0:01:52.17,0:01:55.48,Fujita Kotone,,0,0,0,karaoke,{\k20}Sei {\k17}Sho{\k16}u{\k19}na{\k17}go{\k17}n {\k34}mo {\k18}bi{\k18}bi{\k16}ru {\k18}sa{\k17}i{\k18}sho{\k35}ku {\k17}ke{\k17}n{\k17}bi
+Comment: 0,0:01:55.65,0:01:57.74,Fujita Kotone,,0,0,0,karaoke,{\k17}EA{\k19}T {\k15}o{\k18}ka{\k18}shi{\k18}~ {\k16}i{\k18}to {\k18}wo {\k17}ka{\k35}shi
+Comment: 0,0:01:58.26,0:02:01.14,Fujita Kotone,,0,0,0,karaoke,{\k34}koi {\k18}shi{\k16}te{\k18}ru {\k18}ya{\k34}mai {\k17}ki{\k18}mi {\k18}GIVE {\k33}ME {\k19}LO{\k17}VE {\k28}ME
+Comment: 0,0:02:01.36,0:02:03.08,Fujita Kotone,,0,0,0,karaoke,{\k19}ka{\k18}mi {\k18}ka{\k16}wa{\k17}i{\k84}i
+Comment: 0,0:02:03.28,0:02:04.59,Fujita Kotone,,0,0,0,karaoke,{\k18}a{\k15}i {\k20}no {\k16}MA{\k18}RI{\k18}ON{\k26}NETTE
+Comment: 0,0:02:04.67,0:02:06.69,Fujita Kotone,,0,0,0,karaoke,{\k17}su{\k19}ki{\k17}pi {\k17}mi{\k17}ta{\k18}i {\k34}na {\k17}ko{\k18}to {\k28}ne
+Comment: 0,0:02:06.75,0:02:08.76,Fujita Kotone,,0,0,0,karaoke,{\k17}ka{\k17}mi {\k18}ka{\k18}wa{\k34}ii {\k18}ka{\k16}mi {\k18}ka{\k17}wa{\k28}ii
+Comment: 0,0:02:08.83,0:02:12.12,Fujita Kotone,,0,0,0,karaoke,{\k18}ze{\k17}t{\k17}ta{\k17}i {\k18}ze{\k18}tsu{\k31}mei {\k21}ha{\k17}ta{\k16}ra{\k19}ki{\k17}mo{\k16}no {\k36}I{\k17}~{\k18}DO{\k16}L
+Comment: 0,0:02:12.47,0:02:15.09,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k18}mi {\k16}ka{\k17}wa{\k18}i{\kf122}i {\k53}BANG
+Comment: 0,0:02:15.24,0:02:19.22,Fujita Kotone,,0,0,0,karaoke,{\k18}ta{\k16}su{\k18}ke{\k19}te {\k32}HELP {\kf228}ME{\kf16} {\k51}YEAH
+Comment: 0,0:02:24.24,0:02:24.78,Fujita Kotone,,0,0,0,karaoke,{\k0}{\k54}YEAH
+Comment: 0,0:02:27.39,0:02:29.72,Fujita Kotone,,0,0,0,karaoke,{\k34}nai{\k16}ta {\k18}fu{\k36}rit{\k17}te {\k35}ko{\k17}to {\k17}ni {\k18}shi{\k25}te
+Comment: 0,0:02:29.99,0:02:32.59,Fujita Kotone,,0,0,0,karaoke,{\k18}ho{\k17}n{\k17}to {\k18}no {\k17}na{\k17}mi{\k35}da {\k35}na{\k15}ga{\k19}shi{\k17}te{\k35}ru
+Comment: 0,0:02:32.93,0:02:38.10,Fujita Kotone,,0,0,0,karaoke,{\k18}na{\k17}mi{\k19}da {\k16}no {\k17}ka{\k18}zu {\k15}da{\k20}ke {\k34}tsu{\k33}yo{\k37}ku {\k35}na{\k86}re{\k18}ru{\k18}ka{\kf116}ra
+Comment: 0,0:02:38.49,0:02:40.74,Fujita Kotone,,0,0,0,karaoke,{\k17}a{\k18}ru {\k16}mo{\k17}no {\k36}zen{\k17}bu {\k34}tsu{\k18}ka{\k17}c{\k16}cha{\k19}e
+Comment: 0,0:02:40.91,0:02:44.56,Fujita Kotone,,0,0,0,karaoke,{\k36}ko{\k50}no {\k31}sho{\k22}u{\k18}bu {\k69}wa {\k16}ma{\k27}ke{\k27}ra{\k17}re{\k52}nai
+Comment: 0,0:02:44.49,0:02:44.89,Sample KM [Choir],,0,0,0,karaoke,{\k0}{\k40}HEY
+Comment: 0,0:02:44.90,0:02:45.78,Fujita Kotone,,0,0,0,karaoke,{\k18}te{\k17}re{\k18}ku{\k35}sai
+Comment: 0,0:02:46.47,0:02:48.46,Fujita Kotone,,0,0,0,karaoke,{\k31}mo {\k35}mosh'{\k35}ka {\k16}sh'te {\k22}da{\k17}ke{\k43}do
+Comment: 0,0:02:49.22,0:02:51.35,Fujita Kotone,,0,0,0,karaoke,{\k37}ka{\k21}wa{\k47}ii{\k13} tte {\k22}o{\k35}mot{\k38}ta
+Comment: 0,0:02:52.14,0:02:54.57,Fujita Kotone,,0,0,0,karaoke,{\k22}tsu{\k23}ra{\k22}re {\k24}ku{\k24}ma {\k23}de{\k23}su {\k53}ne {\k29}BANG
+Comment: 0,0:02:54.60,0:02:55.86,Fujita Kotone,,0,0,0,karaoke,{\k19}yu{\k16}ru {\k18}kya{\k17}ra {\k17}i{\k18}jo{\k21}u
+Comment: 0,0:02:56.00,0:02:57.92,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k18}wa{\k16}i{\k18}i {\k17}no {\k18}da{\k34}i{\k17}me{\k18}i{\k18}shi
+Comment: 0,0:02:58.09,0:03:00.33,Fujita Kotone,,0,0,0,karaoke,{\k17}ka{\k17}mi {\k17}ka{\k17}wa{\k35}ii {\k18}ka{\k17}mi {\k18}ka{\k17}wa{\k51}ii
+Comment: 0,0:03:00.67,0:03:03.56,Fujita Kotone,,0,0,0,karaoke,{\k20}ke{\k17}na{\k17}ge {\k35}NOW {\k17}o{\k17}to{\k18}me {\k15}go{\k19}ko{\k17}ro {\k35}ko{\k17}ro {\k17}ko{\k28}ro
+Comment: 0,0:03:03.80,0:03:05.54,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k18}mi {\k17}ka{\k17}wa{\k18}i{\k86}i
+Comment: 0,0:03:05.72,0:03:07.09,Fujita Kotone,,0,0,0,karaoke,{\k16}a{\k16}i {\k19}no {\k18}ke{\k16}i{\k17}ya{\k35}ku
+Comment: 0,0:03:07.10,0:03:09.00,Fujita Kotone,,0,0,0,karaoke,{\k16}u{\k16}ra {\k19}ga {\k18}a{\k17}ru{\k17}t{\k36}te {\k17}ko{\k18}to {\k16}ne
+Comment: 0,0:03:09.18,0:03:11.17,Fujita Kotone,,0,0,0,karaoke,{\k18}ka{\k17}mi {\k17}ka{\k18}wa{\k34}ii {\k18}ka{\k16}mi {\k18}ka{\k18}wa{\k25}ii
+Comment: 0,0:03:11.24,0:03:12.57,Fujita Kotone,,0,0,0,karaoke,{\k20}bo{\k16}u{\k16}ja{\k19}ku {\k17}mu{\k17}ji{\k28}n
+Comment: 0,0:03:12.66,0:03:14.65,Fujita Kotone,,0,0,0,karaoke,{\k17}su{\k16}ki {\k15}ni {\k10}na{\k11}ra{\k17}na{\k18}kya {\k17}o{\k13}ko{\k14}ru {\k51}zou
+Comment: 0,0:03:14.89,0:03:17.32,Fujita Kotone,,0,0,0,karaoke,{\k19}ka{\k17}mi {\k17}ka{\k18}wa{\k18}i{\kf111}i{\k9} {\k34}BANG
+Comment: 0,0:03:17.65,0:03:21.60,Fujita Kotone,,0,0,0,karaoke,{\k20}ki{\k17}mi {\k18}to {\k17}i{\k33}ta{\kf221}i{\k19} {\k50}YEAH
+Comment: 0,0:03:26.65,0:03:27.22,Fujita Kotone,,0,0,0,karaoke,{\k0}{\k57}YEAH
+Comment: 0,0:03:29.81,0:03:32.64,Fujita Kotone,,0,0,0,karaoke,{\k26}a{\k10}ri{\k23}ga{\kf224}to
+Dialogue: 0,0:00:04.45,0:00:08.85,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}kyu{\k17}u{\k16}kyo{\k18}ku {\k19}LE{\k17}VE{\k33}L {\k18}se{\k18}ka{\k18}i {\k17}ic{\k18}hi {\k17}ja {\k35}ta{\k17}ri{\k18}na{\k15}i
+Dialogue: 0,0:00:07.92,0:00:11.21,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k18}mi {\k17}ka{\k17}wa{\k34}ii {\k18}ka{\k17}mi {\k18}ka{\k17}wa{\k44}ii
+Dialogue: 0,0:00:10.50,0:00:14.45,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k37}han{\k19}pa {\k34}nai {\k18}yu{\k18}i{\k16}i{\k18}tsu {\k17}de {\k18}mu{\k34}ni{\k18}mu{\k17}ni {\k21}na
+Dialogue: 0,0:00:13.63,0:00:17.35,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ka{\k16}mi {\k18}ka{\k17}wa{\k17}i{\k89}i{\k32} {\k53}BANG
+Dialogue: 0,0:00:18.50,0:00:20.10,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k50}YEAH
+Dialogue: 0,0:00:24.05,0:00:25.66,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k51}YEAH
+Dialogue: 0,0:00:27.18,0:00:30.83,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}BU{\k18}SI{\k17}NES{\k18}S {\k17}ko{\k16}a{\k19}ku{\k33}ma{\k14}te{\k21}ki {\k18}shu{\k47}hou
+Dialogue: 0,0:00:29.96,0:00:32.50,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}a{\k15}ma{\k36}en{\k18}bo {\k16}na {\k18}kya{\k23}ra
+Dialogue: 0,0:00:31.68,0:00:35.90,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k37}ze{\k34}n{\k33}bu {\k53}chot{\k18}to {\k51}no {\k34}tsu{\k18}yo{\k18}ga{\k16}ri
+Dialogue: 0,0:00:34.97,0:00:38.74,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}su{\k21}ki {\k17}ni {\k34}nat{\k18}te {\k17}ho{\k18}shi{\k16}i{\k18}ka{\k92}ra
+Dialogue: 0,0:00:38.28,0:00:41.98,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ji{\k33}n{\k14}se{\k34}i {\k23}ze{\k35}n{\k11}bu {\k22}ka{\k13}ke{\k21}cha{\k31}u
+Dialogue: 0,0:00:40.90,0:00:44.18,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ka{\k36}wai{\k22}i {\k12}ni {\k23}FUL{\k12}L {\k21}BE{\k76}~T
+Dialogue: 0,0:00:42.96,0:00:44.44,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k17}ga{\k21}cha
+Dialogue: 0,0:00:43.48,0:00:47.36,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k61}waa {\k21}JA{\k14}CK{\k17}PO{\k33}T {\k28}ka{\k23}mi {\k18}hi{\k63}ki
+Dialogue: 0,0:00:46.26,0:00:49.42,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}mo{\k24}shi {\k22}ka {\k24}shi{\k23}te {\k23}da{\k24}ke{\k32}do
+Dialogue: 0,0:00:49.04,0:00:52.69,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}wa{\k22}ta{\k24}shi {\k23}no {\k23}ko{\k24}to {\k22}su{\k52}ki {\k31}BANG
+Dialogue: 0,0:00:51.62,0:00:53.98,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}V{\k20}e{\k18}nu{\k16}s {\k19}mo {\k17}shit{\k20}to
+Dialogue: 0,0:00:53.02,0:00:56.15,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}shi{\k17}n{\k17}wa {\k17}ko{\k17}u{\k18}shi{\k35}n {\k17}F{\k17}~ {\k30}go
+Dialogue: 0,0:00:55.09,0:00:58.45,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k17}mi {\k18}ka{\k18}wa{\k34}ii {\k18}ka{\k17}mi {\k17}ka{\k19}wa{\k50}ii
+Dialogue: 0,0:00:57.70,0:01:01.68,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ki{\k17}ka{\k17}ku{\k35}gai {\k17}bu{\k18}c{\k17}chi {\k18}gi{\k17}ri{\k17}gi{\k35}ri {\k17}L{\k17}I{\k28}FE
+Dialogue: 0,0:01:00.82,0:01:03.66,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k15}mi {\k18}ka{\k18}wa{\k17}i{\k87}i
+Dialogue: 0,0:01:02.74,0:01:05.17,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}a{\k18}i {\k17}no {\k18}sho{\k17}u{\k18}cho{\k29}u
+Dialogue: 0,0:01:04.12,0:01:07.13,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}u {\k18}hi{\k16}hi {\k18}mi{\k17}ta{\k18}i {\k34}na {\k18}ko{\k18}to {\k17}ne
+Dialogue: 0,0:01:06.19,0:01:09.32,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k18}mi {\k17}ka{\k18}wa{\k34}ii {\k17}ka{\k18}mi {\k17}ka{\k18}wa{\k28}ii
+Dialogue: 0,0:01:08.24,0:01:12.67,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ku{\k18}u{\k17}ze{\k17}n {\k18}ze{\k18}tsu{\k34}go {\k17}cho{\k18}u{\k17}do{\k17}to{\k18}u {\k17}no {\k35}I{\k16}~{\k18}DO{\k17}L
+Dialogue: 0,0:01:11.90,0:01:15.60,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ka{\k17}mi {\k18}ka{\k17}wa{\k17}i{\kf103}i{\k18} {\k50}BANG
+Dialogue: 0,0:01:14.67,0:01:19.71,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ki{\k18}mi {\k17}ga {\k16}ho{\k35}shi{\kf226}i{\k15} {\k47}YEAH
+Dialogue: 0,0:01:23.67,0:01:25.32,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k55}YEAH
+Dialogue: 0,0:01:26.83,0:01:30.19,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}hon{\k35}tou {\k15}wa {\k21}ki{\k18}n{\k33}da{\k18}n {\k16}no {\k19}ko{\k17}i
+Dialogue: 0,0:01:29.43,0:01:32.16,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}koi {\k18}ni {\k17}ki{\k18}n{\k17}shi {\k16}to {\k18}ka {\k17}na{\k24}i
+Dialogue: 0,0:01:31.34,0:01:35.55,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k36}mi{\k33}tsu{\k35}ke{\k52}ra{\k17}re{\k52}chat{\k19}ta{\k16}ra {\k18}sa{\k16}i{\k17}go
+Dialogue: 0,0:01:34.63,0:01:38.59,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}su{\k18}ki {\k17}ni {\k34}nat{\k17}te {\k18}shi{\k34}mau {\k18}no {\kf111}des'
+Dialogue: 0,0:01:37.91,0:01:41.47,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ji{\k38}n{\k14}se{\k35}i {\k57}wo {\k13}AL{\k20}L {\k13}I{\k36}N
+Dialogue: 0,0:01:40.57,0:01:44.10,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k14}yu{\k23}me {\k12}ka{\k22}ke{\k13}ru {\k35}GAM{\k22}B{\kf102}LER
+Dialogue: 0,0:01:42.78,0:01:44.58,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k23}KIN{\k13}G{\k34}S
+Dialogue: 0,0:01:43.56,0:01:47.01,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k18}wa{\k21}ii {\k21}no {\k41}K {\k32}ki{\k83}cha
+Dialogue: 0,0:01:45.91,0:01:49.33,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k35}i{\k22}no{\k25}chi{\k21}ga{\k25}ke {\k22}I{\k24}~{\k58}DOL
+Dialogue: 0,0:01:48.69,0:01:52.36,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}o{\k24}shi{\k23}te {\k22}mi{\k23}ma{\k23}se{\k22}n {\k54}ka {\k32}BANG
+Dialogue: 0,0:01:51.27,0:01:55.68,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Sei {\k17}Sho{\k16}u{\k19}na{\k17}go{\k17}n {\k34}mo {\k18}bi{\k18}bi{\k16}ru {\k18}sa{\k17}i{\k18}sho{\k35}ku {\k17}ke{\k17}n{\k17}bi
+Dialogue: 0,0:01:54.75,0:01:57.94,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}EA{\k19}T {\k15}o{\k18}ka{\k18}shi{\k18}~ {\k16}i{\k18}to {\k18}wo {\k17}ka{\k35}shi
+Dialogue: 0,0:01:57.36,0:02:01.34,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}koi {\k18}shi{\k16}te{\k18}ru {\k18}ya{\k34}mai {\k17}ki{\k18}mi {\k18}GIVE {\k33}ME {\k19}LO{\k17}VE {\k28}ME
+Dialogue: 0,0:02:00.46,0:02:03.28,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k18}mi {\k18}ka{\k16}wa{\k17}i{\k84}i
+Dialogue: 0,0:02:02.38,0:02:04.79,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}a{\k15}i {\k20}no {\k16}MA{\k18}RI{\k18}ON{\k26}NETTE
+Dialogue: 0,0:02:03.77,0:02:06.89,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}su{\k19}ki{\k17}pi {\k17}mi{\k17}ta{\k18}i {\k34}na {\k17}ko{\k18}to {\k28}ne
+Dialogue: 0,0:02:05.85,0:02:08.96,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ka{\k17}mi {\k18}ka{\k18}wa{\k34}ii {\k18}ka{\k16}mi {\k18}ka{\k17}wa{\k28}ii
+Dialogue: 0,0:02:07.93,0:02:12.32,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ze{\k17}t{\k17}ta{\k17}i {\k18}ze{\k18}tsu{\k31}mei {\k21}ha{\k17}ta{\k16}ra{\k19}ki{\k17}mo{\k16}no {\k36}I{\k17}~{\k18}DO{\k16}L
+Dialogue: 0,0:02:11.57,0:02:15.29,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k18}mi {\k16}ka{\k17}wa{\k18}i{\kf122}i {\k53}BANG
+Dialogue: 0,0:02:14.34,0:02:19.42,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ta{\k16}su{\k18}ke{\k19}te {\k32}HELP {\kf228}ME{\kf16} {\k51}YEAH
+Dialogue: 0,0:02:23.34,0:02:24.98,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k54}YEAH
+Dialogue: 0,0:02:26.49,0:02:29.92,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k34}nai{\k16}ta {\k18}fu{\k36}rit{\k17}te {\k35}ko{\k17}to {\k17}ni {\k18}shi{\k25}te
+Dialogue: 0,0:02:29.09,0:02:32.79,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ho{\k17}n{\k17}to {\k18}no {\k17}na{\k17}mi{\k35}da {\k35}na{\k15}ga{\k19}shi{\k17}te{\k35}ru
+Dialogue: 0,0:02:32.03,0:02:38.30,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}na{\k17}mi{\k19}da {\k16}no {\k17}ka{\k18}zu {\k15}da{\k20}ke {\k34}tsu{\k33}yo{\k37}ku {\k35}na{\k86}re{\k18}ru{\k18}ka{\kf116}ra
+Dialogue: 0,0:02:37.59,0:02:40.94,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k18}ru {\k16}mo{\k17}no {\k36}zen{\k17}bu {\k34}tsu{\k18}ka{\k17}c{\k16}cha{\k19}e
+Dialogue: 0,0:02:40.01,0:02:44.76,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k36}ko{\k50}no {\k31}sho{\k22}u{\k18}bu {\k69}wa {\k16}ma{\k27}ke{\k27}ra{\k17}re{\k52}nai
+Dialogue: 0,0:02:43.59,0:02:45.09,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k40}HEY
+Dialogue: 0,0:02:44.00,0:02:45.98,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}te{\k17}re{\k18}ku{\k35}sai
+Dialogue: 0,0:02:45.57,0:02:48.66,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k31}mo {\k35}mosh'{\k35}ka {\k16}sh'te {\k22}da{\k17}ke{\k43}do
+Dialogue: 0,0:02:48.32,0:02:51.55,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k37}ka{\k21}wa{\k47}ii{\k13} tte {\k22}o{\k35}mot{\k38}ta
+Dialogue: 0,0:02:51.24,0:02:54.77,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k22}tsu{\k23}ra{\k22}re {\k24}ku{\k24}ma {\k23}de{\k23}su {\k53}ne {\k29}BANG
+Dialogue: 0,0:02:53.70,0:02:56.06,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}yu{\k16}ru {\k18}kya{\k17}ra {\k17}i{\k18}jo{\k21}u
+Dialogue: 0,0:02:55.10,0:02:58.12,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k18}wa{\k16}i{\k18}i {\k17}no {\k18}da{\k34}i{\k17}me{\k18}i{\k18}shi
+Dialogue: 0,0:02:57.19,0:03:00.53,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ka{\k17}mi {\k17}ka{\k17}wa{\k35}ii {\k18}ka{\k17}mi {\k18}ka{\k17}wa{\k51}ii
+Dialogue: 0,0:02:59.77,0:03:03.76,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ke{\k17}na{\k17}ge {\k35}NOW {\k17}o{\k17}to{\k18}me {\k15}go{\k19}ko{\k17}ro {\k35}ko{\k17}ro {\k17}ko{\k28}ro
+Dialogue: 0,0:03:02.90,0:03:05.74,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k18}mi {\k17}ka{\k17}wa{\k18}i{\k86}i
+Dialogue: 0,0:03:04.82,0:03:07.29,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}a{\k16}i {\k19}no {\k18}ke{\k16}i{\k17}ya{\k35}ku
+Dialogue: 0,0:03:06.20,0:03:09.20,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k16}u{\k16}ra {\k19}ga {\k18}a{\k17}ru{\k17}t{\k36}te {\k17}ko{\k18}to {\k16}ne
+Dialogue: 0,0:03:08.28,0:03:11.37,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ka{\k17}mi {\k17}ka{\k18}wa{\k34}ii {\k18}ka{\k16}mi {\k18}ka{\k18}wa{\k25}ii
+Dialogue: 0,0:03:10.34,0:03:12.77,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}bo{\k16}u{\k16}ja{\k19}ku {\k17}mu{\k17}ji{\k28}n
+Dialogue: 0,0:03:11.76,0:03:14.85,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k17}su{\k16}ki {\k15}ni {\k10}na{\k11}ra{\k17}na{\k18}kya {\k17}o{\k13}ko{\k14}ru {\k51}zou
+Dialogue: 0,0:03:13.99,0:03:17.52,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k17}mi {\k17}ka{\k18}wa{\k18}i{\kf111}i{\k9} {\k34}BANG
+Dialogue: 0,0:03:16.75,0:03:21.80,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ki{\k17}mi {\k18}to {\k17}i{\k33}ta{\kf221}i{\k19} {\k50}YEAH
+Dialogue: 0,0:03:25.75,0:03:27.42,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\k57}YEAH
+Dialogue: 0,0:03:28.91,0:03:32.84,Fujita Kotone,,0,0,0,fx,{\k90\fad(300,200)}{\k26}a{\k10}ri{\k23}ga{\kf224}to
