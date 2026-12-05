@@ -1,0 +1,135 @@
+﻿[Script Info]
+Title: Target 01
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Margarete,Arial,24,&H00FFFFFF,&H00FD9DE4,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Tomari,Arial,24,&H00FFFFFF,&H00E2D24C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Liella,Arial,24,&H00FFFFFF,&H00D36BBF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: LiellaChoir,Arial,24,&H00FFFFFF,&H00D36BBF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Liella,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Dialogue: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&HD36BBF&}Liella{\c} | {\c&HE2D24C&}Tomari{\c} | {\c&HFD9DE4&}Margarete
+Comment: 0,0:00:09.38,0:00:13.17,Margarete,,0,0,0,karaoke,{\k29}guu{\k25}ze{\k101}n {\k23}un{\k39}me{\k114}i {\k48}sou
+Comment: 0,0:00:13.48,0:00:17.27,Margarete,,0,0,0,karaoke,{\k25}dou{\k25}ji {\k24}ni {\k24}E{\k27}N{\k24}GI{\k26}NE {\k40}ten{\k113}ka {\k51}YEAH
+Comment: 0,0:00:17.53,0:00:20.20,Tomari,,0,0,0,karaoke,{\k12}ta{\k14}ka{\k26}bu{\k50}ru {\k26}shin{\k24}pa{\k25}ku {\k37}ME{\k53}TER
+Comment: 0,0:00:20.59,0:00:25.36,Tomari,,0,0,0,karaoke,{\k25}ha{\k24}ri {\k25}ga {\k39}RED {\k39}ZONE {\k50}de {\k26}o{\k26}do{\k27}ru {\k73}no {\k27}S{\k50}PEED {\k46}UP
+Comment: 0,0:00:25.41,0:00:28.50,Margarete,,0,0,0,karaoke,{\k27}i{\k25}tsu {\k25}shi{\k25}ka {\k25}to{\k25}na{\k24}ri{\k26}a{\k37}u {\k70}LANE
+Comment: 0,0:00:29.49,0:00:31.95,Tomari,,0,0,0,karaoke,{\k24}o{\k25}na{\k25}ji {\k27}ka{\k26}ze {\k23}wo {\k27}ki{\k25}ru {\k44}no
+Comment: 0,0:00:33.02,0:00:35.35,Margarete,,0,0,0,karaoke,{\k52}nee {\k40}hyou{\k25}te{\k23}ki {\k13}ga {\k27}ic{\k53}chi
+Comment: 0,0:00:35.08,0:00:35.57,LiellaChoir,,0,0,0,karaoke,{\k24}Get {\k25}it
+Comment: 0,0:00:35.58,0:00:37.35,Tomari,,0,0,0,karaoke,{\k13}i{\k24}ma {\k27}da{\k24}ke {\k13}wa {\k27}BUD{\k49}DIES
+Comment: 0,0:00:37.11,0:00:37.71,LiellaChoir,,0,0,0,karaoke,{\k24}Get {\k36}it
+Comment: 0,0:00:37.61,0:00:41.67,Margarete,,0,0,0,karaoke,{\k24}hi{\k28}ka{\k25}ru {\k24}ma{\k25}chi {\k26}he {\k24}DRI{\k78}VING {\rTomari}{\k30}DRI{\k72}VING {\rLiella}{\k50}YEAH
+Comment: 0,0:00:41.67,0:00:43.55,Liella,,0,0,0,karaoke,{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Comment: 0,0:00:43.70,0:00:45.26,Liella,,0,0,0,karaoke,{\k37}sai{\k41}kyou {\k26}de{\k52}sho
+Comment: 0,0:00:46.25,0:00:49.70,Tomari,,0,0,0,karaoke,{\k51}MIS{\k51}SION {\k29}ka{\k22}ru{\k50}ku {\k26}ko{\k26}na{\k50}shi{\k40}te
+Comment: 0,0:00:49.79,0:00:51.72,Liella,,0,0,0,karaoke,{\k18}Do {\k33}it {\k20}Do {\k32}it {\k16}Do {\k33}it {\k21}Do {\k20}it
+Comment: 0,0:00:51.85,0:00:53.35,Margarete,,0,0,0,karaoke,{\k37}kan{\k38}pe{\k25}ki {\k50}yo
+Comment: 0,0:00:54.12,0:00:57.95,Liella,,0,0,0,karaoke,{\k25}fu{\k25}ka{\k51}nou {\k29}na{\k23}n{\k52}te {\k29}a{\k19}ri {\k28}e{\k52}nai {\k50}wa
+Comment: 0,0:00:58.18,0:01:01.15,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Comment: 0,0:01:02.27,0:01:05.20,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Comment: 0,0:01:06.34,0:01:09.25,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Comment: 0,0:01:10.42,0:01:14.28,Liella,,0,0,0,karaoke,{\k25}TAR{\k24}GET {\k51}ONE {\k25}TAR{\k26}GET {\k75}ONE {\rTomari}{\k27}to{\k25}ra{\k49}e{\k59}ru
+Comment: 0,0:01:16.25,0:01:19.29,Tomari,,0,0,0,karaoke,{\k53}ho{\k25}u{\k48}hou {\k26}ro{\k26}n {\k24}ga {\k28}chi{\k27}ga{\k47}u
+Comment: 0,0:01:19.35,0:01:20.34,Margarete,,0,0,0,karaoke,{\k21}chi{\k28}ga{\k50}u
+Comment: 0,0:01:20.57,0:01:23.35,Tomari,,0,0,0,karaoke,{\k29}zu{\k48}re{\k25}te {\k52}yu{\k24}ku {\k27}TA{\k25}C{\k48}TICS
+Comment: 0,0:01:23.41,0:01:27.38,Margarete,,0,0,0,karaoke,{\k47}jou{\k24}ne{\k27}tsu {\k51}no {\k25}i{\k51}ro {\k26}da{\k25}ke {\k26}wa {\k25}o{\k27}na{\k43}ji
+Comment: 0,0:01:27.47,0:01:28.42,Tomari,,0,0,0,karaoke,{\k23}o{\k25}na{\k47}ji
+Comment: 0,0:01:28.70,0:01:32.78,Liella,,0,0,0,karaoke,{\k26}ka{\k51}sa{\k38}nar' {\k41}ko{\k22}kyu{\k76}u {\rMargarete}{\k54}fu{\k24}shi{\k25}gi {\k51}ne
+Comment: 0,0:01:32.54,0:01:35.60,Tomari,,0,0,0,karaoke,{\k28}THE{\k21}O{\k24}RY{\k27}~ {\k28}ga {\k23}NA{\k25}VI{\k25}GA{\k40}~{\k65}TION
+Comment: 0,0:01:36.59,0:01:39.23,Margarete,,0,0,0,karaoke,{\k28}mi{\k25}mi {\k23}wo {\k27}su{\k24}ma{\k25}su {\k40}ho{\k12}n{\k60}nou
+Comment: 0,0:01:40.11,0:01:42.28,Tomari,,0,0,0,karaoke,{\k54}mou {\k15}wa{\k10}ra{\k13}u {\k27}ho{\k23}do {\k15}fu{\k28}ic{\k32}chi
+Comment: 0,0:01:42.17,0:01:42.89,LiellaChoir,,0,0,0,karaoke,{\k27}Cra{\k45}zy
+Comment: 0,0:01:42.68,0:01:44.38,Margarete,,0,0,0,karaoke,{\k38}kai{\k28}wa {\k26}mo {\k13}G{\k25}LI{\k40}TCH
+Comment: 0,0:01:44.22,0:01:44.85,LiellaChoir,,0,0,0,karaoke,{\k25}Cra{\k38}zy
+Comment: 0,0:01:44.73,0:01:48.78,Tomari,,0,0,0,karaoke,{\k27}de{\k24}mo {\k25}ha{\k26}na{\k25}u{\k26}ta {\k26}DRI{\k75}VING {\rMargarete}{\k30}DRI{\k72}VING {\rLiella}{\k49}YEAH
+Comment: 0,0:01:48.78,0:01:50.75,Liella,,0,0,0,karaoke,{\k20}Do {\k31}it {\k17}Do {\k35}it {\k17}Do {\k32}it {\k16}Do {\k29}it
+Comment: 0,0:01:50.82,0:01:52.36,Liella,,0,0,0,karaoke,{\k38}tsu{\k39}yo{\k24}ki {\k53}yo
+Comment: 0,0:01:53.37,0:01:56.94,Margarete,,0,0,0,karaoke,{\k52}zen{\k50}rei {\k26}na{\k26}shi {\k49}no {\k26}FOR{\k25}~{\k51}MA{\k52}TION
+Comment: 0,0:01:56.91,0:01:58.95,Liella,,0,0,0,karaoke,{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k17}Do {\k35}it
+Comment: 0,0:01:58.93,0:02:00.43,Liella,,0,0,0,karaoke,{\k41}ko{\k36}usan {\k28}shi{\k45}te
+Comment: 0,0:02:01.26,0:02:05.06,Tomari,,0,0,0,karaoke,{\k24}wa{\k25}ru{\k52}i {\k25}ke{\k26}re{\k51}do {\k25}ka{\k27}chi{\k25}me {\k49}nai {\k51}wa
+Comment: 0,0:02:21.83,0:02:24.94,Tomari,,0,0,0,karaoke,{\k78}mou {\k25}mo{\k26}do{\k26}re{\k39}na{\k40}i {\k77}no
+Comment: 0,0:02:25.14,0:02:28.68,Margarete,,0,0,0,karaoke,{\k28}ko{\k22}do{\k30}ku {\k25}no {\k26}RU{\k25}~{\k23}LE {\k30}wo {\k22}su{\k38}te{\k85}te
+Comment: 0,0:02:28.45,0:02:29.56,LiellaChoir,,0,0,0,karaoke,{\k38}Dri{\k73}ving
+Comment: 0,0:02:29.97,0:02:33.09,Tomari,,0,0,0,karaoke,{\k79}fu{\k23}ta{\k27}ri {\k24}de {\k37}yu{\k41}ku {\k81}no
+Comment: 0,0:02:33.54,0:02:37.68,Liella,,0,0,0,karaoke,{\k17}hi{\k31}to{\k20}tsu {\k30}no {\k22}hyo{\k33}u{\k19}te{\k31}ki {\k19}o{\k34}i{\k19}ka{\k29}ke{\k31}te {\k20}i{\k59}kou
+Comment: 0,0:02:38.11,0:02:38.52,Tomari,,0,0,0,karaoke,{\k17}Rea{\k24}dy
+Comment: 0,0:02:40.03,0:02:40.66,Margarete,,0,0,0,karaoke,{\k63}Yeah
+Comment: 0,0:02:40.66,0:02:42.69,Liella,,0,0,0,karaoke,{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Comment: 0,0:02:42.69,0:02:44.21,Liella,,0,0,0,karaoke,{\k37}sai{\k41}kyou {\k26}de{\k52}sho
+Comment: 0,0:02:45.24,0:02:48.73,Margarete,,0,0,0,karaoke,{\k51}MIS{\k51}SION {\k29}ka{\k22}ru{\k50}ku {\k26}ko{\k26}na{\k50}shi{\k40}te
+Comment: 0,0:02:48.82,0:02:50.71,Liella,,0,0,0,karaoke,{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Comment: 0,0:02:50.83,0:02:52.30,Liella,,0,0,0,karaoke,{\k37}kan{\k38}pe{\k25}ki {\k50}yo
+Comment: 0,0:02:53.14,0:02:56.91,Tomari,,0,0,0,karaoke,{\k25}fu{\k25}ka{\k51}nou {\k29}na{\k23}n{\k48}te {\k28}a{\k24}ri {\k28}e{\k49}nai {\k47}wa
+Comment: 0,0:02:57.16,0:02:59.98,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k28}Tar{\k25}get {\k49}one {\k25}Tar{\k27}get {\k26}one
+Comment: 0,0:03:01.24,0:03:04.19,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Comment: 0,0:03:05.30,0:03:08.14,Liella,,0,0,0,karaoke,{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Comment: 0,0:03:09.39,0:03:13.35,Liella,,0,0,0,karaoke,{\k25}TAR{\k24}GET {\k51}ONE {\k25}TAR{\k26}GET {\k75}ONE {\k27}ka{\k25}na{\k49}e{\k69}ru
+Dialogue: 0,0:00:08.48,0:00:13.37,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k29}guu{\k25}ze{\k101}n {\k23}un{\k39}me{\k114}i {\k48}sou
+Dialogue: 0,0:00:12.58,0:00:17.47,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k25}dou{\k25}ji {\k24}ni {\k24}E{\k27}N{\k24}GI{\k26}NE {\k40}ten{\k113}ka {\k51}YEAH
+Dialogue: 0,0:00:16.63,0:00:20.40,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ta{\k14}ka{\k26}bu{\k50}ru {\k26}shin{\k24}pa{\k25}ku {\k37}ME{\k53}TER
+Dialogue: 0,0:00:19.69,0:00:25.56,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ha{\k24}ri {\k25}ga {\k39}RED {\k39}ZONE {\k50}de {\k26}o{\k26}do{\k27}ru {\k73}no {\k27}S{\k50}PEED {\k46}UP
+Dialogue: 0,0:00:24.51,0:00:28.70,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k27}i{\k25}tsu {\k25}shi{\k25}ka {\k25}to{\k25}na{\k24}ri{\k26}a{\k37}u {\k70}LANE
+Dialogue: 0,0:00:28.59,0:00:32.15,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k24}o{\k25}na{\k25}ji {\k27}ka{\k26}ze {\k23}wo {\k27}ki{\k25}ru {\k44}no
+Dialogue: 0,0:00:32.12,0:00:35.55,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k52}nee {\k40}hyou{\k25}te{\k23}ki {\k13}ga {\k27}ic{\k53}chi
+Dialogue: 0,0:00:34.18,0:00:35.77,LiellaChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Get {\k25}it
+Dialogue: 0,0:00:34.68,0:00:37.55,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k13}i{\k24}ma {\k27}da{\k24}ke {\k13}wa {\k27}BUD{\k49}DIES
+Dialogue: 0,0:00:36.21,0:00:37.91,LiellaChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Get {\k36}it
+Dialogue: 0,0:00:36.71,0:00:41.87,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k24}hi{\k28}ka{\k25}ru {\k24}ma{\k25}chi {\k26}he {\k24}DRI{\k78}VING {\rTomari}{\k30}DRI{\k72}VING {\rLiella}{\k50}YEAH
+Dialogue: 0,0:00:40.77,0:00:43.75,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Dialogue: 0,0:00:42.80,0:00:45.46,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k37}sai{\k41}kyou {\k26}de{\k52}sho
+Dialogue: 0,0:00:45.35,0:00:49.90,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k51}MIS{\k51}SION {\k29}ka{\k22}ru{\k50}ku {\k26}ko{\k26}na{\k50}shi{\k40}te
+Dialogue: 0,0:00:48.89,0:00:51.92,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Do {\k33}it {\k20}Do {\k32}it {\k16}Do {\k33}it {\k21}Do {\k20}it
+Dialogue: 0,0:00:50.95,0:00:53.55,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k37}kan{\k38}pe{\k25}ki {\k50}yo
+Dialogue: 0,0:00:53.22,0:00:58.15,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k25}fu{\k25}ka{\k51}nou {\k29}na{\k23}n{\k52}te {\k29}a{\k19}ri {\k28}e{\k52}nai {\k50}wa
+Dialogue: 0,0:00:57.28,0:01:01.35,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Dialogue: 0,0:01:01.37,0:01:05.40,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Dialogue: 0,0:01:05.44,0:01:09.45,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Dialogue: 0,0:01:09.52,0:01:14.48,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k25}TAR{\k24}GET {\k51}ONE {\k25}TAR{\k26}GET {\k75}ONE {\rTomari}{\k27}to{\k25}ra{\k49}e{\k59}ru
+Dialogue: 0,0:01:15.35,0:01:19.49,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k53}ho{\k25}u{\k48}hou {\k26}ro{\k26}n {\k24}ga {\k28}chi{\k27}ga{\k47}u
+Dialogue: 0,0:01:18.45,0:01:20.54,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k21}chi{\k28}ga{\k50}u
+Dialogue: 0,0:01:19.67,0:01:23.55,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k29}zu{\k48}re{\k25}te {\k52}yu{\k24}ku {\k27}TA{\k25}C{\k48}TICS
+Dialogue: 0,0:01:22.51,0:01:27.58,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k47}jou{\k24}ne{\k27}tsu {\k51}no {\k25}i{\k51}ro {\k26}da{\k25}ke {\k26}wa {\k25}o{\k27}na{\k43}ji
+Dialogue: 0,0:01:26.57,0:01:28.62,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k23}o{\k25}na{\k47}ji
+Dialogue: 0,0:01:27.80,0:01:32.98,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ka{\k51}sa{\k38}nar' {\k41}ko{\k22}kyu{\k76}u {\rMargarete}{\k54}fu{\k24}shi{\k25}gi {\k51}ne
+Dialogue: 0,0:01:31.64,0:01:35.80,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k28}THE{\k21}O{\k24}RY{\k27}~ {\k28}ga {\k23}NA{\k25}VI{\k25}GA{\k40}~{\k65}TION
+Dialogue: 0,0:01:35.69,0:01:39.43,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k28}mi{\k25}mi {\k23}wo {\k27}su{\k24}ma{\k25}su {\k40}ho{\k12}n{\k60}nou
+Dialogue: 0,0:01:39.21,0:01:42.48,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k54}mou {\k15}wa{\k10}ra{\k13}u {\k27}ho{\k23}do {\k15}fu{\k28}ic{\k32}chi
+Dialogue: 0,0:01:41.27,0:01:43.09,LiellaChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k27}Cra{\k45}zy
+Dialogue: 0,0:01:41.78,0:01:44.58,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k38}kai{\k28}wa {\k26}mo {\k13}G{\k25}LI{\k40}TCH
+Dialogue: 0,0:01:43.32,0:01:45.05,LiellaChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Cra{\k38}zy
+Dialogue: 0,0:01:43.83,0:01:48.98,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k27}de{\k24}mo {\k25}ha{\k26}na{\k25}u{\k26}ta {\k26}DRI{\k75}VING {\rMargarete}{\k30}DRI{\k72}VING {\rLiella}{\k49}YEAH
+Dialogue: 0,0:01:47.88,0:01:50.95,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Do {\k31}it {\k17}Do {\k35}it {\k17}Do {\k32}it {\k16}Do {\k29}it
+Dialogue: 0,0:01:49.92,0:01:52.56,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k38}tsu{\k39}yo{\k24}ki {\k53}yo
+Dialogue: 0,0:01:52.47,0:01:57.14,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k52}zen{\k50}rei {\k26}na{\k26}shi {\k49}no {\k26}FOR{\k25}~{\k51}MA{\k52}TION
+Dialogue: 0,0:01:56.01,0:01:59.15,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k17}Do {\k35}it
+Dialogue: 0,0:01:58.03,0:02:00.63,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ko{\k36}usan {\k28}shi{\k45}te
+Dialogue: 0,0:02:00.36,0:02:05.26,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k24}wa{\k25}ru{\k52}i {\k25}ke{\k26}re{\k51}do {\k25}ka{\k27}chi{\k25}me {\k49}nai {\k51}wa
+Dialogue: 0,0:02:20.93,0:02:25.14,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k78}mou {\k25}mo{\k26}do{\k26}re{\k39}na{\k40}i {\k77}no
+Dialogue: 0,0:02:24.24,0:02:28.88,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k28}ko{\k22}do{\k30}ku {\k25}no {\k26}RU{\k25}~{\k23}LE {\k30}wo {\k22}su{\k38}te{\k85}te
+Dialogue: 0,0:02:27.55,0:02:29.76,LiellaChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k38}Dri{\k73}ving
+Dialogue: 0,0:02:29.07,0:02:33.29,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k79}fu{\k23}ta{\k27}ri {\k24}de {\k37}yu{\k41}ku {\k81}no
+Dialogue: 0,0:02:32.64,0:02:37.88,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k17}hi{\k31}to{\k20}tsu {\k30}no {\k22}hyo{\k33}u{\k19}te{\k31}ki {\k19}o{\k34}i{\k19}ka{\k29}ke{\k31}te {\k20}i{\k59}kou
+Dialogue: 0,0:02:37.21,0:02:38.72,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k17}Rea{\k24}dy
+Dialogue: 0,0:02:39.13,0:02:40.86,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k63}Yeah
+Dialogue: 0,0:02:39.76,0:02:42.89,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Dialogue: 0,0:02:41.79,0:02:44.41,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k37}sai{\k41}kyou {\k26}de{\k52}sho
+Dialogue: 0,0:02:44.34,0:02:48.93,Margarete,,0,0,0,fx,{\k90\fad(300,200)}{\k51}MIS{\k51}SION {\k29}ka{\k22}ru{\k50}ku {\k26}ko{\k26}na{\k50}shi{\k40}te
+Dialogue: 0,0:02:47.92,0:02:50.91,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Do {\k31}it {\k19}Do {\k35}it {\k13}Do {\k36}it {\k16}Do {\k20}it
+Dialogue: 0,0:02:49.93,0:02:52.50,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k37}kan{\k38}pe{\k25}ki {\k50}yo
+Dialogue: 0,0:02:52.24,0:02:57.11,Tomari,,0,0,0,fx,{\k90\fad(300,200)}{\k25}fu{\k25}ka{\k51}nou {\k29}na{\k23}n{\k48}te {\k28}a{\k24}ri {\k28}e{\k49}nai {\k47}wa
+Dialogue: 0,0:02:56.26,0:03:00.18,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k28}Tar{\k25}get {\k49}one {\k25}Tar{\k27}get {\k26}one
+Dialogue: 0,0:03:00.34,0:03:04.39,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Dialogue: 0,0:03:04.40,0:03:08.34,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k30}Tar{\k23}get {\k49}one {\k25}Tar{\k28}get {\k49}one {\k25}Tar{\k27}get {\k41}one
+Dialogue: 0,0:03:08.49,0:03:13.55,Liella,,0,0,0,fx,{\k90\fad(300,200)}{\k25}TAR{\k24}GET {\k51}ONE {\k25}TAR{\k26}GET {\k75}ONE {\k27}ka{\k25}na{\k49}e{\k69}ru
