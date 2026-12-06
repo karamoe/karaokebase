@@ -1,0 +1,122 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 0
+LayoutResY: 0
+Title: Prime Time Golden Hour Show
+Original Timing: tchm
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005455FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:01.29,0:00:04.29,Sample KM [Up],,0,0,0,karaoke,{\k35}Sto{\k30}ry {\k16}of {\k33}re{\k48}viv{\k48}al, {\k17}kic{\k17}king {\k50}off
+Comment: 0,0:00:08.43,0:00:11.52,Sample KM [Up],,0,0,0,karaoke,{\k31}On {\k17}a {\k37}tight{\k61}rope, {\k77}{\k19}kill{\k18}ers {\k16}a{\k33}head
+Comment: 0,0:00:11.52,0:00:13.29,Sample KM [Choir],,0,0,0,karaoke,{\k31}Yeah, {\k17}na{\k32}ked {\k32}truth {\k65}lies
+Comment: 0,0:00:14.58,0:00:16.75,Sample KM [Up],,0,0,0,karaoke,{\k33}Don't {\k16}blink, {\k17}the {\k33}wind's {\k36}shift{\k28}in', {\k17}feel {\k37}it
+Comment: 0,0:00:17.18,0:00:19.40,Sample KM [Up],,0,0,0,karaoke,{\k17}All {\k19}in, {\k30}high {\k30}stakes, {\k34}no {\k33}doubt {\k15}we'll {\k44}win
+Comment: 0,0:00:19.78,0:00:23.38,Sample KM [Up],,0,0,0,karaoke,{\k20}Burn {\k13}you {\k32}all {\k33}now, {\k36}ash {\k26}is {\k21}what {\k30}you'll {\kf149}be
+Comment: 0,0:00:24.33,0:00:26.65,Sample KM [Up],,0,0,0,karaoke,{\k15}Gon' {\k33}punk {\k16}you {\k65}out, {\k16}we {\k32}own {\k17}this {\k38}ground
+Comment: 0,0:00:26.92,0:00:29.25,Sample KM [Up],,0,0,0,karaoke,{\k16}Bear {\k32}down, {\k17}gear {\k42}up, {\k22}{\k16}back{\k16}up's {\k17}ride {\k32}or {\k23}die
+Comment: 0,0:00:29.33,0:00:33.15,Sample KM [Up],,0,0,0,karaoke,{\k34}Too {\k31}late {\k18}to {\k44}beg, {\k21}{\k15}ac{\k36}cept {\k14}your {\k31}fate, {\k18}{\k32}check{\kf88}mate
+Comment: 0,0:00:33.72,0:00:35.34,Sample KM [Choir],,0,0,0,karaoke,{\k32}Blow {\k17}them {\k33}out{\k32}ta {\k67}here
+Comment: 0,0:00:35.65,0:00:37.94,Sample KM [Up],,0,0,0,karaoke,{\k34}Prime {\k33}time, {\k36}gold{\k29}en {\k48}hour {\k49}show
+Comment: 0,0:00:38.27,0:00:40.53,Sample KM [Up],,0,0,0,karaoke,{\k32}High {\k32}five {\k33}mo{\k32}ment {\k21}of {\k28}our {\k48}own
+Comment: 0,0:00:40.86,0:00:43.11,Sample KM [Up],,0,0,0,karaoke,{\k32}On{\k31}ward {\k34}to {\k32}the {\k21}ra{\k29}in{\k48}bow
+Comment: 0,0:00:43.13,0:00:45.73,Sample KM [Up],,0,0,0,karaoke,{\k32}Get {\k21}read{\k12}y {\k36}for {\k29}our {\k32}ex{\k20}pe{\k27}di{\k51}tion
+Comment: 0,0:00:46.08,0:00:48.32,Sample KM [Up],,0,0,0,karaoke,{\k33}Hands {\k29}in {\k32}cir{\k33}cle, {\k20}let {\k28}it {\k49}go
+Comment: 0,0:00:48.62,0:00:50.14,Sample KM [Up],,0,0,0,karaoke,{\k34}Through {\k23}the {\k31}smoke {\k27}and {\k37}fog
+Comment: 0,0:00:50.44,0:00:52.70,Sample KM [Up],,0,0,0,karaoke,{\k48}Take {\k32}a {\k39}chance, {\k25}{\k17}seek {\k16}out {\k14}the {\k35}truth
+Comment: 0,0:00:53.03,0:00:55.46,Sample KM [Up],,0,0,0,karaoke,{\k47}Say {\k33}it {\k41}now, {\k16}{\k26}make {\k31}it {\k49}true
+Comment: 0,0:01:10.65,0:01:14.00,Sample KM [Up],,0,0,0,karaoke,{\k36}O{\k17}ver{\k39}dose {\k63}of {\k77}{\k31}sen{\k18}sa{\k54}tion
+Comment: 0,0:01:13.79,0:01:16.61,Sample KM [Choir],,0,0,0,karaoke,{\k32}Feed{\k16}ing {\k33}off {\k16}fri{\k16}c{\k16}tion, {\k16}a{\k20}dren{\k13}a{\k15}line {\k17}ad{\k32}dic{\k40}tion
+Comment: 0,0:01:16.86,0:01:18.91,Sample KM [Up],,0,0,0,karaoke,{\k32}Red {\k33}light {\k17}run{\k15}nin', {\k20}rac{\k13}in' {\k32}real, {\k16}raw {\k27}rush
+Comment: 0,0:01:18.96,0:01:20.04,Sample KM [Up],,0,0,0,karaoke,{\k33}Ped{\k14}al {\k19}to {\k16}the {\k17}met{\k14}al
+Comment: 0,0:01:20.09,0:01:21.46,Sample KM [Up],,0,0,0,karaoke,{\k17}To {\k16}the {\k17}bel{\k15}low {\k17}through {\k16}the {\k17}yel{\k22}low
+Comment: 0,0:01:21.56,0:01:22.70,Sample KM [Up],,0,0,0,karaoke,{\k28}Blue {\k21}skies {\k16}are {\k16}the {\k19}lim{\k14}it
+Comment: 0,0:01:22.70,0:01:25.62,Sample KM [Up],,0,0,0,karaoke,{\k20}Lim{\k12}it {\k16}break{\k17}in' {\k33}ground, {\k19}shak{\k29}in' {\kf146}high
+Comment: 0,0:01:26.42,0:01:29.00,Sample KM [Up],,0,0,0,karaoke,{\k33}I'm {\k33}dan{\k16}ger{\k48}ous, {\k32}con{\k33}ta{\k17}gi{\k46}ous
+Comment: 0,0:01:29.03,0:01:31.61,Sample KM [Up],,0,0,0,karaoke,{\k32}Vo{\k34}ra{\k14}ci{\k65}ous, {\k23}rizz{\k9}in' {\k17}up {\k32}the {\k32}mind
+Comment: 0,0:01:31.63,0:01:36.07,Sample KM [Up],,0,0,0,karaoke,{\k30}Au{\k34}da{\k16}ci{\k48}ous, {\k17}I'm {\k15}vic{\k33}to{\k17}ri{\k49}ous {\k31}to{\kf154}night
+Comment: 0,0:01:36.00,0:01:37.61,Sample KM [Choir],,0,0,0,karaoke,{\k33}Reach{\k15}in' {\k33}for {\k30}the {\k50}truth
+Comment: 0,0:01:37.94,0:01:40.21,Sample KM [Up],,0,0,0,karaoke,{\k33}Prime {\k32}time, {\k37}gold{\k28}en {\k48}hour {\k49}show
+Comment: 0,0:01:40.52,0:01:42.81,Sample KM [Up],,0,0,0,karaoke,{\k34}Feels {\k33}good, {\k32}let {\k32}the {\k17}num{\k32}bers {\k49}blow
+Comment: 0,0:01:43.12,0:01:44.80,Sample KM [Up],,0,0,0,karaoke,{\k33}Give {\k33}me {\k32}Hell, {\k33}live {\k16}to {\k26}tell
+Comment: 0,0:01:44.85,0:01:48.03,Sample KM [Up],,0,0,0,karaoke,{\k55}Screw {\k32}it, {\k17}rules {\k16}are {\k32}for {\k36}break{\k30}in' {\k23}an{\k21}y{\k56}way
+Comment: 0,0:01:48.32,0:01:50.59,Sample KM [Up],,0,0,0,karaoke,{\k33}Prime {\k32}time, {\k38}gold{\k27}en {\k47}hour {\k50}show
+Comment: 0,0:01:50.91,0:01:52.55,Sample KM [Up],,0,0,0,karaoke,{\k33}Let {\k30}the {\k18}sign{\k16}al {\k20}kick {\k47}in
+Comment: 0,0:01:52.73,0:01:57.72,Sample KM [Up],,0,0,0,karaoke,{\k46}Turn {\k32}it {\k48}up, {\k17}we {\k16}am{\k32}pli{\k38}fy, {\k27}{\k48}risk {\k33}it {\k65}all, {\k17}born {\k32}to {\k48}fly
+Comment: 0,0:01:58.64,0:02:00.91,Sample KM [Up],,0,0,0,karaoke,{\k70}Kill {\k61}one, {\k36}more {\k17}app{\k43}ear
+Comment: 0,0:02:01.29,0:02:03.52,Sample KM [Up],,0,0,0,karaoke,{\k42}Blink {\k21}{\k46}once {\k21}{\k33}and {\k16}it's {\k44}gone
+Comment: 0,0:02:03.89,0:02:07.45,Sample KM [Up],,0,0,0,karaoke,{\k64}But {\k66}I {\k15}push {\k17}through {\k16}the {\k34}dark, {\k31}fight{\k16}in' {\kf97}on
+Comment: 0,0:02:08.92,0:02:11.39,Sample KM [Up],,0,0,0,karaoke,{\k37}Run{\k44}ning, {\k20}chas{\k28}in', {\k33}climb {\k33}and {\k52}fly
+Comment: 0,0:02:12.30,0:02:17.50,Sample KM [Up],,0,0,0,karaoke,{\k18}Morn{\k34}ing {\k31}rolls {\k25}a{\kf104}round,{\kf50} {\k64}we {\k65}are {\kf129}here
+Comment: 0,0:02:17.50,0:02:19.23,Sample KM [Choir],,0,0,0,karaoke,{\k33}Break {\k32}the {\k33}ceil{\k28}in' {\k47}down
+Comment: 0,0:02:19.44,0:02:21.73,Sample KM [Up],,0,0,0,karaoke,{\k34}Prime {\k32}time, {\k37}gold{\k29}en {\k48}hour {\k49}glow
+Comment: 0,0:02:21.99,0:02:24.23,Sample KM [Up],,0,0,0,karaoke,{\k38}Slipped {\k33}right {\k32}un{\k33}der, {\k16}stole {\k32}the {\k40}show
+Comment: 0,0:02:24.64,0:02:27.20,Sample KM [Up],,0,0,0,karaoke,{\k33}On{\k31}ward {\k33}to {\k33}the {\k20}ra{\k29}in{\k81}bow
+Comment: 0,0:02:27.24,0:02:29.51,Sample KM [Up],,0,0,0,karaoke,{\k16}We {\k16}can {\k32}choose {\k34}our {\k32}own {\k19}liv{\k29}in' {\k49}way
+Comment: 0,0:02:29.83,0:02:32.10,Sample KM [Up],,0,0,0,karaoke,{\k33}Off {\k32}the {\k33}ra{\k32}dar {\k16}on {\k33}our {\k48}own
+Comment: 0,0:02:32.42,0:02:33.94,Sample KM [Up],,0,0,0,karaoke,{\k33}Prog{\k33}ress {\k15}through {\k17}the {\k16}un{\k38}knowns
+Comment: 0,0:02:34.21,0:02:36.48,Sample KM [Up],,0,0,0,karaoke,{\k49}Round {\k33}and {\k32}round, {\k32}{\k15}seek {\k17}out {\k16}the {\k69}truth
+Comment: 0,0:02:36.80,0:02:39.25,Sample KM [Up],,0,0,0,karaoke,{\k48}Round {\k33}and {\k39}round, {\k25}{\k19}don't {\k31}stop, {\k52}youth
+Comment: 0,0:02:57.56,0:02:59.33,Sample KM [Choir],,0,0,0,karaoke,{\k33}Yeah, {\k16}na{\k32}ked {\k33}truth {\k63}lies
+Dialogue: 0,0:00:00.39,0:00:04.49,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}Sto{\k30}ry {\k16}of {\k33}re{\k48}viv{\k48}al, {\k17}kic{\k17}king {\k50}off
+Dialogue: 0,0:00:07.53,0:00:11.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k31}On {\k17}a {\k37}tight{\k61}rope, {\k77}{\k19}kill{\k18}ers {\k16}a{\k33}head
+Dialogue: 0,0:00:10.62,0:00:13.49,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k31}Yeah, {\k17}na{\k32}ked {\k32}truth {\k65}lies
+Dialogue: 0,0:00:13.68,0:00:16.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Don't {\k16}blink, {\k17}the {\k33}wind's {\k36}shift{\k28}in', {\k17}feel {\k37}it
+Dialogue: 0,0:00:16.28,0:00:19.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}All {\k19}in, {\k30}high {\k30}stakes, {\k34}no {\k33}doubt {\k15}we'll {\k44}win
+Dialogue: 0,0:00:18.88,0:00:23.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Burn {\k13}you {\k32}all {\k33}now, {\k36}ash {\k26}is {\k21}what {\k30}you'll {\kf149}be
+Dialogue: 0,0:00:23.43,0:00:26.85,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}Gon' {\k33}punk {\k16}you {\k65}out, {\k16}we {\k32}own {\k17}this {\k38}ground
+Dialogue: 0,0:00:26.02,0:00:29.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Bear {\k32}down, {\k17}gear {\k42}up, {\k22}{\k16}back{\k16}up's {\k17}ride {\k32}or {\k23}die
+Dialogue: 0,0:00:28.43,0:00:33.35,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Too {\k31}late {\k18}to {\k44}beg, {\k21}{\k15}ac{\k36}cept {\k14}your {\k31}fate, {\k18}{\k32}check{\kf88}mate
+Dialogue: 0,0:00:32.82,0:00:35.54,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Blow {\k17}them {\k33}out{\k32}ta {\k67}here
+Dialogue: 0,0:00:34.75,0:00:38.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Prime {\k33}time, {\k36}gold{\k29}en {\k48}hour {\k49}show
+Dialogue: 0,0:00:37.37,0:00:40.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}High {\k32}five {\k33}mo{\k32}ment {\k21}of {\k28}our {\k48}own
+Dialogue: 0,0:00:39.96,0:00:43.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}On{\k31}ward {\k34}to {\k32}the {\k21}ra{\k29}in{\k48}bow
+Dialogue: 0,0:00:42.23,0:00:45.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Get {\k21}read{\k12}y {\k36}for {\k29}our {\k32}ex{\k20}pe{\k27}di{\k51}tion
+Dialogue: 0,0:00:45.18,0:00:48.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Hands {\k29}in {\k32}cir{\k33}cle, {\k20}let {\k28}it {\k49}go
+Dialogue: 0,0:00:47.72,0:00:50.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Through {\k23}the {\k31}smoke {\k27}and {\k37}fog
+Dialogue: 0,0:00:49.54,0:00:52.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Take {\k32}a {\k39}chance, {\k25}{\k17}seek {\k16}out {\k14}the {\k35}truth
+Dialogue: 0,0:00:52.13,0:00:55.66,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k47}Say {\k33}it {\k41}now, {\k16}{\k26}make {\k31}it {\k49}true
+Dialogue: 0,0:01:09.75,0:01:14.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}O{\k17}ver{\k39}dose {\k63}of {\k77}{\k31}sen{\k18}sa{\k54}tion
+Dialogue: 0,0:01:12.89,0:01:16.81,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Feed{\k16}ing {\k33}off {\k16}fri{\k16}c{\k16}tion, {\k16}a{\k20}dren{\k13}a{\k15}line {\k17}ad{\k32}dic{\k40}tion
+Dialogue: 0,0:01:15.96,0:01:19.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Red {\k33}light {\k17}run{\k15}nin', {\k20}rac{\k13}in' {\k32}real, {\k16}raw {\k27}rush
+Dialogue: 0,0:01:18.06,0:01:20.24,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Ped{\k14}al {\k19}to {\k16}the {\k17}met{\k14}al
+Dialogue: 0,0:01:19.19,0:01:21.66,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}To {\k16}the {\k17}bel{\k15}low {\k17}through {\k16}the {\k17}yel{\k22}low
+Dialogue: 0,0:01:20.66,0:01:22.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Blue {\k21}skies {\k16}are {\k16}the {\k19}lim{\k14}it
+Dialogue: 0,0:01:21.80,0:01:25.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Lim{\k12}it {\k16}break{\k17}in' {\k33}ground, {\k19}shak{\k29}in' {\kf146}high
+Dialogue: 0,0:01:25.52,0:01:29.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}I'm {\k33}dan{\k16}ger{\k48}ous, {\k32}con{\k33}ta{\k17}gi{\k46}ous
+Dialogue: 0,0:01:28.13,0:01:31.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Vo{\k34}ra{\k14}ci{\k65}ous, {\k23}rizz{\k9}in' {\k17}up {\k32}the {\k32}mind
+Dialogue: 0,0:01:30.73,0:01:36.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Au{\k34}da{\k16}ci{\k48}ous, {\k17}I'm {\k15}vic{\k33}to{\k17}ri{\k49}ous {\k31}to{\kf154}night
+Dialogue: 0,0:01:35.10,0:01:37.81,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Reach{\k15}in' {\k33}for {\k30}the {\k50}truth
+Dialogue: 0,0:01:37.04,0:01:40.41,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Prime {\k32}time, {\k37}gold{\k28}en {\k48}hour {\k49}show
+Dialogue: 0,0:01:39.62,0:01:43.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Feels {\k33}good, {\k32}let {\k32}the {\k17}num{\k32}bers {\k49}blow
+Dialogue: 0,0:01:42.22,0:01:45.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Give {\k33}me {\k32}Hell, {\k33}live {\k16}to {\k26}tell
+Dialogue: 0,0:01:43.95,0:01:48.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k55}Screw {\k32}it, {\k17}rules {\k16}are {\k32}for {\k36}break{\k30}in' {\k23}an{\k21}y{\k56}way
+Dialogue: 0,0:01:47.42,0:01:50.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Prime {\k32}time, {\k38}gold{\k27}en {\k47}hour {\k50}show
+Dialogue: 0,0:01:50.01,0:01:52.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Let {\k30}the {\k18}sign{\k16}al {\k20}kick {\k47}in
+Dialogue: 0,0:01:51.83,0:01:57.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Turn {\k32}it {\k48}up, {\k17}we {\k16}am{\k32}pli{\k38}fy, {\k27}{\k48}risk {\k33}it {\k65}all, {\k17}born {\k32}to {\k48}fly
+Dialogue: 0,0:01:57.74,0:02:01.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k70}Kill {\k61}one, {\k36}more {\k17}app{\k43}ear
+Dialogue: 0,0:02:00.39,0:02:03.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k42}Blink {\k21}{\k46}once {\k21}{\k33}and {\k16}it's {\k44}gone
+Dialogue: 0,0:02:02.99,0:02:07.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k64}But {\k66}I {\k15}push {\k17}through {\k16}the {\k34}dark, {\k31}fight{\k16}in' {\kf97}on
+Dialogue: 0,0:02:08.02,0:02:11.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k37}Run{\k44}ning, {\k20}chas{\k28}in', {\k33}climb {\k33}and {\k52}fly
+Dialogue: 0,0:02:11.40,0:02:17.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Morn{\k34}ing {\k31}rolls {\k25}a{\kf104}round,{\kf50} {\k64}we {\k65}are {\kf129}here
+Dialogue: 0,0:02:16.60,0:02:19.43,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Break {\k32}the {\k33}ceil{\k28}in' {\k47}down
+Dialogue: 0,0:02:18.54,0:02:21.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Prime {\k32}time, {\k37}gold{\k29}en {\k48}hour {\k49}glow
+Dialogue: 0,0:02:21.09,0:02:24.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Slipped {\k33}right {\k32}un{\k33}der, {\k16}stole {\k32}the {\k40}show
+Dialogue: 0,0:02:23.74,0:02:27.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}On{\k31}ward {\k33}to {\k33}the {\k20}ra{\k29}in{\k81}bow
+Dialogue: 0,0:02:26.34,0:02:29.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}We {\k16}can {\k32}choose {\k34}our {\k32}own {\k19}liv{\k29}in' {\k49}way
+Dialogue: 0,0:02:28.93,0:02:32.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Off {\k32}the {\k33}ra{\k32}dar {\k16}on {\k33}our {\k48}own
+Dialogue: 0,0:02:31.52,0:02:34.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Prog{\k33}ress {\k15}through {\k17}the {\k16}un{\k38}knowns
+Dialogue: 0,0:02:33.31,0:02:36.68,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k49}Round {\k33}and {\k32}round, {\k32}{\k15}seek {\k17}out {\k16}the {\k69}truth
+Dialogue: 0,0:02:35.90,0:02:39.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Round {\k33}and {\k39}round, {\k25}{\k19}don't {\k31}stop, {\k52}youth
+Dialogue: 0,0:02:56.66,0:02:59.53,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Yeah, {\k16}na{\k32}ked {\k33}truth {\k63}lies
