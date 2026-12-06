@@ -1,144 +1,175 @@
 ﻿[Script Info]
-Title: Les Rois du monde
 ScriptType: v4.00+
 WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
 ScaledBorderAndShadow: yes
-Original Timing: bibialice, PatTwo, mustangfred
+Title: Les Rois du monde
+Original Timing: NikoNikoD
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 0,0:00:17.80,0:00:19.85,Sample KM [Up],,0,0,0,karaoke,{\k26}Les {\k26}rois {\k26}du {\k69}mon{\k58}de
-Comment: 0,0:00:19.92,0:00:21.63,Sample KM [Up],,0,0,0,karaoke,{\k21}Vivent {\k26}au {\k26}som{\k98}met
-Comment: 0,0:00:21.92,0:00:25.97,Sample KM [Up],,0,0,0,karaoke,{\k30}Ils {\k21}ont {\k26}la {\k56}plus {\k30}belle {\k47}vue, {\k26}mais {\k26}y'a {\k26}un {\k117}mais
-Comment: 0,0:00:26.04,0:00:30.13,Sample KM [Up],,0,0,0,karaoke,{\k29}Ils {\k26}ne {\k26}savent {\k86}pas {\k17}ce {\k26}qu'on {\k30}pense {\k21}d'eux {\k30}en {\k118}bas
-Comment: 0,0:00:30.34,0:00:31.83,Sample KM [Up],,0,0,0,karaoke,{\k21}Ils {\k21}ne {\k30}savent {\k77}pas
-Comment: 0,0:00:31.81,0:00:34.39,Sample KM [Up],,0,0,0,karaoke,{\k30}Qu'i{\k21}ci {\k30}c'est {\k21}nous {\k26}les {\k130}rois
-Comment: 0,0:00:34.46,0:00:36.30,Sample KM [Up],,0,0,0,karaoke,{\k26}Les {\k26}rois {\k26}du {\k17}monde{\k89}
-Comment: 0,0:00:36.28,0:00:38.16,Sample KM [Up],,0,0,0,karaoke,{\k29}Font {\k26}tout {\k21}c'qu'ils {\k47}veu{\k65}lent
-Comment: 0,0:00:38.58,0:00:41.03,Sample KM [Up],,0,0,0,karaoke,{\k30}Ils {\k21}ont {\k30}du {\k55}monde {\k26}au{\k21}tour {\k26}d'eux {\k36}mais
-Comment: 0,0:00:41.02,0:00:42.76,Sample KM [Up],,0,0,0,karaoke,{\k21}Ils {\k30}sont {\k123}seuls
-Comment: 0,0:00:42.80,0:00:46.89,Sample KM [Up],,0,0,0,karaoke,{\k26}Dans {\k26}leurs {\k26}châ{\k81}teaux {\k26}là-{\k52}haut, {\k30}ils {\k21}s'en{\k121}nuient
-Comment: 0,0:00:46.96,0:00:51.05,Sample KM [Up],,0,0,0,karaoke,{\k26}Pen{\k26}dant {\k26}qu'en {\k78}bas {\k26}nous {\k21}on {\k30}danse {\k26}toute {\k21}la {\k129}nuit
-Comment: 0,0:00:51.13,0:00:53.53,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k26}on {\k21}fait {\k30}l'a{\k30}mour {\k26}on {\k21}vit {\k30}la {\k30}vie
-Comment: 0,0:00:53.52,0:00:55.61,Sample KM [Up],,0,0,0,karaoke,{\k26}Jour {\k26}a{\k21}près {\k26}jour {\k26}nuit {\k26}a{\k30}près {\k28}nuit
-Comment: 0,0:00:55.60,0:00:57.70,Sample KM [Up],,0,0,0,karaoke,{\k26}A {\k21}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k26}la {\k34}terre
-Comment: 0,0:00:57.68,0:00:59.78,Sample KM [Up],,0,0,0,karaoke,{\k21}Si {\k26}c'est {\k26}pour {\k30}faire {\k26}nos {\k21}vies {\k30}à {\k30}g'noux
-Comment: 0,0:00:59.77,0:01:01.86,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k21}sait {\k21}qu'le {\k34}temps {\k21}c'est {\k26}comme {\k26}le {\k34}vent
-Comment: 0,0:01:01.85,0:01:03.99,Sample KM [Up],,0,0,0,karaoke,{\k21}De {\k30}vi{\k21}vre {\k26}y'a {\k26}qu'ça {\k26}d'im{\k26}por{\k38}tant
-Comment: 0,0:01:03.98,0:01:06.03,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k21}s'fout {\k26}pas {\k30}mal {\k21}de {\k26}la {\k26}mo{\k34}rale
-Comment: 0,0:01:06.02,0:01:07.81,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k21}sait {\k26}bien {\k30}qu'on {\k21}fait {\k26}pas {\k34}d'mal
-Comment: 0,0:01:07.80,0:01:09.80,Sample KM [Up],,0,0,0,karaoke,{\k30}Les {\k21}rois {\k21}du {\k60}mon{\k68}de
-Comment: 0,0:01:09.88,0:01:11.41,Sample KM [Up],,0,0,0,karaoke,{\k26}Ont {\k34}peur {\k21}de {\k72}tout
-Comment: 0,0:01:11.96,0:01:13.80,Sample KM [Up],,0,0,0,karaoke,{\k30}C'est {\k26}qu'ils {\k26}con{\k64}fon{\k38}dent
-Comment: 0,0:01:13.78,0:01:15.58,Sample KM [Up],,0,0,0,karaoke,{\k26}Les {\k26}chiens {\k26}et {\k26}les {\k76}loups
-Comment: 0,0:01:16.13,0:01:19.87,Sample KM [Up],,0,0,0,karaoke,{\k30}Ils {\k26}font {\k26}des {\k78}pièges {\k21}où {\k26}ils {\k26}tom{\k26}b'ront {\k26}un {\k89}jour
-Comment: 0,0:01:20.30,0:01:24.30,Sample KM [Up],,0,0,0,karaoke,{\k26}Ils {\k21}se {\k26}pro{\k78}tègent {\k26}de {\k26}tout {\k43}même {\k13}de {\k21}l'a{\k120}mour
-Comment: 0,0:01:24.37,0:01:26.25,Sample KM [Up],,0,0,0,karaoke,{\k34}Les {\k34}rois {\k17}du {\k103}monde
-Comment: 0,0:01:26.46,0:01:28.34,Sample KM [Up],,0,0,0,karaoke,{\k34}Se {\k30}battent {\k26}entre {\k98}eux
-Comment: 0,0:01:28.63,0:01:30.25,Sample KM [Up],,0,0,0,karaoke,{\k26}C'est {\k30}qu'y'a {\k17}d'la {\k89}place
-Comment: 0,0:01:30.23,0:01:32.50,Sample KM [Up],,0,0,0,karaoke,{\k30}Mais {\k13}pour {\k26}un {\k34}pas {\k17}pour {\k107}deux
-Comment: 0,0:01:32.75,0:01:36.37,Sample KM [Up],,0,0,0,karaoke,{\k30}Et {\k21}nous {\k26}en {\k78}bas {\k30}leur {\k26}guerre {\k26}on {\k21}la {\k26}f'ra {\k78}pas
-Comment: 0,0:01:36.35,0:01:38.62,Sample KM [Up],,0,0,0,karaoke,{\k34}On {\k21}sait {\k30}même {\k26}pas {\k26}pour{\k90}quoi
-Comment: 0,0:01:38.61,0:01:41.10,Sample KM [Up],,0,0,0,karaoke,{\k17}Tout {\k30}ça {\k21}c'est {\k26}jeux {\k26}de {\k129}rois
-Comment: 0,0:01:41.17,0:01:42.53,Sample KM [Up],,0,0,0,karaoke,{\k21}Nous {\k26}on {\k21}fait {\k30}l'a{\k38}mour
-Comment: 0,0:01:42.52,0:01:43.53,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k17}vit {\k34}la {\k29}vie
-Comment: 0,0:01:43.52,0:01:45.61,Sample KM [Up],,0,0,0,karaoke,{\k21}Jour {\k26}a{\k30}près {\k21}jour {\k26}nuit {\k26}a{\k30}près {\k29}nuit
-Comment: 0,0:01:45.60,0:01:47.70,Sample KM [Up],,0,0,0,karaoke,{\k26}A {\k21}Quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k26}la {\k34}terre?
-Comment: 0,0:01:47.68,0:01:49.78,Sample KM [Up],,0,0,0,karaoke,{\k21}Si {\k26}c'est {\k26}pour {\k30}faire {\k26}nos {\k21}vies {\k30}à {\k30}g'noux
-Comment: 0,0:01:49.77,0:01:51.86,Sample KM [Up],,0,0,0,karaoke,{\k17}On {\k34}sait {\k21}qu'le {\k30}temps {\k21}c'est {\k21}comme {\k30}le {\k35}vent
-Comment: 0,0:01:51.85,0:01:53.90,Sample KM [Up],,0,0,0,karaoke,{\k21}De {\k26}vi{\k26}vre {\k26}y'a {\k26}qu'ça {\k26}d'im{\k26}por{\k28}tant
-Comment: 0,0:01:53.89,0:01:55.72,Sample KM [Up],,0,0,0,karaoke,{\k26}C'est {\k34}comme {\k17}le {\k106}vent
-Comment: 0,0:01:56.02,0:02:02.19,Sample KM [Up],,0,0,0,karaoke,{\k17}C'est {\k34}comme {\k21}le {\k116}vent{\k429}
-Comment: 0,0:02:14.51,0:02:16.86,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k17}on {\k26}fait {\k30}l'a{\k34}mour {\k21}on {\k21}vit {\k30}la {\k30}vie
-Comment: 0,0:02:16.85,0:02:18.95,Sample KM [Up],,0,0,0,karaoke,{\k26}Jour {\k26}a{\k26}près {\k21}jour {\k26}nuit {\k30}a{\k26}près {\k17}nuit
-Comment: 0,0:02:18.93,0:02:21.03,Sample KM [Up],,0,0,0,karaoke,{\k21}A {\k26}quoi {\k26}ça {\k30}sert {\k30}d'être {\k17}sur {\k26}la {\k34}terre
-Comment: 0,0:02:21.02,0:02:23.07,Sample KM [Up],,0,0,0,karaoke,{\k21}Si {\k26}c'est {\k26}pour {\k26}faire {\k26}nos {\k26}vies {\k30}à {\k24}g'noux
-Comment: 0,0:02:23.06,0:02:25.11,Sample KM [Up],,0,0,0,karaoke,{\k30}A {\k26}quoi {\k26}ça {\k112}sert
-Comment: 0,0:02:25.14,0:02:29.93,Sample KM [Up],,0,0,0,karaoke,{\k26}d'être {\k26}sur {\k26}la {\k401}terre
-Comment: 0,0:02:31.39,0:02:33.40,Sample KM [Up],,0,0,0,karaoke,{\k30}On {\k21}s'fout {\k26}pas {\k124}mal
-Comment: 0,0:02:33.47,0:02:35.35,Sample KM [Up],,0,0,0,karaoke,{\k26}de {\k30}la {\k21}mo{\k99}rale
-Comment: 0,0:02:35.56,0:02:38.43,Sample KM [Up],,0,0,0,karaoke,{\k30}On {\k21}sait {\k30}bien {\k21}qu'on {\k26}fait {\k26}pas {\k133}d'mal
-Comment: 0,0:02:38.42,0:02:39.74,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k21}fait {\k30}pas {\k55}d'mal
-Comment: 0,0:02:39.72,0:02:41.73,Sample KM [Up],,0,0,0,karaoke,{\k30}On {\k17}sait {\k30}qu'le {\k112}temps
-Comment: 0,0:02:41.81,0:02:43.90,Sample KM [Up],,0,0,0,karaoke,{\k26}C'est {\k26}comme {\k26}le {\k131}vent
-Comment: 0,0:02:43.89,0:02:50.54,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k21}s'fout {\k30}pas {\k26}mal {\k26}de {\k26}la {\k26}mo{\k484}rale
-Comment: 0,0:02:52.27,0:02:54.36,Sample KM [Up],,0,0,0,karaoke,{\k26}A {\k21}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k30}la {\k29}terre
-Comment: 0,0:02:54.35,0:02:56.45,Sample KM [Up],,0,0,0,karaoke,{\k26}Si {\k26}c'est {\k21}pour {\k34}faire {\k21}nos {\k21}vies {\k30}à {\k31}g'noux
-Comment: 0,0:02:56.43,0:02:58.53,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k21}sait {\k26}qu'le {\k30}temps {\k21}c'est {\k26}comme {\k26}le {\k34}vent
-Comment: 0,0:02:58.52,0:03:00.66,Sample KM [Up],,0,0,0,karaoke,{\k26}De {\k21}vi{\k21}vre {\k34}y'a {\k21}qu'ça {\k26}d'im{\k26}por{\k39}tant
-Comment: 0,0:03:00.64,0:03:02.70,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k21}s'fout {\k26}pas {\k30}mal {\k21}de {\k26}la {\k26}mo{\k35}rale
-Comment: 0,0:03:02.68,0:03:04.52,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k21}sait {\k30}bien {\k26}qu'on {\k21}fait {\k26}pas {\k39}d'mal
-Comment: 0,0:03:04.51,0:03:06.86,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k21}on {\k26}fait {\k30}l'a{\k30}mour {\k21}on {\k21}vit {\k30}la {\k30}vie
-Comment: 0,0:03:06.85,0:03:08.95,Sample KM [Up],,0,0,0,karaoke,{\k26}Jour {\k26}a{\k26}près {\k21}jour {\k26}nuit {\k30}a{\k26}près {\k29}nuit
-Comment: 0,0:03:08.93,0:03:11.03,Sample KM [Up],,0,0,0,karaoke,{\k21}A {\k26}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k30}la {\k30}terre
-Comment: 0,0:03:11.02,0:03:13.02,Sample KM [Up],,0,0,0,karaoke,{\k21}Si {\k26}c'est {\k26}pour {\k26}faire {\k26}nos {\k26}vies {\k30}à {\k19}g'noux
-Dialogue: 0,0:00:16.90,0:00:20.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Les {\k26}rois {\k26}du {\k69}mon{\k58}de
-Dialogue: 0,0:00:19.02,0:00:21.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Vivent {\k26}au {\k26}som{\k98}met
-Dialogue: 0,0:00:21.02,0:00:26.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Ils {\k21}ont {\k26}la {\k56}plus {\k30}belle {\k47}vue, {\k26}mais {\k26}y'a {\k26}un {\k117}mais
-Dialogue: 0,0:00:25.14,0:00:30.33,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}Ils {\k26}ne {\k26}savent {\k86}pas {\k17}ce {\k26}qu'on {\k30}pense {\k21}d'eux {\k30}en {\k118}bas
-Dialogue: 0,0:00:29.44,0:00:32.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Ils {\k21}ne {\k30}savent {\k77}pas
-Dialogue: 0,0:00:30.91,0:00:34.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Qu'i{\k21}ci {\k30}c'est {\k21}nous {\k26}les {\k130}rois
-Dialogue: 0,0:00:33.56,0:00:36.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Les {\k26}rois {\k26}du {\k17}monde{\k89}
-Dialogue: 0,0:00:35.38,0:00:38.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}Font {\k26}tout {\k21}c'qu'ils {\k47}veu{\k65}lent
-Dialogue: 0,0:00:37.68,0:00:41.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Ils {\k21}ont {\k30}du {\k55}monde {\k26}au{\k21}tour {\k26}d'eux {\k36}mais
-Dialogue: 0,0:00:40.12,0:00:42.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Ils {\k30}sont {\k123}seuls
-Dialogue: 0,0:00:41.90,0:00:47.09,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Dans {\k26}leurs {\k26}châ{\k81}teaux {\k26}là-{\k52}haut, {\k30}ils {\k21}s'en{\k121}nuient
-Dialogue: 0,0:00:46.06,0:00:51.25,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Pen{\k26}dant {\k26}qu'en {\k78}bas {\k26}nous {\k21}on {\k30}danse {\k26}toute {\k21}la {\k129}nuit
-Dialogue: 0,0:00:50.23,0:00:53.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k26}on {\k21}fait {\k30}l'a{\k30}mour {\k26}on {\k21}vit {\k30}la {\k30}vie
-Dialogue: 0,0:00:52.62,0:00:55.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Jour {\k26}a{\k21}près {\k26}jour {\k26}nuit {\k26}a{\k30}près {\k28}nuit
-Dialogue: 0,0:00:54.70,0:00:57.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}A {\k21}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k26}la {\k34}terre
-Dialogue: 0,0:00:56.78,0:00:59.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Si {\k26}c'est {\k26}pour {\k30}faire {\k26}nos {\k21}vies {\k30}à {\k30}g'noux
-Dialogue: 0,0:00:58.87,0:01:02.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k21}sait {\k21}qu'le {\k34}temps {\k21}c'est {\k26}comme {\k26}le {\k34}vent
-Dialogue: 0,0:01:00.95,0:01:04.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}De {\k30}vi{\k21}vre {\k26}y'a {\k26}qu'ça {\k26}d'im{\k26}por{\k38}tant
-Dialogue: 0,0:01:03.08,0:01:06.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k21}s'fout {\k26}pas {\k30}mal {\k21}de {\k26}la {\k26}mo{\k34}rale
-Dialogue: 0,0:01:05.12,0:01:08.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k21}sait {\k26}bien {\k30}qu'on {\k21}fait {\k26}pas {\k34}d'mal
-Dialogue: 0,0:01:06.90,0:01:10.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Les {\k21}rois {\k21}du {\k60}mon{\k68}de
-Dialogue: 0,0:01:08.98,0:01:11.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Ont {\k34}peur {\k21}de {\k72}tout
-Dialogue: 0,0:01:11.06,0:01:14.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}C'est {\k26}qu'ils {\k26}con{\k64}fon{\k38}dent
-Dialogue: 0,0:01:12.88,0:01:15.78,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Les {\k26}chiens {\k26}et {\k26}les {\k76}loups
-Dialogue: 0,0:01:15.23,0:01:20.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Ils {\k26}font {\k26}des {\k78}pièges {\k21}où {\k26}ils {\k26}tom{\k26}b'ront {\k26}un {\k89}jour
-Dialogue: 0,0:01:19.40,0:01:24.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Ils {\k21}se {\k26}pro{\k78}tègent {\k26}de {\k26}tout {\k43}même {\k13}de {\k21}l'a{\k120}mour
-Dialogue: 0,0:01:23.47,0:01:26.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Les {\k34}rois {\k17}du {\k103}monde
-Dialogue: 0,0:01:25.56,0:01:28.54,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Se {\k30}battent {\k26}entre {\k98}eux
-Dialogue: 0,0:01:27.73,0:01:30.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}C'est {\k30}qu'y'a {\k17}d'la {\k89}place
-Dialogue: 0,0:01:29.33,0:01:32.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Mais {\k13}pour {\k26}un {\k34}pas {\k17}pour {\k107}deux
-Dialogue: 0,0:01:31.85,0:01:36.57,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Et {\k21}nous {\k26}en {\k78}bas {\k30}leur {\k26}guerre {\k26}on {\k21}la {\k26}f'ra {\k78}pas
-Dialogue: 0,0:01:35.45,0:01:38.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}On {\k21}sait {\k30}même {\k26}pas {\k26}pour{\k90}quoi
-Dialogue: 0,0:01:37.71,0:01:41.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Tout {\k30}ça {\k21}c'est {\k26}jeux {\k26}de {\k129}rois
-Dialogue: 0,0:01:40.27,0:01:42.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Nous {\k26}on {\k21}fait {\k30}l'a{\k38}mour
-Dialogue: 0,0:01:41.62,0:01:43.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k17}vit {\k34}la {\k29}vie
-Dialogue: 0,0:01:42.62,0:01:45.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Jour {\k26}a{\k30}près {\k21}jour {\k26}nuit {\k26}a{\k30}près {\k29}nuit
-Dialogue: 0,0:01:44.70,0:01:47.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}A {\k21}Quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k26}la {\k34}terre?
-Dialogue: 0,0:01:46.78,0:01:49.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Si {\k26}c'est {\k26}pour {\k30}faire {\k26}nos {\k21}vies {\k30}à {\k30}g'noux
-Dialogue: 0,0:01:48.87,0:01:52.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}On {\k34}sait {\k21}qu'le {\k30}temps {\k21}c'est {\k21}comme {\k30}le {\k35}vent
-Dialogue: 0,0:01:50.95,0:01:54.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}De {\k26}vi{\k26}vre {\k26}y'a {\k26}qu'ça {\k26}d'im{\k26}por{\k28}tant
-Dialogue: 0,0:01:52.99,0:01:55.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}C'est {\k34}comme {\k17}le {\k106}vent
-Dialogue: 0,0:01:55.12,0:02:02.39,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}C'est {\k34}comme {\k21}le {\k116}vent{\k429}
-Dialogue: 0,0:02:13.61,0:02:17.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k17}on {\k26}fait {\k30}l'a{\k34}mour {\k21}on {\k21}vit {\k30}la {\k30}vie
-Dialogue: 0,0:02:15.95,0:02:19.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Jour {\k26}a{\k26}près {\k21}jour {\k26}nuit {\k30}a{\k26}près {\k17}nuit
-Dialogue: 0,0:02:18.03,0:02:21.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}A {\k26}quoi {\k26}ça {\k30}sert {\k30}d'être {\k17}sur {\k26}la {\k34}terre
-Dialogue: 0,0:02:20.12,0:02:23.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Si {\k26}c'est {\k26}pour {\k26}faire {\k26}nos {\k26}vies {\k30}à {\k24}g'noux
-Dialogue: 0,0:02:22.16,0:02:25.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}A {\k26}quoi {\k26}ça {\k112}sert
-Dialogue: 0,0:02:24.24,0:02:30.13,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}d'être {\k26}sur {\k26}la {\k401}terre
-Dialogue: 0,0:02:30.49,0:02:33.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}On {\k21}s'fout {\k26}pas {\k124}mal
-Dialogue: 0,0:02:32.57,0:02:35.55,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}de {\k30}la {\k21}mo{\k99}rale
-Dialogue: 0,0:02:34.66,0:02:38.63,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}On {\k21}sait {\k30}bien {\k21}qu'on {\k26}fait {\k26}pas {\k133}d'mal
-Dialogue: 0,0:02:37.52,0:02:39.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k21}fait {\k30}pas {\k55}d'mal
-Dialogue: 0,0:02:38.82,0:02:41.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}On {\k17}sait {\k30}qu'le {\k112}temps
-Dialogue: 0,0:02:40.91,0:02:44.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}C'est {\k26}comme {\k26}le {\k131}vent
-Dialogue: 0,0:02:42.99,0:02:50.74,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k21}s'fout {\k30}pas {\k26}mal {\k26}de {\k26}la {\k26}mo{\k484}rale
-Dialogue: 0,0:02:51.37,0:02:54.56,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}A {\k21}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k30}la {\k29}terre
-Dialogue: 0,0:02:53.45,0:02:56.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Si {\k26}c'est {\k21}pour {\k34}faire {\k21}nos {\k21}vies {\k30}à {\k31}g'noux
-Dialogue: 0,0:02:55.53,0:02:58.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k21}sait {\k26}qu'le {\k30}temps {\k21}c'est {\k26}comme {\k26}le {\k34}vent
-Dialogue: 0,0:02:57.62,0:03:00.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}De {\k21}vi{\k21}vre {\k34}y'a {\k21}qu'ça {\k26}d'im{\k26}por{\k39}tant
-Dialogue: 0,0:02:59.74,0:03:02.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k21}s'fout {\k26}pas {\k30}mal {\k21}de {\k26}la {\k26}mo{\k35}rale
-Dialogue: 0,0:03:01.78,0:03:04.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k21}sait {\k30}bien {\k26}qu'on {\k21}fait {\k26}pas {\k39}d'mal
-Dialogue: 0,0:03:03.61,0:03:07.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k21}on {\k26}fait {\k30}l'a{\k30}mour {\k21}on {\k21}vit {\k30}la {\k30}vie
-Dialogue: 0,0:03:05.95,0:03:09.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Jour {\k26}a{\k26}près {\k21}jour {\k26}nuit {\k30}a{\k26}près {\k29}nuit
-Dialogue: 0,0:03:08.03,0:03:11.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}A {\k26}quoi {\k26}ça {\k30}sert {\k26}d'être {\k21}sur {\k30}la {\k30}terre
-Dialogue: 0,0:03:10.12,0:03:13.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Si {\k26}c'est {\k26}pour {\k26}faire {\k26}nos {\k26}vies {\k30}à {\k19}g'noux
+Comment: 0,0:00:17.34,0:00:20.67,Sample KM [Up],,0,0,0,karaoke,{\k28}Les {\k27}rois {\k24}du {\kf97}monde{\k31} {\k28}vivent {\k20}au {\k32}som{\k46}met
+Comment: 0,0:00:21.49,0:00:25.07,Sample KM [Up],,0,0,0,karaoke,{\k27}Ils {\k24}ont {\k24}la {\k56}plus {\k26}belle {\k52}vue {\k29}mais {\k23}y'a {\k26}un {\k71}mais
+Comment: 0,0:00:25.65,0:00:29.23,Sample KM [Up],,0,0,0,karaoke,{\k29}Ils {\k20}ne {\k27}savent {\k79}pas {\k26}ce {\k26}qu'on {\k28}pense {\k24}d'eux {\k30}en {\k69}bas
+Comment: 0,0:00:29.85,0:00:33.50,Sample KM [Up],,0,0,0,karaoke,{\k25}Ils {\k19}ne {\k32}savent {\k75}pas {\k26}qu'i{\k25}ci {\k31}c'est {\k26}nous {\k25}les {\k81}rois
+Comment: 0,0:00:34.00,0:00:37.27,Sample KM [Up],,0,0,0,karaoke,{\k26}Les {\k27}rois {\k27}du {\kf101}monde {\k26}font {\k22}tout {\k31}c'qu'ils {\k67}veulent
+Comment: 0,0:00:38.16,0:00:40.27,Sample KM [Up],,0,0,0,karaoke,{\k25}Ils {\k28}ont {\k27}du {\k54}monde {\k23}au{\k29}tour {\k25}d'eux
+Comment: 0,0:00:40.27,0:00:41.97,Sample KM [Up],,0,0,0,karaoke,{\k24}Mais {\k22}ils {\k30}sont {\kf94}seuls
+Comment: 0,0:00:42.32,0:00:46.01,Sample KM [Up],,0,0,0,karaoke,{\k28}Dans {\k22}leurs {\k31}châ{\k79}teaux {\k29}là-{\k55}haut {\k20}ils {\k29}s'en{\k76}nuient
+Comment: 0,0:00:46.52,0:00:50.17,Sample KM [Up],,0,0,0,karaoke,{\k27}Pen{\k23}dant {\k28}qu'en {\k79}bas {\k24}nous {\k22}on {\k30}danse {\k26}toute {\k25}la {\k81}nuit
+Comment: 0,0:00:50.68,0:00:52.98,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Comment: 0,0:00:52.98,0:00:55.13,Sample KM [Up],,0,0,0,karaoke,{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Comment: 0,0:00:55.13,0:00:57.20,Sample KM [Up],,0,0,0,karaoke,{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Comment: 0,0:00:57.20,0:00:59.32,Sample KM [Up],,0,0,0,karaoke,{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Comment: 0,0:00:59.32,0:01:01.36,Sample KM [Up],,0,0,0,karaoke,{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Comment: 0,0:01:01.36,0:01:03.47,Sample KM [Up],,0,0,0,karaoke,{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Comment: 0,0:01:03.47,0:01:05.52,Sample KM [Up],,0,0,0,karaoke,{\k23}On {\k23}s'fout {\k27}pas {\k29}mal {\k24}de {\k25}la {\k27}mo{\k27}rale
+Comment: 0,0:01:05.52,0:01:07.32,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k26}sait {\k25}bien {\k26}qu'on {\k24}fait {\k27}pas {\k28}d'mal
+Comment: 0,0:01:07.32,0:01:10.60,Sample KM [Up],,0,0,0,karaoke,{\k28}Les {\k28}rois {\k23}du {\kf96}monde{\k35} {\k25}ont {\k28}peur {\k26}de {\k39}tout
+Comment: 0,0:01:11.46,0:01:14.72,Sample KM [Up],,0,0,0,karaoke,{\k30}C'est {\k26}qu'ils {\k27}con{\kf104}fondent {\k21}les {\k35}chiens {\k21}et {\k28}les {\k34}loups
+Comment: 0,0:01:15.67,0:01:19.06,Sample KM [Up],,0,0,0,karaoke,{\k28}Ils {\k25}font {\k23}des {\k79}pièges {\k26}où {\k23}ils {\k33}tombe{\k23}ront {\k27}un {\k52}jour
+Comment: 0,0:01:19.82,0:01:23.47,Sample KM [Up],,0,0,0,karaoke,{\k24}Ils {\k25}se {\k25}pro{\k83}tègent {\k22}de {\k28}tout {\k43}même {\k13}de {\k25}l'a{\k77}mour
+Comment: 0,0:01:24.00,0:01:27.40,Sample KM [Up],,0,0,0,karaoke,{\k27}Les {\k26}rois {\k26}du {\k118}monde {\k38}se {\k25}battent {\k25}entre {\k55}eux
+Comment: 0,0:01:27.06,0:01:29.64,Sample KM [Choir],,0,0,0,karaoke,{\k33}Se {\k26}battent {\k27}entre {\kf172}eux
+Comment: 0,0:01:28.13,0:01:29.73,Sample KM [Up],,0,0,0,karaoke,{\k28}C'est {\k29}qu'y'a {\k27}d'la {\k76}place
+Comment: 0,0:01:29.73,0:01:31.61,Sample KM [Up],,0,0,0,karaoke,{\k24}Mais {\k27}pour {\k26}un {\k26}pas {\k27}pour {\k58}deux
+Comment: 0,0:01:31.28,0:01:34.14,Sample KM [Choir],,0,0,0,karaoke,{\k30}Un {\k25}pas {\k26}pour {\kf205}deux
+Comment: 0,0:01:32.34,0:01:35.66,Sample KM [Up],,0,0,0,karaoke,{\k23}Et {\k25}nous {\k28}en {\k79}bas {\k27}leur {\k27}guerre {\k22}on {\k25}la {\k27}f'ra {\k49}pas
+Comment: 0,0:01:35.95,0:01:38.07,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k28}sait {\k28}même {\k27}pas {\k27}pour{\k78}quoi
+Comment: 0,0:01:38.07,0:01:40.17,Sample KM [Up],,0,0,0,karaoke,{\k23}Tout {\k28}ça {\k28}c'est {\k27}jeux {\k26}de {\k78}rois
+Comment: 0,0:01:40.67,0:01:43.02,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k26}on {\k26}fait {\k26}l'a{\k29}mour {\k24}on {\k25}vit {\k27}la {\k26}vie
+Comment: 0,0:01:43.02,0:01:45.12,Sample KM [Up],,0,0,0,karaoke,{\k26}Jour {\k27}a{\k25}près {\k25}jour {\k27}nuit {\k26}a{\k25}près {\k29}nuit
+Comment: 0,0:01:45.12,0:01:47.17,Sample KM [Up],,0,0,0,karaoke,{\k24}A {\k26}quoi {\k25}ça {\k29}sert {\k25}d'être {\k25}sur {\k26}la {\k25}terre
+Comment: 0,0:01:47.17,0:01:49.27,Sample KM [Up],,0,0,0,karaoke,{\k24}Si {\k26}c'est {\k27}pour {\k27}faire {\k27}nos {\k24}vies {\k26}à {\k29}genoux
+Comment: 0,0:01:49.27,0:01:51.38,Sample KM [Up],,0,0,0,karaoke,{\k21}On {\k28}sait {\k27}qu'le {\k27}temps {\k25}c'est {\k27}comme {\k25}le {\k31}vent
+Comment: 0,0:01:51.38,0:01:53.42,Sample KM [Up],,0,0,0,karaoke,{\k23}De {\k28}vi{\k22}vre {\k26}y'a {\k28}qu'ça {\k26}d'im{\k25}por{\k26}tant
+Comment: 0,0:01:53.42,0:01:55.49,Sample KM [Up],,0,0,0,karaoke,{\k23}On {\k30}s'fout {\k25}pas {\k29}mal {\k21}de {\k27}la {\k27}mo{\k25}rale
+Comment: 0,0:01:53.42,0:01:54.93,Sample KM [Choir],,0,0,0,karaoke,{\k24}C'est {\k29}comme {\k24}le {\k74}temps
+Comment: 0,0:01:55.49,0:01:57.27,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k28}sait {\k28}bien {\k27}qu'on {\k22}fait {\k22}pas {\k27}d'mal
+Comment: 0,0:01:55.49,0:02:00.75,Sample KM [Choir],,0,0,0,karaoke,{\k25}C'est {\k27}comme {\k28}le {\kf446}vent
+Comment: 0,0:02:13.99,0:02:16.33,Sample KM [Up],,0,0,0,karaoke,{\k27}Nous {\k25}on {\k28}fait {\k26}l'a{\k25}mour {\k26}on {\k27}vit {\k24}la {\k26}vie
+Comment: 0,0:02:16.33,0:02:18.46,Sample KM [Up],,0,0,0,karaoke,{\k26}Jour {\k29}a{\k24}près {\k31}jour {\k22}nuit {\k26}a{\k26}près {\k29}nuit
+Comment: 0,0:02:18.46,0:02:20.52,Sample KM [Up],,0,0,0,karaoke,{\k23}A {\k25}quoi {\k26}ça {\k31}sert {\k24}d'être {\k23}sur {\k28}la {\k26}terre
+Comment: 0,0:02:20.52,0:02:22.59,Sample KM [Up],,0,0,0,karaoke,{\k24}Si {\k25}c'est {\k27}pour {\k27}faire {\k28}nos {\k23}vies {\k26}à {\k27}genoux
+Comment: 0,0:02:22.59,0:02:24.66,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k29}sait {\k25}qu'le {\k26}temps {\k27}c'est {\k29}comme {\k23}le {\k24}vent
+Comment: 0,0:02:22.59,0:02:24.28,Sample KM [Choir],,0,0,0,karaoke,{\k26}A {\k25}quoi {\k25}ça {\k93}sert
+Comment: 0,0:02:24.66,0:02:26.77,Sample KM [Up],,0,0,0,karaoke,{\k29}De {\k26}vi{\k22}vre {\k25}y'a {\k30}qu'ça {\k25}d'im{\k24}por{\k30}tant
+Comment: 0,0:02:24.66,0:02:28.29,Sample KM [Choir],,0,0,0,karaoke,{\k25}D'être {\k31}sur {\k25}la {\kf282}terre
+Comment: 0,0:02:26.77,0:02:28.85,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k26}s'fout {\k26}pas {\k28}mal {\k23}de {\k25}la {\k27}mo{\k29}rale
+Comment: 0,0:02:28.85,0:02:30.65,Sample KM [Up],,0,0,0,karaoke,{\k23}On {\k24}sait {\k29}bien {\k27}qu'on {\k22}fait {\k25}pas {\k30}d'mal
+Comment: 0,0:02:30.65,0:02:32.99,Sample KM [Up],,0,0,0,karaoke,{\k27}Nous {\k24}on {\k27}fait {\k25}l'a{\k29}mour {\k27}on {\k27}vit {\k24}la {\k24}vie
+Comment: 0,0:02:30.91,0:02:32.51,Sample KM [Choir],,0,0,0,karaoke,{\k24}On {\k26}s'fout {\k26}pas {\k84}mal
+Comment: 0,0:02:32.99,0:02:35.09,Sample KM [Up],,0,0,0,karaoke,{\k30}Jour {\k26}a{\k26}près {\k26}jour {\k25}nuit {\k28}a{\k25}près {\k24}nuit
+Comment: 0,0:02:32.99,0:02:34.55,Sample KM [Choir],,0,0,0,karaoke,{\k29}De {\k26}la {\k27}mo{\k74}rale
+Comment: 0,0:02:35.09,0:02:37.18,Sample KM [Up],,0,0,0,karaoke,{\k28}A {\k24}quoi {\k27}ça {\k27}sert {\k25}d'être {\k25}sur {\k29}la {\k24}terre
+Comment: 0,0:02:35.09,0:02:37.75,Sample KM [Choir],,0,0,0,karaoke,{\k27}On {\k25}sait {\k28}bien {\k26}qu'on {\k25}fait {\k26}pas {\kf109}d'mal
+Comment: 0,0:02:37.18,0:02:39.22,Sample KM [Up],,0,0,0,karaoke,{\k22}Si {\k27}c'est {\k26}pour {\k29}faire {\k23}nos {\k25}vies {\k26}à {\k26}genoux
+Comment: 0,0:02:37.96,0:02:39.22,Sample KM [Choir],,0,0,0,karaoke,{\k23}On {\k25}fait {\k28}pas {\k50}d'mal
+Comment: 0,0:02:39.22,0:02:41.33,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k25}sait {\k28}qu'le {\k29}temps {\k28}c'est {\k25}comme {\k26}le {\k24}vent
+Comment: 0,0:02:39.22,0:02:40.76,Sample KM [Choir],,0,0,0,karaoke,{\k27}On {\k26}sait {\k27}qu'le {\k74}temps
+Comment: 0,0:02:41.33,0:02:43.42,Sample KM [Up],,0,0,0,karaoke,{\k27}De {\k26}vi{\k27}vre {\k25}y'a {\k26}qu'ça {\k27}d'im{\k24}por{\k27}tant
+Comment: 0,0:02:41.33,0:02:42.91,Sample KM [Choir],,0,0,0,karaoke,{\k27}C'est {\k27}comme {\k26}le {\k78}vent
+Comment: 0,0:02:43.42,0:02:45.52,Sample KM [Up],,0,0,0,karaoke,{\k26}On {\k25}s'fout {\k28}pas {\k28}mal {\k24}de {\k24}la {\k27}mo{\k28}rale
+Comment: 0,0:02:43.42,0:02:49.17,Sample KM [Choir],,0,0,0,karaoke,{\k26}On {\k25}s'fout {\k28}pas {\k28}mal {\k24}de {\k24}la {\k27}mo{\kf393}rale
+Comment: 0,0:02:45.52,0:02:47.32,Sample KM [Up],,0,0,0,karaoke,{\k23}On {\k25}sait {\k25}bien {\k25}qu'on {\k24}fait {\k25}pas {\k33}d'mal
+Comment: 0,0:02:47.32,0:02:49.62,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Comment: 0,0:02:49.62,0:02:51.77,Sample KM [Up],,0,0,0,karaoke,{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Comment: 0,0:02:51.77,0:02:53.84,Sample KM [Up],,0,0,0,karaoke,{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Comment: 0,0:02:53.84,0:02:55.96,Sample KM [Up],,0,0,0,karaoke,{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Comment: 0,0:02:55.96,0:02:58.00,Sample KM [Up],,0,0,0,karaoke,{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Comment: 0,0:02:58.00,0:03:00.11,Sample KM [Up],,0,0,0,karaoke,{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Comment: 0,0:03:00.11,0:03:02.16,Sample KM [Up],,0,0,0,karaoke,{\k23}On {\k23}s'fout {\k27}pas {\k29}mal {\k24}de {\k25}la {\k27}mo{\k27}rale
+Comment: 0,0:03:02.16,0:03:03.96,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k26}sait {\k25}bien {\k26}qu'on {\k24}fait {\k27}pas {\k28}d'mal
+Comment: 0,0:03:03.98,0:03:06.28,Sample KM [Up],,0,0,0,karaoke,{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Comment: 0,0:03:06.28,0:03:08.43,Sample KM [Up],,0,0,0,karaoke,{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Comment: 0,0:03:08.43,0:03:10.50,Sample KM [Up],,0,0,0,karaoke,{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Comment: 0,0:03:10.50,0:03:12.62,Sample KM [Up],,0,0,0,karaoke,{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Comment: 0,0:03:12.62,0:03:14.66,Sample KM [Up],,0,0,0,karaoke,{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Comment: 0,0:03:14.66,0:03:16.77,Sample KM [Up],,0,0,0,karaoke,{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Comment: 0,0:03:16.77,0:03:17.81,Sample KM [Up],,0,0,0,karaoke,{\k24}On {\k25}s'fout {\k26}pas {\k29}mal-
+Dialogue: 0,0:00:16.44,0:00:20.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Les {\k27}rois {\k24}du {\kf97}monde{\k31} {\k28}vivent {\k20}au {\k32}som{\k46}met
+Dialogue: 0,0:00:20.59,0:00:25.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Ils {\k24}ont {\k24}la {\k56}plus {\k26}belle {\k52}vue {\k29}mais {\k23}y'a {\k26}un {\k71}mais
+Dialogue: 0,0:00:24.75,0:00:29.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}Ils {\k20}ne {\k27}savent {\k79}pas {\k26}ce {\k26}qu'on {\k28}pense {\k24}d'eux {\k30}en {\k69}bas
+Dialogue: 0,0:00:28.95,0:00:33.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Ils {\k19}ne {\k32}savent {\k75}pas {\k26}qu'i{\k25}ci {\k31}c'est {\k26}nous {\k25}les {\k81}rois
+Dialogue: 0,0:00:33.10,0:00:37.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Les {\k27}rois {\k27}du {\kf101}monde {\k26}font {\k22}tout {\k31}c'qu'ils {\k67}veulent
+Dialogue: 0,0:00:37.26,0:00:40.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Ils {\k28}ont {\k27}du {\k54}monde {\k23}au{\k29}tour {\k25}d'eux
+Dialogue: 0,0:00:39.37,0:00:42.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Mais {\k22}ils {\k30}sont {\kf94}seuls
+Dialogue: 0,0:00:41.42,0:00:46.21,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Dans {\k22}leurs {\k31}châ{\k79}teaux {\k29}là-{\k55}haut {\k20}ils {\k29}s'en{\k76}nuient
+Dialogue: 0,0:00:45.62,0:00:50.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Pen{\k23}dant {\k28}qu'en {\k79}bas {\k24}nous {\k22}on {\k30}danse {\k26}toute {\k25}la {\k81}nuit
+Dialogue: 0,0:00:49.78,0:00:53.18,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Dialogue: 0,0:00:52.08,0:00:55.33,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Dialogue: 0,0:00:54.23,0:00:57.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Dialogue: 0,0:00:56.30,0:00:59.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Dialogue: 0,0:00:58.42,0:01:01.56,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Dialogue: 0,0:01:00.46,0:01:03.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Dialogue: 0,0:01:02.57,0:01:05.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k23}s'fout {\k27}pas {\k29}mal {\k24}de {\k25}la {\k27}mo{\k27}rale
+Dialogue: 0,0:01:04.62,0:01:07.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k26}sait {\k25}bien {\k26}qu'on {\k24}fait {\k27}pas {\k28}d'mal
+Dialogue: 0,0:01:06.42,0:01:10.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Les {\k28}rois {\k23}du {\kf96}monde{\k35} {\k25}ont {\k28}peur {\k26}de {\k39}tout
+Dialogue: 0,0:01:10.56,0:01:14.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}C'est {\k26}qu'ils {\k27}con{\kf104}fondent {\k21}les {\k35}chiens {\k21}et {\k28}les {\k34}loups
+Dialogue: 0,0:01:14.77,0:01:19.26,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Ils {\k25}font {\k23}des {\k79}pièges {\k26}où {\k23}ils {\k33}tombe{\k23}ront {\k27}un {\k52}jour
+Dialogue: 0,0:01:18.92,0:01:23.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Ils {\k25}se {\k25}pro{\k83}tègent {\k22}de {\k28}tout {\k43}même {\k13}de {\k25}l'a{\k77}mour
+Dialogue: 0,0:01:23.10,0:01:27.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Les {\k26}rois {\k26}du {\k118}monde {\k38}se {\k25}battent {\k25}entre {\k55}eux
+Dialogue: 0,0:01:26.16,0:01:29.84,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Se {\k26}battent {\k27}entre {\kf172}eux
+Dialogue: 0,0:01:27.23,0:01:29.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}C'est {\k29}qu'y'a {\k27}d'la {\k76}place
+Dialogue: 0,0:01:28.83,0:01:31.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Mais {\k27}pour {\k26}un {\k26}pas {\k27}pour {\k58}deux
+Dialogue: 0,0:01:30.38,0:01:34.34,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Un {\k25}pas {\k26}pour {\kf205}deux
+Dialogue: 0,0:01:31.44,0:01:35.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Et {\k25}nous {\k28}en {\k79}bas {\k27}leur {\k27}guerre {\k22}on {\k25}la {\k27}f'ra {\k49}pas
+Dialogue: 0,0:01:35.05,0:01:38.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k28}sait {\k28}même {\k27}pas {\k27}pour{\k78}quoi
+Dialogue: 0,0:01:37.17,0:01:40.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Tout {\k28}ça {\k28}c'est {\k27}jeux {\k26}de {\k78}rois
+Dialogue: 0,0:01:39.77,0:01:43.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k26}on {\k26}fait {\k26}l'a{\k29}mour {\k24}on {\k25}vit {\k27}la {\k26}vie
+Dialogue: 0,0:01:42.12,0:01:45.32,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Jour {\k27}a{\k25}près {\k25}jour {\k27}nuit {\k26}a{\k25}près {\k29}nuit
+Dialogue: 0,0:01:44.22,0:01:47.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}A {\k26}quoi {\k25}ça {\k29}sert {\k25}d'être {\k25}sur {\k26}la {\k25}terre
+Dialogue: 0,0:01:46.27,0:01:49.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Si {\k26}c'est {\k27}pour {\k27}faire {\k27}nos {\k24}vies {\k26}à {\k29}genoux
+Dialogue: 0,0:01:48.37,0:01:51.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}On {\k28}sait {\k27}qu'le {\k27}temps {\k25}c'est {\k27}comme {\k25}le {\k31}vent
+Dialogue: 0,0:01:50.48,0:01:53.62,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}De {\k28}vi{\k22}vre {\k26}y'a {\k28}qu'ça {\k26}d'im{\k25}por{\k26}tant
+Dialogue: 0,0:01:52.52,0:01:55.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k30}s'fout {\k25}pas {\k29}mal {\k21}de {\k27}la {\k27}mo{\k25}rale
+Dialogue: 0,0:01:52.52,0:01:55.13,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}C'est {\k29}comme {\k24}le {\k74}temps
+Dialogue: 0,0:01:54.59,0:01:57.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k28}sait {\k28}bien {\k27}qu'on {\k22}fait {\k22}pas {\k27}d'mal
+Dialogue: 0,0:01:54.59,0:02:00.95,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}C'est {\k27}comme {\k28}le {\kf446}vent
+Dialogue: 0,0:02:13.09,0:02:16.53,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Nous {\k25}on {\k28}fait {\k26}l'a{\k25}mour {\k26}on {\k27}vit {\k24}la {\k26}vie
+Dialogue: 0,0:02:15.43,0:02:18.66,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Jour {\k29}a{\k24}près {\k31}jour {\k22}nuit {\k26}a{\k26}près {\k29}nuit
+Dialogue: 0,0:02:17.56,0:02:20.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}A {\k25}quoi {\k26}ça {\k31}sert {\k24}d'être {\k23}sur {\k28}la {\k26}terre
+Dialogue: 0,0:02:19.62,0:02:22.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Si {\k25}c'est {\k27}pour {\k27}faire {\k28}nos {\k23}vies {\k26}à {\k27}genoux
+Dialogue: 0,0:02:21.69,0:02:24.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k29}sait {\k25}qu'le {\k26}temps {\k27}c'est {\k29}comme {\k23}le {\k24}vent
+Dialogue: 0,0:02:21.69,0:02:24.48,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k26}A {\k25}quoi {\k25}ça {\k93}sert
+Dialogue: 0,0:02:23.76,0:02:26.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}De {\k26}vi{\k22}vre {\k25}y'a {\k30}qu'ça {\k25}d'im{\k24}por{\k30}tant
+Dialogue: 0,0:02:23.76,0:02:28.49,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}D'être {\k31}sur {\k25}la {\kf282}terre
+Dialogue: 0,0:02:25.87,0:02:29.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k26}s'fout {\k26}pas {\k28}mal {\k23}de {\k25}la {\k27}mo{\k29}rale
+Dialogue: 0,0:02:27.95,0:02:30.85,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k24}sait {\k29}bien {\k27}qu'on {\k22}fait {\k25}pas {\k30}d'mal
+Dialogue: 0,0:02:29.75,0:02:33.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Nous {\k24}on {\k27}fait {\k25}l'a{\k29}mour {\k27}on {\k27}vit {\k24}la {\k24}vie
+Dialogue: 0,0:02:30.01,0:02:32.71,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k26}s'fout {\k26}pas {\k84}mal
+Dialogue: 0,0:02:32.09,0:02:35.29,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Jour {\k26}a{\k26}près {\k26}jour {\k25}nuit {\k28}a{\k25}près {\k24}nuit
+Dialogue: 0,0:02:32.09,0:02:34.75,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k29}De {\k26}la {\k27}mo{\k74}rale
+Dialogue: 0,0:02:34.19,0:02:37.38,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}A {\k24}quoi {\k27}ça {\k27}sert {\k25}d'être {\k25}sur {\k29}la {\k24}terre
+Dialogue: 0,0:02:34.19,0:02:37.95,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}On {\k25}sait {\k28}bien {\k26}qu'on {\k25}fait {\k26}pas {\kf109}d'mal
+Dialogue: 0,0:02:36.28,0:02:39.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Si {\k27}c'est {\k26}pour {\k29}faire {\k23}nos {\k25}vies {\k26}à {\k26}genoux
+Dialogue: 0,0:02:37.06,0:02:39.42,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k25}fait {\k28}pas {\k50}d'mal
+Dialogue: 0,0:02:38.32,0:02:41.53,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k25}sait {\k28}qu'le {\k29}temps {\k28}c'est {\k25}comme {\k26}le {\k24}vent
+Dialogue: 0,0:02:38.32,0:02:40.96,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}On {\k26}sait {\k27}qu'le {\k74}temps
+Dialogue: 0,0:02:40.43,0:02:43.62,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}De {\k26}vi{\k27}vre {\k25}y'a {\k26}qu'ça {\k27}d'im{\k24}por{\k27}tant
+Dialogue: 0,0:02:40.43,0:02:43.11,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}C'est {\k27}comme {\k26}le {\k78}vent
+Dialogue: 0,0:02:42.52,0:02:45.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k25}s'fout {\k28}pas {\k28}mal {\k24}de {\k24}la {\k27}mo{\k28}rale
+Dialogue: 0,0:02:42.52,0:02:49.37,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k26}On {\k25}s'fout {\k28}pas {\k28}mal {\k24}de {\k24}la {\k27}mo{\kf393}rale
+Dialogue: 0,0:02:44.62,0:02:47.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k25}sait {\k25}bien {\k25}qu'on {\k24}fait {\k25}pas {\k33}d'mal
+Dialogue: 0,0:02:46.42,0:02:49.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Dialogue: 0,0:02:48.72,0:02:51.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Dialogue: 0,0:02:50.87,0:02:54.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Dialogue: 0,0:02:52.94,0:02:56.16,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Dialogue: 0,0:02:55.06,0:02:58.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Dialogue: 0,0:02:57.10,0:03:00.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Dialogue: 0,0:02:59.21,0:03:02.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}On {\k23}s'fout {\k27}pas {\k29}mal {\k24}de {\k25}la {\k27}mo{\k27}rale
+Dialogue: 0,0:03:01.26,0:03:04.16,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k26}sait {\k25}bien {\k26}qu'on {\k24}fait {\k27}pas {\k28}d'mal
+Dialogue: 0,0:03:03.08,0:03:06.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Nous {\k24}on {\k27}fait {\k27}l'a{\k27}mour {\k25}on {\k24}vit {\k27}la {\k23}vie
+Dialogue: 0,0:03:05.38,0:03:08.63,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Jour {\k27}a{\k26}près {\k28}jour {\k23}nuit {\k29}a{\k25}près {\k27}nuit
+Dialogue: 0,0:03:07.53,0:03:10.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}A {\k24}quoi {\k26}ça {\k29}sert {\k27}d'être {\k23}sur {\k26}la {\k28}terre
+Dialogue: 0,0:03:09.60,0:03:12.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Si {\k28}c'est {\k25}pour {\k29}faire {\k27}nos {\k24}vies {\k25}à {\k32}genoux
+Dialogue: 0,0:03:11.72,0:03:14.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}On {\k27}sait {\k26}qu'le {\k26}temps {\k26}c'est {\k28}comme {\k24}le {\k27}vent
+Dialogue: 0,0:03:13.76,0:03:16.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}De {\k28}vi{\k25}vre {\k28}y'a {\k24}qu'ça {\k26}d'im{\k26}por{\k29}tant
+Dialogue: 0,0:03:15.87,0:03:18.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}On {\k25}s'fout {\k26}pas {\k29}mal-
