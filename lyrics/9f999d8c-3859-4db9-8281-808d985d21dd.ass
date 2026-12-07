@@ -1,0 +1,101 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Black Make Up
+Original Timing: HayatoKurokami
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:02.57,0:00:04.78,Sample KM [Up],,0,0,0,karaoke,{\k55}PINK {\k36}wa {\k21}su{\k16}ki {\k26}ja {\k43}na{\k24}i
+Comment: 0,0:00:05.06,0:00:06.94,Sample KM [Up],,0,0,0,karaoke,{\k45}PUR{\k28}PLE {\k13}ni{\k19}a{\k23}wa{\k41}na{\k19}i
+Comment: 0,0:00:07.01,0:00:10.03,Sample KM [Up],,0,0,0,karaoke,{\k56}RED {\k57}IS {\k14}NOT {\k26}MY {\k30}STYLE {\k42}THIS {\k77}TIME
+Comment: 0,0:00:11.45,0:00:13.49,Sample KM [Up],,0,0,0,karaoke,{\k29}ON {\k29}MY {\k27}WAY {\k16}TO {\k26}HIT {\k29}THE {\k29}PAR{\k19}TY
+Comment: 0,0:00:13.67,0:00:15.78,Sample KM [Up],,0,0,0,karaoke,{\k30}jun{\k25}bi {\k29}ALL {\k17}RIGHT, {\k26}GET {\k28}MY {\k28}CAR {\k28}KEYS
+Comment: 0,0:00:15.90,0:00:18.90,Sample KM [Up],,0,0,0,karaoke,{\k58}I {\k54}WILL {\k15}RUN {\k29}THIS {\k25}TOWN {\k43}TO{\kf76}NIGHT
+Comment: 0,0:00:19.52,0:00:23.28,Sample KM [Up],,0,0,0,karaoke,{\k28}I'M {\k28}GON{\k27}NA {\k58}DRAW {\k57}MY {\k57}PAIN {\k55}FOR {\k66}YOU
+Comment: 0,0:00:23.69,0:00:29.09,Sample KM [Up],,0,0,0,karaoke,{\k28}i{\k17}ma {\k28}su{\k40}gu {\k57}MOVE {\k55}ON {\k56}WITH {\k52}MY {\kf207}LIFE
+Comment: 0,0:00:29.24,0:00:30.04,Sample KM [Up],,0,0,0,karaoke,{\k17}THIS {\k12}IS {\k14}FOR {\k37}ME
+Comment: 0,0:00:30.34,0:00:31.42,Sample KM [Choir],,0,0,0,karaoke,{\k16}ko{\k14}no {\k26}BLACK {\k29}MAKE {\k23}UP
+Comment: 0,0:00:31.46,0:00:32.27,Sample KM [Up],,0,0,0,karaoke,{\k15}TER{\k13}RI{\k16}TO{\k37}RY
+Comment: 0,0:00:32.44,0:00:33.69,Sample KM [Choir],,0,0,0,karaoke,{\k13}ma{\k13}mo{\k16}ru {\k14}ta{\k15}me {\k26}WAKE {\k28}UP
+Comment: 0,0:00:33.68,0:00:35.74,Sample KM [Up],,0,0,0,karaoke,{\k14}YOU'RE {\k15}NOT {\k15}FOR {\k68}ME {\k16}I {\k12}GOT{\k16}TA {\k50}LEAVE
+Comment: 0,0:00:35.91,0:00:38.11,Sample KM [Up],,0,0,0,karaoke,{\k14}ko{\k14}ri{\k16}go{\k67}ri {\k16}i{\k12}mi{\k28}nai {\k27}GAME {\k26}wa
+Comment: 0,0:00:38.14,0:00:42.41,Sample KM [Up],,0,0,0,karaoke,{\k57}YOU {\k55}DON'T {\k60}KNOW {\k40}ME {\k15}yo{\k52}me{\k49}nai {\k67}STO{\k32}RY
+Comment: 0,0:00:42.57,0:00:43.64,Sample KM [Up],,0,0,0,karaoke,{\k13}BOY, {\k16}YOU {\k16}THINK {\k14}YOU {\k25}HAD {\k23}IT
+Comment: 0,0:00:43.67,0:00:44.74,Sample KM [Up],,0,0,0,karaoke,{\k13}YOU {\k17}WILL {\k14}NE{\k16}VER {\k25}GET {\k22}IT
+Comment: 0,0:00:44.80,0:00:46.89,Sample KM [Up],,0,0,0,karaoke,{\k56}ONE, {\k56}TWO, {\k42}THREE, {\k13}RE{\k27}GRET {\k15}IT
+Comment: 0,0:00:47.02,0:00:48.94,Sample KM [Choir],,0,0,0,karaoke,{\k28}na {\k16}na {\k27}na {\k13}na {\k16}na {\k12}na {\k28}na {\k14}na {\k30}na {\k8}na
+Comment: 0,0:00:48.96,0:00:50.71,Sample KM [Choir],,0,0,0,karaoke,{\k15}na {\k14}na {\k28}na {\k16}na {\k26}na {\k14}na {\k15}na {\k12}na {\k35}na
+Comment: 0,0:00:50.59,0:00:51.45,Sample KM [Up],,0,0,0,karaoke,{\k32}BLACK {\k27}MAKE {\k27}UP
+Comment: 0,0:00:51.45,0:00:53.28,Sample KM [Choir],,0,0,0,karaoke,{\k29}na {\k16}na {\k28}na {\k12}na {\k13}na {\k16}na {\k27}na {\k15}na {\k27}na
+Comment: 0,0:00:53.28,0:00:55.14,Sample KM [Choir],,0,0,0,karaoke,{\k14}na {\k15}na {\k12}na {\k26}na {\k16}na {\k31}na {\k11}na {\k16}na {\k12}na {\k33}na
+Comment: 0,0:00:55.05,0:00:55.90,Sample KM [Up],,0,0,0,karaoke,{\k32}BLACK {\k26}MAKE {\k27}UP
+Comment: 0,0:00:55.95,0:01:02.47,Sample KM [Up],,0,0,0,karaoke,{\kf56}WO{\kf48}O..{\kf53}.{\kf67}. {\kf428}AH!!!
+Comment: 0,0:01:00.39,0:01:01.22,Sample KM [Up],,0,0,0,karaoke,{\k17}THIS {\k12}IS {\k14}FOR {\k40}ME
+Comment: 0,0:01:01.48,0:01:02.60,Sample KM [Choir],,0,0,0,karaoke,{\k12}ko{\k18}no {\k29}BLACK {\k27}MAKE {\k26}UP
+Comment: 0,0:01:02.60,0:01:03.41,Sample KM [Up],,0,0,0,karaoke,{\k16}TER{\k14}RI{\k16}TO{\k35}RY
+Comment: 0,0:01:03.58,0:01:04.82,Sample KM [Choir],,0,0,0,karaoke,{\k14}ma{\k14}mo{\k14}ru {\k16}ta{\k14}me {\k27}WAKE {\k25}UP
+Comment: 0,0:01:04.82,0:01:06.87,Sample KM [Up],,0,0,0,karaoke,{\k16}YOU'RE {\k13}NOT {\k16}FOR {\k68}ME {\k15}I {\k13}GOT{\k15}TA {\k49}LEAVE
+Comment: 0,0:01:07.06,0:01:09.24,Sample KM [Up],,0,0,0,karaoke,{\k15}ko{\k13}ri{\k16}go{\k67}ri {\k14}i{\k14}mi{\k27}nai {\k28}GAME {\k24}wa
+Comment: 0,0:01:09.28,0:01:13.54,Sample KM [Up],,0,0,0,karaoke,{\k59}YOU {\k54}DON'T {\k56}KNOW {\k41}ME {\k13}yo{\k58}me{\k50}nai {\k60}STO{\k35}RY
+Comment: 0,0:01:13.73,0:01:14.78,Sample KM [Up],,0,0,0,karaoke,{\k12}BOY, {\k17}YOU {\k13}THINK {\k15}YOU {\k27}HAD {\k21}IT
+Comment: 0,0:01:14.83,0:01:15.88,Sample KM [Up],,0,0,0,karaoke,{\k14}YOU {\k15}WILL {\k14}NE{\k14}VER {\k27}GET {\k21}IT
+Comment: 0,0:01:15.94,0:01:18.02,Sample KM [Up],,0,0,0,karaoke,{\k57}ONE, {\k57}TWO, {\k41}THREE, {\k13}RE{\k26}GRET {\k14}IT
+Comment: 0,0:01:18.16,0:01:20.08,Sample KM [Choir],,0,0,0,karaoke,{\k29}na {\k16}na {\k26}na {\k14}na {\k15}na {\k14}na {\k26}na {\k15}na {\k27}na {\k10}na
+Comment: 0,0:01:20.10,0:01:21.88,Sample KM [Choir],,0,0,0,karaoke,{\k16}na {\k13}na {\k28}na {\k16}na {\k27}na {\k14}na {\k14}na {\k13}na {\k37}na
+Comment: 0,0:01:21.74,0:01:22.60,Sample KM [Up],,0,0,0,karaoke,{\k32}BLACK {\k28}MAKE {\k26}UP
+Comment: 0,0:01:22.62,0:01:24.37,Sample KM [Choir],,0,0,0,karaoke,{\k28}na {\k15}na {\k29}na {\k14}na {\k10}na {\k16}na {\k28}na {\k13}na {\k22}na
+Comment: 0,0:01:24.43,0:01:26.32,Sample KM [Choir],,0,0,0,karaoke,{\k14}na {\k13}na {\k14}na {\k29}na {\k16}na {\k25}na {\k14}na {\k14}na {\k14}na {\k36}na
+Comment: 0,0:01:26.22,0:01:27.03,Sample KM [Up],,0,0,0,karaoke,{\k30}BLACK {\k26}MAKE {\k25}UP
+Comment: 0,0:01:28.43,0:01:29.34,Sample KM [Up],,0,0,0,karaoke,{\k28}BLACK {\k30}MAKE {\k33}UP
+Dialogue: 0,0:00:01.67,0:00:04.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k55}PINK {\k36}wa {\k21}su{\k16}ki {\k26}ja {\k43}na{\k24}i
+Dialogue: 0,0:00:04.16,0:00:07.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k45}PUR{\k28}PLE {\k13}ni{\k19}a{\k23}wa{\k41}na{\k19}i
+Dialogue: 0,0:00:06.11,0:00:10.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k56}RED {\k57}IS {\k14}NOT {\k26}MY {\k30}STYLE {\k42}THIS {\k77}TIME
+Dialogue: 0,0:00:10.55,0:00:13.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}ON {\k29}MY {\k27}WAY {\k16}TO {\k26}HIT {\k29}THE {\k29}PAR{\k19}TY
+Dialogue: 0,0:00:12.77,0:00:15.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}jun{\k25}bi {\k29}ALL {\k17}RIGHT, {\k26}GET {\k28}MY {\k28}CAR {\k28}KEYS
+Dialogue: 0,0:00:15.00,0:00:19.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k58}I {\k54}WILL {\k15}RUN {\k29}THIS {\k25}TOWN {\k43}TO{\kf76}NIGHT
+Dialogue: 0,0:00:18.62,0:00:23.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}I'M {\k28}GON{\k27}NA {\k58}DRAW {\k57}MY {\k57}PAIN {\k55}FOR {\k66}YOU
+Dialogue: 0,0:00:22.79,0:00:29.29,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}i{\k17}ma {\k28}su{\k40}gu {\k57}MOVE {\k55}ON {\k56}WITH {\k52}MY {\kf207}LIFE
+Dialogue: 0,0:00:28.34,0:00:30.24,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}THIS {\k12}IS {\k14}FOR {\k37}ME
+Dialogue: 0,0:00:29.44,0:00:31.62,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k16}ko{\k14}no {\k26}BLACK {\k29}MAKE {\k23}UP
+Dialogue: 0,0:00:30.56,0:00:32.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}TER{\k13}RI{\k16}TO{\k37}RY
+Dialogue: 0,0:00:31.54,0:00:33.89,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k13}ma{\k13}mo{\k16}ru {\k14}ta{\k15}me {\k26}WAKE {\k28}UP
+Dialogue: 0,0:00:32.78,0:00:35.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}YOU'RE {\k15}NOT {\k15}FOR {\k68}ME {\k16}I {\k12}GOT{\k16}TA {\k50}LEAVE
+Dialogue: 0,0:00:35.01,0:00:38.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}ko{\k14}ri{\k16}go{\k67}ri {\k16}i{\k12}mi{\k28}nai {\k27}GAME {\k26}wa
+Dialogue: 0,0:00:37.24,0:00:42.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k57}YOU {\k55}DON'T {\k60}KNOW {\k40}ME {\k15}yo{\k52}me{\k49}nai {\k67}STO{\k32}RY
+Dialogue: 0,0:00:41.67,0:00:43.84,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}BOY, {\k16}YOU {\k16}THINK {\k14}YOU {\k25}HAD {\k23}IT
+Dialogue: 0,0:00:42.77,0:00:44.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}YOU {\k17}WILL {\k14}NE{\k16}VER {\k25}GET {\k22}IT
+Dialogue: 0,0:00:43.90,0:00:47.09,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k56}ONE, {\k56}TWO, {\k42}THREE, {\k13}RE{\k27}GRET {\k15}IT
+Dialogue: 0,0:00:46.12,0:00:49.14,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k28}na {\k16}na {\k27}na {\k13}na {\k16}na {\k12}na {\k28}na {\k14}na {\k30}na {\k8}na
+Dialogue: 0,0:00:48.06,0:00:50.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k15}na {\k14}na {\k28}na {\k16}na {\k26}na {\k14}na {\k15}na {\k12}na {\k35}na
+Dialogue: 0,0:00:49.69,0:00:51.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}BLACK {\k27}MAKE {\k27}UP
+Dialogue: 0,0:00:50.55,0:00:53.48,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k29}na {\k16}na {\k28}na {\k12}na {\k13}na {\k16}na {\k27}na {\k15}na {\k27}na
+Dialogue: 0,0:00:52.38,0:00:55.34,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k14}na {\k15}na {\k12}na {\k26}na {\k16}na {\k31}na {\k11}na {\k16}na {\k12}na {\k33}na
+Dialogue: 0,0:00:54.15,0:00:56.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}BLACK {\k26}MAKE {\k27}UP
+Dialogue: 0,0:00:55.05,0:01:02.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\kf56}WO{\kf48}O..{\kf53}.{\kf67}. {\kf428}AH!!!
+Dialogue: 0,0:00:59.49,0:01:01.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}THIS {\k12}IS {\k14}FOR {\k40}ME
+Dialogue: 0,0:01:00.58,0:01:02.80,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k12}ko{\k18}no {\k29}BLACK {\k27}MAKE {\k26}UP
+Dialogue: 0,0:01:01.70,0:01:03.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}TER{\k14}RI{\k16}TO{\k35}RY
+Dialogue: 0,0:01:02.68,0:01:05.02,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k14}ma{\k14}mo{\k14}ru {\k16}ta{\k14}me {\k27}WAKE {\k25}UP
+Dialogue: 0,0:01:03.92,0:01:07.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}YOU'RE {\k13}NOT {\k16}FOR {\k68}ME {\k15}I {\k13}GOT{\k15}TA {\k49}LEAVE
+Dialogue: 0,0:01:06.16,0:01:09.44,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}ko{\k13}ri{\k16}go{\k67}ri {\k14}i{\k14}mi{\k27}nai {\k28}GAME {\k24}wa
+Dialogue: 0,0:01:08.38,0:01:13.74,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k59}YOU {\k54}DON'T {\k56}KNOW {\k41}ME {\k13}yo{\k58}me{\k50}nai {\k60}STO{\k35}RY
+Dialogue: 0,0:01:12.83,0:01:14.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k12}BOY, {\k17}YOU {\k13}THINK {\k15}YOU {\k27}HAD {\k21}IT
+Dialogue: 0,0:01:13.93,0:01:16.08,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}YOU {\k15}WILL {\k14}NE{\k14}VER {\k27}GET {\k21}IT
+Dialogue: 0,0:01:15.04,0:01:18.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k57}ONE, {\k57}TWO, {\k41}THREE, {\k13}RE{\k26}GRET {\k14}IT
+Dialogue: 0,0:01:17.26,0:01:20.28,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k29}na {\k16}na {\k26}na {\k14}na {\k15}na {\k14}na {\k26}na {\k15}na {\k27}na {\k10}na
+Dialogue: 0,0:01:19.20,0:01:22.08,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k16}na {\k13}na {\k28}na {\k16}na {\k27}na {\k14}na {\k14}na {\k13}na {\k37}na
+Dialogue: 0,0:01:20.84,0:01:22.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}BLACK {\k28}MAKE {\k26}UP
+Dialogue: 0,0:01:21.72,0:01:24.57,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k28}na {\k15}na {\k29}na {\k14}na {\k10}na {\k16}na {\k28}na {\k13}na {\k22}na
+Dialogue: 0,0:01:23.53,0:01:26.52,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k14}na {\k13}na {\k14}na {\k29}na {\k16}na {\k25}na {\k14}na {\k14}na {\k14}na {\k36}na
+Dialogue: 0,0:01:25.32,0:01:27.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}BLACK {\k26}MAKE {\k25}UP
+Dialogue: 0,0:01:27.53,0:01:29.54,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}BLACK {\k30}MAKE {\k33}UP
