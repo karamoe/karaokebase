@@ -1,0 +1,240 @@
+﻿[Script Info]
+Title: Ponpon Shit
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 0
+PlayResY: 0
+Original Timing: Geralt
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM Duo [Voice 1],Arial,24,&H00FFFFFF,&H002300F4,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,8,8,20,1
+Style: Sample KM Duo [Voice 2],Arial,24,&H00FFFFFF,&H00CC83F5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,8,8,20,1
+Style: both,Arial,24,&H00FFFFFF,&H00FF00B6,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,8,8,20,1
+Style: both - Copy,Arial,24,&H00FFFFFF,&H00FF00B6,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,0,0,43,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,both - Copy,,0,0,0,karaoke,{\c&HFF00B6&\i1}Duo{\c}{\i0} {\i0}| {\c&H2300F4&}Ichigo{\c} | {\c&HCC83F5&}Noy
+Comment: 0,0:00:12.95,0:00:13.34,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k39}AH
+Comment: 0,0:00:13.34,0:00:16.13,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k41}YES {\k40}NO {\k40}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Comment: 0,0:00:15.75,0:00:16.48,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k39}HEY {\k34}HEY
+Comment: 0,0:00:16.53,0:00:19.33,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k41}YES {\k41}NO {\k39}YES {\k40}NO {\k20}ma{\k21}ku{\k19}ra {\k59}NO
+Comment: 0,0:00:18.95,0:00:19.65,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}fu{\k20}wa {\k16}fu{\k14}wa
+Comment: 0,0:00:19.74,0:00:22.60,both,,0,0,0,karaoke,{\k41}YES {\k40}NO {\k40}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k65}NO
+Comment: 0,0:00:22.95,0:00:25.77,both,,0,0,0,karaoke,{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k18}ma{\k21}ku{\k21}ra {\k80}NO
+Comment: 0,0:00:38.94,0:00:44.01,both,,0,0,0,karaoke,{\k41}a{\k41}na{\k57}ta {\k22}to {\k20}ma{\k19}i{\k22}ni{\k43}chi{\k55} {\k41}PON {\k40}PON {\k20}sa{\k20}se{\k20}te {\k46}ne
+Comment: 0,0:00:45.35,0:00:50.38,both,,0,0,0,karaoke,{\k38}wa{\k42}ta{\k58}shi {\k23}wa {\k13}a{\k23}na{\k24}ta {\k30}no{\k68} {\k39}PON {\k41}PON {\k37}chan {\k23}'na {\k44}no
+Comment: 0,0:00:51.35,0:00:54.35,both,,0,0,0,karaoke,{\k23}ma{\k18}i{\k20}ni{\k29}chi{\k31} {\k40}PON {\k39}PON {\k20}sa{\k22}se{\k18}te {\k40}ne
+Comment: 0,0:00:54.93,0:00:56.73,both,,0,0,0,karaoke,{\k40}PON {\k42}PON {\k17}sa{\k20}se{\k21}te {\k40}ne
+Comment: 0,0:00:57.75,0:01:00.74,both,,0,0,0,karaoke,{\k23}ma{\k18}i{\k19}ni{\k30}chi{\k31} {\k34}PON {\k46}PON {\k18}sa{\k19}se{\k21}te {\k50}ne
+Comment: 0,0:01:01.35,0:01:03.12,both,,0,0,0,karaoke,{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Comment: 0,0:01:04.56,0:01:05.97,both,,0,0,0,karaoke,{\k20}YOU {\k20}ARE {\k38}MY {\k40}PON {\k50}PON
+Comment: 0,0:01:07.75,0:01:09.28,both,,0,0,0,karaoke,{\k39}wo {\k22}ai {\k21}ni {\k40}PON {\k31}PON
+Comment: 0,0:01:10.95,0:01:12.43,both,,0,0,0,karaoke,{\k21}ki{\k21}mi {\k37}ni {\k41}PON {\k41}PON
+Comment: 0,0:01:14.15,0:01:15.60,both,,0,0,0,karaoke,{\k21}ki{\k19}mi {\k41}ni {\k39}PON {\k43}PON
+Comment: 0,0:01:18.95,0:01:19.65,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k19}PON {\k24}PON {\k27}SHIT
+Comment: 0,0:01:19.74,0:01:20.37,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:20.52,0:01:21.18,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k22}PON {\k22}SHIT
+Comment: 0,0:01:21.33,0:01:21.93,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k19}PON {\k21}SHIT
+Comment: 0,0:01:22.14,0:01:22.82,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k27}SHIT
+Comment: 0,0:01:22.93,0:01:23.56,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:25.37,0:01:25.99,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:01:26.13,0:01:26.81,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k23}PON {\k22}PON {\k23}SHIT
+Comment: 0,0:01:26.93,0:01:27.57,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:27.73,0:01:28.38,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:28.51,0:01:29.17,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k22}PON {\k22}SHIT
+Comment: 0,0:01:29.32,0:01:30.02,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k23}PON {\k23}PON {\k24}SHIT
+Comment: 0,0:01:31.76,0:01:32.39,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:32.53,0:01:33.15,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:01:33.35,0:01:33.99,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:34.12,0:01:34.75,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:34.94,0:01:35.59,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:35.71,0:01:36.35,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:38.15,0:01:38.78,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:38.94,0:01:39.54,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k20}SHIT
+Comment: 0,0:01:39.73,0:01:40.34,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:01:40.54,0:01:41.15,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:01:41.33,0:01:41.98,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:01:42.13,0:01:42.76,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:01:42.93,0:01:47.96,both,,0,0,0,karaoke,{\k43}a{\k39}na{\k60}ta {\k19}to {\k20}ma{\k22}i{\k19}ni{\k43}chi{\k55} {\k41}PON {\k39}PON {\k21}sa{\k20}se{\k22}te {\k40}ne
+Comment: 0,0:01:49.33,0:01:54.35,both,,0,0,0,karaoke,{\k41}wa{\k43}ta{\k61}shi {\k17}wa {\k16}a{\k23}na{\k22}ta {\k35}no{\k63} {\k39}PON {\k41}PON {\k40}chan {\k22}'na {\k39}no
+Comment: 0,0:01:55.33,0:01:58.28,both,,0,0,0,karaoke,{\k23}ma{\k19}i{\k20}ni{\k28}chi{\k31} {\k40}PON {\k41}PON {\k20}sa{\k20}se{\k20}te {\k42}ne
+Comment: 0,0:01:58.96,0:02:00.75,both,,0,0,0,karaoke,{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Comment: 0,0:02:01.75,0:02:04.67,both,,0,0,0,karaoke,{\k23}ma{\k19}i{\k20}ni{\k28}chi{\k31} {\k40}PON {\k41}PON {\k20}sa{\k20}se{\k20}te {\k42}ne
+Comment: 0,0:02:05.35,0:02:07.18,both,,0,0,0,karaoke,{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Comment: 0,0:02:08.55,0:02:10.03,both,,0,0,0,karaoke,{\k20}YOU {\k20}ARE {\k40}MY {\k38}PON {\k45}PON
+Comment: 0,0:02:10.16,0:02:11.73,both,,0,0,0,karaoke,{\k41}PON {\k39}PON {\k39}PON {\k38}PON
+Comment: 0,0:02:11.73,0:02:13.25,both,,0,0,0,karaoke,{\k39}wo {\k22}ai {\k21}ni {\k40}PON {\k31}PON
+Comment: 0,0:02:13.37,0:02:14.85,both,,0,0,0,karaoke,{\k40}PON {\k39}PON {\k39}PON {\k42}PON
+Comment: 0,0:02:14.96,0:02:16.43,both,,0,0,0,karaoke,{\k19}ki{\k21}mi {\k39}ni {\k40}PON {\k39}PON
+Comment: 0,0:02:16.56,0:02:18.01,both,,0,0,0,karaoke,{\k39}PON {\k42}PON {\k40}PON {\k38}PON
+Comment: 0,0:02:18.14,0:02:19.64,both,,0,0,0,karaoke,{\k21}ki{\k22}mi {\k38}ni {\k39}PON {\k44}PON
+Comment: 0,0:02:19.75,0:02:21.25,both,,0,0,0,karaoke,{\k39}PON {\k41}PON {\k39}PON {\k41}PON
+Comment: 0,0:02:21.34,0:02:21.97,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:02:22.15,0:02:22.96,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k24}de{\k57}mo
+Comment: 0,0:02:22.96,0:02:23.55,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k19}PON {\k20}SHIT
+Comment: 0,0:02:23.68,0:02:24.55,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k29}ya{\k61}da
+Comment: 0,0:02:24.55,0:02:25.15,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k19}PON {\k20}PON {\k18}SHIT
+Comment: 0,0:02:25.44,0:02:26.15,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}u{\k53}so
+Comment: 0,0:02:26.15,0:02:26.73,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k18}SHIT
+Comment: 0,0:02:26.95,0:02:27.75,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k35}hon{\k45}to
+Comment: 0,0:02:27.75,0:02:28.36,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:02:28.56,0:02:29.35,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}de{\k59}mo
+Comment: 0,0:02:29.35,0:02:29.95,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}PON {\k21}PON {\k19}SHIT
+Comment: 0,0:02:30.17,0:02:30.96,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k27}ya{\k52}da
+Comment: 0,0:02:30.95,0:02:31.57,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:02:31.76,0:02:32.57,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}u{\k60}so
+Comment: 0,0:02:32.57,0:02:33.17,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k20}SHIT
+Comment: 0,0:02:33.34,0:02:34.04,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k41}hon{\k29}to
+Comment: 0,0:02:34.16,0:02:36.79,both,,0,0,0,karaoke,{\k61}i{\k17}ke{\k22}na{\k18}in{\k42}da {\k19}da{\k21}me {\k39}nan{\k40}da
+Comment: 0,0:02:37.34,0:02:40.02,both,,0,0,0,karaoke,{\k80}sen{\k41}sei {\k40}ni {\k42}PON {\k38}PON {\k27}da
+Comment: 0,0:02:40.56,0:02:43.23,both,,0,0,0,karaoke,{\k58}i{\k21}ke{\k25}na{\k16}in{\k40}da {\k21}da{\k19}me {\k39}nan{\k42}da
+Comment: 0,0:02:43.74,0:02:46.42,both,,0,0,0,karaoke,{\k80}sen{\k40}sei {\k41}ni {\k41}PON {\k39}PON {\k42}da
+Comment: 0,0:02:46.95,0:02:49.78,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Comment: 0,0:02:46.95,0:02:49.59,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k61}i{\k21}ke{\k19}na{\k20}in{\k39}da {\k21}da{\k19}me {\k39}nan{\k32}da
+Comment: 0,0:02:50.17,0:02:52.91,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k41}YES {\k38}NO {\k42}YES {\k36}NO {\k24}ma{\k19}ku{\k21}ra {\k53}NO
+Comment: 0,0:02:50.17,0:02:52.80,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k78}sen{\k41}sei {\k38}ni {\k40}PON {\k40}PON {\k36}da
+Comment: 0,0:02:53.37,0:02:56.11,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Comment: 0,0:02:53.37,0:02:55.98,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k61}i{\k21}ke{\k19}na{\k18}in{\k41}da {\k21}da{\k19}me {\k37}nan{\k37}da
+Comment: 0,0:02:56.55,0:02:59.96,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\kf120}noNO
+Comment: 0,0:02:56.55,0:02:57.70,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k80}sen{\k35}sei
+Comment: 0,0:03:01.36,0:03:02.06,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k19}PON {\k24}PON {\k27}SHIT
+Comment: 0,0:03:02.15,0:03:02.78,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:02.93,0:03:03.59,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k22}PON {\k22}SHIT
+Comment: 0,0:03:03.74,0:03:04.34,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k19}PON {\k21}SHIT
+Comment: 0,0:03:04.55,0:03:05.23,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k27}SHIT
+Comment: 0,0:03:05.34,0:03:05.97,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:07.78,0:03:08.40,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:03:08.54,0:03:09.22,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k23}PON {\k22}PON {\k23}SHIT
+Comment: 0,0:03:09.34,0:03:09.98,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:10.14,0:03:10.79,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:10.92,0:03:11.58,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k22}PON {\k22}SHIT
+Comment: 0,0:03:11.73,0:03:12.43,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k23}PON {\k23}PON {\k24}SHIT
+Comment: 0,0:03:14.17,0:03:14.80,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:14.94,0:03:15.56,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:03:15.76,0:03:16.40,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:16.53,0:03:17.16,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:17.35,0:03:18.00,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:18.12,0:03:18.76,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:20.56,0:03:21.19,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:21.35,0:03:21.95,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k20}SHIT
+Comment: 0,0:03:22.14,0:03:22.75,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:03:22.95,0:03:23.56,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}PON {\k20}PON {\k21}SHIT
+Comment: 0,0:03:23.74,0:03:24.39,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}PON {\k21}PON {\k22}SHIT
+Comment: 0,0:03:24.54,0:03:25.17,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k21}PON {\k21}PON {\k21}SHIT
+Comment: 0,0:03:25.34,0:03:28.06,both,,0,0,0,karaoke,{\k61}i{\k21}ke{\k20}na{\k19}in{\k42}da {\k20}da{\k20}me {\k39}nan{\k30}da
+Comment: 0,0:03:28.54,0:03:31.25,both,,0,0,0,karaoke,{\k83}sen{\k42}sei {\k37}ni {\k41}PON {\k40}PON {\k28}da
+Dialogue: 0,0:00:00.00,0:00:10.20,both - Copy,,0,0,0,fx,{\k0\fad(0,200)}{\c&HFF00B6&\i1}Duo{\c}{\i0} {\i0}| {\c&H2300F4&}Ichigo{\c} | {\c&HCC83F5&}Noy
+Dialogue: 0,0:00:12.05,0:00:13.54,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k39}AH
+Dialogue: 0,0:00:12.44,0:00:16.33,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k40}NO {\k40}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Dialogue: 0,0:00:14.85,0:00:16.68,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k39}HEY {\k34}HEY
+Dialogue: 0,0:00:15.63,0:00:19.53,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k41}NO {\k39}YES {\k40}NO {\k20}ma{\k21}ku{\k19}ra {\k59}NO
+Dialogue: 0,0:00:18.05,0:00:19.85,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}fu{\k20}wa {\k16}fu{\k14}wa
+Dialogue: 0,0:00:18.84,0:00:22.80,both,,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k40}NO {\k40}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k65}NO
+Dialogue: 0,0:00:22.05,0:00:25.97,both,,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k18}ma{\k21}ku{\k21}ra {\k80}NO
+Dialogue: 0,0:00:38.04,0:00:44.21,both,,0,0,0,fx,{\k90\fad(300,200)}{\k41}a{\k41}na{\k57}ta {\k22}to {\k20}ma{\k19}i{\k22}ni{\k43}chi{\k55} {\k41}PON {\k40}PON {\k20}sa{\k20}se{\k20}te {\k46}ne
+Dialogue: 0,0:00:44.45,0:00:50.58,both,,0,0,0,fx,{\k90\fad(300,200)}{\k38}wa{\k42}ta{\k58}shi {\k23}wa {\k13}a{\k23}na{\k24}ta {\k30}no{\k68} {\k39}PON {\k41}PON {\k37}chan {\k23}'na {\k44}no
+Dialogue: 0,0:00:50.45,0:00:54.55,both,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k18}i{\k20}ni{\k29}chi{\k31} {\k40}PON {\k39}PON {\k20}sa{\k22}se{\k18}te {\k40}ne
+Dialogue: 0,0:00:54.03,0:00:56.93,both,,0,0,0,fx,{\k90\fad(300,200)}{\k40}PON {\k42}PON {\k17}sa{\k20}se{\k21}te {\k40}ne
+Dialogue: 0,0:00:56.85,0:01:00.94,both,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k18}i{\k19}ni{\k30}chi{\k31} {\k34}PON {\k46}PON {\k18}sa{\k19}se{\k21}te {\k50}ne
+Dialogue: 0,0:01:00.45,0:01:03.32,both,,0,0,0,fx,{\k90\fad(300,200)}{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Dialogue: 0,0:01:03.66,0:01:06.17,both,,0,0,0,fx,{\k90\fad(300,200)}{\k20}YOU {\k20}ARE {\k38}MY {\k40}PON {\k50}PON
+Dialogue: 0,0:01:06.85,0:01:09.48,both,,0,0,0,fx,{\k90\fad(300,200)}{\k39}wo {\k22}ai {\k21}ni {\k40}PON {\k31}PON
+Dialogue: 0,0:01:10.05,0:01:12.63,both,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k21}mi {\k37}ni {\k41}PON {\k41}PON
+Dialogue: 0,0:01:13.25,0:01:15.80,both,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k19}mi {\k41}ni {\k39}PON {\k43}PON
+Dialogue: 0,0:01:18.05,0:01:19.85,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k19}PON {\k24}PON {\k27}SHIT
+Dialogue: 0,0:01:18.84,0:01:20.57,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:19.62,0:01:21.38,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k22}PON {\k22}SHIT
+Dialogue: 0,0:01:20.43,0:01:22.13,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k19}PON {\k21}SHIT
+Dialogue: 0,0:01:21.24,0:01:23.02,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k27}SHIT
+Dialogue: 0,0:01:22.03,0:01:23.76,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:24.47,0:01:26.19,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:01:25.23,0:01:27.01,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k23}PON {\k22}PON {\k23}SHIT
+Dialogue: 0,0:01:26.03,0:01:27.77,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:26.83,0:01:28.58,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:27.61,0:01:29.37,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k22}PON {\k22}SHIT
+Dialogue: 0,0:01:28.42,0:01:30.22,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k23}PON {\k23}PON {\k24}SHIT
+Dialogue: 0,0:01:30.86,0:01:32.59,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:31.63,0:01:33.35,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:01:32.45,0:01:34.19,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:33.22,0:01:34.95,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:34.04,0:01:35.79,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:34.81,0:01:36.55,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:37.25,0:01:38.98,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:38.04,0:01:39.74,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k20}SHIT
+Dialogue: 0,0:01:38.83,0:01:40.54,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:01:39.64,0:01:41.35,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:01:40.43,0:01:42.18,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:01:41.23,0:01:42.96,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:01:42.03,0:01:48.16,both,,0,0,0,fx,{\k90\fad(300,200)}{\k43}a{\k39}na{\k60}ta {\k19}to {\k20}ma{\k22}i{\k19}ni{\k43}chi{\k55} {\k41}PON {\k39}PON {\k21}sa{\k20}se{\k22}te {\k40}ne
+Dialogue: 0,0:01:48.43,0:01:54.55,both,,0,0,0,fx,{\k90\fad(300,200)}{\k41}wa{\k43}ta{\k61}shi {\k17}wa {\k16}a{\k23}na{\k22}ta {\k35}no{\k63} {\k39}PON {\k41}PON {\k40}chan {\k22}'na {\k39}no
+Dialogue: 0,0:01:54.43,0:01:58.48,both,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k19}i{\k20}ni{\k28}chi{\k31} {\k40}PON {\k41}PON {\k20}sa{\k20}se{\k20}te {\k42}ne
+Dialogue: 0,0:01:58.06,0:02:00.95,both,,0,0,0,fx,{\k90\fad(300,200)}{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Dialogue: 0,0:02:00.85,0:02:04.87,both,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k19}i{\k20}ni{\k28}chi{\k31} {\k40}PON {\k41}PON {\k20}sa{\k20}se{\k20}te {\k42}ne
+Dialogue: 0,0:02:04.45,0:02:07.38,both,,0,0,0,fx,{\k90\fad(300,200)}{\k40}PON {\k40}PON {\k19}sa{\k20}se{\k21}te {\k40}ne
+Dialogue: 0,0:02:07.65,0:02:10.23,both,,0,0,0,fx,{\k90\fad(300,200)}{\k20}YOU {\k20}ARE {\k40}MY {\k38}PON {\k45}PON
+Dialogue: 0,0:02:09.26,0:02:11.93,both,,0,0,0,fx,{\k90\fad(300,200)}{\k41}PON {\k39}PON {\k39}PON {\k38}PON
+Dialogue: 0,0:02:10.83,0:02:13.45,both,,0,0,0,fx,{\k90\fad(300,200)}{\k39}wo {\k22}ai {\k21}ni {\k40}PON {\k31}PON
+Dialogue: 0,0:02:12.47,0:02:15.05,both,,0,0,0,fx,{\k90\fad(300,200)}{\k40}PON {\k39}PON {\k39}PON {\k42}PON
+Dialogue: 0,0:02:14.06,0:02:16.63,both,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ki{\k21}mi {\k39}ni {\k40}PON {\k39}PON
+Dialogue: 0,0:02:15.66,0:02:18.21,both,,0,0,0,fx,{\k90\fad(300,200)}{\k39}PON {\k42}PON {\k40}PON {\k38}PON
+Dialogue: 0,0:02:17.24,0:02:19.84,both,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k22}mi {\k38}ni {\k39}PON {\k44}PON
+Dialogue: 0,0:02:18.85,0:02:21.45,both,,0,0,0,fx,{\k90\fad(300,200)}{\k39}PON {\k41}PON {\k39}PON {\k41}PON
+Dialogue: 0,0:02:20.44,0:02:22.17,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:02:21.25,0:02:23.16,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k24}de{\k57}mo
+Dialogue: 0,0:02:22.06,0:02:23.75,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k19}PON {\k20}SHIT
+Dialogue: 0,0:02:22.78,0:02:24.75,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k29}ya{\k61}da
+Dialogue: 0,0:02:23.65,0:02:25.35,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k19}PON {\k20}PON {\k18}SHIT
+Dialogue: 0,0:02:24.54,0:02:26.35,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}u{\k53}so
+Dialogue: 0,0:02:25.25,0:02:26.93,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k18}SHIT
+Dialogue: 0,0:02:26.05,0:02:27.95,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k35}hon{\k45}to
+Dialogue: 0,0:02:26.85,0:02:28.56,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:02:27.66,0:02:29.55,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}de{\k59}mo
+Dialogue: 0,0:02:28.45,0:02:30.15,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k21}PON {\k19}SHIT
+Dialogue: 0,0:02:29.27,0:02:31.16,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k27}ya{\k52}da
+Dialogue: 0,0:02:30.05,0:02:31.77,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:02:30.86,0:02:32.77,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}u{\k60}so
+Dialogue: 0,0:02:31.67,0:02:33.37,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k20}SHIT
+Dialogue: 0,0:02:32.44,0:02:34.24,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k41}hon{\k29}to
+Dialogue: 0,0:02:33.26,0:02:36.99,both,,0,0,0,fx,{\k90\fad(300,200)}{\k61}i{\k17}ke{\k22}na{\k18}in{\k42}da {\k19}da{\k21}me {\k39}nan{\k40}da
+Dialogue: 0,0:02:36.44,0:02:40.22,both,,0,0,0,fx,{\k90\fad(300,200)}{\k80}sen{\k41}sei {\k40}ni {\k42}PON {\k38}PON {\k27}da
+Dialogue: 0,0:02:39.66,0:02:43.43,both,,0,0,0,fx,{\k90\fad(300,200)}{\k58}i{\k21}ke{\k25}na{\k16}in{\k40}da {\k21}da{\k19}me {\k39}nan{\k42}da
+Dialogue: 0,0:02:42.84,0:02:46.62,both,,0,0,0,fx,{\k90\fad(300,200)}{\k80}sen{\k40}sei {\k41}ni {\k41}PON {\k39}PON {\k42}da
+Dialogue: 0,0:02:46.05,0:02:49.98,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Dialogue: 0,0:02:46.05,0:02:49.79,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k61}i{\k21}ke{\k19}na{\k20}in{\k39}da {\k21}da{\k19}me {\k39}nan{\k32}da
+Dialogue: 0,0:02:49.27,0:02:53.11,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k38}NO {\k42}YES {\k36}NO {\k24}ma{\k19}ku{\k21}ra {\k53}NO
+Dialogue: 0,0:02:49.27,0:02:53.00,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k78}sen{\k41}sei {\k38}ni {\k40}PON {\k40}PON {\k36}da
+Dialogue: 0,0:02:52.47,0:02:56.31,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\k58}NO
+Dialogue: 0,0:02:52.47,0:02:56.18,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k61}i{\k21}ke{\k19}na{\k18}in{\k41}da {\k21}da{\k19}me {\k37}nan{\k37}da
+Dialogue: 0,0:02:55.65,0:03:00.16,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k41}YES {\k38}NO {\k42}YES {\k40}NO {\k20}ma{\k19}ku{\k21}ra {\kf120}noNO
+Dialogue: 0,0:02:55.65,0:02:57.90,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k80}sen{\k35}sei
+Dialogue: 0,0:03:00.46,0:03:02.26,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k19}PON {\k24}PON {\k27}SHIT
+Dialogue: 0,0:03:01.25,0:03:02.98,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:02.03,0:03:03.79,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k22}PON {\k22}SHIT
+Dialogue: 0,0:03:02.84,0:03:04.54,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k19}PON {\k21}SHIT
+Dialogue: 0,0:03:03.65,0:03:05.43,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k27}SHIT
+Dialogue: 0,0:03:04.44,0:03:06.17,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:06.88,0:03:08.60,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:03:07.64,0:03:09.42,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k23}PON {\k22}PON {\k23}SHIT
+Dialogue: 0,0:03:08.44,0:03:10.18,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:09.24,0:03:10.99,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:10.02,0:03:11.78,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k22}PON {\k22}SHIT
+Dialogue: 0,0:03:10.83,0:03:12.63,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k23}PON {\k23}PON {\k24}SHIT
+Dialogue: 0,0:03:13.27,0:03:15.00,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:14.04,0:03:15.76,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:03:14.86,0:03:16.60,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:15.63,0:03:17.36,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:16.45,0:03:18.20,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:17.22,0:03:18.96,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:19.66,0:03:21.39,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:20.45,0:03:22.15,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k20}SHIT
+Dialogue: 0,0:03:21.24,0:03:22.95,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:03:22.05,0:03:23.76,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}PON {\k20}PON {\k21}SHIT
+Dialogue: 0,0:03:22.84,0:03:24.59,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}PON {\k21}PON {\k22}SHIT
+Dialogue: 0,0:03:23.64,0:03:25.37,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k21}PON {\k21}PON {\k21}SHIT
+Dialogue: 0,0:03:24.44,0:03:28.26,both,,0,0,0,fx,{\k90\fad(300,200)}{\k61}i{\k21}ke{\k20}na{\k19}in{\k42}da {\k20}da{\k20}me {\k39}nan{\k30}da
+Dialogue: 0,0:03:27.64,0:03:31.45,both,,0,0,0,fx,{\k90\fad(300,200)}{\k83}sen{\k42}sei {\k37}ni {\k41}PON {\k40}PON {\k28}da
