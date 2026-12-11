@@ -1,0 +1,178 @@
+﻿[Script Info]
+Title: Gekkou It's ME!
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: Nemesise
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Meteor,Arial,24,&H006CE692,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:16.45,0:00:18.53,Meteor,,0,0,0,karaoke,{\k34}a{\k34}ta{\k33}shi {\k16}wa {\k34}a{\k17}ta{\k16}shi {\k24}da
+Comment: 0,0:00:18.64,0:00:21.64,Meteor,,0,0,0,karaoke,{\k15}mo{\k18}u {\k15}ma{\k34}yo{\k33}wa{\k34}na{\k16}i {\k34}yo {\k20}do{\k13}n{\k17}na {\k24}to{\k9}ki {\k18}mo
+Comment: 0,0:00:21.79,0:00:23.98,Meteor,,0,0,0,karaoke,{\k33}ki{\k20}ta{\k14}i {\k50}mo {\k34}a{\k14}ko{\k19}ga{\k16}re {\k19}mo
+Comment: 0,0:00:24.29,0:00:25.80,Meteor,,0,0,0,karaoke,{\k9}o{\k8}mo{\k32}ik{\k19}ki{\k10}ri {\k23}HU{\k16}G {\k17}shi{\k17}te
+Comment: 0,0:00:25.96,0:00:27.22,Meteor,,0,0,0,karaoke,{\k20}ma{\k13}e {\k18}wo {\k16}mi{\k16}ru{\k18}n{\k25}da
+Comment: 0,0:00:32.45,0:00:34.41,Meteor,,0,0,0,karaoke,{\k33}ni{\k35}se{\k34}mo{\k16}no? {\k32}ho{\k18}n{\k16}mo{\k12}no?
+Comment: 0,0:00:34.64,0:00:37.26,Meteor,,0,0,0,karaoke,{\k15}so{\k18}n{\k16}na {\k33}ko{\k18}to {\k16}yo{\k33}ri {\k17}mo {\k33}dai{\k17}ji {\k17}na {\k15}mo{\k14}no
+Comment: 0,0:00:37.45,0:00:39.96,Meteor,,0,0,0,karaoke,{\k19}me {\k15}no {\k20}ma{\k15}e {\k15}ni {\k17}i{\k33}ru {\k18}ki{\k16}mi {\k16}no {\k17}e{\k18}ga{\k16}o {\k16}ga
+Comment: 0,0:00:40.15,0:00:43.23,Meteor,,0,0,0,karaoke,{\k32}i{\k33}chi{\k38}ba{\k29}n {\k32}no {\k17}ta{\k16}ka{\k20}ra{\k14}mo{\k17}no {\k17}da{\k17}ka{\k26}ra
+Comment: 0,0:00:43.29,0:00:45.77,Meteor,,0,0,0,karaoke,{\k16}ka{\k17}ke{\k17}nu{\k26}ke{\k25}ru {\k33}ze {\k18}zen{\k16}shi{\k16}n {\k23}zen{\k19}ryo{\k7}ku {\k15}de
+Comment: 0,0:00:45.98,0:00:48.04,Meteor,,0,0,0,karaoke,{\k14}chi{\k17}ka{\k18}ra {\k18}no {\k7}tsu{\k26}bo{\k14}mi {\k19}to{\k9}ki{\k23}ha{\k16}na{\k25}te
+Comment: 0,0:00:48.63,0:00:51.10,Meteor,,0,0,0,karaoke,{\k16}mu{\k17}ga{\k19}mu{\k25}chu{\k24}u {\k32}de {\k15}ta{\k18}no{\k16}shi{\k25}n{\k26}ja{\k14}e
+Comment: 0,0:00:51.28,0:00:53.61,Meteor,,0,0,0,karaoke,{\k18}ic{\k12}cho{\k6}ku{\k14}sen {\k26}ki{\k27}rat{\k16}to {\k15}sa{\k19}ki{\k14}ho{\k18}ko{\k48}re
+Comment: 0,0:00:54.12,0:00:56.09,Meteor,,0,0,0,karaoke,{\k35}su{\k32}ki {\k32}da{\k19}ka{\k18}ra {\k15}su{\k46}ki
+Comment: 0,0:00:56.30,0:00:59.00,Meteor,,0,0,0,karaoke,{\k17}SI{\k50}M{\k17}P{\k32}LE {\k18}na {\k32}ko{\k17}ta{\k17}e {\k18}de {\k15}su{\k16}su{\k21}me!
+Comment: 0,0:00:59.14,0:01:01.28,Meteor,,0,0,0,karaoke,{\k33}i{\k32}tsu{\k33}dat{\k33}te {\k18}ma{\k16}bu{\k17}shi{\k32}ku
+Comment: 0,0:01:01.46,0:01:04.15,Meteor,,0,0,0,karaoke,{\k17}a{\k17}ta{\k16}shi {\k17}wa {\k16}a{\k34}tash' {\k16}no {\k17}o{\k34}mo{\k16}u {\k33}ma{\k36}ma
+Comment: 0,0:01:04.46,0:01:06.69,Meteor,,0,0,0,karaoke,{\k15}na{\k18}ga{\k17}re{\k16}bo{\k18}shi {\k16}mi{\k18}ta{\k31}i {\k17}ni {\k32}byun{\k25}byun
+Comment: 0,0:01:06.79,0:01:09.43,Meteor,,0,0,0,karaoke,{\k19}ji{\k15}yu{\k18}u {\k15}ji{\k17}za{\k16}i {\k17}ni {\k27}to{\k6}tsu{\kf114}gek'!
+Comment: 0,0:01:09.80,0:01:10.75,Meteor,,0,0,0,karaoke,{\k24}sa{\k24}i{\k17}kyo{\k30}u!
+Comment: 0,0:01:10.76,0:01:11.06,Sample KM [Choir],,0,0,0,karaoke,{\k25}YES!
+Comment: 0,0:01:11.14,0:01:12.02,Meteor,,0,0,0,karaoke,{\k22}sa{\k27}i{\k16}ko{\k23}u!
+Comment: 0,0:01:12.10,0:01:12.42,Sample KM [Choir],,0,0,0,karaoke,{\k29}YES!
+Comment: 0,0:01:12.32,0:01:15.01,Meteor,,0,0,0,karaoke,{\k15}mu{\k16}te{\k16}ki {\k18}no {\k16}u{\k17}ta {\k15}no {\k20}a{\k31}ji {\k17}shi{\k16}bi{\k17}re{\k32}rus{\k23}sho?
+Comment: 0,0:01:15.11,0:01:16.03,Meteor,,0,0,0,karaoke,{\k27}HEA{\k24}R{\k18}T {\k23}ni
+Comment: 0,0:01:16.12,0:01:16.33,Sample KM [Choir],,0,0,0,karaoke,{\k25}YES!
+Comment: 0,0:01:16.45,0:01:17.32,Meteor,,0,0,0,karaoke,{\k24}DI{\k27}REC{\k18}T {\k18}ni
+Comment: 0,0:01:17.47,0:01:17.79,Sample KM [Choir],,0,0,0,karaoke,{\k35}YES!
+Comment: 0,0:01:17.62,0:01:18.26,Meteor,,0,0,0,karaoke,{\k17}ko{\k18}re {\k15}ko{\k14}so
+Comment: 0,0:01:18.29,0:01:21.45,Meteor,,0,0,0,karaoke,{\k33}a{\k17}ta{\k18}shi {\k32}O{\k17}N{\k16}L{\k18}Y {\k47}no {\k35}ki{\k16}ra{\k16}ki{\k18}ra {\k33}da!
+Comment: 0,0:01:21.46,0:01:21.88,Sample KM [Choir],,0,0,0,karaoke,{\k42}YEAH
+Comment: 0,0:01:32.46,0:01:34.52,Meteor,,0,0,0,karaoke,{\k33}a{\k33}ta{\k34}shi {\k26}wa {\k25}a{\k18}ta{\k15}shi {\k22}da
+Comment: 0,0:01:34.62,0:01:37.69,Meteor,,0,0,0,karaoke,{\k15}me {\k20}wo {\k16}sa{\k35}ma{\k33}se {\k33}ko{\k17}ko{\k33}ro {\k16}no {\k15}so{\k18}ko {\k35}ka{\k21}ra
+Comment: 0,0:01:37.80,0:01:40.00,Meteor,,0,0,0,karaoke,{\k34}i{\k18}chi {\k21}M{\k44}I{\k33}C{\k17}RO {\k14}da{\k21}t{\k18}te
+Comment: 0,0:01:40.30,0:01:41.84,Meteor,,0,0,0,karaoke,{\k15}ki{\k16}mi {\k22}no {\k13}ki{\k19}mo{\k13}chi {\k16}mu{\k19}da {\k21}ni
+Comment: 0,0:01:41.95,0:01:43.22,Meteor,,0,0,0,karaoke,{\k33}nan{\k18}te {\k16}shi{\k17}na{\k18}i {\k25}yo
+Comment: 0,0:01:48.46,0:01:50.49,Meteor,,0,0,0,karaoke,{\k33}o{\k33}chi{\k34}ko{\k18}n {\k34}dat{\k15}te {\k16}i{\k20}i
+Comment: 0,0:01:48.22,0:01:48.86,Sample KM [Choir],,0,0,0,karaoke,{\k64}AH
+Comment: 0,0:01:50.64,0:01:53.29,Meteor,,0,0,0,karaoke,{\k15}so{\k17}re {\k17}mo {\k33}chi{\k17}ka{\k18}ra {\k31}ni {\k17}ka{\k33}e{\k18}ra{\k15}re{\k19}ru {\k15}sa
+Comment: 0,0:01:53.46,0:01:53.82,Sample KM [Choir],,0,0,0,karaoke,{\k18}EH {\k18}HE
+Comment: 0,0:01:53.81,0:01:55.96,Meteor,,0,0,0,karaoke,{\k31}zet{\k17}ta{\k18}i {\k33}mi{\k17}ka{\k17}ta {\k16}no {\k16}ya{\k17}sa{\k17}shi{\k16}sa
+Comment: 0,0:01:56.12,0:01:59.22,Meteor,,0,0,0,karaoke,{\k34}tsu{\k35}yo{\k31}ku {\k35}ryou{\k31}te {\k19}wo {\k17}ha{\k17}na{\k14}sa{\k18}na{\k16}i {\k18}ka{\k25}ra
+Comment: 0,0:01:59.28,0:02:01.77,Meteor,,0,0,0,karaoke,{\k18}ma{\k16}ke{\k17}na{\k31}i{\k20}n {\k33}da {\k17}ko{\k17}no {\k16}o{\k26}mo{\k24}i {\k14}wa
+Comment: 0,0:02:01.95,0:02:04.02,Meteor,,0,0,0,karaoke,{\k18}do{\k18}ki{\k13}do{\k27}ki {\k26}to {\k16}SE{\k16}T {\k17}ni {\k16}na{\k19}t{\k21}te
+Comment: 0,0:02:04.62,0:02:07.08,Meteor,,0,0,0,karaoke,{\k17}o{\k17}wa{\k16}ra{\k22}na{\k28}in {\k34}da {\k16}mo{\k19}no{\k16}ga{\k25}ta{\k25}ri {\k11}wa
+Comment: 0,0:02:07.28,0:02:09.76,Meteor,,0,0,0,karaoke,{\k18}don{\k16}na {\k19}ya{\k22}mi {\k25}ya {\k19}mo {\k15}ki{\k18}ri{\k17}sa{\k15}i{\k64}te
+Comment: 0,0:02:10.11,0:02:12.09,Meteor,,0,0,0,karaoke,{\k37}shi{\k32}n{\k34}ji{\k16}ra{\k18}re{\k15}ru {\k46}yo
+Comment: 0,0:02:12.30,0:02:15.09,Meteor,,0,0,0,karaoke,{\k16}da{\k49}t{\k17}te {\k24}ko{\k10}n{\k17}na {\k33}ni {\k10}mo {\k24}a{\k16}tsu{\k34}in{\k29}da
+Comment: 0,0:02:15.13,0:02:17.22,Meteor,,0,0,0,karaoke,{\k32}is{\k34}sai {\k33}gas{\k34}sai {\k17}ma{\k16}bu{\k17}shi{\k26}ku
+Comment: 0,0:02:17.45,0:02:20.16,Meteor,,0,0,0,karaoke,{\k18}a{\k17}ta{\k17}shi {\k15}wa {\k18}a{\k33}tash' {\k15}no {\k19}no{\k33}zo{\k16}mu {\k34}ma{\k36}ma
+Comment: 0,0:02:20.45,0:02:22.64,Meteor,,0,0,0,karaoke,{\k18}to{\k17}ma{\k19}ra{\k14}na{\k17}i {\k17}to{\k16}me{\k33}ra{\k17}re{\k33}nai {\k18}sa
+Comment: 0,0:02:22.77,0:02:25.77,Meteor,,0,0,0,karaoke,{\k19}ka{\k17}ga{\k20}ya{\k15}ki {\k15}no {\k17}a{\k17}ra{\k33}shi {\kf147}he
+Comment: 0,0:02:26.46,0:02:28.02,Meteor,,0,0,0,karaoke,{\k34}a{\k32}ku {\k34}wa {\k17}to {\k16}ko{\k23}ton
+Comment: 0,0:02:28.12,0:02:29.17,Meteor,,0,0,0,karaoke,{\k22}ke{\k12}chi{\k19}ra{\k14}shi{\k18}te {\k20}yar'
+Comment: 0,0:02:29.28,0:02:32.16,Meteor,,0,0,0,karaoke,{\k37}ME{\k14}TE{\k33}OR {\k34}sen{\k33}puu {\k18}ma{\k15}ki{\k18}o{\k16}ko{\k18}shi {\k15}cha{\k18}u {\k19}ze
+Comment: 0,0:02:32.28,0:02:34.69,Meteor,,0,0,0,karaoke,{\k18}mo{\k30}u {\k20}ni{\k17}do{\k25}to {\k26}me {\k16}wa {\k22}so{\k28}ra{\k16}sa{\k23}nai
+Comment: 0,0:02:34.96,0:02:36.48,Meteor,,0,0,0,karaoke,{\k17}ki{\k26}mi {\k25}wo {\k15}ma{\k28}mo{\k23}ru {\k18}yo
+Comment: 0,0:02:36.48,0:02:38.04,Meteor,,0,0,0,karaoke,{\k33}i{\k16}tsu{\k16}de{\k16}mo {\k19}do{\k15}ko {\k18}de{\k23}mo
+Comment: 0,0:02:40.14,0:02:40.83,Sample KM [Choir],,0,0,0,karaoke,{\k69}WOW!
+Comment: 0,0:02:45.81,0:02:50.77,Meteor,,0,0,0,karaoke,{\k33}kon{\k33}na {\k16}ni {\k17}mo {\k17}shi{\k33}a{\k36}wa{\k32}se {\k35}nan {\kf244}da
+Comment: 0,0:02:51.12,0:02:54.76,Meteor,,0,0,0,karaoke,{\k34}mou {\k34}dai{\k33}jou{\k16}bu {\k35}da {\k35}ne {\k32}a{\k33}ta{\kf112}shi
+Comment: 0,0:02:54.95,0:02:56.17,Meteor,,0,0,0,karaoke,{\k35}is{\k15}sho {\k15}ni {\k19}i{\k38}kou
+Comment: 0,0:02:56.47,0:02:58.60,Meteor,,0,0,0,karaoke,{\k32}mak{\k33}kou{\k35}shou{\k32}bu {\k19}ma{\k16}bu{\k16}shi{\k30}ku
+Comment: 0,0:02:58.79,0:03:01.59,Meteor,,0,0,0,karaoke,{\k17}a{\k18}ta{\k17}shi {\k16}wa {\k16}a{\k32}tash' {\k17}no {\k18}o{\k34}mo{\k16}u {\k33}ma{\k46}ma
+Comment: 0,0:03:01.79,0:03:04.09,Meteor,,0,0,0,karaoke,{\k18}na{\k15}ga{\k16}re{\k18}bo{\k16}shi {\k17}mi{\k18}ta{\k32}i {\k17}ni {\k34}byun{\k29}byun
+Comment: 0,0:03:04.12,0:03:06.78,Meteor,,0,0,0,karaoke,{\k16}ji{\k17}yu{\k18}u {\k16}ji{\k17}za{\k17}i {\k16}ni {\k29}to{\k6}tsu{\kf114}gek'!
+Comment: 0,0:03:07.13,0:03:08.10,Meteor,,0,0,0,karaoke,{\k26}sa{\k24}i{\k16}kyo{\k31}u!
+Comment: 0,0:03:08.10,0:03:08.41,Sample KM [Choir],,0,0,0,karaoke,{\k31}YES!
+Comment: 0,0:03:08.46,0:03:09.39,Meteor,,0,0,0,karaoke,{\k25}sa{\k24}i{\k18}ko{\k26}u!
+Comment: 0,0:03:09.45,0:03:09.91,Sample KM [Choir],,0,0,0,karaoke,{\k46}YES!
+Comment: 0,0:03:09.66,0:03:12.38,Meteor,,0,0,0,karaoke,{\k14}mu{\k17}te{\k16}ki {\k16}no {\k17}u{\k16}ta {\k17}no {\k21}a{\k31}ji {\k16}shi{\k16}bi{\k17}re{\k32}rus{\k26}sho?
+Comment: 0,0:03:12.45,0:03:13.39,Meteor,,0,0,0,karaoke,{\k25}HEA{\k26}R{\k18}T {\k25}ni
+Comment: 0,0:03:13.46,0:03:13.77,Sample KM [Choir],,0,0,0,karaoke,{\k31}YES!
+Comment: 0,0:03:13.77,0:03:14.68,Meteor,,0,0,0,karaoke,{\k26}DI{\k27}REC{\k17}T {\k21}ni
+Comment: 0,0:03:14.78,0:03:15.12,Sample KM [Choir],,0,0,0,karaoke,{\k34}YES!
+Comment: 0,0:03:14.99,0:03:15.59,Meteor,,0,0,0,karaoke,{\k14}ko{\k18}re {\k17}ko{\k11}so
+Comment: 0,0:03:15.61,0:03:18.71,Meteor,,0,0,0,karaoke,{\k35}a{\k18}ta{\k15}shi {\k32}O{\k18}N{\k15}L{\k19}Y {\k51}no {\k32}ki{\k14}ra{\k20}ki{\k16}ra {\k25}da
+Comment: 0,0:03:18.95,0:03:21.60,Meteor,,0,0,0,karaoke,{\k27}de{\k8}ki{\k17}ta{\k17}te {\k15}i{\k25}ma {\k10}su{\k14}gu {\k34}o{\k17}to{\k18}do{\k13}ke{\k50}mass'
+Comment: 0,0:03:21.46,0:03:22.00,Sample KM [Choir],,0,0,0,karaoke,{\k54}YEAH
+Dialogue: 0,0:00:15.55,0:00:18.73,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k34}a{\k34}ta{\k33}shi {\k16}wa {\k34}a{\k17}ta{\k16}shi {\k24}da
+Dialogue: 0,0:00:17.74,0:00:21.84,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}mo{\k18}u {\k15}ma{\k34}yo{\k33}wa{\k34}na{\k16}i {\k34}yo {\k20}do{\k13}n{\k17}na {\k24}to{\k9}ki {\k18}mo
+Dialogue: 0,0:00:20.89,0:00:24.18,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ki{\k20}ta{\k14}i {\k50}mo {\k34}a{\k14}ko{\k19}ga{\k16}re {\k19}mo
+Dialogue: 0,0:00:23.39,0:00:26.00,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k9}o{\k8}mo{\k32}ik{\k19}ki{\k10}ri {\k23}HU{\k16}G {\k17}shi{\k17}te
+Dialogue: 0,0:00:25.06,0:00:27.42,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ma{\k13}e {\k18}wo {\k16}mi{\k16}ru{\k18}n{\k25}da
+Dialogue: 0,0:00:31.55,0:00:34.61,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ni{\k35}se{\k34}mo{\k16}no? {\k32}ho{\k18}n{\k16}mo{\k12}no?
+Dialogue: 0,0:00:33.74,0:00:37.46,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}so{\k18}n{\k16}na {\k33}ko{\k18}to {\k16}yo{\k33}ri {\k17}mo {\k33}dai{\k17}ji {\k17}na {\k15}mo{\k14}no
+Dialogue: 0,0:00:36.55,0:00:40.16,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k19}me {\k15}no {\k20}ma{\k15}e {\k15}ni {\k17}i{\k33}ru {\k18}ki{\k16}mi {\k16}no {\k17}e{\k18}ga{\k16}o {\k16}ga
+Dialogue: 0,0:00:39.25,0:00:43.43,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k32}i{\k33}chi{\k38}ba{\k29}n {\k32}no {\k17}ta{\k16}ka{\k20}ra{\k14}mo{\k17}no {\k17}da{\k17}ka{\k26}ra
+Dialogue: 0,0:00:42.39,0:00:45.97,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ka{\k17}ke{\k17}nu{\k26}ke{\k25}ru {\k33}ze {\k18}zen{\k16}shi{\k16}n {\k23}zen{\k19}ryo{\k7}ku {\k15}de
+Dialogue: 0,0:00:45.08,0:00:48.24,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k14}chi{\k17}ka{\k18}ra {\k18}no {\k7}tsu{\k26}bo{\k14}mi {\k19}to{\k9}ki{\k23}ha{\k16}na{\k25}te
+Dialogue: 0,0:00:47.73,0:00:51.30,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k16}mu{\k17}ga{\k19}mu{\k25}chu{\k24}u {\k32}de {\k15}ta{\k18}no{\k16}shi{\k25}n{\k26}ja{\k14}e
+Dialogue: 0,0:00:50.38,0:00:53.81,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ic{\k12}cho{\k6}ku{\k14}sen {\k26}ki{\k27}rat{\k16}to {\k15}sa{\k19}ki{\k14}ho{\k18}ko{\k48}re
+Dialogue: 0,0:00:53.22,0:00:56.29,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k35}su{\k32}ki {\k32}da{\k19}ka{\k18}ra {\k15}su{\k46}ki
+Dialogue: 0,0:00:55.40,0:00:59.20,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}SI{\k50}M{\k17}P{\k32}LE {\k18}na {\k32}ko{\k17}ta{\k17}e {\k18}de {\k15}su{\k16}su{\k21}me!
+Dialogue: 0,0:00:58.24,0:01:01.48,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}i{\k32}tsu{\k33}dat{\k33}te {\k18}ma{\k16}bu{\k17}shi{\k32}ku
+Dialogue: 0,0:01:00.56,0:01:04.35,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k17}ta{\k16}shi {\k17}wa {\k16}a{\k34}tash' {\k16}no {\k17}o{\k34}mo{\k16}u {\k33}ma{\k36}ma
+Dialogue: 0,0:01:03.56,0:01:06.89,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}na{\k18}ga{\k17}re{\k16}bo{\k18}shi {\k16}mi{\k18}ta{\k31}i {\k17}ni {\k32}byun{\k25}byun
+Dialogue: 0,0:01:05.89,0:01:09.63,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ji{\k15}yu{\k18}u {\k15}ji{\k17}za{\k16}i {\k17}ni {\k27}to{\k6}tsu{\kf114}gek'!
+Dialogue: 0,0:01:08.90,0:01:10.95,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k24}sa{\k24}i{\k17}kyo{\k30}u!
+Dialogue: 0,0:01:09.86,0:01:11.26,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}YES!
+Dialogue: 0,0:01:10.24,0:01:12.22,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k22}sa{\k27}i{\k16}ko{\k23}u!
+Dialogue: 0,0:01:11.20,0:01:12.62,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k29}YES!
+Dialogue: 0,0:01:11.42,0:01:15.21,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}mu{\k16}te{\k16}ki {\k18}no {\k16}u{\k17}ta {\k15}no {\k20}a{\k31}ji {\k17}shi{\k16}bi{\k17}re{\k32}rus{\k23}sho?
+Dialogue: 0,0:01:14.21,0:01:16.23,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k27}HEA{\k24}R{\k18}T {\k23}ni
+Dialogue: 0,0:01:15.22,0:01:16.53,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}YES!
+Dialogue: 0,0:01:15.55,0:01:17.52,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k24}DI{\k27}REC{\k18}T {\k18}ni
+Dialogue: 0,0:01:16.57,0:01:17.99,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k35}YES!
+Dialogue: 0,0:01:16.72,0:01:18.46,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ko{\k18}re {\k15}ko{\k14}so
+Dialogue: 0,0:01:17.39,0:01:21.65,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}a{\k17}ta{\k18}shi {\k32}O{\k17}N{\k16}L{\k18}Y {\k47}no {\k35}ki{\k16}ra{\k16}ki{\k18}ra {\k33}da!
+Dialogue: 0,0:01:20.56,0:01:22.08,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k42}YEAH
+Dialogue: 0,0:01:31.56,0:01:34.72,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}a{\k33}ta{\k34}shi {\k26}wa {\k25}a{\k18}ta{\k15}shi {\k22}da
+Dialogue: 0,0:01:33.72,0:01:37.89,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}me {\k20}wo {\k16}sa{\k35}ma{\k33}se {\k33}ko{\k17}ko{\k33}ro {\k16}no {\k15}so{\k18}ko {\k35}ka{\k21}ra
+Dialogue: 0,0:01:36.90,0:01:40.20,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k34}i{\k18}chi {\k21}M{\k44}I{\k33}C{\k17}RO {\k14}da{\k21}t{\k18}te
+Dialogue: 0,0:01:39.40,0:01:42.04,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ki{\k16}mi {\k22}no {\k13}ki{\k19}mo{\k13}chi {\k16}mu{\k19}da {\k21}ni
+Dialogue: 0,0:01:41.05,0:01:43.42,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}nan{\k18}te {\k16}shi{\k17}na{\k18}i {\k25}yo
+Dialogue: 0,0:01:47.56,0:01:50.69,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}o{\k33}chi{\k34}ko{\k18}n {\k34}dat{\k15}te {\k16}i{\k20}i
+Dialogue: 0,0:01:47.32,0:01:49.06,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k64}AH
+Dialogue: 0,0:01:49.74,0:01:53.49,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k15}so{\k17}re {\k17}mo {\k33}chi{\k17}ka{\k18}ra {\k31}ni {\k17}ka{\k33}e{\k18}ra{\k15}re{\k19}ru {\k15}sa
+Dialogue: 0,0:01:52.56,0:01:54.02,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k18}EH {\k18}HE
+Dialogue: 0,0:01:52.91,0:01:56.16,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k31}zet{\k17}ta{\k18}i {\k33}mi{\k17}ka{\k17}ta {\k16}no {\k16}ya{\k17}sa{\k17}shi{\k16}sa
+Dialogue: 0,0:01:55.22,0:01:59.42,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k34}tsu{\k35}yo{\k31}ku {\k35}ryou{\k31}te {\k19}wo {\k17}ha{\k17}na{\k14}sa{\k18}na{\k16}i {\k18}ka{\k25}ra
+Dialogue: 0,0:01:58.38,0:02:01.97,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ma{\k16}ke{\k17}na{\k31}i{\k20}n {\k33}da {\k17}ko{\k17}no {\k16}o{\k26}mo{\k24}i {\k14}wa
+Dialogue: 0,0:02:01.05,0:02:04.22,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}do{\k18}ki{\k13}do{\k27}ki {\k26}to {\k16}SE{\k16}T {\k17}ni {\k16}na{\k19}t{\k21}te
+Dialogue: 0,0:02:03.72,0:02:07.28,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}o{\k17}wa{\k16}ra{\k22}na{\k28}in {\k34}da {\k16}mo{\k19}no{\k16}ga{\k25}ta{\k25}ri {\k11}wa
+Dialogue: 0,0:02:06.38,0:02:09.96,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}don{\k16}na {\k19}ya{\k22}mi {\k25}ya {\k19}mo {\k15}ki{\k18}ri{\k17}sa{\k15}i{\k64}te
+Dialogue: 0,0:02:09.21,0:02:12.29,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k37}shi{\k32}n{\k34}ji{\k16}ra{\k18}re{\k15}ru {\k46}yo
+Dialogue: 0,0:02:11.40,0:02:15.29,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k16}da{\k49}t{\k17}te {\k24}ko{\k10}n{\k17}na {\k33}ni {\k10}mo {\k24}a{\k16}tsu{\k34}in{\k29}da
+Dialogue: 0,0:02:14.23,0:02:17.42,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k32}is{\k34}sai {\k33}gas{\k34}sai {\k17}ma{\k16}bu{\k17}shi{\k26}ku
+Dialogue: 0,0:02:16.55,0:02:20.36,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}a{\k17}ta{\k17}shi {\k15}wa {\k18}a{\k33}tash' {\k15}no {\k19}no{\k33}zo{\k16}mu {\k34}ma{\k36}ma
+Dialogue: 0,0:02:19.55,0:02:22.84,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}to{\k17}ma{\k19}ra{\k14}na{\k17}i {\k17}to{\k16}me{\k33}ra{\k17}re{\k33}nai {\k18}sa
+Dialogue: 0,0:02:21.87,0:02:25.97,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k17}ga{\k20}ya{\k15}ki {\k15}no {\k17}a{\k17}ra{\k33}shi {\kf147}he
+Dialogue: 0,0:02:25.56,0:02:28.22,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k34}a{\k32}ku {\k34}wa {\k17}to {\k16}ko{\k23}ton
+Dialogue: 0,0:02:27.22,0:02:29.37,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ke{\k12}chi{\k19}ra{\k14}shi{\k18}te {\k20}yar'
+Dialogue: 0,0:02:28.38,0:02:32.36,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k37}ME{\k14}TE{\k33}OR {\k34}sen{\k33}puu {\k18}ma{\k15}ki{\k18}o{\k16}ko{\k18}shi {\k15}cha{\k18}u {\k19}ze
+Dialogue: 0,0:02:31.38,0:02:34.89,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}mo{\k30}u {\k20}ni{\k17}do{\k25}to {\k26}me {\k16}wa {\k22}so{\k28}ra{\k16}sa{\k23}nai
+Dialogue: 0,0:02:34.06,0:02:36.68,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ki{\k26}mi {\k25}wo {\k15}ma{\k28}mo{\k23}ru {\k18}yo
+Dialogue: 0,0:02:35.58,0:02:38.24,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}i{\k16}tsu{\k16}de{\k16}mo {\k19}do{\k15}ko {\k18}de{\k23}mo
+Dialogue: 0,0:02:39.24,0:02:41.03,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k69}WOW!
+Dialogue: 0,0:02:44.91,0:02:50.97,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k33}kon{\k33}na {\k16}ni {\k17}mo {\k17}shi{\k33}a{\k36}wa{\k32}se {\k35}nan {\kf244}da
+Dialogue: 0,0:02:50.22,0:02:54.96,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k34}mou {\k34}dai{\k33}jou{\k16}bu {\k35}da {\k35}ne {\k32}a{\k33}ta{\kf112}shi
+Dialogue: 0,0:02:54.05,0:02:56.37,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k35}is{\k15}sho {\k15}ni {\k19}i{\k38}kou
+Dialogue: 0,0:02:55.57,0:02:58.80,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k32}mak{\k33}kou{\k35}shou{\k32}bu {\k19}ma{\k16}bu{\k16}shi{\k30}ku
+Dialogue: 0,0:02:57.89,0:03:01.79,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k18}ta{\k17}shi {\k16}wa {\k16}a{\k32}tash' {\k17}no {\k18}o{\k34}mo{\k16}u {\k33}ma{\k46}ma
+Dialogue: 0,0:03:00.89,0:03:04.29,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k18}na{\k15}ga{\k16}re{\k18}bo{\k16}shi {\k17}mi{\k18}ta{\k32}i {\k17}ni {\k34}byun{\k29}byun
+Dialogue: 0,0:03:03.22,0:03:06.98,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ji{\k17}yu{\k18}u {\k16}ji{\k17}za{\k17}i {\k16}ni {\k29}to{\k6}tsu{\kf114}gek'!
+Dialogue: 0,0:03:06.23,0:03:08.30,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k26}sa{\k24}i{\k16}kyo{\k31}u!
+Dialogue: 0,0:03:07.20,0:03:08.61,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k31}YES!
+Dialogue: 0,0:03:07.56,0:03:09.59,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k25}sa{\k24}i{\k18}ko{\k26}u!
+Dialogue: 0,0:03:08.55,0:03:10.11,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k46}YES!
+Dialogue: 0,0:03:08.76,0:03:12.58,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k14}mu{\k17}te{\k16}ki {\k16}no {\k17}u{\k16}ta {\k17}no {\k21}a{\k31}ji {\k16}shi{\k16}bi{\k17}re{\k32}rus{\k26}sho?
+Dialogue: 0,0:03:11.55,0:03:13.59,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k25}HEA{\k26}R{\k18}T {\k25}ni
+Dialogue: 0,0:03:12.56,0:03:13.97,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k31}YES!
+Dialogue: 0,0:03:12.87,0:03:14.88,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k26}DI{\k27}REC{\k17}T {\k21}ni
+Dialogue: 0,0:03:13.88,0:03:15.32,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k34}YES!
+Dialogue: 0,0:03:14.09,0:03:15.79,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k14}ko{\k18}re {\k17}ko{\k11}so
+Dialogue: 0,0:03:14.71,0:03:18.91,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k35}a{\k18}ta{\k15}shi {\k32}O{\k18}N{\k15}L{\k19}Y {\k51}no {\k32}ki{\k14}ra{\k20}ki{\k16}ra {\k25}da
+Dialogue: 0,0:03:18.05,0:03:21.80,Meteor,,0,0,0,fx,{\k90\fad(300,200)}{\k27}de{\k8}ki{\k17}ta{\k17}te {\k15}i{\k25}ma {\k10}su{\k14}gu {\k34}o{\k17}to{\k18}do{\k13}ke{\k50}mass'
+Dialogue: 0,0:03:20.56,0:03:22.20,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k54}YEAH
