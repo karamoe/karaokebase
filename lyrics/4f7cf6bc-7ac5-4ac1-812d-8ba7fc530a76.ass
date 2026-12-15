@@ -1,0 +1,166 @@
+﻿[Script Info]
+Title: Kurari to Bright
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+YCbCr Matrix: TV.709
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Aurora,Arial,24,&H00FFFFFF,&H009D5BFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Shion,Arial,24,&H00FFFFFF,&H0098989C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: AuroraChoir,Arial,24,&H009D5BFF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:13.37,0:00:14.37,AuroraChoir,,0,0,0,karaoke,{\k34}Glow {\k32}and {\k34}go
+Comment: 0,0:00:14.89,0:00:17.98,Aurora,,0,0,0,karaoke,{\k21}ho{\k67}ra {\k21}i{\k64}ma {\k19}fu{\k23}ri{\k11}ka{\k33}et{\k22}ta{\k28}ra
+Comment: 0,0:00:18.33,0:00:20.75,Aurora,,0,0,0,karaoke,{\k23}ha{\k21}na {\k22}ga {\k21}sa{\k20}ku {\k23}you {\k10}na {\k32}e{\k21}ga{\k49}o
+Comment: 0,0:00:20.90,0:00:21.66,AuroraChoir,,0,0,0,karaoke,{\k22}hi{\k32}kat{\k22}ta
+Comment: 0,0:00:21.76,0:00:24.97,Aurora,,0,0,0,karaoke,{\k22}da{\k64}re{\k21}mo {\k64}ga {\k24}mi {\k17}ni {\k15}hi{\k29}me{\k24}te{\k41}ru
+Comment: 0,0:00:25.18,0:00:27.54,Aurora,,0,0,0,karaoke,{\k6}tsu{\k17}bo{\k22}mi {\k19}ni {\k21}ki{\k20}zu{\k24}i{\k13}te{\k32}na{\k21}i {\k41}no
+Comment: 0,0:00:27.13,0:00:28.85,AuroraChoir,,0,0,0,karaoke,{\k41}kai{\k43}ka {\k35}ze{\k32}n{\k21}ya
+Comment: 0,0:00:28.85,0:00:30.23,AuroraChoir,,0,0,0,karaoke,{\k42}ku{\k42}ra{\k54}ri
+Comment: 0,0:00:30.11,0:00:32.81,Aurora,,0,0,0,karaoke,{\k23}hon{\k19}no {\k22}cho{\k11}t{\k32}to {\k25}PO{\k17}W{\k23}DE{\k21}R {\k23}no{\k20}se{\k10}ta{\k24}ra
+Comment: 0,0:00:32.86,0:00:35.48,Aurora,,0,0,0,karaoke,{\k27}SHE{\k21}AR {\k10}na {\k32}ma{\k21}ho{\k65}u {\k13}ka{\k10}ka{\k63}ru
+Comment: 0,0:00:35.67,0:00:37.18,AuroraChoir,,0,0,0,karaoke,{\k44}ku{\k43}ra{\k64}ri
+Comment: 0,0:00:37.00,0:00:39.11,Aurora,,0,0,0,karaoke,{\k20}de{\k21}mo {\k22}so{\k20}re {\k23}wa {\k21}yu{\k21}ru{\k22}gi{\k21}na{\k20}i
+Comment: 0,0:00:39.11,0:00:42.61,Aurora,,0,0,0,karaoke,{\k23}ki{\k9}mi {\k22}ga {\k10}mo{\k20}tsu {\k24}ka{\k11}ga{\k19}ya{\k10}ki {\k23}no {\kf179}SHINE
+Comment: 0,0:00:42.74,0:00:44.09,AuroraChoir,,0,0,0,karaoke,{\k23}me{\k23}za{\k22}me{\k20}te{\k20}ku {\k27}yo
+Comment: 0,0:00:44.26,0:00:46.38,Aurora,,0,0,0,karaoke,{\k66}nee {\k19}u{\k23}bat{\k11}te {\k33}HE{\k20}AR{\k40}T
+Comment: 0,0:00:46.62,0:00:49.74,Aurora,,0,0,0,karaoke,{\k21}a{\k22}ri{\k10}no{\k32}ma{\k22}ma {\k64}no {\k18}u{\k25}tsu{\k11}ku{\k32}shi{\k23}sa {\k32}de
+Comment: 0,0:00:49.63,0:00:51.29,Aurora,,0,0,0,karaoke,{\k21}min{\k22}na {\k21}wo {\k22}ku{\k21}gi{\k20}zu{\k39}ke
+Comment: 0,0:00:51.14,0:00:53.18,Aurora,,0,0,0,karaoke,{\k60}nee {\k25}so{\k20}no {\k13}hi{\k30}ka{\k20}ri {\k36}wo
+Comment: 0,0:00:53.47,0:00:56.82,Aurora,,0,0,0,karaoke,{\k23}ma{\k17}bu{\k15}shi{\k28}sa {\k26}wo {\k21}ma{\k21}ru{\k22}go{\k20}to {\k30}ai{\k34}shi{\k21}cha{\k57}o
+Comment: 0,0:00:56.47,0:00:59.39,Aurora,,0,0,0,karaoke,{\k23}kyou {\k21}ka{\k22}ra {\k21}LO{\k18}VE {\k24}shi{\k20}te{\kf143}kou
+Comment: 0,0:00:59.90,0:01:01.40,Aurora,,0,0,0,karaoke,{\k13}da{\k11}re {\k10}ni {\k30}mo {\k13}ki{\k10}mi {\k15}ni {\k48}mo
+Comment: 0,0:01:03.32,0:01:04.84,Aurora,,0,0,0,karaoke,{\k14}ha{\k9}na {\k12}ni {\k32}mo {\k10}wa{\k13}ta{\k8}shi {\k54}mo
+Comment: 0,0:01:06.75,0:01:08.15,Aurora,,0,0,0,karaoke,{\k10}ku{\k14}ra{\k11}ri {\k32}to {\k8}B{\k13}RI{\k11}GH{\k41}T
+Comment: 0,0:01:08.26,0:01:10.04,Aurora,,0,0,0,karaoke,{\k32}do{\k32}kit{\k20}to {\k36}su{\k30}ru {\k28}yo
+Comment: 0,0:01:10.19,0:01:11.57,Aurora,,0,0,0,karaoke,{\k12}ku{\k12}ra{\k10}ri {\k29}to {\k12}B{\k12}RI{\k10}GH{\k41}T
+Comment: 0,0:01:23.63,0:01:24.74,AuroraChoir,,0,0,0,karaoke,{\k38}Glow {\k34}and {\k39}go
+Comment: 0,0:01:25.39,0:01:28.15,Aurora,,0,0,0,karaoke,{\k36}do{\k30}n{\k42}na {\k13}mo{\k9}no {\k21}dat{\k22}te {\k43}i{\k22}i {\k38}no
+Comment: 0,0:01:27.98,0:01:28.80,AuroraChoir,,0,0,0,karaoke,{\k40}En{\k42}joy
+Comment: 0,0:01:28.80,0:01:31.57,Aurora,,0,0,0,karaoke,{\k35}su{\k33}ki {\k40}ga {\k26}zen{\k20}bu {\k22}no {\k42}se{\k22}i{\k37}kai
+Comment: 0,0:01:31.41,0:01:32.26,AuroraChoir,,0,0,0,karaoke,{\k42}So {\k43}right
+Comment: 0,0:01:32.49,0:01:35.62,Aurora,,0,0,0,karaoke,{\k11}a{\k11}ge{\k22}na {\k19}M{\k31}IN{\k33}D {\k42}de {\k13}ku{\k11}su{\k21}mi {\k22}to{\k30}ba{\k34}shi{\k13}te
+Comment: 0,0:01:35.68,0:01:40.57,Aurora,,0,0,0,karaoke,{\k18}Make {\k27}it {\k14}make {\k28}it {\k13}make {\k30}it {\k15}make {\k27}it {\k45}pop{\kf272}~
+Comment: 0,0:01:40.83,0:01:42.96,Aurora,,0,0,0,karaoke,{\k65}nee {\k22}ko{\k21}no {\k10}hi{\k32}za{\k21}shi {\k42}mo
+Comment: 0,0:01:43.20,0:01:46.19,Aurora,,0,0,0,karaoke,{\k20}sou {\k21}HI{\k13}GH{\k32}LI{\k20}GH{\k64}T {\k22}mi{\k22}ka{\k12}ta {\k30}ni {\k22}shi{\k21}te
+Comment: 0,0:01:46.19,0:01:47.88,Aurora,,0,0,0,karaoke,{\k12}ki{\k12}ga{\k19}ru {\k22}ni {\k22}ha{\k19}e{\k22}cha{\k41}o
+Comment: 0,0:01:47.69,0:01:49.72,Aurora,,0,0,0,karaoke,{\k64}nee {\k22}nis{\k23}shi{\k10}n{\k31}ge{\k21}p{\k32}po
+Comment: 0,0:01:50.04,0:01:53.16,Aurora,,0,0,0,karaoke,{\k24}ki{\k19}nou {\k13}yo{\k31}ri {\k21}mo {\k22}su{\k20}te{\k24}ki {\k20}ni {\k21}na{\k12}re{\k31}ta{\k21} na{\k33}ra
+Comment: 0,0:01:53.04,0:01:56.05,Aurora,,0,0,0,karaoke,{\k11}se{\k12}ka{\k21}i {\k23}wa {\k20}LO{\k21}VE {\k22}no {\k21}na{\kf150}ka
+Comment: 0,0:01:56.47,0:01:57.75,Aurora,,0,0,0,karaoke,{\k14}da{\k8}re {\k12}ni {\k31}mo {\k11}ki{\k11}mi {\k11}ni {\k30}mo
+Comment: 0,0:01:59.90,0:02:01.41,Aurora,,0,0,0,karaoke,{\k12}ha{\k9}na {\k11}ni {\k33}mo {\k12}wa{\k11}ta{\k11}shi {\k52}mo
+Comment: 0,0:02:03.33,0:02:04.80,Aurora,,0,0,0,karaoke,{\k13}ku{\k9}ra{\k11}ri {\k31}to {\k11}B{\k12}RI{\k11}GH{\k49}T
+Comment: 0,0:02:04.80,0:02:06.69,Aurora,,0,0,0,karaoke,{\k27}do{\k40}kit{\k22}to {\k30}su{\k34}ru {\k36}yo
+Comment: 0,0:02:06.77,0:02:08.20,Aurora,,0,0,0,karaoke,{\k12}ku{\k10}ra{\k11}ri {\k31}to {\k9}B{\k13}RI{\k9}GH{\k48}T
+Comment: 0,0:02:08.45,0:02:10.07,Aurora,,0,0,0,karaoke,{\k26}i{\k19}nu{\k23}i{\k22}te {\k10}a{\k33}ge{\k29}ru
+Comment: 0,0:02:10.19,0:02:13.41,Aurora,,0,0,0,karaoke,{\k21}mi{\k22}ta {\k21}ko{\k21}to {\k12}no {\k33}na{\k41}i {\k30}so{\k17}n{\k18}na {\k23}mi{\k10}ryo{\k31}ku {\k22}de
+Comment: 0,0:02:13.41,0:02:15.12,AuroraChoir,,0,0,0,karaoke,{\k30}sa{\k35}rat{\k22}to {\k31}bi{\k32}bit{\k21}to
+Comment: 0,0:02:15.25,0:02:18.55,Aurora,,0,0,0,karaoke,{\k31}shit{\k19}ta {\k23}shun{\k31}kan {\k34}ka{\k44}ra {\k19}mi{\k23}su{\k18}go{\k26}se{\k11}na{\k24}i {\k27}yo
+Comment: 0,0:02:18.55,0:02:22.04,Aurora,,0,0,0,karaoke,{\k63}Rea{\k66}dy {\kf220}now
+Comment: 0,0:02:23.96,0:02:25.61,Shion,,0,0,0,karaoke,{\k14}mo{\k10}shi {\k70}mosh' {\k12}bo{\k7}ku {\k12}da{\k10}ke{\k30}do
+Comment: 0,0:02:29.55,0:02:31.04,Shion,,0,0,0,karaoke,{\k12}i{\k12}ma {\k11}ka{\k12}ra {\k19}soc{\k19}chi {\k8}tte {\k16}mo {\k13}i{\k27}i
+Comment: 0,0:02:31.55,0:02:32.35,Aurora,,0,0,0,karaoke,{\k32}Of {\k48}course
+Comment: 0,0:02:32.94,0:02:33.70,Aurora,,0,0,0,karaoke,{\k18}Shi{\k58}on
+Comment: 0,0:03:05.81,0:03:07.10,AuroraChoir,,0,0,0,karaoke,{\k44}ku{\k41}ra{\k44}ri
+Comment: 0,0:03:07.10,0:03:09.87,Aurora,,0,0,0,karaoke,{\k21}to{\k22}ki{\k19}me{\k12}ki {\k32}de {\k22}NU{\k23}A{\k19}N{\k21}CE {\k19}wo {\k33}CHAN{\k34}GE
+Comment: 0,0:03:09.87,0:03:12.54,Aurora,,0,0,0,karaoke,{\k24}u{\k20}ru{\k11}wa{\k33}shi {\k21}wa{\k61}ta{\k14}shi{\k12}ta{\k71}chi
+Comment: 0,0:03:12.67,0:03:13.95,AuroraChoir,,0,0,0,karaoke,{\k42}ku{\k45}ra{\k41}ri
+Comment: 0,0:03:13.95,0:03:16.06,Aurora,,0,0,0,karaoke,{\k22}HE{\k22}RO{\k37}INE {\k27}ni {\k21}nat{\k21}ta {\k24}mi{\k20}ta{\k17}i
+Comment: 0,0:03:16.10,0:03:19.58,Aurora,,0,0,0,karaoke,{\k21}a{\k11}za{\k22}ya{\k11}ka {\k20}ni {\k20}ha{\k14}na {\k18}hi{\k12}ra{\k25}ku {\kf174}SHINE
+Comment: 0,0:03:19.75,0:03:21.13,AuroraChoir,,0,0,0,karaoke,{\k22}me{\k22}za{\k21}me{\k21}te{\k23}ku {\k29}yo
+Comment: 0,0:03:21.43,0:03:22.77,Aurora,,0,0,0,karaoke,{\k24}ki{\k22}ra{\k20}me{\k23}kun{\k19}da {\k26}yo
+Comment: 0,0:03:22.95,0:03:24.99,Aurora,,0,0,0,karaoke,{\k66}nee {\k19}u{\k23}bat{\k11}te {\k33}HE{\k20}AR{\k40}T
+Comment: 0,0:03:25.29,0:03:28.33,Aurora,,0,0,0,karaoke,{\k26}a{\k19}ri{\k13}no{\k31}ma{\k20}ma {\k66}no {\k20}u{\k19}tsu{\k17}ku{\k29}shi{\k22}sa {\k22}de
+Comment: 0,0:03:28.33,0:03:30.02,Aurora,,0,0,0,karaoke,{\k21}min{\k22}na {\k20}wo {\k23}ku{\k21}gi{\k20}zu{\k42}ke
+Comment: 0,0:03:29.84,0:03:31.86,Aurora,,0,0,0,karaoke,{\k60}nee {\k24}so{\k21}no {\k14}hi{\k29}ka{\k20}ri {\k34}wo
+Comment: 0,0:03:32.16,0:03:35.39,Aurora,,0,0,0,karaoke,{\k23}ma{\k19}bu{\k13}shi{\k32}sa {\k22}wo {\k21}ma{\k21}ru{\k20}go{\k25}to {\k20}ai{\k41}shi{\k21}cha{\k45}o
+Comment: 0,0:03:35.17,0:03:38.10,Aurora,,0,0,0,karaoke,{\k23}kyou {\k21}ka{\k22}ra {\k21}LO{\k18}VE {\k24}shi{\k20}te{\kf143}kou
+Comment: 0,0:03:38.60,0:03:40.01,Aurora,,0,0,0,karaoke,{\k13}da{\k11}re {\k10}ni {\k30}mo {\k12}ki{\k11}mi {\k15}ni {\k39}mo
+Comment: 0,0:03:42.02,0:03:43.45,Aurora,,0,0,0,karaoke,{\k14}ha{\k9}na {\k12}ni {\k32}mo {\k10}wa{\k10}ta{\k11}shi {\k45}mo
+Comment: 0,0:03:45.45,0:03:46.96,Aurora,,0,0,0,karaoke,{\k12}ku{\k12}ra{\k11}ri {\k31}to {\k9}B{\k13}RI{\k11}GH{\k52}T
+Comment: 0,0:03:46.96,0:03:48.84,Aurora,,0,0,0,karaoke,{\k27}do{\k38}kit{\k24}to {\k28}su{\k33}ru {\k38}yo
+Comment: 0,0:03:48.89,0:03:50.41,Aurora,,0,0,0,karaoke,{\k10}ku{\k12}ra{\k10}ri {\k32}to {\k11}B{\k13}RI{\k10}GH{\k54}T
+Comment: 0,0:03:50.59,0:03:52.01,Aurora,,0,0,0,karaoke,{\k12}ku{\k12}ra{\k11}ri {\k31}to {\k11}B{\k10}RI{\k11}GH{\k44}T
+Dialogue: 0,0:00:12.47,0:00:14.57,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k34}Glow {\k32}and {\k34}go
+Dialogue: 0,0:00:13.99,0:00:18.18,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ho{\k67}ra {\k21}i{\k64}ma {\k19}fu{\k23}ri{\k11}ka{\k33}et{\k22}ta{\k28}ra
+Dialogue: 0,0:00:17.43,0:00:20.95,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ha{\k21}na {\k22}ga {\k21}sa{\k20}ku {\k23}you {\k10}na {\k32}e{\k21}ga{\k49}o
+Dialogue: 0,0:00:20.00,0:00:21.86,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k22}hi{\k32}kat{\k22}ta
+Dialogue: 0,0:00:20.86,0:00:25.17,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k22}da{\k64}re{\k21}mo {\k64}ga {\k24}mi {\k17}ni {\k15}hi{\k29}me{\k24}te{\k41}ru
+Dialogue: 0,0:00:24.28,0:00:27.74,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k6}tsu{\k17}bo{\k22}mi {\k19}ni {\k21}ki{\k20}zu{\k24}i{\k13}te{\k32}na{\k21}i {\k41}no
+Dialogue: 0,0:00:26.23,0:00:29.05,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k41}kai{\k43}ka {\k35}ze{\k32}n{\k21}ya
+Dialogue: 0,0:00:27.95,0:00:30.43,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ku{\k42}ra{\k54}ri
+Dialogue: 0,0:00:29.21,0:00:33.01,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}hon{\k19}no {\k22}cho{\k11}t{\k32}to {\k25}PO{\k17}W{\k23}DE{\k21}R {\k23}no{\k20}se{\k10}ta{\k24}ra
+Dialogue: 0,0:00:31.96,0:00:35.68,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k27}SHE{\k21}AR {\k10}na {\k32}ma{\k21}ho{\k65}u {\k13}ka{\k10}ka{\k63}ru
+Dialogue: 0,0:00:34.77,0:00:37.38,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ku{\k43}ra{\k64}ri
+Dialogue: 0,0:00:36.10,0:00:39.31,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k20}de{\k21}mo {\k22}so{\k20}re {\k23}wa {\k21}yu{\k21}ru{\k22}gi{\k21}na{\k20}i
+Dialogue: 0,0:00:38.21,0:00:42.81,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ki{\k9}mi {\k22}ga {\k10}mo{\k20}tsu {\k24}ka{\k11}ga{\k19}ya{\k10}ki {\k23}no {\kf179}SHINE
+Dialogue: 0,0:00:41.84,0:00:44.29,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k23}me{\k23}za{\k22}me{\k20}te{\k20}ku {\k27}yo
+Dialogue: 0,0:00:43.36,0:00:46.58,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k66}nee {\k19}u{\k23}bat{\k11}te {\k33}HE{\k20}AR{\k40}T
+Dialogue: 0,0:00:45.72,0:00:49.94,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}a{\k22}ri{\k10}no{\k32}ma{\k22}ma {\k64}no {\k18}u{\k25}tsu{\k11}ku{\k32}shi{\k23}sa {\k32}de
+Dialogue: 0,0:00:48.73,0:00:51.49,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}min{\k22}na {\k21}wo {\k22}ku{\k21}gi{\k20}zu{\k39}ke
+Dialogue: 0,0:00:50.24,0:00:53.38,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k60}nee {\k25}so{\k20}no {\k13}hi{\k30}ka{\k20}ri {\k36}wo
+Dialogue: 0,0:00:52.57,0:00:57.02,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k17}bu{\k15}shi{\k28}sa {\k26}wo {\k21}ma{\k21}ru{\k22}go{\k20}to {\k30}ai{\k34}shi{\k21}cha{\k57}o
+Dialogue: 0,0:00:55.57,0:00:59.59,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}kyou {\k21}ka{\k22}ra {\k21}LO{\k18}VE {\k24}shi{\k20}te{\kf143}kou
+Dialogue: 0,0:00:59.00,0:01:01.60,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k13}da{\k11}re {\k10}ni {\k30}mo {\k13}ki{\k10}mi {\k15}ni {\k48}mo
+Dialogue: 0,0:01:02.42,0:01:05.04,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k14}ha{\k9}na {\k12}ni {\k32}mo {\k10}wa{\k13}ta{\k8}shi {\k54}mo
+Dialogue: 0,0:01:05.85,0:01:08.35,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ku{\k14}ra{\k11}ri {\k32}to {\k8}B{\k13}RI{\k11}GH{\k41}T
+Dialogue: 0,0:01:07.36,0:01:10.24,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k32}do{\k32}kit{\k20}to {\k36}su{\k30}ru {\k28}yo
+Dialogue: 0,0:01:09.29,0:01:11.77,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ku{\k12}ra{\k10}ri {\k29}to {\k12}B{\k12}RI{\k10}GH{\k41}T
+Dialogue: 0,0:01:22.73,0:01:24.94,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k38}Glow {\k34}and {\k39}go
+Dialogue: 0,0:01:24.49,0:01:28.35,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k36}do{\k30}n{\k42}na {\k13}mo{\k9}no {\k21}dat{\k22}te {\k43}i{\k22}i {\k38}no
+Dialogue: 0,0:01:27.08,0:01:29.00,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k40}En{\k42}joy
+Dialogue: 0,0:01:27.90,0:01:31.77,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k35}su{\k33}ki {\k40}ga {\k26}zen{\k20}bu {\k22}no {\k42}se{\k22}i{\k37}kai
+Dialogue: 0,0:01:30.51,0:01:32.46,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k42}So {\k43}right
+Dialogue: 0,0:01:31.59,0:01:35.82,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k11}a{\k11}ge{\k22}na {\k19}M{\k31}IN{\k33}D {\k42}de {\k13}ku{\k11}su{\k21}mi {\k22}to{\k30}ba{\k34}shi{\k13}te
+Dialogue: 0,0:01:34.78,0:01:40.77,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Make {\k27}it {\k14}make {\k28}it {\k13}make {\k30}it {\k15}make {\k27}it {\k45}pop{\kf272}~
+Dialogue: 0,0:01:39.93,0:01:43.16,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k65}nee {\k22}ko{\k21}no {\k10}hi{\k32}za{\k21}shi {\k42}mo
+Dialogue: 0,0:01:42.30,0:01:46.39,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k20}sou {\k21}HI{\k13}GH{\k32}LI{\k20}GH{\k64}T {\k22}mi{\k22}ka{\k12}ta {\k30}ni {\k22}shi{\k21}te
+Dialogue: 0,0:01:45.29,0:01:48.08,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ki{\k12}ga{\k19}ru {\k22}ni {\k22}ha{\k19}e{\k22}cha{\k41}o
+Dialogue: 0,0:01:46.79,0:01:49.92,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k64}nee {\k22}nis{\k23}shi{\k10}n{\k31}ge{\k21}p{\k32}po
+Dialogue: 0,0:01:49.14,0:01:53.36,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k19}nou {\k13}yo{\k31}ri {\k21}mo {\k22}su{\k20}te{\k24}ki {\k20}ni {\k21}na{\k12}re{\k31}ta{\k21} na{\k33}ra
+Dialogue: 0,0:01:52.14,0:01:56.25,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k11}se{\k12}ka{\k21}i {\k23}wa {\k20}LO{\k21}VE {\k22}no {\k21}na{\kf150}ka
+Dialogue: 0,0:01:55.57,0:01:57.95,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k14}da{\k8}re {\k12}ni {\k31}mo {\k11}ki{\k11}mi {\k11}ni {\k30}mo
+Dialogue: 0,0:01:59.00,0:02:01.61,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ha{\k9}na {\k11}ni {\k33}mo {\k12}wa{\k11}ta{\k11}shi {\k52}mo
+Dialogue: 0,0:02:02.43,0:02:05.00,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k13}ku{\k9}ra{\k11}ri {\k31}to {\k11}B{\k12}RI{\k11}GH{\k49}T
+Dialogue: 0,0:02:03.90,0:02:06.89,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k27}do{\k40}kit{\k22}to {\k30}su{\k34}ru {\k36}yo
+Dialogue: 0,0:02:05.87,0:02:08.40,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ku{\k10}ra{\k11}ri {\k31}to {\k9}B{\k13}RI{\k9}GH{\k48}T
+Dialogue: 0,0:02:07.55,0:02:10.27,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k26}i{\k19}nu{\k23}i{\k22}te {\k10}a{\k33}ge{\k29}ru
+Dialogue: 0,0:02:09.29,0:02:13.61,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mi{\k22}ta {\k21}ko{\k21}to {\k12}no {\k33}na{\k41}i {\k30}so{\k17}n{\k18}na {\k23}mi{\k10}ryo{\k31}ku {\k22}de
+Dialogue: 0,0:02:12.51,0:02:15.32,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k30}sa{\k35}rat{\k22}to {\k31}bi{\k32}bit{\k21}to
+Dialogue: 0,0:02:14.35,0:02:18.75,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k31}shit{\k19}ta {\k23}shun{\k31}kan {\k34}ka{\k44}ra {\k19}mi{\k23}su{\k18}go{\k26}se{\k11}na{\k24}i {\k27}yo
+Dialogue: 0,0:02:17.65,0:02:22.24,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k63}Rea{\k66}dy {\kf220}now
+Dialogue: 0,0:02:23.06,0:02:25.81,Shion,,0,0,0,fx,{\k90\fad(300,200)}{\k14}mo{\k10}shi {\k70}mosh' {\k12}bo{\k7}ku {\k12}da{\k10}ke{\k30}do
+Dialogue: 0,0:02:28.65,0:02:31.24,Shion,,0,0,0,fx,{\k90\fad(300,200)}{\k12}i{\k12}ma {\k11}ka{\k12}ra {\k19}soc{\k19}chi {\k8}tte {\k16}mo {\k13}i{\k27}i
+Dialogue: 0,0:02:30.65,0:02:32.55,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k32}Of {\k48}course
+Dialogue: 0,0:02:32.04,0:02:33.90,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Shi{\k58}on
+Dialogue: 0,0:03:04.91,0:03:07.30,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ku{\k41}ra{\k44}ri
+Dialogue: 0,0:03:06.20,0:03:10.07,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}to{\k22}ki{\k19}me{\k12}ki {\k32}de {\k22}NU{\k23}A{\k19}N{\k21}CE {\k19}wo {\k33}CHAN{\k34}GE
+Dialogue: 0,0:03:08.97,0:03:12.74,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k24}u{\k20}ru{\k11}wa{\k33}shi {\k21}wa{\k61}ta{\k14}shi{\k12}ta{\k71}chi
+Dialogue: 0,0:03:11.77,0:03:14.15,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ku{\k45}ra{\k41}ri
+Dialogue: 0,0:03:13.05,0:03:16.26,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k22}HE{\k22}RO{\k37}INE {\k27}ni {\k21}nat{\k21}ta {\k24}mi{\k20}ta{\k17}i
+Dialogue: 0,0:03:15.20,0:03:19.78,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}a{\k11}za{\k22}ya{\k11}ka {\k20}ni {\k20}ha{\k14}na {\k18}hi{\k12}ra{\k25}ku {\kf174}SHINE
+Dialogue: 0,0:03:18.85,0:03:21.33,AuroraChoir,,0,0,0,fx,{\k90\fad(300,200)}{\k22}me{\k22}za{\k21}me{\k21}te{\k23}ku {\k29}yo
+Dialogue: 0,0:03:20.53,0:03:22.97,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k22}ra{\k20}me{\k23}kun{\k19}da {\k26}yo
+Dialogue: 0,0:03:22.05,0:03:25.19,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k66}nee {\k19}u{\k23}bat{\k11}te {\k33}HE{\k20}AR{\k40}T
+Dialogue: 0,0:03:24.39,0:03:28.53,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k26}a{\k19}ri{\k13}no{\k31}ma{\k20}ma {\k66}no {\k20}u{\k19}tsu{\k17}ku{\k29}shi{\k22}sa {\k22}de
+Dialogue: 0,0:03:27.43,0:03:30.22,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k21}min{\k22}na {\k20}wo {\k23}ku{\k21}gi{\k20}zu{\k42}ke
+Dialogue: 0,0:03:28.94,0:03:32.06,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k60}nee {\k24}so{\k21}no {\k14}hi{\k29}ka{\k20}ri {\k34}wo
+Dialogue: 0,0:03:31.26,0:03:35.59,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k19}bu{\k13}shi{\k32}sa {\k22}wo {\k21}ma{\k21}ru{\k20}go{\k25}to {\k20}ai{\k41}shi{\k21}cha{\k45}o
+Dialogue: 0,0:03:34.27,0:03:38.30,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k23}kyou {\k21}ka{\k22}ra {\k21}LO{\k18}VE {\k24}shi{\k20}te{\kf143}kou
+Dialogue: 0,0:03:37.70,0:03:40.21,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k13}da{\k11}re {\k10}ni {\k30}mo {\k12}ki{\k11}mi {\k15}ni {\k39}mo
+Dialogue: 0,0:03:41.12,0:03:43.65,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k14}ha{\k9}na {\k12}ni {\k32}mo {\k10}wa{\k10}ta{\k11}shi {\k45}mo
+Dialogue: 0,0:03:44.55,0:03:47.16,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ku{\k12}ra{\k11}ri {\k31}to {\k9}B{\k13}RI{\k11}GH{\k52}T
+Dialogue: 0,0:03:46.06,0:03:49.04,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k27}do{\k38}kit{\k24}to {\k28}su{\k33}ru {\k38}yo
+Dialogue: 0,0:03:47.99,0:03:50.61,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ku{\k12}ra{\k10}ri {\k32}to {\k11}B{\k13}RI{\k10}GH{\k54}T
+Dialogue: 0,0:03:49.69,0:03:52.21,Aurora,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ku{\k12}ra{\k11}ri {\k31}to {\k11}B{\k10}RI{\k11}GH{\k44}T
