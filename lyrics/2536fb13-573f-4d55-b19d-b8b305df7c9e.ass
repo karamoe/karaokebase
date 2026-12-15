@@ -1,0 +1,137 @@
+﻿[Script Info]
+Title: Magical♡Recipe・S'il Vous Plaît!
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Miracle,Arial,24,&H009887F2,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Miracle,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:01.68,0:00:04.47,Miracle,,0,0,0,karaoke,{\k31}tot{\k12}te{\k18}o{\k21}ki {\k20}RE{\k22}CI{\k38}PE {\k38}do{\k41}u{\k38}zo
+Comment: 0,0:00:11.30,0:00:14.11,Miracle,,0,0,0,karaoke,{\k31}hi{\k14}mi{\k22}tsu {\k15}no {\k20}RE{\k21}CI{\k16}PE {\k22}wo {\k40}ken{\k36}kyuu{\k44}chuu
+Comment: 0,0:00:14.46,0:00:17.29,Miracle,,0,0,0,karaoke,{\k45}see {\k17}no {\k41}de {\k22}ja {\k40}jan {\k11}ka{\k11}ku{\k10}shi{\k8}a{\k22}ji {\k18}da {\k38}yo
+Comment: 0,0:00:17.70,0:00:20.60,Miracle,,0,0,0,karaoke,{\k42}HAP{\k24}PY {\k15}na{\k29}o {\k14}a{\k17}ji {\k20}wa {\k40}gen{\k18}ki {\k21}no {\k9}mo{\k13}to {\k11}de{\k17}sho
+Comment: 0,0:00:20.89,0:00:23.65,Miracle,,0,0,0,karaoke,{\k11}a{\k16}na{\k15}ta {\k41}no {\k13}o{\k14}ku{\k12}chi {\k39}ni {\k40}aan {\k19}shi{\k21}cha{\k35}u
+Comment: 0,0:00:23.90,0:00:25.23,Miracle,,0,0,0,karaoke,{\k22}ma{\k19}hou {\k12}tsu{\k27}kai {\k14}shu{\k21}gyou{\k18}chuu
+Comment: 0,0:00:25.45,0:00:26.89,Miracle,,0,0,0,karaoke,{\k11}MI{\k13}RA{\k20}C{\k20}LE {\k23}o{\k18}ko{\k11}shi{\k18}ma{\k10}su
+Comment: 0,0:00:27.10,0:00:28.91,Miracle,,0,0,0,karaoke,{\k21}san {\k19}ni {\k22}i{\k18}chi {\k39}de {\k21}ja {\k41}jan
+Comment: 0,0:00:28.91,0:00:30.11,Miracle,,0,0,0,karaoke,{\k12}to{\k12}ro{\k15}ke{\k27}chau {\k14}ka {\k40}mo
+Comment: 0,0:00:30.29,0:00:31.73,Miracle,,0,0,0,karaoke,{\k20}oi{\k28}shi{\k16}i {\k19}wo {\k20}tsui{\k20}kyuu{\k21}chuu
+Comment: 0,0:00:31.92,0:00:33.66,Miracle,,0,0,0,karaoke,{\k18}shit{\k12}to{\k10}ri {\k19}sak'{\k18}sa{\k19}ku {\k24}fu{\k15}wa{\k23}fu{\k16}wa
+Comment: 0,0:00:33.74,0:00:36.76,Miracle,,0,0,0,karaoke,{\k27}ki{\k11}mi {\k40}wa {\k28}do{\k10}re {\k40}ga {\k19}su{\k16}ki {\k32}ka {\k14}o{\k19}shi{\k20}e{\k26}te
+Comment: 0,0:00:36.92,0:00:38.20,Miracle,,0,0,0,karaoke,{\k17}MI {\k26}no {\k11}hon{\k12}ki {\k13}no {\k20}ki{\k16}mo{\k13}chi
+Comment: 0,0:00:38.50,0:00:39.86,Miracle,,0,0,0,karaoke,{\k11}u{\k10}ke{\k20}tot{\k13}te {\k22}ho{\k23}shi{\k20}i {\k17}yo
+Comment: 0,0:00:40.10,0:00:41.40,Miracle,,0,0,0,karaoke,{\k21}dai{\k17}dai {\k18}dai{\k23}dai {\k18}dais'{\k13}ki {\k20}wo
+Comment: 0,0:00:41.70,0:00:43.02,Miracle,,0,0,0,karaoke,{\k9}mo{\k30}rat{\k31}te {\k10}ho{\k39}shii {\k13}yo
+Comment: 0,0:00:43.31,0:00:44.91,Miracle,,0,0,0,karaoke,{\k10}to{\k13}do{\k18}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k11}do{\k19}ke {\k10}to{\k10}do{\k20}ke
+Comment: 0,0:00:44.91,0:00:46.44,Miracle,,0,0,0,karaoke,{\k10}to{\k11}do{\k20}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k11}do{\k19}ke {\k8}to{\k12}do{\k13}ke
+Comment: 0,0:00:46.72,0:00:49.35,Miracle,,0,0,0,karaoke,{\k19}ma{\k21}ji {\k17}na {\k30}MA{\k10}GI{\k21}CA{\k20}L {\k20}MIL{\k21}LE{\k20}FE{\k19}U{\k45}ILLE
+Comment: 0,0:00:49.70,0:00:51.33,Miracle,,0,0,0,karaoke,{\k13}su{\k9}ki {\k20}de {\k9}su{\k10}ki {\k21}de {\k11}su{\k7}ki {\k21}de {\k11}su{\k8}ki {\k23}de
+Comment: 0,0:00:51.31,0:00:52.98,Sample KM [Choir],,0,0,0,karaoke,{\k11}su{\k8}ki {\k21}de {\k11}su{\k10}ki {\k18}de {\k11}su{\k10}ki {\k19}de {\k12}su{\k9}ki {\k27}de
+Comment: 0,0:00:53.10,0:00:56.00,Miracle,,0,0,0,karaoke,{\k9}to{\k12}ro{\k20}ke{\k19}ru {\k30}yu{\k11}me {\k19}wa {\k21}HAP{\k19}PI{\k21}NE{\k20}SS {\k40}TAS{\k20}TY {\k29}de
+Comment: 0,0:00:56.11,0:00:59.01,Miracle,,0,0,0,karaoke,{\k42}ki{\k17}mi {\k15}no {\k15}e{\k9}ga{\k11}o {\k11}wa {\k11}i{\k8}tsu {\k20}mo {\k44}MI{\k15}~ {\k20}no {\k12}E{\k10}NE{\k9}R{\k21}GY
+Comment: 0,0:00:59.31,0:01:03.71,Miracle,,0,0,0,karaoke,{\k28}ta{\k12}be{\k18}te {\k41}ku{\k18}re{\k42}te {\k26}u{\k16}re{\k19}shii {\k20}na {\k19}a{\k21}ri{\k21}ga{\k18}to {\k41}dai{\k39}su{\k41}ki
+Comment: 0,0:01:10.49,0:01:13.25,Miracle,,0,0,0,karaoke,{\k41}chop{\k25}pi{\k16}ri {\k32}BIT{\k29}TER {\k19}na {\k40}kei{\k40}ken {\k34}mo
+Comment: 0,0:01:13.71,0:01:16.47,Miracle,,0,0,0,karaoke,{\k40}zen{\k20}bu {\k19}wo {\k22}o{\k19}ka{\k21}shi {\k24}ni {\k8}shi{\k6}cha{\k13}e{\k12}ba {\k27}iin{\k14}da {\k31}yo
+Comment: 0,0:01:16.72,0:01:18.11,Miracle,,0,0,0,karaoke,{\k8}ho{\k10}ra {\k15}i{\k10}chi {\k16}do {\k12}ta{\k15}be{\k14}te {\k12}wa{\k15}ka{\k12}ru
+Comment: 0,0:01:18.11,0:01:19.87,Miracle,,0,0,0,karaoke,{\k12}ku{\k15}se {\k13}ni {\k13}na{\k12}ru {\k15}no {\k13}ko{\k13}i {\k15}no {\k18}o{\k21}a{\k16}ji
+Comment: 0,0:01:20.08,0:01:23.11,Miracle,,0,0,0,karaoke,{\k30}a{\k13}ma{\k39}i {\k30}da{\k10}ke {\k42}ja {\k23}na{\k14}i {\k21}no {\k19}mo {\k21}ii {\k16}de{\k25}sho
+Comment: 0,0:01:23.32,0:01:24.71,Miracle,,0,0,0,karaoke,{\k21}MI {\k17}no {\k21}hon{\k11}ki {\k9}no {\k20}ki{\k21}mo{\k19}chi
+Comment: 0,0:01:24.91,0:01:26.27,Miracle,,0,0,0,karaoke,{\k8}u{\k12}ke{\k19}tot{\k20}te {\k19}ku{\k23}re{\k19}ta{\k16}ra
+Comment: 0,0:01:26.51,0:01:27.88,Miracle,,0,0,0,karaoke,{\k21}dai{\k17}dai {\k20}dai{\k21}dai {\k31}dais'{\k10}ki {\k17}wo
+Comment: 0,0:01:28.08,0:01:29.40,Miracle,,0,0,0,karaoke,{\k17}o{\k24}shi{\k12}e{\k17}te {\k13}ho{\k39}shii {\k10}yo
+Comment: 0,0:01:29.71,0:01:31.27,Miracle,,0,0,0,karaoke,{\k21}Give {\k18}me {\k19}Give {\k21}me {\k23}Give {\k16}me {\k20}Give {\k18}me
+Comment: 0,0:01:31.29,0:01:32.87,Miracle,,0,0,0,karaoke,{\k21}Give {\k18}me {\k21}Give {\k22}me {\k20}Give {\k19}me {\k22}Give {\k15}me
+Comment: 0,0:01:33.11,0:01:35.81,Miracle,,0,0,0,karaoke,{\k19}hon{\k20}ki {\k18}no {\k23}Je {\k19}T'A{\k20}I{\k18}ME {\k40}I {\k23}LO{\k19}VE {\k51}YOU
+Comment: 0,0:01:36.08,0:01:37.71,Sample KM [Choir],,0,0,0,karaoke,{\k23}Love {\k19}you {\k22}Love {\k20}you {\k19}Love {\k19}you {\k20}Love {\k21}you
+Comment: 0,0:01:37.71,0:01:39.26,Miracle,,0,0,0,karaoke,{\k21}Love {\k18}you {\k23}Love {\k19}you {\k21}Love {\k17}you {\k21}Love {\k15}you
+Comment: 0,0:01:39.52,0:01:42.37,Miracle,,0,0,0,karaoke,{\k9}to{\k10}do{\k29}ke{\k15}ru {\k20}o{\k14}a{\k19}ji {\k22}wa {\k39}zen{\k22}ryo{\k18}ku {\k18}tou{\k23}kyuu {\k27}de
+Comment: 0,0:01:42.50,0:01:45.54,Miracle,,0,0,0,karaoke,{\k39}ki{\k17}mi {\k20}no {\k15}e{\k11}ga{\k10}o {\k10}de {\k9}i{\k11}tsu {\k19}mo {\k39}MI{\k21}~ {\k19}wa {\k9}to{\k12}ki{\k9}me{\k10}ku {\k24}no
+Comment: 0,0:01:45.68,0:01:50.16,Miracle,,0,0,0,karaoke,{\k27}ta{\k13}be{\k21}te {\k42}ku{\k18}re{\k40}te {\k19}u{\k22}re{\k19}shii {\k20}na {\k22}a{\k20}ri{\k16}ga{\k24}to {\k40}dai{\k38}su{\k47}ki
+Comment: 0,0:02:03.15,0:02:05.01,Miracle,,0,0,0,karaoke,{\k16}o{\k41}i{\k33}shi{\k35}i {\k30}ka {\k31}na
+Comment: 0,0:02:06.30,0:02:08.22,Miracle,,0,0,0,karaoke,{\k21}da{\k39}i{\k42}su{\k28}ki {\k32}ka {\k30}na
+Comment: 0,0:02:09.72,0:02:11.17,Miracle,,0,0,0,karaoke,{\k59}mot{\k22}to {\k37}mi{\k27}yo
+Comment: 0,0:02:11.71,0:02:13.59,Miracle,,0,0,0,karaoke,{\k24}MI{\k21}~ {\k53}to {\k22}yu{\k40}me {\k28}wo
+Comment: 0,0:02:14.11,0:02:16.33,Miracle,,0,0,0,karaoke,{\k18}do{\k22}ki{\k21}do{\k9}ki {\k11}shi{\k19}chau {\k19}nai{\k21}sho {\k9}no {\k11}RE{\k22}CI{\k17}PE {\k23}de
+Comment: 0,0:02:16.40,0:02:18.22,Miracle,,0,0,0,karaoke,{\k11}ki{\k5}mi {\k14}wo {\k21}o{\k19}to{\k19}shi{\k23}cha{\k18}u {\k52}nee
+Comment: 0,0:02:18.26,0:02:20.53,Miracle,,0,0,0,karaoke,{\k25}ka{\k60}ku{\k18}go {\k22}shi{\k22}te{\k16}te {\k21}yo {\k43}nee
+Comment: 0,0:02:20.91,0:02:23.29,Sample KM [Choir],,0,0,0,karaoke,{\k21}su{\k18}ki {\k21}su{\k21}ki {\k19}su{\k19}ki {\k21}su{\k17}ki {\k23}su{\k19}ki {\k21}su{\k18}ki
+Comment: 0,0:02:23.30,0:02:25.68,Sample KM [Choir],,0,0,0,karaoke,{\k21}su{\k18}ki {\k21}su{\k21}ki {\k19}su{\k23}ki {\k17}su{\k22}ki {\k18}su{\k20}ki {\k21}su{\k17}ki
+Comment: 0,0:02:25.68,0:02:27.29,Miracle,,0,0,0,karaoke,{\k43}ma{\k39}da {\k40}da {\k39}yo
+Comment: 0,0:02:27.28,0:02:28.89,Sample KM [Choir],,0,0,0,karaoke,{\k11}to{\k12}do{\k18}ke {\k11}to{\k10}do{\k20}ke {\k8}to{\k13}do{\k17}ke {\k11}to{\k11}do{\k19}ke
+Comment: 0,0:02:28.89,0:02:30.57,Miracle,,0,0,0,karaoke,{\k10}to{\k11}do{\k20}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k13}do{\k17}ke {\k10}to{\k11}do{\k27}ke
+Comment: 0,0:02:30.70,0:02:33.36,Miracle,,0,0,0,karaoke,{\k19}ma{\k22}ji {\k19}na {\k30}MA{\k9}GI{\k22}CA{\k17}L {\k27}TA{\k18}R{\k17}TE {\k19}TA{\k47}TIN
+Comment: 0,0:02:33.70,0:02:35.29,Sample KM [Choir],,0,0,0,karaoke,{\k21}Love {\k17}you {\k22}Love {\k20}you {\k21}Love {\k20}you {\k19}Love {\k19}you
+Comment: 0,0:02:35.29,0:02:36.88,Miracle,,0,0,0,karaoke,{\k23}Love {\k19}you {\k22}Love {\k20}you {\k19}Love {\k19}you {\k20}Love {\k21}you
+Comment: 0,0:02:37.10,0:02:39.92,Miracle,,0,0,0,karaoke,{\k9}to{\k10}do{\k31}ke{\k13}ru {\k20}o{\k17}a{\k19}ji {\k19}wa {\k39}zen{\k22}ryo{\k21}ku {\k19}tou{\k19}kyuu {\k24}de
+Comment: 0,0:02:40.08,0:02:43.01,Miracle,,0,0,0,karaoke,{\k42}ki{\k17}mi {\k21}no {\k12}e{\k9}ga{\k11}o {\k11}wa {\k12}i{\k9}tsu {\k18}mo {\k41}MI{\k15}~ {\k20}no {\k15}E{\k9}NE{\k11}R{\k20}GY
+Comment: 0,0:02:43.30,0:02:47.29,Miracle,,0,0,0,karaoke,{\k27}ta{\k13}be{\k21}te {\k40}ku{\k20}re{\k40}te {\k26}u{\k15}re{\k19}shii {\k20}na {\k20}a{\k19}ri{\k19}ga{\k21}to {\k17}da{\k24}i{\k18}su{\k20}ki
+Comment: 0,0:02:47.29,0:02:50.17,Miracle,,0,0,0,karaoke,{\k24}to{\k18}ki{\k23}me{\k16}ki {\k80}RE{\k79}CI{\k48}PE
+Dialogue: 0,0:00:00.78,0:00:04.67,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k31}tot{\k12}te{\k18}o{\k21}ki {\k20}RE{\k22}CI{\k38}PE {\k38}do{\k41}u{\k38}zo
+Dialogue: 0,0:00:10.40,0:00:14.31,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k31}hi{\k14}mi{\k22}tsu {\k15}no {\k20}RE{\k21}CI{\k16}PE {\k22}wo {\k40}ken{\k36}kyuu{\k44}chuu
+Dialogue: 0,0:00:13.56,0:00:17.49,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k45}see {\k17}no {\k41}de {\k22}ja {\k40}jan {\k11}ka{\k11}ku{\k10}shi{\k8}a{\k22}ji {\k18}da {\k38}yo
+Dialogue: 0,0:00:16.80,0:00:20.80,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k42}HAP{\k24}PY {\k15}na{\k29}o {\k14}a{\k17}ji {\k20}wa {\k40}gen{\k18}ki {\k21}no {\k9}mo{\k13}to {\k11}de{\k17}sho
+Dialogue: 0,0:00:19.99,0:00:23.85,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k11}a{\k16}na{\k15}ta {\k41}no {\k13}o{\k14}ku{\k12}chi {\k39}ni {\k40}aan {\k19}shi{\k21}cha{\k35}u
+Dialogue: 0,0:00:23.00,0:00:25.43,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ma{\k19}hou {\k12}tsu{\k27}kai {\k14}shu{\k21}gyou{\k18}chuu
+Dialogue: 0,0:00:24.55,0:00:27.09,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k11}MI{\k13}RA{\k20}C{\k20}LE {\k23}o{\k18}ko{\k11}shi{\k18}ma{\k10}su
+Dialogue: 0,0:00:26.20,0:00:29.11,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}san {\k19}ni {\k22}i{\k18}chi {\k39}de {\k21}ja {\k41}jan
+Dialogue: 0,0:00:28.01,0:00:30.31,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k12}to{\k12}ro{\k15}ke{\k27}chau {\k14}ka {\k40}mo
+Dialogue: 0,0:00:29.39,0:00:31.93,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k20}oi{\k28}shi{\k16}i {\k19}wo {\k20}tsui{\k20}kyuu{\k21}chuu
+Dialogue: 0,0:00:31.02,0:00:33.86,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k18}shit{\k12}to{\k10}ri {\k19}sak'{\k18}sa{\k19}ku {\k24}fu{\k15}wa{\k23}fu{\k16}wa
+Dialogue: 0,0:00:32.84,0:00:36.96,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k27}ki{\k11}mi {\k40}wa {\k28}do{\k10}re {\k40}ga {\k19}su{\k16}ki {\k32}ka {\k14}o{\k19}shi{\k20}e{\k26}te
+Dialogue: 0,0:00:36.02,0:00:38.40,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k17}MI {\k26}no {\k11}hon{\k12}ki {\k13}no {\k20}ki{\k16}mo{\k13}chi
+Dialogue: 0,0:00:37.60,0:00:40.06,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k11}u{\k10}ke{\k20}tot{\k13}te {\k22}ho{\k23}shi{\k20}i {\k17}yo
+Dialogue: 0,0:00:39.20,0:00:41.60,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}dai{\k17}dai {\k18}dai{\k23}dai {\k18}dais'{\k13}ki {\k20}wo
+Dialogue: 0,0:00:40.80,0:00:43.22,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k9}mo{\k30}rat{\k31}te {\k10}ho{\k39}shii {\k13}yo
+Dialogue: 0,0:00:42.41,0:00:45.11,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k10}to{\k13}do{\k18}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k11}do{\k19}ke {\k10}to{\k10}do{\k20}ke
+Dialogue: 0,0:00:44.01,0:00:46.64,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k10}to{\k11}do{\k20}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k11}do{\k19}ke {\k8}to{\k12}do{\k13}ke
+Dialogue: 0,0:00:45.82,0:00:49.55,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k21}ji {\k17}na {\k30}MA{\k10}GI{\k21}CA{\k20}L {\k20}MIL{\k21}LE{\k20}FE{\k19}U{\k45}ILLE
+Dialogue: 0,0:00:48.80,0:00:51.53,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k13}su{\k9}ki {\k20}de {\k9}su{\k10}ki {\k21}de {\k11}su{\k7}ki {\k21}de {\k11}su{\k8}ki {\k23}de
+Dialogue: 0,0:00:50.41,0:00:53.18,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k11}su{\k8}ki {\k21}de {\k11}su{\k10}ki {\k18}de {\k11}su{\k10}ki {\k19}de {\k12}su{\k9}ki {\k27}de
+Dialogue: 0,0:00:52.20,0:00:56.20,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k9}to{\k12}ro{\k20}ke{\k19}ru {\k30}yu{\k11}me {\k19}wa {\k21}HAP{\k19}PI{\k21}NE{\k20}SS {\k40}TAS{\k20}TY {\k29}de
+Dialogue: 0,0:00:55.21,0:00:59.21,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ki{\k17}mi {\k15}no {\k15}e{\k9}ga{\k11}o {\k11}wa {\k11}i{\k8}tsu {\k20}mo {\k44}MI{\k15}~ {\k20}no {\k12}E{\k10}NE{\k9}R{\k21}GY
+Dialogue: 0,0:00:58.41,0:01:03.91,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k28}ta{\k12}be{\k18}te {\k41}ku{\k18}re{\k42}te {\k26}u{\k16}re{\k19}shii {\k20}na {\k19}a{\k21}ri{\k21}ga{\k18}to {\k41}dai{\k39}su{\k41}ki
+Dialogue: 0,0:01:09.59,0:01:13.45,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k41}chop{\k25}pi{\k16}ri {\k32}BIT{\k29}TER {\k19}na {\k40}kei{\k40}ken {\k34}mo
+Dialogue: 0,0:01:12.81,0:01:16.67,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k40}zen{\k20}bu {\k19}wo {\k22}o{\k19}ka{\k21}shi {\k24}ni {\k8}shi{\k6}cha{\k13}e{\k12}ba {\k27}iin{\k14}da {\k31}yo
+Dialogue: 0,0:01:15.82,0:01:18.31,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k8}ho{\k10}ra {\k15}i{\k10}chi {\k16}do {\k12}ta{\k15}be{\k14}te {\k12}wa{\k15}ka{\k12}ru
+Dialogue: 0,0:01:17.21,0:01:20.07,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ku{\k15}se {\k13}ni {\k13}na{\k12}ru {\k15}no {\k13}ko{\k13}i {\k15}no {\k18}o{\k21}a{\k16}ji
+Dialogue: 0,0:01:19.18,0:01:23.31,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k30}a{\k13}ma{\k39}i {\k30}da{\k10}ke {\k42}ja {\k23}na{\k14}i {\k21}no {\k19}mo {\k21}ii {\k16}de{\k25}sho
+Dialogue: 0,0:01:22.42,0:01:24.91,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}MI {\k17}no {\k21}hon{\k11}ki {\k9}no {\k20}ki{\k21}mo{\k19}chi
+Dialogue: 0,0:01:24.01,0:01:26.47,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k8}u{\k12}ke{\k19}tot{\k20}te {\k19}ku{\k23}re{\k19}ta{\k16}ra
+Dialogue: 0,0:01:25.61,0:01:28.08,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}dai{\k17}dai {\k20}dai{\k21}dai {\k31}dais'{\k10}ki {\k17}wo
+Dialogue: 0,0:01:27.18,0:01:29.60,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k17}o{\k24}shi{\k12}e{\k17}te {\k13}ho{\k39}shii {\k10}yo
+Dialogue: 0,0:01:28.81,0:01:31.47,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Give {\k18}me {\k19}Give {\k21}me {\k23}Give {\k16}me {\k20}Give {\k18}me
+Dialogue: 0,0:01:30.39,0:01:33.07,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Give {\k18}me {\k21}Give {\k22}me {\k20}Give {\k19}me {\k22}Give {\k15}me
+Dialogue: 0,0:01:32.21,0:01:36.01,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k19}hon{\k20}ki {\k18}no {\k23}Je {\k19}T'A{\k20}I{\k18}ME {\k40}I {\k23}LO{\k19}VE {\k51}YOU
+Dialogue: 0,0:01:35.18,0:01:37.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Love {\k19}you {\k22}Love {\k20}you {\k19}Love {\k19}you {\k20}Love {\k21}you
+Dialogue: 0,0:01:36.81,0:01:39.46,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Love {\k18}you {\k23}Love {\k19}you {\k21}Love {\k17}you {\k21}Love {\k15}you
+Dialogue: 0,0:01:38.62,0:01:42.57,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k9}to{\k10}do{\k29}ke{\k15}ru {\k20}o{\k14}a{\k19}ji {\k22}wa {\k39}zen{\k22}ryo{\k18}ku {\k18}tou{\k23}kyuu {\k27}de
+Dialogue: 0,0:01:41.60,0:01:45.74,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k39}ki{\k17}mi {\k20}no {\k15}e{\k11}ga{\k10}o {\k10}de {\k9}i{\k11}tsu {\k19}mo {\k39}MI{\k21}~ {\k19}wa {\k9}to{\k12}ki{\k9}me{\k10}ku {\k24}no
+Dialogue: 0,0:01:44.78,0:01:50.36,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k27}ta{\k13}be{\k21}te {\k42}ku{\k18}re{\k40}te {\k19}u{\k22}re{\k19}shii {\k20}na {\k22}a{\k20}ri{\k16}ga{\k24}to {\k40}dai{\k38}su{\k47}ki
+Dialogue: 0,0:02:02.25,0:02:05.21,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k16}o{\k41}i{\k33}shi{\k35}i {\k30}ka {\k31}na
+Dialogue: 0,0:02:05.40,0:02:08.42,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k21}da{\k39}i{\k42}su{\k28}ki {\k32}ka {\k30}na
+Dialogue: 0,0:02:08.82,0:02:11.37,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k59}mot{\k22}to {\k37}mi{\k27}yo
+Dialogue: 0,0:02:10.81,0:02:13.79,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k24}MI{\k21}~ {\k53}to {\k22}yu{\k40}me {\k28}wo
+Dialogue: 0,0:02:13.21,0:02:16.53,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k18}do{\k22}ki{\k21}do{\k9}ki {\k11}shi{\k19}chau {\k19}nai{\k21}sho {\k9}no {\k11}RE{\k22}CI{\k17}PE {\k23}de
+Dialogue: 0,0:02:15.50,0:02:18.42,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k11}ki{\k5}mi {\k14}wo {\k21}o{\k19}to{\k19}shi{\k23}cha{\k18}u {\k52}nee
+Dialogue: 0,0:02:17.36,0:02:20.73,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k60}ku{\k18}go {\k22}shi{\k22}te{\k16}te {\k21}yo {\k43}nee
+Dialogue: 0,0:02:20.01,0:02:23.49,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}su{\k18}ki {\k21}su{\k21}ki {\k19}su{\k19}ki {\k21}su{\k17}ki {\k23}su{\k19}ki {\k21}su{\k18}ki
+Dialogue: 0,0:02:22.40,0:02:25.88,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}su{\k18}ki {\k21}su{\k21}ki {\k19}su{\k23}ki {\k17}su{\k22}ki {\k18}su{\k20}ki {\k21}su{\k17}ki
+Dialogue: 0,0:02:24.78,0:02:27.49,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k43}ma{\k39}da {\k40}da {\k39}yo
+Dialogue: 0,0:02:26.38,0:02:29.09,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k11}to{\k12}do{\k18}ke {\k11}to{\k10}do{\k20}ke {\k8}to{\k13}do{\k17}ke {\k11}to{\k11}do{\k19}ke
+Dialogue: 0,0:02:27.99,0:02:30.77,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k10}to{\k11}do{\k20}ke {\k10}to{\k10}do{\k18}ke {\k11}to{\k13}do{\k17}ke {\k10}to{\k11}do{\k27}ke
+Dialogue: 0,0:02:29.80,0:02:33.56,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k22}ji {\k19}na {\k30}MA{\k9}GI{\k22}CA{\k17}L {\k27}TA{\k18}R{\k17}TE {\k19}TA{\k47}TIN
+Dialogue: 0,0:02:32.80,0:02:35.49,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Love {\k17}you {\k22}Love {\k20}you {\k21}Love {\k20}you {\k19}Love {\k19}you
+Dialogue: 0,0:02:34.39,0:02:37.08,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Love {\k19}you {\k22}Love {\k20}you {\k19}Love {\k19}you {\k20}Love {\k21}you
+Dialogue: 0,0:02:36.20,0:02:40.12,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k9}to{\k10}do{\k31}ke{\k13}ru {\k20}o{\k17}a{\k19}ji {\k19}wa {\k39}zen{\k22}ryo{\k21}ku {\k19}tou{\k19}kyuu {\k24}de
+Dialogue: 0,0:02:39.18,0:02:43.21,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ki{\k17}mi {\k21}no {\k12}e{\k9}ga{\k11}o {\k11}wa {\k12}i{\k9}tsu {\k18}mo {\k41}MI{\k15}~ {\k20}no {\k15}E{\k9}NE{\k11}R{\k20}GY
+Dialogue: 0,0:02:42.40,0:02:47.49,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k27}ta{\k13}be{\k21}te {\k40}ku{\k20}re{\k40}te {\k26}u{\k15}re{\k19}shii {\k20}na {\k20}a{\k19}ri{\k19}ga{\k21}to {\k17}da{\k24}i{\k18}su{\k20}ki
+Dialogue: 0,0:02:46.39,0:02:50.37,Miracle,,0,0,0,fx,{\k90\fad(300,200)}{\k24}to{\k18}ki{\k23}me{\k16}ki {\k80}RE{\k79}CI{\k48}PE
