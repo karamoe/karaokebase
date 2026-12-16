@@ -1,0 +1,45 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Dennou
+Original Timing: karaMoe (automatic)
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KAF,Arial,24,&H00FFFFFF,&H00FF00FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: RIM,Arial,24,&H00FFFFFF,&H00E1944D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: KOKO,Arial,24,&H00FFFFFF,&H00FD8BBF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: VWP,Arial,24,&H00FFFFFF,&H00FAEE07,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: VWP - Down,Arial,24,&H00FFFFFF,&H00FAEE07,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,2,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Dialogue: 0,0:00:00.00,0:00:25.00,VWP - Down,,0,0,0,karaoke,{\k2500} V.W.P \N {\rKAF}KAF {\2cFFFFFF}| {\rRIM}RIM {\2cFFFFFF}| {\rKOKO}KOKO
+Comment: 0,0:00:12.87,0:00:15.07,RIM,,0,0,0,karaoke,{\k22}ku{\k38}zu{\k17}re{\k31}te {\k42}yu{\k70}ku
+Comment: 0,0:00:15.60,0:00:17.99,RIM,,0,0,0,karaoke,{\k38}shin{\k25}ji{\k14}tsu {\k18}wa {\k14}i{\k19}tsu{\k36}dat{\k75}te
+Comment: 0,0:00:18.52,0:00:23.39,RIM,,0,0,0,karaoke,{\k38}mi{\k53}ta{\k55}i {\k67}you {\k72}ni {\k41}ka{\k56}wa{\kf105}ru
+Comment: 0,0:00:24.46,0:00:29.41,KOKO,,0,0,0,karaoke,{\k23}ta{\k17}shi{\k16}ka {\k17}na {\k20}mo{\k16}no {\k37}nan{\k129}te {\k32}hi{\k28}to{\k8}tsu {\k20}mo {\k17}shi{\k21}ra{\k23}na{\k12}ku{\k59}te
+Comment: 0,0:00:30.14,0:00:36.17,KOKO,,0,0,0,karaoke,{\k38}ma{\k47}ru{\k48}de {\k13}o{\k67}nin{\k74}gyou {\k32}a{\k60}so{\k50}bi {\k67}mi{\kf107}tai
+Comment: 0,0:00:37.29,0:00:46.80,KAF,,0,0,0,karaoke,{\k35}i{\k39}ta{\k19}mi {\k37}wo {\k40}shi{\kf82}ru{\k38} {\k35}go{\k53}ma{\k38}ka{\k34}shi {\kf88}no{\k40} {\k36}ki{\k36}ka{\k37}na{\k72}i {\kf144}den{\k48}nou
+Comment: 0,0:00:49.92,0:00:51.33,VWP,,0,0,0,karaoke,{\k22}Hel{\k51}lo{\k37}Wo{\k18}rl{\k13}d
+Comment: 0,0:00:51.36,0:00:55.27,VWP,,0,0,0,karaoke,{\k22}i{\k34}no{\k55}chi {\k74}wa {\k18}da{\k14}ma{\k22}sa{\k18}re{\k17}te{\k18}i{\k40}ta{\k14}n {\k45}da
+Comment: 0,0:00:55.68,0:00:58.66,VWP,,0,0,0,karaoke,{\k25}so{\k37}re {\k52}de{\k53}mo {\k40}kan{\k35}jo{\k17}u {\k39}ga
+Comment: 0,0:00:58.98,0:01:01.57,VWP,,0,0,0,karaoke,{\k19}ni{\k38}se{\k16}mo{\k19}no {\k16}da {\k37}nan{\k16}te {\k40}shin{\k18}ji{\k40}nai
+Comment: 0,0:01:01.88,0:01:07.05,VWP,,0,0,0,karaoke,{\k37}mo{\k34}no{\k36}ga{\k39}ta{\k72}ri {\k71}wo {\k33}ha{\k76}ji{\k69}me{\k50}you
+Comment: 0,0:01:07.31,0:01:19.58,VWP,,0,0,0,karaoke,{\k71}mi{\k54}ra{\k21}i {\kf111}wo{\k29} {\k38}su{\k38}ku{\k74}u {\k70}no {\kf113}wa{\k30} {\kf290}da{\kf288}re?
+Dialogue: 0,0:00:11.97,0:00:15.27,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ku{\k38}zu{\k17}re{\k31}te {\k42}yu{\k70}ku
+Dialogue: 0,0:00:14.70,0:00:18.19,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k38}shin{\k25}ji{\k14}tsu {\k18}wa {\k14}i{\k19}tsu{\k36}dat{\k75}te
+Dialogue: 0,0:00:17.62,0:00:23.59,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k38}mi{\k53}ta{\k55}i {\k67}you {\k72}ni {\k41}ka{\k56}wa{\kf105}ru
+Dialogue: 0,0:00:23.56,0:00:29.61,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ta{\k17}shi{\k16}ka {\k17}na {\k20}mo{\k16}no {\k37}nan{\k129}te {\k32}hi{\k28}to{\k8}tsu {\k20}mo {\k17}shi{\k21}ra{\k23}na{\k12}ku{\k59}te
+Dialogue: 0,0:00:29.24,0:00:36.37,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k38}ma{\k47}ru{\k48}de {\k13}o{\k67}nin{\k74}gyou {\k32}a{\k60}so{\k50}bi {\k67}mi{\kf107}tai
+Dialogue: 0,0:00:36.39,0:00:47.00,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k35}i{\k39}ta{\k19}mi {\k37}wo {\k40}shi{\kf82}ru{\k38} {\k35}go{\k53}ma{\k38}ka{\k34}shi {\kf88}no{\k40} {\k36}ki{\k36}ka{\k37}na{\k72}i {\kf144}den{\k48}nou
+Dialogue: 0,0:00:49.02,0:00:51.53,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k22}Hel{\k51}lo{\k37}Wo{\k18}rl{\k13}d
+Dialogue: 0,0:00:50.46,0:00:55.47,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k34}no{\k55}chi {\k74}wa {\k18}da{\k14}ma{\k22}sa{\k18}re{\k17}te{\k18}i{\k40}ta{\k14}n {\k45}da
+Dialogue: 0,0:00:54.78,0:00:58.86,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k25}so{\k37}re {\k52}de{\k53}mo {\k40}kan{\k35}jo{\k17}u {\k39}ga
+Dialogue: 0,0:00:58.08,0:01:01.77,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ni{\k38}se{\k16}mo{\k19}no {\k16}da {\k37}nan{\k16}te {\k40}shin{\k18}ji{\k40}nai
+Dialogue: 0,0:01:00.98,0:01:07.25,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k37}mo{\k34}no{\k36}ga{\k39}ta{\k72}ri {\k71}wo {\k33}ha{\k76}ji{\k69}me{\k50}you
+Dialogue: 0,0:01:06.41,0:01:19.78,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k71}mi{\k54}ra{\k21}i {\kf111}wo{\k29} {\k38}su{\k38}ku{\k74}u {\k70}no {\kf113}wa{\k30} {\kf290}da{\kf288}re?
