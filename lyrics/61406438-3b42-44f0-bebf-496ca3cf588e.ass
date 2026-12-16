@@ -1,0 +1,159 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Henshin
+Original Timing: karaMoe (automatic)
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KAF,Arial,24,&H00FFFFFF,&H00FF00FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: RIM,Arial,24,&H00FFFFFF,&H00E1944D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: KOKO,Arial,24,&H00FFFFFF,&H00FD8BBF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Harusaruhi,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Isekaijoucho,Arial,24,&H00FFFFFF,&H0000BAFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: VWP,Arial,24,&H00FFFFFF,&H00FAEE07,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: VWP - Down,Arial,24,&H00FFFFFF,&H00FAEE07,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,2,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Dialogue: 0,0:00:00.00,0:00:10.00,VWP - Down,,0,0,0,karaoke,{\k1000} V.W.P \N {\rKAF}KAF {\2cFFFFFF}| {\rRIM}RIM {\2cFFFFFF}| {\rIsekaijoucho}Isekaijoucho {\2cFFFFFF}| {\rKOKO}KOKO {\2cFFFFFF}| {\rHarusaruhi}Harusaruhi
+Comment: 0,0:00:02.02,0:00:05.16,Isekaijoucho,,0,0,0,karaoke,{\k18}u{\k27}mi {\k63}wo {\k25}wa{\k40}tat{\k21}te {\k22}ki{\k18}zu{\k27}i{\k53}ta
+Comment: 0,0:00:05.43,0:00:08.55,Isekaijoucho,,0,0,0,karaoke,{\k28}ki{\k22}mi {\k62}wo {\k22}o{\k38}mot{\k22}te {\k24}ki{\k21}zu{\k24}i{\k49}ta
+Comment: 0,0:00:08.88,0:00:12.17,Isekaijoucho,,0,0,0,karaoke,{\k19}ba{\k21}ke{\k26}mo{\k18}no {\k24}ni {\k23}na{\k19}ru {\k22}ko{\k21}to {\k21}ba{\k25}ka{\k19}ri {\k71}wo
+Comment: 0,0:00:12.48,0:00:16.29,Isekaijoucho,,0,0,0,karaoke,{\k24}e{\k24}ra{\k20}n{\k24}da {\k22}no {\k46}wa {\k19}bo{\k25}ku {\k22}da{\k21}t{\kf134}ta
+Comment: 0,0:00:31.16,0:00:34.26,Harusaruhi,,0,0,0,karaoke,{\k23}a{\k20}no {\k44}hi {\k21}mi{\k39}ta {\k25}shi{\k25}o {\k37}no {\k23}a{\k23}ji {\k30}mo
+Comment: 0,0:00:34.58,0:00:37.66,Harusaruhi,,0,0,0,karaoke,{\k22}yu{\k24}me {\k41}de {\k23}mi{\k38}ta {\k28}so{\k20}ra {\k20}no {\k20}ke{\k21}shi{\k26}ki {\k25}mo
+Comment: 0,0:00:38.03,0:00:40.56,Harusaruhi,,0,0,0,karaoke,{\k20}ho{\k26}ko{\k22}ri {\k18}ga {\k22}ma{\k42}u {\k40}mi{\k22}ta{\k25}i {\k16}ni
+Comment: 0,0:00:40.80,0:00:45.08,Harusaruhi,,0,0,0,karaoke,{\k21}i{\k25}ta{\k17}mi {\k21}su{\k46}ra {\k26}wa{\k17}su{\k37}re{\k29}te {\k16}i{\kf173}ku
+Comment: 0,0:00:45.08,0:00:48.01,KAF,,0,0,0,karaoke,{\k20}mi{\k24}tsu {\k20}no {\k22}a{\k30}ji {\k14}su{\k20}ra {\k24}o{\k15}mo{\k23}i{\k23}da{\k21}se{\k37}nai
+Comment: 0,0:00:48.30,0:00:51.53,KAF,,0,0,0,karaoke,{\k18}mu{\k20}ka{\k24}shi {\k22}ta{\k21}be{\k42}te{\k21}ta {\k21}o{\k39}ka{\k24}shi {\k25}su{\k46}ra
+Comment: 0,0:00:51.72,0:00:55.36,KAF,,0,0,0,karaoke,{\k19}i{\k21}ma {\k24}ja {\k20}ne{\k22}n{\k40}do {\k23}no {\k23}ka{\k44}ta{\k18}ma{\k21}ri {\k23}mi{\k18}ta{\k26}i {\k22}de
+Comment: 0,0:00:55.37,0:00:58.37,KAF,,0,0,0,karaoke,{\k20}a{\k24}to {\k20}ni {\k22}wa{\k36}bi{\k26}shi{\k28}sa {\k36}ga {\k27}no{\k27}ko{\k34}ru
+Comment: 0,0:00:58.53,0:01:01.67,KOKO,,0,0,0,karaoke,{\k24}ka{\k21}ga{\k43}mi {\k21}ni {\k16}u{\k29}tsu{\k19}ru {\k24}ji{\k43}bun {\k74}wa
+Comment: 0,0:01:01.96,0:01:06.21,KOKO,,0,0,0,karaoke,{\k24}mi{\k21}ta {\k22}ko{\k23}to {\k19}na{\k44}i {\k19}ba{\k25}ke{\k41}mo{\k22}no {\k21}ni {\k42}nat{\k21}te{\k21}i{\kf60}te
+Comment: 0,0:01:06.44,0:01:08.12,KOKO,,0,0,0,karaoke,{\k26}shi{\k22}ra{\k20}n {\k23}ka{\k45}o {\k32}de
+Comment: 0,0:01:08.20,0:01:10.92,KOKO,,0,0,0,karaoke,{\k43}FOUN{\k59}DA{\k46}TION {\k27}de {\k17}ni{\k34}go{\k10}shi{\k36}ta
+Comment: 0,0:01:13.32,0:01:16.59,VWP,,0,0,0,karaoke,{\k44}ka{\k24}ze {\k22}ga {\k20}na{\k42}bii{\k22}te {\k22}ha{\k20}na {\k20}ga {\k27}wa{\k40}rat{\k24}te
+Comment: 0,0:01:16.78,0:01:20.03,VWP,,0,0,0,karaoke,{\k43}so{\k21}ko {\k22}ni {\k21}bo{\k42}ku {\k22}no {\k23}ka{\k41}o {\k21}ga {\k44}at{\k25}te
+Comment: 0,0:01:20.20,0:01:23.47,VWP,,0,0,0,karaoke,{\k43}na{\k21}ni{\k22}mo {\k20}ka{\k66}mo {\k41}ai{\k23}shi{\k22}ta {\k20}no {\k49}wa
+Comment: 0,0:01:23.62,0:01:26.99,VWP,,0,0,0,karaoke,{\k44}so{\k24}ko {\k19}ni {\k21}mi{\k44}rai {\k21}ga {\k44}at{\k20}ta {\k22}ka{\k21}ra {\k57}da
+Comment: 0,0:01:27.66,0:01:30.44,VWP,,0,0,0,karaoke,{\k24}ku{\k22}u{\k44}sou {\k19}ga {\k24}ko{\k42}dou {\k22}wo {\k43}ut{\k38}te
+Comment: 0,0:01:30.44,0:01:33.78,VWP,,0,0,0,karaoke,{\k48}su{\k21}ki {\k19}na {\k24}hi{\k42}to {\k24}mo {\k20}wa{\k42}su{\k20}re{\k45}sat{\k29}te
+Comment: 0,0:01:33.92,0:01:37.78,VWP,,0,0,0,karaoke,{\k42}bo{\k22}ku{\k22}ra {\k20}wa {\k65}mou {\k44}mo{\k21}do{\k20}re{\k22}na{\k43}in {\k21}da {\k44}yo
+Comment: 0,0:01:37.78,0:01:42.66,VWP,,0,0,0,karaoke,{\k20}ne{\k22}ko{\k22}so{\kf107}gi{\k98} {\k32}e{\k38}gut{\k25}te {\k20}i{\k104}ku
+Comment: 0,0:01:55.12,0:01:58.18,RIM,,0,0,0,karaoke,{\k22}ko{\k27}i {\k37}ni {\k22}u{\k42}mo{\k22}re{\k22}te {\k20}na{\k24}tsu {\k20}ni {\k25}na{\k23}ri
+Comment: 0,0:01:58.54,0:02:01.61,RIM,,0,0,0,karaoke,{\k25}shi{\k19}o{\k24}ka{\k19}ze {\k21}ga {\k44}sat{\k44}te {\k19}a{\k25}ki {\k25}ni {\k19}na{\k23}ri
+Comment: 0,0:02:01.99,0:02:05.03,RIM,,0,0,0,karaoke,{\k20}tsu{\k24}chi {\k42}ni {\k22}mo{\k41}gut{\k43}te {\k22}fu{\k22}yu {\k20}ni {\k24}na{\k24}ri
+Comment: 0,0:02:05.38,0:02:09.06,RIM,,0,0,0,karaoke,{\k24}shi{\k24}ra{\k22}zu {\k19}ni {\k24}ha{\k43}da {\k18}ga {\k24}ha{\k22}ga{\k23}re{\k18}o{\k21}chi{\kf86}ru
+Comment: 0,0:02:09.06,0:02:12.16,Isekaijoucho,,0,0,0,karaoke,{\k20}tsu{\k44}no {\k19}ga {\k23}ha{\k20}e{\k48}te {\k19}na{\k19}ki{\k22}sa{\k27}ke{\k49}bi
+Comment: 0,0:02:12.28,0:02:15.34,Isekaijoucho,,0,0,0,karaoke,{\k22}tsu{\k17}ba{\k28}sa {\k17}wo {\k25}ha{\k41}rat{\k42}te {\k21}u{\k21}mi {\k22}wo {\k21}a{\k29}bi
+Comment: 0,0:02:15.71,0:02:21.40,Isekaijoucho,,0,0,0,karaoke,{\k21}ba{\k20}ke{\k23}mo{\k23}no {\k20}ni {\k43}nat{\k41}te {\k22}yo{\k24}zo{\k21}ra {\k22}wo {\k41}ou{\k28}ka {\k15}shi{\kf205}ta
+Comment: 0,0:02:22.94,0:02:24.66,KOKO,,0,0,0,karaoke,{\k28}sa{\k17}bi{\k24}shi{\k21}sa {\k22}ba{\k22}ka{\k22}ri {\k16}ga
+Comment: 0,0:02:24.66,0:02:28.56,KOKO,,0,0,0,karaoke,{\k30}sa{\k16}mu{\k27}sa {\k17}ni {\k22}ka{\k21}wa{\k21}ri {\k20}ko{\k24}ko{\k20}ro {\k20}wo {\k23}sa{\k42}rat{\k21}te {\k22}i{\k44}ku
+Comment: 0,0:02:29.80,0:02:33.24,KAF,,0,0,0,karaoke,{\k26}ki{\k20}zu{\k24}ke{\k21}ba {\k21}da{\k20}re{\k23}ka {\k21}no {\k22}o{\k21}mo{\k21}ka{\k20}ge {\k22}ba{\k23}ka{\k21}ri {\k18}ga
+Comment: 0,0:02:33.26,0:02:35.40,KAF,,0,0,0,karaoke,{\k23}ta{\k19}e{\k22}zu {\k22}ka{\k44}wat{\k20}te {\k23}i{\k41}ku
+Comment: 0,0:02:36.64,0:02:40.50,KOKO,,0,0,0,karaoke,{\k27}o{\k22}to{\k21}na {\k21}ni {\k25}na{\k18}re{\k22}na{\k20}i {\k27}ma{\k18}n{\k21}ma {\k18}de {\k26}ka{\k20}ra{\k22}da {\k19}da{\k23}ke {\k16}ga
+Comment: 0,0:02:40.52,0:02:43.05,KOKO,,0,0,0,karaoke,{\k26}sa{\k18}bi{\k24}tsu{\k22}i{\k22}te {\k21}su{\k45}mi {\k20}ni {\k20}na{\k35}ru
+Comment: 0,0:02:43.50,0:02:46.76,Harusaruhi,,0,0,0,karaoke,{\k27}tsu{\k19}ba{\k26}sa {\k20}ga {\k23}ma{\k18}u {\k23}ta{\k22}bi {\k21}a{\k20}ra{\k24}ta {\k17}na {\k26}ka{\k20}ze {\k20}ga
+Comment: 0,0:02:46.78,0:02:49.34,Harusaruhi,,0,0,0,karaoke,{\k20}ka{\k23}ko {\k17}wo {\k26}su{\k20}te{\k43}sat{\k43}tet{\k64}ta
+Comment: 0,0:02:49.34,0:02:52.57,VWP,,0,0,0,karaoke,{\k43}a{\k23}me {\k23}ga {\k19}su{\k45}ki {\k40}dat{\k43}ta {\k26}ri{\k38}yuu {\k23}mo
+Comment: 0,0:02:52.76,0:02:55.99,VWP,,0,0,0,karaoke,{\k44}yu{\k22}ki {\k22}ga {\k22}ki{\k29}ra{\k14}i {\k42}dat{\k41}ta {\k24}ri{\k41}yuu {\k22}mo
+Comment: 0,0:02:56.20,0:02:59.40,VWP,,0,0,0,karaoke,{\k44}na{\k20}ni{\k22}mo {\k20}ka{\k65}mo {\k30}u{\k13}su{\k22}re{\k20}ru {\k23}ho{\k41}do
+Comment: 0,0:02:59.64,0:03:03.35,VWP,,0,0,0,karaoke,{\k42}na{\k22}mi{\k22}da {\k20}de {\k43}nan{\k21}do {\k22}yo{\k20}ru {\k23}wo {\k42}rou{\k19}hi {\k24}shi{\kf51}ta
+Comment: 0,0:03:03.70,0:03:06.28,VWP,,0,0,0,karaoke,{\k40}kuu{\k46}sou {\k22}ga {\k22}ko{\k41}dou {\k26}wo {\k39}ut{\k22}te
+Comment: 0,0:03:06.48,0:03:09.79,VWP,,0,0,0,karaoke,{\k44}su{\k21}ki {\k23}na {\k19}u{\k43}ta {\k22}mo {\k22}wa{\k42}su{\k20}re{\k44}sat{\k31}te
+Comment: 0,0:03:09.93,0:03:13.78,VWP,,0,0,0,karaoke,{\k40}bo{\k21}ku{\k23}ra {\k22}wa {\k64}mou {\k44}mo{\k21}do{\k22}re{\k16}na{\k46}in {\k22}da {\k44}yo
+Comment: 0,0:03:13.79,0:03:18.84,VWP,,0,0,0,karaoke,{\k20}ne{\k20}ko{\k23}so{\k192}gi {\k20}mu{\k25}sa{\k40}bot{\k21}te {\k23}i{\kf121}ku
+Comment: 0,0:03:31.14,0:03:34.40,Isekaijoucho,,0,0,0,karaoke,{\k24}u{\k22}mi {\k64}wo {\k20}wa{\k45}tat{\k22}te {\k23}ki{\k23}zu{\k20}i{\k63}ta
+Comment: 0,0:03:34.61,0:03:37.66,Isekaijoucho,,0,0,0,karaoke,{\k26}ki{\k22}mi {\k70}wo {\k20}o{\k40}mot{\k24}te {\k24}ki{\k20}zu{\k24}i{\k35}ta
+Comment: 0,0:03:38.16,0:03:41.55,Isekaijoucho,,0,0,0,karaoke,{\k20}ba{\k24}ke{\k24}mo{\k24}no {\k21}ni {\k22}na{\k22}ru {\k23}ko{\k22}to {\k21}ba{\k28}ka{\k15}ri {\k73}wo
+Comment: 0,0:03:41.90,0:03:45.24,Isekaijoucho,,0,0,0,karaoke,{\k24}e{\k28}ra{\k14}n{\k28}da {\k20}no {\k44}wa {\k20}bo{\k24}ku {\k20}da{\k22}t{\kf90}ta
+Comment: 0,0:03:45.24,0:03:48.29,RIM,,0,0,0,karaoke,{\k22}fu{\k22}yu {\k48}ga {\k22}sa{\k23}mu{\k18}ku{\k22}te {\k21}i{\k25}ta{\k24}i {\k19}ka{\k39}ra
+Comment: 0,0:03:48.74,0:03:51.80,RIM,,0,0,0,karaoke,{\k26}ki{\k27}mi {\k42}no {\k23}ka{\k17}o {\k23}wo {\k26}sa{\k18}ga{\k24}shi{\k22}te{\k22}i{\k36}ta
+Comment: 0,0:03:52.30,0:03:55.39,RIM,,0,0,0,karaoke,{\k25}a{\k19}no {\k21}hi {\k26}ki{\k20}ri{\k21}su{\k22}te{\k22}ta {\k22}ko{\k25}to {\k21}su{\k20}ra {\k45}mo
+Comment: 0,0:03:55.80,0:04:00.57,RIM,,0,0,0,karaoke,{\k24}ha{\k25}ne {\k41}ga {\k27}ze{\k18}n{\k45}bu {\k46}mot{\k43}tet{\kf208}ta
+Comment: 0,0:04:07.51,0:04:10.89,VWP,,0,0,0,karaoke,{\k46}ka{\k22}ze {\k24}ga {\k18}na{\k44}bii{\k22}te {\k24}ha{\k22}na {\k19}ga {\k27}wa{\k42}rat{\k28}te
+Comment: 0,0:04:11.04,0:04:14.56,VWP,,0,0,0,karaoke,{\k45}ki{\k21}mi {\k20}ga {\k24}su{\k45}ki {\k43}dat{\k42}ta {\k26}hi{\k44}bi {\k42}wo
+Comment: 0,0:04:14.56,0:04:18.76,VWP,,0,0,0,karaoke,{\k33}wa{\k13}su{\k22}re{\k22}ru {\k22}ho{\k66}do {\k44}ga{\k19}mu{\k26}sha{\k21}ra {\k44}ni {\k23}i{\k44}ki{\k21}te
+Comment: 0,0:04:18.76,0:04:21.53,VWP,,0,0,0,karaoke,{\k29}na{\k15}n{\k44}nen {\k22}ga {\k45}tat{\k22}ta {\k23}da{\k77}rou
+Comment: 0,0:04:22.28,0:04:25.01,VWP,,0,0,0,karaoke,{\k25}ka{\k21}ji{\k44}tsu {\k21}ga {\k25}ko{\k42}dou {\k27}wo {\k39}ut{\k29}te
+Comment: 0,0:04:25.16,0:04:28.52,VWP,,0,0,0,karaoke,{\k45}i{\k21}mi {\k26}na{\k19}n{\k43}te {\k44}wa{\k23}su{\k41}re{\k46}sat{\k28}te
+Comment: 0,0:04:28.70,0:04:32.66,VWP,,0,0,0,karaoke,{\k43}i{\k18}ma {\k26}sa{\k20}ra {\k68}mou {\k46}mo{\k22}do{\k22}re{\k22}na{\k43}in {\k23}da {\k43}yo
+Comment: 0,0:04:32.66,0:04:34.66,VWP,,0,0,0,karaoke,{\k22}ga{\k16}mu{\k28}sha{\k24}ra {\k19}ni {\k25}hi{\k43}bi {\k23}wo
+Comment: 0,0:04:34.66,0:04:37.28,VWP,,0,0,0,karaoke,{\k18}mu{\k47}sa{\k42}bot{\k24}te {\k31}i{\k13}ki{\k23}te {\k19}i{\k45}ku
+Comment: 0,0:04:39.94,0:04:46.54,VWP,,0,0,0,karaoke,{\k42}nan{\k30}ka{\k18}i {\kf222}mo{\k40} {\k45}nan{\k43}nen {\kf91}mo-{\k42}o-{\kf87}o
+Comment: 0,0:04:46.54,0:04:48.87,VWP,,0,0,0,karaoke,{\k46}o{\k43}mo{\k69}i{\k18}da{\k57}su
+Comment: 0,0:04:48.98,0:04:53.08,VWP,,0,0,0,karaoke,{\k23}e{\k44}gu{\k42}re{\k44}ta {\k46}tsu{\k60}ba{\k30}sa {\kf121}de
+Comment: 0,0:04:53.39,0:04:54.84,Isekaijoucho,,0,0,0,karaoke,{\k44}ton{\k24}de {\k20}yu{\k57}ku
+Dialogue: 0,0:00:01.12,0:00:05.36,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k18}u{\k27}mi {\k63}wo {\k25}wa{\k40}tat{\k21}te {\k22}ki{\k18}zu{\k27}i{\k53}ta
+Dialogue: 0,0:00:04.53,0:00:08.75,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k28}ki{\k22}mi {\k62}wo {\k22}o{\k38}mot{\k22}te {\k24}ki{\k21}zu{\k24}i{\k49}ta
+Dialogue: 0,0:00:07.98,0:00:12.37,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ba{\k21}ke{\k26}mo{\k18}no {\k24}ni {\k23}na{\k19}ru {\k22}ko{\k21}to {\k21}ba{\k25}ka{\k19}ri {\k71}wo
+Dialogue: 0,0:00:11.58,0:00:16.49,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k24}e{\k24}ra{\k20}n{\k24}da {\k22}no {\k46}wa {\k19}bo{\k25}ku {\k22}da{\k21}t{\kf134}ta
+Dialogue: 0,0:00:30.26,0:00:34.46,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k23}a{\k20}no {\k44}hi {\k21}mi{\k39}ta {\k25}shi{\k25}o {\k37}no {\k23}a{\k23}ji {\k30}mo
+Dialogue: 0,0:00:33.68,0:00:37.86,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k22}yu{\k24}me {\k41}de {\k23}mi{\k38}ta {\k28}so{\k20}ra {\k20}no {\k20}ke{\k21}shi{\k26}ki {\k25}mo
+Dialogue: 0,0:00:37.13,0:00:40.76,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ho{\k26}ko{\k22}ri {\k18}ga {\k22}ma{\k42}u {\k40}mi{\k22}ta{\k25}i {\k16}ni
+Dialogue: 0,0:00:39.90,0:00:45.28,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k25}ta{\k17}mi {\k21}su{\k46}ra {\k26}wa{\k17}su{\k37}re{\k29}te {\k16}i{\kf173}ku
+Dialogue: 0,0:00:44.18,0:00:48.21,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k20}mi{\k24}tsu {\k20}no {\k22}a{\k30}ji {\k14}su{\k20}ra {\k24}o{\k15}mo{\k23}i{\k23}da{\k21}se{\k37}nai
+Dialogue: 0,0:00:47.40,0:00:51.73,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k18}mu{\k20}ka{\k24}shi {\k22}ta{\k21}be{\k42}te{\k21}ta {\k21}o{\k39}ka{\k24}shi {\k25}su{\k46}ra
+Dialogue: 0,0:00:50.82,0:00:55.56,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k19}i{\k21}ma {\k24}ja {\k20}ne{\k22}n{\k40}do {\k23}no {\k23}ka{\k44}ta{\k18}ma{\k21}ri {\k23}mi{\k18}ta{\k26}i {\k22}de
+Dialogue: 0,0:00:54.47,0:00:58.57,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k20}a{\k24}to {\k20}ni {\k22}wa{\k36}bi{\k26}shi{\k28}sa {\k36}ga {\k27}no{\k27}ko{\k34}ru
+Dialogue: 0,0:00:57.63,0:01:01.87,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ka{\k21}ga{\k43}mi {\k21}ni {\k16}u{\k29}tsu{\k19}ru {\k24}ji{\k43}bun {\k74}wa
+Dialogue: 0,0:01:01.06,0:01:06.41,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k24}mi{\k21}ta {\k22}ko{\k23}to {\k19}na{\k44}i {\k19}ba{\k25}ke{\k41}mo{\k22}no {\k21}ni {\k42}nat{\k21}te{\k21}i{\kf60}te
+Dialogue: 0,0:01:05.54,0:01:08.32,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k26}shi{\k22}ra{\k20}n {\k23}ka{\k45}o {\k32}de
+Dialogue: 0,0:01:07.30,0:01:11.12,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k43}FOUN{\k59}DA{\k46}TION {\k27}de {\k17}ni{\k34}go{\k10}shi{\k36}ta
+Dialogue: 0,0:01:12.42,0:01:16.79,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ka{\k24}ze {\k22}ga {\k20}na{\k42}bii{\k22}te {\k22}ha{\k20}na {\k20}ga {\k27}wa{\k40}rat{\k24}te
+Dialogue: 0,0:01:15.88,0:01:20.23,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k43}so{\k21}ko {\k22}ni {\k21}bo{\k42}ku {\k22}no {\k23}ka{\k41}o {\k21}ga {\k44}at{\k25}te
+Dialogue: 0,0:01:19.30,0:01:23.67,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k43}na{\k21}ni{\k22}mo {\k20}ka{\k66}mo {\k41}ai{\k23}shi{\k22}ta {\k20}no {\k49}wa
+Dialogue: 0,0:01:22.72,0:01:27.19,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k44}so{\k24}ko {\k19}ni {\k21}mi{\k44}rai {\k21}ga {\k44}at{\k20}ta {\k22}ka{\k21}ra {\k57}da
+Dialogue: 0,0:01:26.76,0:01:30.64,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ku{\k22}u{\k44}sou {\k19}ga {\k24}ko{\k42}dou {\k22}wo {\k43}ut{\k38}te
+Dialogue: 0,0:01:29.54,0:01:33.98,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k48}su{\k21}ki {\k19}na {\k24}hi{\k42}to {\k24}mo {\k20}wa{\k42}su{\k20}re{\k45}sat{\k29}te
+Dialogue: 0,0:01:33.02,0:01:37.98,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k42}bo{\k22}ku{\k22}ra {\k20}wa {\k65}mou {\k44}mo{\k21}do{\k20}re{\k22}na{\k43}in {\k21}da {\k44}yo
+Dialogue: 0,0:01:36.88,0:01:42.86,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ne{\k22}ko{\k22}so{\kf107}gi{\k98} {\k32}e{\k38}gut{\k25}te {\k20}i{\k104}ku
+Dialogue: 0,0:01:54.22,0:01:58.38,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ko{\k27}i {\k37}ni {\k22}u{\k42}mo{\k22}re{\k22}te {\k20}na{\k24}tsu {\k20}ni {\k25}na{\k23}ri
+Dialogue: 0,0:01:57.64,0:02:01.81,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k25}shi{\k19}o{\k24}ka{\k19}ze {\k21}ga {\k44}sat{\k44}te {\k19}a{\k25}ki {\k25}ni {\k19}na{\k23}ri
+Dialogue: 0,0:02:01.09,0:02:05.23,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k20}tsu{\k24}chi {\k42}ni {\k22}mo{\k41}gut{\k43}te {\k22}fu{\k22}yu {\k20}ni {\k24}na{\k24}ri
+Dialogue: 0,0:02:04.48,0:02:09.26,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k24}shi{\k24}ra{\k22}zu {\k19}ni {\k24}ha{\k43}da {\k18}ga {\k24}ha{\k22}ga{\k23}re{\k18}o{\k21}chi{\kf86}ru
+Dialogue: 0,0:02:08.16,0:02:12.36,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k20}tsu{\k44}no {\k19}ga {\k23}ha{\k20}e{\k48}te {\k19}na{\k19}ki{\k22}sa{\k27}ke{\k49}bi
+Dialogue: 0,0:02:11.38,0:02:15.54,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k22}tsu{\k17}ba{\k28}sa {\k17}wo {\k25}ha{\k41}rat{\k42}te {\k21}u{\k21}mi {\k22}wo {\k21}a{\k29}bi
+Dialogue: 0,0:02:14.81,0:02:21.60,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ba{\k20}ke{\k23}mo{\k23}no {\k20}ni {\k43}nat{\k41}te {\k22}yo{\k24}zo{\k21}ra {\k22}wo {\k41}ou{\k28}ka {\k15}shi{\kf205}ta
+Dialogue: 0,0:02:22.04,0:02:24.86,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k28}sa{\k17}bi{\k24}shi{\k21}sa {\k22}ba{\k22}ka{\k22}ri {\k16}ga
+Dialogue: 0,0:02:23.76,0:02:28.76,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k30}sa{\k16}mu{\k27}sa {\k17}ni {\k22}ka{\k21}wa{\k21}ri {\k20}ko{\k24}ko{\k20}ro {\k20}wo {\k23}sa{\k42}rat{\k21}te {\k22}i{\k44}ku
+Dialogue: 0,0:02:28.90,0:02:33.44,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ki{\k20}zu{\k24}ke{\k21}ba {\k21}da{\k20}re{\k23}ka {\k21}no {\k22}o{\k21}mo{\k21}ka{\k20}ge {\k22}ba{\k23}ka{\k21}ri {\k18}ga
+Dialogue: 0,0:02:32.36,0:02:35.60,KAF,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ta{\k19}e{\k22}zu {\k22}ka{\k44}wat{\k20}te {\k23}i{\k41}ku
+Dialogue: 0,0:02:35.74,0:02:40.70,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k27}o{\k22}to{\k21}na {\k21}ni {\k25}na{\k18}re{\k22}na{\k20}i {\k27}ma{\k18}n{\k21}ma {\k18}de {\k26}ka{\k20}ra{\k22}da {\k19}da{\k23}ke {\k16}ga
+Dialogue: 0,0:02:39.62,0:02:43.25,KOKO,,0,0,0,fx,{\k90\fad(300,200)}{\k26}sa{\k18}bi{\k24}tsu{\k22}i{\k22}te {\k21}su{\k45}mi {\k20}ni {\k20}na{\k35}ru
+Dialogue: 0,0:02:42.60,0:02:46.96,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k27}tsu{\k19}ba{\k26}sa {\k20}ga {\k23}ma{\k18}u {\k23}ta{\k22}bi {\k21}a{\k20}ra{\k24}ta {\k17}na {\k26}ka{\k20}ze {\k20}ga
+Dialogue: 0,0:02:45.88,0:02:49.54,Harusaruhi,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ka{\k23}ko {\k17}wo {\k26}su{\k20}te{\k43}sat{\k43}tet{\k64}ta
+Dialogue: 0,0:02:48.44,0:02:52.77,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k43}a{\k23}me {\k23}ga {\k19}su{\k45}ki {\k40}dat{\k43}ta {\k26}ri{\k38}yuu {\k23}mo
+Dialogue: 0,0:02:51.86,0:02:56.19,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k44}yu{\k22}ki {\k22}ga {\k22}ki{\k29}ra{\k14}i {\k42}dat{\k41}ta {\k24}ri{\k41}yuu {\k22}mo
+Dialogue: 0,0:02:55.30,0:02:59.60,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k44}na{\k20}ni{\k22}mo {\k20}ka{\k65}mo {\k30}u{\k13}su{\k22}re{\k20}ru {\k23}ho{\k41}do
+Dialogue: 0,0:02:58.74,0:03:03.55,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k42}na{\k22}mi{\k22}da {\k20}de {\k43}nan{\k21}do {\k22}yo{\k20}ru {\k23}wo {\k42}rou{\k19}hi {\k24}shi{\kf51}ta
+Dialogue: 0,0:03:02.80,0:03:06.48,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k40}kuu{\k46}sou {\k22}ga {\k22}ko{\k41}dou {\k26}wo {\k39}ut{\k22}te
+Dialogue: 0,0:03:05.58,0:03:09.99,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k44}su{\k21}ki {\k23}na {\k19}u{\k43}ta {\k22}mo {\k22}wa{\k42}su{\k20}re{\k44}sat{\k31}te
+Dialogue: 0,0:03:09.03,0:03:13.98,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k40}bo{\k21}ku{\k23}ra {\k22}wa {\k64}mou {\k44}mo{\k21}do{\k22}re{\k16}na{\k46}in {\k22}da {\k44}yo
+Dialogue: 0,0:03:12.89,0:03:19.04,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ne{\k20}ko{\k23}so{\k192}gi {\k20}mu{\k25}sa{\k40}bot{\k21}te {\k23}i{\kf121}ku
+Dialogue: 0,0:03:30.24,0:03:34.60,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k24}u{\k22}mi {\k64}wo {\k20}wa{\k45}tat{\k22}te {\k23}ki{\k23}zu{\k20}i{\k63}ta
+Dialogue: 0,0:03:33.71,0:03:37.86,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ki{\k22}mi {\k70}wo {\k20}o{\k40}mot{\k24}te {\k24}ki{\k20}zu{\k24}i{\k35}ta
+Dialogue: 0,0:03:37.26,0:03:41.75,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ba{\k24}ke{\k24}mo{\k24}no {\k21}ni {\k22}na{\k22}ru {\k23}ko{\k22}to {\k21}ba{\k28}ka{\k15}ri {\k73}wo
+Dialogue: 0,0:03:41.00,0:03:45.44,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k24}e{\k28}ra{\k14}n{\k28}da {\k20}no {\k44}wa {\k20}bo{\k24}ku {\k20}da{\k22}t{\kf90}ta
+Dialogue: 0,0:03:44.34,0:03:48.49,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k22}fu{\k22}yu {\k48}ga {\k22}sa{\k23}mu{\k18}ku{\k22}te {\k21}i{\k25}ta{\k24}i {\k19}ka{\k39}ra
+Dialogue: 0,0:03:47.84,0:03:52.00,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ki{\k27}mi {\k42}no {\k23}ka{\k17}o {\k23}wo {\k26}sa{\k18}ga{\k24}shi{\k22}te{\k22}i{\k36}ta
+Dialogue: 0,0:03:51.40,0:03:55.59,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k25}a{\k19}no {\k21}hi {\k26}ki{\k20}ri{\k21}su{\k22}te{\k22}ta {\k22}ko{\k25}to {\k21}su{\k20}ra {\k45}mo
+Dialogue: 0,0:03:54.90,0:04:00.77,RIM,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ha{\k25}ne {\k41}ga {\k27}ze{\k18}n{\k45}bu {\k46}mot{\k43}tet{\kf208}ta
+Dialogue: 0,0:04:06.61,0:04:11.09,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}ka{\k22}ze {\k24}ga {\k18}na{\k44}bii{\k22}te {\k24}ha{\k22}na {\k19}ga {\k27}wa{\k42}rat{\k28}te
+Dialogue: 0,0:04:10.14,0:04:14.76,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k45}ki{\k21}mi {\k20}ga {\k24}su{\k45}ki {\k43}dat{\k42}ta {\k26}hi{\k44}bi {\k42}wo
+Dialogue: 0,0:04:13.66,0:04:18.96,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k33}wa{\k13}su{\k22}re{\k22}ru {\k22}ho{\k66}do {\k44}ga{\k19}mu{\k26}sha{\k21}ra {\k44}ni {\k23}i{\k44}ki{\k21}te
+Dialogue: 0,0:04:17.86,0:04:21.73,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k29}na{\k15}n{\k44}nen {\k22}ga {\k45}tat{\k22}ta {\k23}da{\k77}rou
+Dialogue: 0,0:04:21.38,0:04:25.21,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k21}ji{\k44}tsu {\k21}ga {\k25}ko{\k42}dou {\k27}wo {\k39}ut{\k29}te
+Dialogue: 0,0:04:24.26,0:04:28.72,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k45}i{\k21}mi {\k26}na{\k19}n{\k43}te {\k44}wa{\k23}su{\k41}re{\k46}sat{\k28}te
+Dialogue: 0,0:04:27.80,0:04:32.86,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k43}i{\k18}ma {\k26}sa{\k20}ra {\k68}mou {\k46}mo{\k22}do{\k22}re{\k22}na{\k43}in {\k23}da {\k43}yo
+Dialogue: 0,0:04:31.76,0:04:34.86,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ga{\k16}mu{\k28}sha{\k24}ra {\k19}ni {\k25}hi{\k43}bi {\k23}wo
+Dialogue: 0,0:04:33.76,0:04:37.48,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k18}mu{\k47}sa{\k42}bot{\k24}te {\k31}i{\k13}ki{\k23}te {\k19}i{\k45}ku
+Dialogue: 0,0:04:39.04,0:04:46.74,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k42}nan{\k30}ka{\k18}i {\kf222}mo{\k40} {\k45}nan{\k43}nen {\kf91}mo-{\k42}o-{\kf87}o
+Dialogue: 0,0:04:45.64,0:04:49.07,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}o{\k43}mo{\k69}i{\k18}da{\k57}su
+Dialogue: 0,0:04:48.08,0:04:53.28,VWP,,0,0,0,fx,{\k90\fad(300,200)}{\k23}e{\k44}gu{\k42}re{\k44}ta {\k46}tsu{\k60}ba{\k30}sa {\kf121}de
+Dialogue: 0,0:04:52.49,0:04:55.04,Isekaijoucho,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ton{\k24}de {\k20}yu{\k57}ku
