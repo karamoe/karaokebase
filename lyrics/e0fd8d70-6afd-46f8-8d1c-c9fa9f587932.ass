@@ -1,189 +1,129 @@
 ﻿[Script Info]
-Title: Sous le vent
 ScriptType: v4.00+
 WrapStyle: 0
-ScaledBorderAndShadow: yes
-YCbCr Matrix: TV.709
 PlayResX: 0
 PlayResY: 0
-Original Timing: TeLiXj, WarnerBryce
+ScaledBorderAndShadow: yes
+Title: Sous le vent
+Original Timing: NikoNikoD
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,24,&H00FFFFFF,&H000088EF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,10,10,10,1
-Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
-Style: Sample KM Duo [Voice 1],Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
-Style: Sample KM Duo [Voice 2],Arial,24,&H00FFFFFF,&H00FF843C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
-Style: Sample KM Duo [Voice 1&2],Arial,24,&H00FFFFFF,&H00EB4DC1,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Garou,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Céline,Arial,24,&H00FFFFFF,&H00FFB858,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Chœurs,Arial,24,&H00FFFFFF,&H005050E2,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+Style: Duo,Arial,24,&H00FFFFFF,&H00EB4DC1,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Down],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,2,2,40,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 1,0:00:00.07,0:00:00.07,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 0,0:00:01.90,0:00:05.36,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf346}Céline chante en orange
-Comment: 0,0:00:05.36,0:00:08.36,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf90}Garou {\kf05}chante {\kf45}en {\kf60}bleu
-Comment: 0,0:00:08.36,0:00:11.36,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf55}Céline {\kf20}et {\kf41}Garou {\kf61}chantent {\kf61}ensemble {\kf21}en {\kf41}violet
-Comment: 0,0:00:11.36,0:00:14.36,Sample KM [Choir],,0,0,0,karaoke,{\kf35}La {\kf92}chorale {\kf81}chante {\kf34}en {\kf58}rouge
-Comment: 1,0:00:29.57,0:00:30.62,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Et {\kf21}si {\kf21}tu {\kf31}crois
-Comment: 1,0:00:30.63,0:00:33.49,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf24}Que {\kf49}j'ai {\kf44}eu {\kf148}peur{\kf21}
-Comment: 1,0:00:33.61,0:00:36.05,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf42}C'est {\kf131}faux{\kf71}
-Comment: 1,0:00:36.37,0:00:38.02,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Je {\kf21}donne {\kf21}des {\kf21}va{\kf74}cances{\kf7}
-Comment: 1,0:00:37.86,0:00:39.35,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf7}{\kf22}À {\kf22}mon {\kf83}coeur{\kf15}
-Comment: 1,0:00:39.14,0:00:42.43,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf30}Un {\kf43}peu {\kf28}de {\kf28}re{\kf108}pos{\kf92}
-Comment: 1,0:00:43.18,0:00:44.24,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Et {\kf21}si {\kf21}tu {\kf31}crois
-Comment: 1,0:00:44.25,0:00:47.11,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf0}{\kf27}Que {\kf54}j'ai{\kf24} eu {\kf156}tort{\kf25}
-Comment: 1,0:00:47.22,0:00:49.67,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf39}At{\kf116}tends{\kf90}
-Comment: 1,0:00:49.99,0:00:51.20,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf27}Res{\kf19}pire {\kf24}un {\kf43}peu{\kf8}
-Comment: 1,0:00:51.05,0:00:52.89,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Le {\kf44}souf{\kf26}fle {\kf78}d'or{\kf15}
-Comment: 1,0:00:52.76,0:00:55.83,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf23}Qui {\kf19}me {\kf31}pous{\kf28}se en {\kf23}a{\kf66}vant{\kf30} {\kf75}et{\kf12}
-Comment: 1,0:00:56.80,0:00:58.16,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf25}Fais {\kf21}comme {\kf28}si {\kf32}j'a{\kf25}vais{\kf5}
-Comment: 1,0:00:58.08,0:01:00.75,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf71}Pris {\kf58}la{\kf3} {\kf112}mer{\kf23}
-Comment: 1,0:01:00.63,0:01:03.75,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}J'ai {\kf73}sor{\kf42}ti {\kf39}la {\kf48}grand'{\kf81}voile{\kf8}
-Comment: 1,0:01:03.61,0:01:05.09,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Et {\kf42}j'ai {\kf21}glis{\kf64}sé{\kf0}
-Comment: 1,0:01:05.10,0:01:08.18,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf29}Sous {\kf20}le {\kf198}vent{\kf61}
-Comment: 1,0:01:10.42,0:01:12.53,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Fais {\kf21}comme {\kf29}si {\kf23}je {\kf31}quit{\kf72}tais{\kf14}
-Comment: 1,0:01:12.33,0:01:14.13,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf50}La {\kf130}terre
-Comment: 1,0:01:14.25,0:01:17.11,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}J'ai {\kf73}trou{\kf41}vé {\kf43}mon {\kf38}é{\kf70}toile{\kf0}
-Comment: 1,0:01:17.22,0:01:18.71,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf35}Je {\kf23}l'ai {\kf39}sui{\kf52}vie{\kf0}
-Comment: 1,0:01:18.71,0:01:22.22,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf10}{\kf29}Un {\kf40}ins{\kf186}tant{\kf86}
-Comment: 0,0:01:21.71,0:01:25.84,Sample KM [Choir],,0,0,0,karaoke,{\kf26}{\kf79}Sous {\kf72}le {\kf236}vent{\kf0}
-Comment: 1,0:01:24.03,0:01:25.09,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Comment: 1,0:01:25.10,0:01:27.96,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf31}Que {\kf53}c'est {\kf21}fi{\kf181}ni{\kf0}
-Comment: 1,0:01:28.08,0:01:30.62,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf42}Ja{\kf157}mais{\kf55}
-Comment: 1,0:01:30.84,0:01:32.41,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}C'est {\kf29}juste {\kf34}une {\kf60}pause{\kf13}
-Comment: 1,0:01:32.33,0:01:33.49,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf0}{\kf26}Un {\kf26}ré{\kf64}pit{\kf0}
-Comment: 1,0:01:33.61,0:01:37.32,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}A{\kf52}près{\kf0} {\kf32}les{\kf0} {\kf31}dan{\kf132}gers{\kf103}
-Comment: 1,0:01:37.65,0:01:38.71,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Comment: 1,0:01:38.71,0:01:41.58,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf27}Que {\kf36}je {\kf50}t'ou{\kf107}blie{\kf67}
-Comment: 1,0:01:41.69,0:01:44.24,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf42}É{\kf163}coute{\kf50}
-Comment: 1,0:01:44.46,0:01:46.15,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Ou{\kf21}vre {\kf27}ton {\kf43}corps {\kf23}aux {\kf34}vents{\kf0}
-Comment: 1,0:01:46.16,0:01:47.32,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf30}De {\kf24}la {\kf62}nuit{\kf0}
-Comment: 1,0:01:47.44,0:01:51.05,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf34}Fer{\kf40}me{\kf30} les {\kf77}yeux{\kf18} {\kf111}et{\kf51}
-Comment: 1,0:01:51.27,0:01:52.54,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Fais {\kf21}comme {\kf25}si {\kf31}j'a{\kf29}vais
-Comment: 1,0:01:52.54,0:01:54.98,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf62}Pris{\kf48} la{\kf134} mer
-Comment: 1,0:01:55.10,0:01:57.96,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf30}J'ai {\kf56}sor{\kf41}ti {\kf45}la {\kf50}grand'{\kf64}voile{\kf0}
-Comment: 1,0:01:58.08,0:01:59.45,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Et {\kf33}j'ai {\kf36}glis{\kf47}sé{\kf0}
-Comment: 1,0:01:59.57,0:02:04.67,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf25}Sous {\kf25}le {\kf375}vent{\kf85}
-Comment: 1,0:02:04.88,0:02:06.79,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Fais {\kf26}comme {\kf25}si {\kf23}je {\kf43}quit{\kf53}tais{\kf0}
-Comment: 1,0:02:06.80,0:02:08.60,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf30}La {\kf149}terre{\kf1}
-Comment: 1,0:02:08.71,0:02:11.58,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf28}J'ai {\kf65}trou{\kf44}vé {\kf42}mon {\kf42}é{\kf66}toile{\kf0}
-Comment: 1,0:02:11.69,0:02:13.18,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf21}Je {\kf33}l'ai {\kf46}sui{\kf49}vie{\kf0}
-Comment: 1,0:02:13.18,0:02:16.90,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf45}Un{\kf0} {\kf82}ins{\kf196}tant{\kf49}
-Comment: 0,0:02:16.23,0:02:19.69,Sample KM [Choir],,0,0,0,karaoke,{\kf26}{\kf82}Sous {\kf60}le {\kf133}vent{\kf45}
-Comment: 1,0:02:18.50,0:02:19.56,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Comment: 1,0:02:19.57,0:02:22.43,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Que {\kf52}c'est {\kf49}fi{\kf138}ni{\kf26}
-Comment: 1,0:02:22.37,0:02:24.04,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf62}Ja{\kf105}mais
-Comment: 0,0:02:22.98,0:02:25.84,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf0}{\kf96}Sous {\kf23}le {\kf157}vent{\kf10}
-Comment: 1,0:02:25.31,0:02:26.79,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}C'est {\kf21}juste {\kf21}u{\kf21}ne {\kf64}pause
-Comment: 1,0:02:26.80,0:02:28.18,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf27}Un {\kf26}ré{\kf85}pit{\kf0}
-Comment: 1,0:02:28.29,0:02:31.90,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}A{\kf46}près {\kf28}les {\kf30}dan{\kf193}gers{\kf43}
-Comment: 1,0:02:32.12,0:02:33.39,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Fais {\kf25}comme {\kf27}si {\kf30}j'a{\kf24}vais
-Comment: 1,0:02:33.39,0:02:35.84,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf66}Pris{\kf42} la{\kf0} {\kf137}mer
-Comment: 1,0:02:35.95,0:02:38.92,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf32}J'ai {\kf61}sor{\kf42}ti {\kf38}la {\kf48}grand'{\kf76}voile{\kf0}
-Comment: 1,0:02:38.93,0:02:40.41,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf21}Et {\kf31}j'ai {\kf32}glis{\kf64}sé
-Comment: 1,0:02:40.42,0:02:45.41,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf21}Sous {\kf28}le {\kf383}vent{\kf67}
-Comment: 0,0:02:41.17,0:02:44.42,Sample KM [Choir],,0,0,0,karaoke,{\kf7}{\kf27}J'ai {\kf46}glissé {\kf26}sous {\kf35}le {\kf184}vent...{\kf0}
-Comment: 1,0:02:45.74,0:02:47.64,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Fais {\kf21}comme {\kf21}si {\kf31}je {\kf39}quit{\kf57}tais{\kf0}
-Comment: 1,0:02:47.65,0:02:49.45,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf29}La {\kf145}terre{\kf6}
-Comment: 1,0:02:49.57,0:02:52.43,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf24}J'ai {\kf68}trou{\kf43}vé {\kf41}mon {\kf42}é{\kf63}toile{\kf5}
-Comment: 1,0:02:52.54,0:02:54.03,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf24}Je {\kf29}l'ai {\kf46}sui{\kf50}vie{\kf0}
-Comment: 1,0:02:54.03,0:02:58.07,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf40}Un{\kf75} ins{\kf232}tant{\kf57}
-Comment: 0,0:02:54.83,0:02:58.17,Sample KM [Choir],,0,0,0,karaoke,{\kf0}{\kf22}Je {\kf22}l'ai {\kf76}suivi {\kf36}un {\kf178}instant...
-Comment: 1,0:02:59.35,0:03:00.62,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf27}Fais {\kf21}comme {\kf26}si {\kf30}j'a{\kf23}vais{\kf0}
-Comment: 1,0:03:00.63,0:03:03.07,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf63}Pris {\kf34}la {\kf132}mer{\kf15}
-Comment: 1,0:03:03.18,0:03:06.05,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf21}J'ai {\kf68}sor{\kf40}ti {\kf49}la{\kf40} grand'{\kf69}voile{\kf0}
-Comment: 1,0:03:06.16,0:03:07.54,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf21}Et {\kf46}j'ai {\kf35}glis{\kf36}sé
-Comment: 1,0:03:07.65,0:03:11.30,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf35}Sous {\kf19}le {\kf290}vent{\kf155}
-Comment: 0,0:03:08.24,0:03:11.91,Sample KM [Choir],,0,0,0,karaoke,{\kf22}{\kf23}J'ai {\kf42}glissé {\kf36}sous {\kf34}le {\kf186}vent...{\kf24}
-Comment: 0,0:03:10.03,0:03:12.87,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf62}Oh {\kf47}oh {\kf56}oh {\kf23}oh {\kf96}oooh~
-Comment: 1,0:03:12.97,0:03:14.88,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf21}Fais {\kf27}comme {\kf26}si {\kf22}je {\kf39}quit{\kf56}tais{\kf0}
-Comment: 1,0:03:14.88,0:03:16.69,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf29}La {\kf152}terre{\kf0}
-Comment: 1,0:03:16.80,0:03:19.67,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf27}J'ai {\kf69}trou{\kf43}vé {\kf38}mon {\kf39}é{\kf71}toile{\kf0}
-Comment: 1,0:03:19.78,0:03:21.26,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf27}Je {\kf30}l'ai {\kf40}sui{\kf29}vie{\kf22}
-Comment: 1,0:03:21.27,0:03:24.67,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf36}Un{\kf85} ins{\kf219}tant{\kf0}
-Comment: 0,0:03:21.97,0:03:24.50,Sample KM [Choir],,0,0,0,karaoke,{\kf8}Je {\kf28}l'ai {\kf43}suivi {\kf29}un {\kf125}instant...
-Comment: 1,0:03:24.57,0:03:30.41,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\kf75}Sous {\kf25}le {\kf413}vent{\kf71}
-Comment: 1,0:03:31.69,0:03:36.69,Sample KM Duo [Voice 1&2],,0,0,0,karaoke,{\kf83}Sous {\kf33}le {\kf384}vent{\kf0}
-Dialogue: 1,0:00:01.00,0:00:05.56,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf346}Céline chante en orange
-Dialogue: 1,0:00:04.46,0:00:08.56,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf90}Garou {\kf05}chante {\kf45}en {\kf60}bleu
-Dialogue: 1,0:00:07.46,0:00:11.56,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf55}Céline {\kf20}et {\kf41}Garou {\kf61}chantent {\kf61}ensemble {\kf21}en {\kf41}violet
-Dialogue: 1,0:00:10.46,0:00:14.56,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf35}La {\kf92}chorale {\kf81}chante {\kf34}en {\kf58}rouge
-Dialogue: 1,0:00:28.67,0:00:30.82,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf21}si {\kf21}tu {\kf31}crois
-Dialogue: 1,0:00:29.73,0:00:33.69,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf24}Que {\kf49}j'ai {\kf44}eu {\kf148}peur{\kf21}
-Dialogue: 1,0:00:32.71,0:00:36.25,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf42}C'est {\kf131}faux{\kf71}
-Dialogue: 1,0:00:35.47,0:00:38.22,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Je {\kf21}donne {\kf21}des {\kf21}va{\kf74}cances{\kf7}
-Dialogue: 1,0:00:36.96,0:00:39.55,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf7}{\kf22}À {\kf22}mon {\kf83}coeur{\kf15}
-Dialogue: 1,0:00:38.24,0:00:42.63,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf30}Un {\kf43}peu {\kf28}de {\kf28}re{\kf108}pos{\kf92}
-Dialogue: 1,0:00:42.28,0:00:44.44,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf21}si {\kf21}tu {\kf31}crois
-Dialogue: 1,0:00:43.35,0:00:47.31,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf0}{\kf27}Que {\kf54}j'ai{\kf24} eu {\kf156}tort{\kf25}
-Dialogue: 1,0:00:46.32,0:00:49.87,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf39}At{\kf116}tends{\kf90}
-Dialogue: 1,0:00:49.09,0:00:51.40,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}Res{\kf19}pire {\kf24}un {\kf43}peu{\kf8}
-Dialogue: 1,0:00:50.15,0:00:53.09,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Le {\kf44}souf{\kf26}fle {\kf78}d'or{\kf15}
-Dialogue: 1,0:00:51.86,0:00:56.03,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf23}Qui {\kf19}me {\kf31}pous{\kf28}se en {\kf23}a{\kf66}vant{\kf30} {\kf75}et{\kf12}
-Dialogue: 1,0:00:55.90,0:00:58.36,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf25}Fais {\kf21}comme {\kf28}si {\kf32}j'a{\kf25}vais{\kf5}
-Dialogue: 1,0:00:57.18,0:01:00.95,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf71}Pris {\kf58}la{\kf3} {\kf112}mer{\kf23}
-Dialogue: 1,0:00:59.73,0:01:03.95,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}J'ai {\kf73}sor{\kf42}ti {\kf39}la {\kf48}grand'{\kf81}voile{\kf8}
-Dialogue: 1,0:01:02.71,0:01:05.29,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf42}j'ai {\kf21}glis{\kf64}sé{\kf0}
-Dialogue: 1,0:01:04.20,0:01:08.38,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf29}Sous {\kf20}le {\kf198}vent{\kf61}
-Dialogue: 1,0:01:09.52,0:01:12.73,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf21}comme {\kf29}si {\kf23}je {\kf31}quit{\kf72}tais{\kf14}
-Dialogue: 1,0:01:11.43,0:01:14.33,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf50}La {\kf130}terre
-Dialogue: 1,0:01:13.35,0:01:17.31,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}J'ai {\kf73}trou{\kf41}vé {\kf43}mon {\kf38}é{\kf70}toile{\kf0}
-Dialogue: 1,0:01:16.32,0:01:18.91,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf35}Je {\kf23}l'ai {\kf39}sui{\kf52}vie{\kf0}
-Dialogue: 1,0:01:17.81,0:01:22.42,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf10}{\kf29}Un {\kf40}ins{\kf186}tant{\kf86}
-Dialogue: 1,0:01:20.81,0:01:26.04,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf26}{\kf79}Sous {\kf72}le {\kf236}vent{\kf0}
-Dialogue: 1,0:01:23.13,0:01:25.29,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Dialogue: 1,0:01:24.20,0:01:28.16,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf31}Que {\kf53}c'est {\kf21}fi{\kf181}ni{\kf0}
-Dialogue: 1,0:01:27.18,0:01:30.82,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf42}Ja{\kf157}mais{\kf55}
-Dialogue: 1,0:01:29.94,0:01:32.61,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}C'est {\kf29}juste {\kf34}une {\kf60}pause{\kf13}
-Dialogue: 1,0:01:31.43,0:01:33.69,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf0}{\kf26}Un {\kf26}ré{\kf64}pit{\kf0}
-Dialogue: 1,0:01:32.71,0:01:37.52,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}A{\kf52}près{\kf0} {\kf32}les{\kf0} {\kf31}dan{\kf132}gers{\kf103}
-Dialogue: 1,0:01:36.75,0:01:38.91,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Dialogue: 1,0:01:37.81,0:01:41.78,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}Que {\kf36}je {\kf50}t'ou{\kf107}blie{\kf67}
-Dialogue: 1,0:01:40.79,0:01:44.44,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf42}É{\kf163}coute{\kf50}
-Dialogue: 1,0:01:43.56,0:01:46.35,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Ou{\kf21}vre {\kf27}ton {\kf43}corps {\kf23}aux {\kf34}vents{\kf0}
-Dialogue: 1,0:01:45.26,0:01:47.52,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf30}De {\kf24}la {\kf62}nuit{\kf0}
-Dialogue: 1,0:01:46.54,0:01:51.25,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf34}Fer{\kf40}me{\kf30} les {\kf77}yeux{\kf18} {\kf111}et{\kf51}
-Dialogue: 1,0:01:50.37,0:01:52.74,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf21}comme {\kf25}si {\kf31}j'a{\kf29}vais
-Dialogue: 1,0:01:51.64,0:01:55.18,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf62}Pris{\kf48} la{\kf134} mer
-Dialogue: 1,0:01:54.20,0:01:58.16,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf30}J'ai {\kf56}sor{\kf41}ti {\kf45}la {\kf50}grand'{\kf64}voile{\kf0}
-Dialogue: 1,0:01:57.18,0:01:59.65,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf33}j'ai {\kf36}glis{\kf47}sé{\kf0}
-Dialogue: 1,0:01:58.67,0:02:04.87,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf25}Sous {\kf25}le {\kf375}vent{\kf85}
-Dialogue: 1,0:02:03.98,0:02:06.99,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf26}comme {\kf25}si {\kf23}je {\kf43}quit{\kf53}tais{\kf0}
-Dialogue: 1,0:02:05.90,0:02:08.80,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf30}La {\kf149}terre{\kf1}
-Dialogue: 1,0:02:07.81,0:02:11.78,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf28}J'ai {\kf65}trou{\kf44}vé {\kf42}mon {\kf42}é{\kf66}toile{\kf0}
-Dialogue: 1,0:02:10.79,0:02:13.38,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Je {\kf33}l'ai {\kf46}sui{\kf49}vie{\kf0}
-Dialogue: 1,0:02:12.28,0:02:17.10,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf45}Un{\kf0} {\kf82}ins{\kf196}tant{\kf49}
-Dialogue: 1,0:02:15.33,0:02:19.89,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf26}{\kf82}Sous {\kf60}le {\kf133}vent{\kf45}
-Dialogue: 1,0:02:17.60,0:02:19.76,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf21}si {\kf21}tu {\kf43}crois
-Dialogue: 1,0:02:18.67,0:02:22.63,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Que {\kf52}c'est {\kf49}fi{\kf138}ni{\kf26}
-Dialogue: 1,0:02:21.47,0:02:24.24,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf62}Ja{\kf105}mais
-Dialogue: 1,0:02:22.08,0:02:26.04,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf0}{\kf96}Sous {\kf23}le {\kf157}vent{\kf10}
-Dialogue: 1,0:02:24.41,0:02:26.99,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}C'est {\kf21}juste {\kf21}u{\kf21}ne {\kf64}pause
-Dialogue: 1,0:02:25.90,0:02:28.38,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}Un {\kf26}ré{\kf85}pit{\kf0}
-Dialogue: 1,0:02:27.39,0:02:32.10,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}A{\kf46}près {\kf28}les {\kf30}dan{\kf193}gers{\kf43}
-Dialogue: 1,0:02:31.22,0:02:33.59,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf25}comme {\kf27}si {\kf30}j'a{\kf24}vais
-Dialogue: 1,0:02:32.49,0:02:36.04,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf66}Pris{\kf42} la{\kf0} {\kf137}mer
-Dialogue: 1,0:02:35.05,0:02:39.12,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf32}J'ai {\kf61}sor{\kf42}ti {\kf38}la {\kf48}grand'{\kf76}voile{\kf0}
-Dialogue: 1,0:02:38.03,0:02:40.61,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf31}j'ai {\kf32}glis{\kf64}sé
-Dialogue: 1,0:02:39.52,0:02:45.61,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Sous {\kf28}le {\kf383}vent{\kf67}
-Dialogue: 1,0:02:40.27,0:02:44.62,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf7}{\kf27}J'ai {\kf46}glissé {\kf26}sous {\kf35}le {\kf184}vent...{\kf0}
-Dialogue: 1,0:02:44.84,0:02:47.84,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf21}comme {\kf21}si {\kf31}je {\kf39}quit{\kf57}tais{\kf0}
-Dialogue: 1,0:02:46.75,0:02:49.65,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf29}La {\kf145}terre{\kf6}
-Dialogue: 1,0:02:48.67,0:02:52.63,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf24}J'ai {\kf68}trou{\kf43}vé {\kf41}mon {\kf42}é{\kf63}toile{\kf5}
-Dialogue: 1,0:02:51.64,0:02:54.23,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf24}Je {\kf29}l'ai {\kf46}sui{\kf50}vie{\kf0}
-Dialogue: 1,0:02:53.13,0:02:58.27,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf40}Un{\kf75} ins{\kf232}tant{\kf57}
-Dialogue: 1,0:02:53.93,0:02:58.37,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf0}{\kf22}Je {\kf22}l'ai {\kf76}suivi {\kf36}un {\kf178}instant...
-Dialogue: 1,0:02:58.45,0:03:00.82,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}Fais {\kf21}comme {\kf26}si {\kf30}j'a{\kf23}vais{\kf0}
-Dialogue: 1,0:02:59.73,0:03:03.27,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf63}Pris {\kf34}la {\kf132}mer{\kf15}
-Dialogue: 1,0:03:02.28,0:03:06.25,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}J'ai {\kf68}sor{\kf40}ti {\kf49}la{\kf40} grand'{\kf69}voile{\kf0}
-Dialogue: 1,0:03:05.26,0:03:07.74,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Et {\kf46}j'ai {\kf35}glis{\kf36}sé
-Dialogue: 1,0:03:06.75,0:03:11.50,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf35}Sous {\kf19}le {\kf290}vent{\kf155}
-Dialogue: 1,0:03:07.34,0:03:12.11,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf22}{\kf23}J'ai {\kf42}glissé {\kf36}sous {\kf34}le {\kf186}vent...{\kf24}
-Dialogue: 1,0:03:09.13,0:03:13.07,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf62}Oh {\kf47}oh {\kf56}oh {\kf23}oh {\kf96}oooh~
-Dialogue: 1,0:03:12.07,0:03:15.08,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf21}Fais {\kf27}comme {\kf26}si {\kf22}je {\kf39}quit{\kf56}tais{\kf0}
-Dialogue: 1,0:03:13.98,0:03:16.89,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf29}La {\kf152}terre{\kf0}
-Dialogue: 1,0:03:15.90,0:03:19.87,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}J'ai {\kf69}trou{\kf43}vé {\kf38}mon {\kf39}é{\kf71}toile{\kf0}
-Dialogue: 1,0:03:18.88,0:03:21.46,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf27}Je {\kf30}l'ai {\kf40}sui{\kf29}vie{\kf22}
-Dialogue: 1,0:03:20.37,0:03:24.87,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf36}Un{\kf85} ins{\kf219}tant{\kf0}
-Dialogue: 1,0:03:21.07,0:03:24.70,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf8}Je {\kf28}l'ai {\kf43}suivi {\kf29}un {\kf125}instant...
-Dialogue: 1,0:03:23.67,0:03:30.61,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\kf75}Sous {\kf25}le {\kf413}vent{\kf71}
-Dialogue: 1,0:03:30.79,0:03:36.89,Sample KM Duo [Voice 1&2],,0,0,0,fx,{\k90\fad(300,200)}{\kf83}Sous {\kf33}le {\kf384}vent{\kf0}
+Dialogue: 0,0:00:00.00,0:00:10.00,Sample KM [Down],,0,0,20,legend,{\k1000}{\k0}{\rGarou}Garou {\2cHFFFFFF}| {\rCéline}Céline Dion {\2cHFFFFFF}| {\rDuo}Duo {\2cHFFFFFF}| {\rChœurs}Choir
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:08.78,0:00:12.26,Garou,,0,0,0,karaoke,{\k18}Et {\k18}si {\k25}tu {\k47}crois {\k26}que {\k41}j'ai {\k42}eu {\kf131}peur
+Comment: 0,0:00:12.76,0:00:14.19,Garou,,0,0,0,karaoke,{\k44}C'est {\kf111}faux
+Comment: 0,0:00:15.55,0:00:18.40,Garou,,0,0,0,karaoke,{\k23}Je {\k22}donne {\k19}des {\k25}va{\k61}cances {\k26}à {\k20}mon {\k89}cœur
+Comment: 0,0:00:18.40,0:00:20.85,Garou,,0,0,0,karaoke,{\k22}Un {\k40}peu {\k27}de {\k31}re{\kf125}pos
+Comment: 0,0:00:22.40,0:00:25.94,Garou,,0,0,0,karaoke,{\k19}Et {\k15}si {\k27}tu {\k47}crois {\k25}que {\k47}j'ai {\k38}eu {\kf136}tort
+Comment: 0,0:00:26.51,0:00:27.93,Garou,,0,0,0,karaoke,{\k34}At{\kf108}tends
+Comment: 0,0:00:29.22,0:00:31.97,Garou,,0,0,0,karaoke,{\k20}Res{\k21}pire {\k20}un {\k42}peu {\k22}le {\k37}souf{\k28}fle {\k85}d'or
+Comment: 0,0:00:31.97,0:00:34.97,Garou,,0,0,0,karaoke,{\k21}Qui {\k25}me {\k28}pousse {\k23}en {\k20}a{\kf101}vant {\k82}et
+Comment: 0,0:00:36.00,0:00:39.67,Garou,,0,0,0,karaoke,{\k19}Fais {\k27}comme {\k26}si {\k28}j'a{\k30}vais {\k65}pris {\k67}la {\kf105}mer
+Comment: 0,0:00:39.79,0:00:42.70,Garou,,0,0,0,karaoke,{\k26}J'ai {\k67}sor{\k48}ti {\k35}la {\k46}grande {\k69}voile
+Comment: 0,0:00:42.90,0:00:46.88,Garou,,0,0,0,karaoke,{\k16}Et {\k37}j'ai {\k26}gli{\k53}ssé {\k31}sous {\k24}le {\kf211}vent
+Comment: 0,0:00:49.61,0:00:53.13,Garou,,0,0,0,karaoke,{\k21}Fais {\k24}comme {\k20}si {\k28}je {\k36}quit{\k67}tais {\k42}la {\kf114}Terre
+Comment: 0,0:00:53.44,0:00:56.26,Garou,,0,0,0,karaoke,{\k22}J'ai {\k69}trou{\k43}vé {\k41}mon {\k32}é{\k75}toile
+Comment: 0,0:00:56.47,0:01:00.50,Garou,,0,0,0,karaoke,{\k25}Je {\k34}l'ai {\k27}sui{\k71}vie {\k21}un {\k40}ins{\kf185}tant
+Comment: 0,0:01:01.21,0:01:05.27,Chœurs,,0,0,0,karaoke,{\k81}Sous {\k60}le {\kf265}vent
+Comment: 0,0:01:03.31,0:01:06.44,Céline,,0,0,0,karaoke,{\k14}Et {\k19}si {\k23}tu {\k47}crois {\k24}que {\k61}c'est {\k41}fi{\k84}ni
+Comment: 0,0:01:07.29,0:01:09.11,Céline,,0,0,0,karaoke,{\k44}Ja{\kf138}mais
+Comment: 0,0:01:10.04,0:01:12.60,Céline,,0,0,0,karaoke,{\k21}C'est {\k26}juste {\k19}u{\k25}ne {\k60}pause {\k22}un {\k31}ré{\k52}pit
+Comment: 0,0:01:12.87,0:01:15.30,Céline,,0,0,0,karaoke,{\k17}A{\k49}près {\k30}les {\k34}dan{\kf113}gers
+Comment: 0,0:01:16.89,0:01:20.06,Céline,,0,0,0,karaoke,{\k16}Et {\k19}si {\k27}tu {\k43}crois {\k20}que {\k45}je {\k43}t'ou{\kf104}blie
+Comment: 0,0:01:20.92,0:01:22.79,Céline,,0,0,0,karaoke,{\k34}É{\kf153}coute
+Comment: 0,0:01:23.67,0:01:26.30,Céline,,0,0,0,karaoke,{\k13}Ou{\k25}vre {\k27}ton {\k43}corps {\k19}aux {\k45}vents {\k20}de {\k26}la {\k45}nuit
+Comment: 0,0:01:26.63,0:01:29.63,Céline,,0,0,0,karaoke,{\k50}Fer{\k30}me {\k28}les {\k88}yeux {\kf104}et
+Comment: 0,0:01:30.50,0:01:34.03,Céline,,0,0,0,karaoke,{\k21}Fais {\k18}comme {\k22}si {\k32}j'a{\k36}vais {\k64}pris {\k41}la {\kf119}mer
+Comment: 0,0:01:34.29,0:01:37.28,Céline,,0,0,0,karaoke,{\k23}J'ai {\k64}sor{\k46}ti {\k39}la {\k46}grande {\k81}voile
+Comment: 0,0:01:37.36,0:01:43.04,Céline,,0,0,0,karaoke,{\k16}Et {\k41}j'ai {\k27}glis{\k57}sé {\k24}sous {\k22}le {\kf381}vent
+Comment: 0,0:01:44.12,0:01:47.56,Céline,,0,0,0,karaoke,{\k19}Fais {\k22}comme {\k20}si {\k27}je {\k39}quit{\k63}tais {\k30}la {\kf124}Terre
+Comment: 0,0:01:47.94,0:01:50.88,Céline,,0,0,0,karaoke,{\k21}J'ai {\k63}trou{\k44}vé {\k45}mon {\k36}é{\k85}toile
+Comment: 0,0:01:50.88,0:01:55.58,Céline,,0,0,0,karaoke,{\k27}Je {\k39}l'ai {\k27}sui{\k59}vie {\k41}un {\k76}ins{\kf201}tant
+Comment: 0,0:01:55.78,0:01:59.97,Chœurs,,0,0,0,karaoke,{\k72}Sous {\k53}le {\kf294}vent
+Comment: 0,0:01:57.75,0:02:00.89,Garou,,0,0,0,karaoke,{\k16}Et {\k19}si {\k25}tu {\k45}crois {\k22}que {\k60}c'est {\k46}fi{\k81}ni
+Comment: 0,0:02:01.73,0:02:03.05,Garou,,0,0,0,karaoke,{\k48}Ja{\k84}mais
+Comment: 0,0:02:02.35,0:02:05.96,Chœurs,,0,0,0,karaoke,{\k70}Sous {\k18}le {\kf273}vent
+Comment: 0,0:02:04.44,0:02:07.10,Garou,,0,0,0,karaoke,{\k29}C'est {\k20}juste {\k23}u{\k19}ne {\k67}pause {\k22}un {\k22}ré{\k64}pit
+Comment: 0,0:02:07.54,0:02:10.30,Garou,,0,0,0,karaoke,{\k19}A{\k40}près {\k23}les {\k37}dan{\kf157}gers
+Comment: 0,0:02:11.35,0:02:14.89,Garou,,0,0,0,karaoke,{\k21}Fais {\k22}comme {\k21}si {\k32}j'a{\k26}vais {\k69}pris {\k43}la {\kf120}mer
+Comment: 0,0:02:15.20,0:02:17.94,Duo,,0,0,0,karaoke,{\k17}J'ai {\k65}sor{\k46}ti {\k37}la {\k47}grande {\k62}voile
+Comment: 0,0:02:18.17,0:02:23.90,Duo,,0,0,0,karaoke,{\k19}Et {\k43}j'ai {\k27}gli{\k57}ssé {\k25}sous {\k20}le {\kf382}vent
+Comment: 0,0:02:20.22,0:02:22.20,Chœurs,,0,0,0,karaoke,{\k27}J'ai {\k37}gli{\k24}ssé {\k42}sous {\k37}le {\k31}vent
+Comment: 0,0:02:24.92,0:02:28.14,Garou,,0,0,0,karaoke,{\k20}Fais {\k26}comme {\k23}si {\k28}je {\k33}quit{\k65}tais {\k23}la {\kf104}Terre
+Comment: 0,0:02:28.79,0:02:31.55,Duo,,0,0,0,karaoke,{\k22}J'ai {\k63}trou{\k43}vé {\k44}mon {\k37}é{\k67}toile
+Comment: 0,0:02:31.76,0:02:36.25,Duo,,0,0,0,karaoke,{\k24}Je {\k38}l'ai {\k30}sui{\k57}vie {\k33}un {\k75}ins{\kf192}tant
+Comment: 0,0:02:34.03,0:02:37.31,Chœurs,,0,0,0,karaoke,{\k52}Sui{\k41}vie {\k30}un {\k35}ins{\kf170}tant
+Comment: 0,0:02:38.50,0:02:41.92,Garou,,0,0,0,karaoke,{\k27}Fais {\k25}comme {\k20}si {\k31}j'a{\k25}vais {\k72}pris {\k26}la {\kf116}mer
+Comment: 0,0:02:42.41,0:02:45.03,Duo,,0,0,0,karaoke,{\k21}J'ai {\k61}sor{\k46}ti {\k39}la {\k43}grande {\k52}voile
+Comment: 0,0:02:45.42,0:02:50.75,Duo,,0,0,0,karaoke,{\k19}Et {\k38}j'ai {\k27}gli{\k59}ssé {\k27}sous {\k21}le {\kf342}vent
+Comment: 0,0:02:47.48,0:02:50.75,Chœurs,,0,0,0,karaoke,{\k26}J'ai {\k38}gli{\k24}ssé {\k44}sous {\k39}le {\kf156}vent
+Comment: 0,0:02:49.23,0:02:51.68,Céline,,0,0,0,karaoke,{\k40}Oh {\k35}oh {\k30}oh {\k43}oh {\k28}oh {\k69}oh
+Comment: 0,0:02:52.16,0:02:55.65,Garou,,0,0,0,karaoke,{\k20}Fais {\k26}comme {\k21}si {\k28}je {\k35}quit{\k65}tais {\k24}la {\kf130}Terre
+Comment: 0,0:02:56.04,0:02:58.67,Duo,,0,0,0,karaoke,{\k19}J'ai {\k68}trou{\k45}vé {\k42}mon {\k33}é{\k56}toile
+Comment: 0,0:02:58.97,0:03:03.86,Garou,,0,0,0,karaoke,{\k25}Je {\k37}l'ai {\k35}sui{\k53}vie {\k34}un {\k85}ins{\kf220}tant
+Comment: 0,0:03:01.29,0:03:03.86,Chœurs,,0,0,0,karaoke,{\k45}Sui{\k25}vie {\k42}un {\k44}ins{\kf101}tant
+Comment: 0,0:03:03.76,0:03:08.82,Céline,,0,0,0,karaoke,{\k77}Sous {\k26}le {\kf403}vent
+Comment: 0,0:03:10.93,0:03:16.36,Duo,,0,0,0,karaoke,{\k73}Sous {\k35}le {\kf435}vent
+Dialogue: 0,0:00:07.88,0:00:12.46,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Et {\k18}si {\k25}tu {\k47}crois {\k26}que {\k41}j'ai {\k42}eu {\kf131}peur
+Dialogue: 0,0:00:11.86,0:00:14.39,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k44}C'est {\kf111}faux
+Dialogue: 0,0:00:14.65,0:00:18.60,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Je {\k22}donne {\k19}des {\k25}va{\k61}cances {\k26}à {\k20}mon {\k89}cœur
+Dialogue: 0,0:00:17.50,0:00:21.05,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k22}Un {\k40}peu {\k27}de {\k31}re{\kf125}pos
+Dialogue: 0,0:00:21.50,0:00:26.14,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k19}Et {\k15}si {\k27}tu {\k47}crois {\k25}que {\k47}j'ai {\k38}eu {\kf136}tort
+Dialogue: 0,0:00:25.61,0:00:28.13,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k34}At{\kf108}tends
+Dialogue: 0,0:00:28.32,0:00:32.17,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Res{\k21}pire {\k20}un {\k42}peu {\k22}le {\k37}souf{\k28}fle {\k85}d'or
+Dialogue: 0,0:00:31.07,0:00:35.17,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Qui {\k25}me {\k28}pousse {\k23}en {\k20}a{\kf101}vant {\k82}et
+Dialogue: 0,0:00:35.10,0:00:39.87,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k19}Fais {\k27}comme {\k26}si {\k28}j'a{\k30}vais {\k65}pris {\k67}la {\kf105}mer
+Dialogue: 0,0:00:38.89,0:00:42.90,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k26}J'ai {\k67}sor{\k48}ti {\k35}la {\k46}grande {\k69}voile
+Dialogue: 0,0:00:42.00,0:00:47.08,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Et {\k37}j'ai {\k26}gli{\k53}ssé {\k31}sous {\k24}le {\kf211}vent
+Dialogue: 0,0:00:48.71,0:00:53.33,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Fais {\k24}comme {\k20}si {\k28}je {\k36}quit{\k67}tais {\k42}la {\kf114}Terre
+Dialogue: 0,0:00:52.54,0:00:56.46,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k22}J'ai {\k69}trou{\k43}vé {\k41}mon {\k32}é{\k75}toile
+Dialogue: 0,0:00:55.57,0:01:00.70,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Je {\k34}l'ai {\k27}sui{\k71}vie {\k21}un {\k40}ins{\kf185}tant
+Dialogue: 0,0:01:00.31,0:01:05.47,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k81}Sous {\k60}le {\kf265}vent
+Dialogue: 0,0:01:02.41,0:01:06.64,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k14}Et {\k19}si {\k23}tu {\k47}crois {\k24}que {\k61}c'est {\k41}fi{\k84}ni
+Dialogue: 0,0:01:06.39,0:01:09.31,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k44}Ja{\kf138}mais
+Dialogue: 0,0:01:09.14,0:01:12.80,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k21}C'est {\k26}juste {\k19}u{\k25}ne {\k60}pause {\k22}un {\k31}ré{\k52}pit
+Dialogue: 0,0:01:11.97,0:01:15.50,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k17}A{\k49}près {\k30}les {\k34}dan{\kf113}gers
+Dialogue: 0,0:01:15.99,0:01:20.26,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Et {\k19}si {\k27}tu {\k43}crois {\k20}que {\k45}je {\k43}t'ou{\kf104}blie
+Dialogue: 0,0:01:20.02,0:01:22.99,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k34}É{\kf153}coute
+Dialogue: 0,0:01:22.77,0:01:26.50,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k13}Ou{\k25}vre {\k27}ton {\k43}corps {\k19}aux {\k45}vents {\k20}de {\k26}la {\k45}nuit
+Dialogue: 0,0:01:25.73,0:01:29.83,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k50}Fer{\k30}me {\k28}les {\k88}yeux {\kf104}et
+Dialogue: 0,0:01:29.60,0:01:34.23,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Fais {\k18}comme {\k22}si {\k32}j'a{\k36}vais {\k64}pris {\k41}la {\kf119}mer
+Dialogue: 0,0:01:33.39,0:01:37.48,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k23}J'ai {\k64}sor{\k46}ti {\k39}la {\k46}grande {\k81}voile
+Dialogue: 0,0:01:36.46,0:01:43.24,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Et {\k41}j'ai {\k27}glis{\k57}sé {\k24}sous {\k22}le {\kf381}vent
+Dialogue: 0,0:01:43.22,0:01:47.76,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k19}Fais {\k22}comme {\k20}si {\k27}je {\k39}quit{\k63}tais {\k30}la {\kf124}Terre
+Dialogue: 0,0:01:47.04,0:01:51.08,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k21}J'ai {\k63}trou{\k44}vé {\k45}mon {\k36}é{\k85}toile
+Dialogue: 0,0:01:49.98,0:01:55.78,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k27}Je {\k39}l'ai {\k27}sui{\k59}vie {\k41}un {\k76}ins{\kf201}tant
+Dialogue: 0,0:01:54.88,0:02:00.17,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k72}Sous {\k53}le {\kf294}vent
+Dialogue: 0,0:01:56.85,0:02:01.09,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Et {\k19}si {\k25}tu {\k45}crois {\k22}que {\k60}c'est {\k46}fi{\k81}ni
+Dialogue: 0,0:02:00.83,0:02:03.25,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Ja{\k84}mais
+Dialogue: 0,0:02:01.45,0:02:06.16,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k70}Sous {\k18}le {\kf273}vent
+Dialogue: 0,0:02:03.54,0:02:07.30,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k29}C'est {\k20}juste {\k23}u{\k19}ne {\k67}pause {\k22}un {\k22}ré{\k64}pit
+Dialogue: 0,0:02:06.64,0:02:10.50,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k19}A{\k40}près {\k23}les {\k37}dan{\kf157}gers
+Dialogue: 0,0:02:10.45,0:02:15.09,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Fais {\k22}comme {\k21}si {\k32}j'a{\k26}vais {\k69}pris {\k43}la {\kf120}mer
+Dialogue: 0,0:02:14.30,0:02:18.14,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k17}J'ai {\k65}sor{\k46}ti {\k37}la {\k47}grande {\k62}voile
+Dialogue: 0,0:02:17.27,0:02:24.10,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k19}Et {\k43}j'ai {\k27}gli{\k57}ssé {\k25}sous {\k20}le {\kf382}vent
+Dialogue: 0,0:02:19.32,0:02:22.40,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k27}J'ai {\k37}gli{\k24}ssé {\k42}sous {\k37}le {\k31}vent
+Dialogue: 0,0:02:24.02,0:02:28.34,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Fais {\k26}comme {\k23}si {\k28}je {\k33}quit{\k65}tais {\k23}la {\kf104}Terre
+Dialogue: 0,0:02:27.89,0:02:31.75,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k22}J'ai {\k63}trou{\k43}vé {\k44}mon {\k37}é{\k67}toile
+Dialogue: 0,0:02:30.86,0:02:36.45,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Je {\k38}l'ai {\k30}sui{\k57}vie {\k33}un {\k75}ins{\kf192}tant
+Dialogue: 0,0:02:33.13,0:02:37.51,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k52}Sui{\k41}vie {\k30}un {\k35}ins{\kf170}tant
+Dialogue: 0,0:02:37.60,0:02:42.12,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k27}Fais {\k25}comme {\k20}si {\k31}j'a{\k25}vais {\k72}pris {\k26}la {\kf116}mer
+Dialogue: 0,0:02:41.51,0:02:45.23,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k21}J'ai {\k61}sor{\k46}ti {\k39}la {\k43}grande {\k52}voile
+Dialogue: 0,0:02:44.52,0:02:50.95,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k19}Et {\k38}j'ai {\k27}gli{\k59}ssé {\k27}sous {\k21}le {\kf342}vent
+Dialogue: 0,0:02:46.58,0:02:50.95,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k26}J'ai {\k38}gli{\k24}ssé {\k44}sous {\k39}le {\kf156}vent
+Dialogue: 0,0:02:48.33,0:02:51.88,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k40}Oh {\k35}oh {\k30}oh {\k43}oh {\k28}oh {\k69}oh
+Dialogue: 0,0:02:51.26,0:02:55.85,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Fais {\k26}comme {\k21}si {\k28}je {\k35}quit{\k65}tais {\k24}la {\kf130}Terre
+Dialogue: 0,0:02:55.14,0:02:58.87,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k19}J'ai {\k68}trou{\k45}vé {\k42}mon {\k33}é{\k56}toile
+Dialogue: 0,0:02:58.07,0:03:04.06,Garou,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Je {\k37}l'ai {\k35}sui{\k53}vie {\k34}un {\k85}ins{\kf220}tant
+Dialogue: 0,0:03:00.39,0:03:04.06,Chœurs,,0,0,0,fx,{\k90\fad(300,200)}{\k45}Sui{\k25}vie {\k42}un {\k44}ins{\kf101}tant
+Dialogue: 0,0:03:02.86,0:03:09.02,Céline,,0,0,0,fx,{\k90\fad(300,200)}{\k77}Sous {\k26}le {\kf403}vent
+Dialogue: 0,0:03:10.03,0:03:16.56,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k73}Sous {\k35}le {\kf435}vent
