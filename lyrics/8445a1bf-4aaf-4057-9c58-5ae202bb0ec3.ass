@@ -1,0 +1,155 @@
+﻿[Script Info]
+Title: Garando Flash
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: Sodachi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dollchestra,Arial,24,&H00FFFFFF,&H00984431,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Sayaka,Arial,24,&H00FFFFFF,&H00C38353,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Kosuzu,Arial,24,&H00FFFFFF,&H0064D7FA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:03.12,0:00:05.27,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:01.75,0:00:02.75,Dollchestra,,0,0,0,karaoke,{\k17}saa{\k10}sa {\k9}ga{\k17}ran{\k17}dou {\k30}no
+Comment: 0,0:00:02.80,0:00:05.41,Dollchestra,,0,0,0,karaoke,{\k18}ko{\k18}no {\k27}mi {\k8}ni {\k18}ya{\k16}do{\k36}se {\k17}hi{\k17}ka{\k25}ri {\k11}wo {\k16}ya{\k15}do{\k19}se
+Comment: 0,0:00:05.60,0:00:07.11,Dollchestra,,0,0,0,karaoke,{\k18}tsu{\k15}ki{\k20}yo {\k9}ni {\k8}ga{\k15}ran{\k19}do {\k47}FLASH
+Comment: 0,0:00:18.31,0:00:20.66,Kosuzu,,0,0,0,karaoke,{\k20}HEL{\k51}LO {\k17}GAZ {\k20}tou {\k14}ni {\k18}hi {\k17}wo {\k27}tsu{\k28}ke{\k23}te
+Comment: 0,0:00:20.77,0:00:23.42,Kosuzu,,0,0,0,karaoke,{\k16}ko{\k34}yoi {\k54}mo {\k10}ka{\k8}ga{\k18}ya{\k16}ki{\k36}mas' {\k73}ka
+Comment: 0,0:00:23.91,0:00:26.30,Sayaka,,0,0,0,karaoke,{\k17}ai {\k53}no {\k17}IN{\k17}K {\k18}yu{\k17}bi {\k19}ni {\k26}tsu{\k25}ke{\k30}te
+Comment: 0,0:00:26.34,0:00:29.45,Sayaka,,0,0,0,karaoke,{\k18}e{\k34}gai{\k73}ta{\k49} {\k18}yu{\k20}me {\k13}no {\k21}tsu{\k18}zu{\k47}ki
+Comment: 0,0:00:29.86,0:00:32.50,Kosuzu,,0,0,0,karaoke,{\k15}i{\k16}ro{\k19}to{\k18}ri{\k16}do{\k19}ri {\k16}no {\k17}RHY{\k17}TH{\k21}M {\k33}na{\k17}ra{\k17}se{\k23}ba
+Comment: 0,0:00:32.62,0:00:34.95,Sayaka,,0,0,0,karaoke,{\k9}i{\k10}ka{\k13}ri {\k19}mo {\k18}shi{\k18}zu{\k29}mu {\k7}TA{\k16}-RA{\k17}-TA{\k19}-TA {\k16}no {\k42}TA
+Comment: 0,0:00:35.43,0:00:37.38,Kosuzu,,0,0,0,karaoke,{\k16}ne{\k35}gai {\k16}go{\k18}to {\k18}wa {\k33}ko{\k19}ko{\k17}ro {\k23}ni
+Comment: 0,0:00:37.49,0:00:40.31,Sayaka,,0,0,0,karaoke,{\k12}to{\k7}ke{\k19}te {\k13}shi{\k26}mat{\k25}ta {\k21}hon{\k29}tou {\k23}wa {\k19}ka{\k25}ku{\k26}shi{\k37}ta
+Comment: 0,0:00:40.82,0:00:41.98,Kosuzu,,0,0,0,karaoke,{\k25}ten{\k11}gu {\k18}ni {\k18}wa {\k17}chuu{\k27}i
+Comment: 0,0:00:42.08,0:00:43.32,Sayaka,,0,0,0,karaoke,{\k15}is{\k20}sou {\k14}ken{\k17}kyo{\k18}na {\k20}TUN{\k20}NING
+Comment: 0,0:00:43.43,0:00:46.39,Kosuzu,,0,0,0,karaoke,{\k17}tou{\k17}shin{\k19}dai {\k16}no {\k10}shi{\k10}a{\k32}wa{\k18}se {\k18}wo {\rSayaka}{\k17}ku{\k17}da{\k34}sai {\rKosuzu}{\k19}ku{\k18}da{\k34}sai
+Comment: 0,0:00:46.39,0:00:48.88,Sayaka,,0,0,0,karaoke,{\k28}dou{\k10}se {\k18}i{\k16}tsu{\k19}ka {\k33}wa {\k17}mo{\k35}ets'{\k18}ki{\k16}ru {\k17}de{\k22}sho
+Comment: 0,0:00:49.00,0:00:51.54,Kosuzu,,0,0,0,karaoke,{\k9}na{\k8}ra{\k55}ba {\k19}ta{\k51}da {\k9}o{\k9}do{\kf94}re
+Comment: 0,0:00:51.98,0:00:52.97,Dollchestra,,0,0,0,karaoke,{\k21}saa{\k7}sa {\k7}ga{\k16}ran{\k18}dou {\k30}no
+Comment: 0,0:00:53.04,0:00:55.68,Dollchestra,,0,0,0,karaoke,{\k19}ko{\k17}no {\k25}mi {\k10}ni {\k17}ya{\k15}do{\k37}se {\k16}hi{\k21}ka{\k23}ri {\k11}wo {\k13}ya{\k18}do{\k22}se
+Comment: 0,0:00:55.81,0:00:57.30,Kosuzu,,0,0,0,karaoke,{\k17}ma{\k19}da {\k25}wa{\k11}ra{\k16}e{\k17}ru {\k44}ka?
+Comment: 0,0:00:57.57,0:00:58.51,Dollchestra,,0,0,0,karaoke,{\k17}saa{\k10}sa {\k8}go{\k18}ran{\k16}ji{\k25}ro
+Comment: 0,0:00:58.60,0:01:01.29,Dollchestra,,0,0,0,karaoke,{\k18}so{\k18}no {\k27}me {\k10}ni {\k15}u{\k16}tsu{\k36}se {\k16}na{\k20}ya{\k25}mi {\k9}wo {\k18}u{\k18}tsu{\k23}se
+Comment: 0,0:01:01.41,0:01:02.84,Sayaka,,0,0,0,karaoke,{\k16}mo{\k22}ya{\k23}shi{\k9}tsu{\k17}ku{\k16}su {\k40}wa
+Comment: 0,0:01:02.97,0:01:05.76,Dollchestra,,0,0,0,karaoke,{\k19}ma{\k28}wa{\k24}re {\k17}ma{\k29}wa{\k26}re {\k15}ha{\k27}nat{\k23}ta {\k19}hi{\k19}ka{\k15}ri {\k18}yo
+Comment: 0,0:01:05.77,0:01:07.99,Dollchestra,,0,0,0,karaoke,{\k16}to{\k30}do{\k25}ke {\k17}to{\k26}do{\k27}ke {\k14}tsu{\k26}ki {\k41}he
+Comment: 0,0:01:08.56,0:01:11.55,Dollchestra,,0,0,0,karaoke,{\k17}ko{\k30}ko {\k22}de {\k20}ko{\k25}ko {\k26}de {\k18}o{\k28}dot{\k23}te {\k18}mi{\k18}se{\k17}ru {\k18}ka{\k19}ra
+Comment: 0,0:01:11.69,0:01:12.94,Kosuzu,,0,0,0,karaoke,{\k8}ki{\k12}na{\k16}sai {\k17}na {\k17}DON'T {\k16}BE {\k39}SHY
+Comment: 0,0:01:13.09,0:01:14.31,Sayaka,,0,0,0,karaoke,{\k9}a{\k10}bi{\k18}you {\k13}ka {\k16}dai{\k19}kas{\k37}sai
+Comment: 0,0:01:16.60,0:01:18.97,Kosuzu,,0,0,0,karaoke,{\k16}G{\k18}LAS{\k17}S {\k53}go{\k17}shi {\k51}no {\k18}ho{\k47}nou
+Comment: 0,0:01:19.02,0:01:22.09,Kosuzu,,0,0,0,karaoke,{\k17}yo{\k18}zo{\k20}ra {\k15}mi{\k17}a{\k53}ge {\k17}tsu{\k51}bu{\k17}ya{\k82}ku
+Comment: 0,0:01:22.68,0:01:27.88,Kosuzu,,0,0,0,karaoke,{\k51}o{\k20}no{\k52}ga {\k17}ta{\k53}me {\k18}i{\k17}chi{\k13}ba{\k21}n{\k18}bo{\k51}shi {\k18}ni {\k51}na{\k18}ru {\kf102}to
+Comment: 0,0:01:28.23,0:01:29.35,Sayaka,,0,0,0,karaoke,{\k27}aa {\k10}sho{\k18}gyou {\k16}mu{\k20}jou {\k19}na
+Comment: 0,0:01:29.48,0:01:30.76,Kosuzu,,0,0,0,karaoke,{\k18}se{\k25}kai {\k10}ni {\k18}ko{\k16}ri{\k18}go{\k23}ri
+Comment: 0,0:01:30.90,0:01:32.45,Sayaka,,0,0,0,karaoke,{\k16}se{\k16}no{\k8}bi{\k12}ga{\k16}chi{\k9}na {\k9}ro{\k34}man {\k16}de{\k19}mo
+Comment: 0,0:01:32.45,0:01:33.76,Kosuzu,,0,0,0,karaoke,{\k18}ii {\k17}ja{\k34}nai {\rSayaka}{\k17}ii {\k16}ja{\k29}nai
+Comment: 0,0:01:33.84,0:01:36.40,Kosuzu,,0,0,0,karaoke,{\k26}san{\k7}pi {\k20}ryou{\k14}ron {\k20}dou{\k37}zo {\k16}a{\k26}ri{\k9}ga{\k16}ta{\k19}ku {\k16}gas{\k30}shou
+Comment: 0,0:01:36.48,0:01:38.94,Sayaka,,0,0,0,karaoke,{\k8}yu{\k9}me {\k52}wo {\k19}i{\k50}za {\k7}tsu{\k11}ka{\kf90}me
+Comment: 0,0:01:39.42,0:01:40.46,Dollchestra,,0,0,0,karaoke,{\k16}saa{\k9}sa {\k11}mu{\k18}gen{\k18}dai {\k32}no
+Comment: 0,0:01:40.50,0:01:43.14,Dollchestra,,0,0,0,karaoke,{\k17}to{\k16}bi{\k22}ra {\k10}wo {\k21}i{\k17}ra{\k34}ke {\k19}mi{\k15}ra{\k24}i {\k14}wo {\k15}i{\k16}ra{\k24}ke
+Comment: 0,0:01:43.26,0:01:44.73,Sayaka,,0,0,0,karaoke,{\k17}na{\k19}ni {\k25}ga {\k11}mi{\k16}e{\k17}ru {\k42}ka?
+Comment: 0,0:01:45.00,0:01:45.95,Dollchestra,,0,0,0,karaoke,{\k17}saa{\k10}sa {\k7}mu{\k19}te{\k17}pou {\k25}na
+Comment: 0,0:01:46.03,0:01:48.70,Dollchestra,,0,0,0,karaoke,{\k20}so{\k18}no {\k19}me {\k14}wo {\k19}ko{\k17}ra{\k34}se {\k17}ku{\k20}fu{\k25}u {\k10}wo {\k17}ko{\k18}ra{\k19}se
+Comment: 0,0:01:48.83,0:01:50.30,Kosuzu,,0,0,0,karaoke,{\k20}o{\k16}do{\k27}ro{\k9} ka{\k18}se{\k17}ru {\k40}wa
+Comment: 0,0:01:50.40,0:01:53.22,Dollchestra,,0,0,0,karaoke,{\k19}su{\k28}su{\k24}me {\k17}su{\k28}su{\k27}me {\k15}to{\k28}bi{\k26}not{\k14}ta {\k20}BU{\k17}S {\k19}ni
+Comment: 0,0:01:53.24,0:01:55.52,Dollchestra,,0,0,0,karaoke,{\k14}yu{\k28}ra{\k25}re {\k18}yu{\k31}ra{\k27}re {\k17}tsu{\k21}gi {\k47}he
+Comment: 0,0:01:56.00,0:01:59.00,Dollchestra,,0,0,0,karaoke,{\k15}yo{\k28}ka{\k27}ze {\k17}fu{\k27}ka{\k26}re {\k17}wa{\k25}rat{\k28}te {\k16}mi{\k17}se{\k18}ru {\k19}ka{\k20}ra
+Comment: 0,0:01:59.13,0:02:00.35,Sayaka,,0,0,0,karaoke,{\k7}o{\k11}te{\k17}hon {\k18}wa {\k18}NO {\k17}THANK {\k34}YOU
+Comment: 0,0:02:00.53,0:02:01.83,Kosuzu,,0,0,0,karaoke,{\k18}sai{\k18}kou{\k16}ten {\k19}kou{\k17}shin {\k42}chuu
+Comment: 0,0:02:12.74,0:02:13.93,Sayaka,,0,0,0,karaoke,{\k18}ich'{\k15}do{\k9}ki{\k11}ri {\k15}no {\k19}jin{\k32}sei
+Comment: 0,0:02:14.15,0:02:15.67,Kosuzu,,0,0,0,karaoke,{\k8}su{\k9}ki {\k15}ni {\k11}i{\k8}ki{\k17}tai {\k19}to {\k32}'mot{\k20}te {\k13}mo
+Comment: 0,0:02:15.72,0:02:18.46,Sayaka,,0,0,0,karaoke,{\k17}zen{\k9}bu {\k10}ga {\k15}zen{\k17}bu {\k18}han{\k8}pa {\k12}ni {\k15}o{\k21}wa{\k22}ri{\k30}sou {\k80}de
+Comment: 0,0:02:18.67,0:02:22.76,Kosuzu,,0,0,0,karaoke,{\k10}u{\k9}tsu{\k19}mu{\k15}ki {\k30}sou {\k25}na {\k15}yo{\k29}ru {\k24}dat{\k36}te {\k15}o{\k18}do{\k17}ru {\kf147}no
+Comment: 0,0:02:24.06,0:02:25.08,Sayaka,,0,0,0,karaoke,{\k19}hon{\k8}ki {\k7}na{\k20}ra {\k17}dou{\k31}dou
+Comment: 0,0:02:25.15,0:02:27.80,Sayaka,,0,0,0,karaoke,{\k14}ko{\k16}ko{\k28}ro {\k9}ni {\k18}ma{\k15}ka{\k37}se {\k17}i{\k17}ma {\k28}wa {\k6}de {\k14}ma{\k19}ka{\k27}se
+Comment: 0,0:02:27.90,0:02:29.44,Sayaka,,0,0,0,karaoke,{\k18}yu{\k16}me {\k27}wa {\k10}i{\k20}e{\k14}ru {\k49}ka?
+Comment: 0,0:02:29.66,0:02:30.62,Kosuzu,,0,0,0,karaoke,{\k16}ron {\k8}yo{\k7}ri {\k18}mo {\k17}shou{\k30}ko
+Comment: 0,0:02:30.70,0:02:33.37,Kosuzu,,0,0,0,karaoke,{\k18}ko{\k16}to{\k24}ba {\k12}wo {\k18}tsu{\k15}na{\k37}ge {\k16}ka{\k19}ta{\k25}chi {\k13}ni {\k13}tsu{\k14}na{\k27}ge
+Comment: 0,0:02:33.48,0:02:34.95,Kosuzu,,0,0,0,karaoke,{\k17}yo{\k17}ru {\k28}ga {\k9}a{\k16}ke{\k19}ru {\k41}wa
+Comment: 0,0:02:35.24,0:02:36.25,Dollchestra,,0,0,0,karaoke,{\k19}saa{\k9}sa {\k7}ga{\k18}ran{\k18}do {\k30}no
+Comment: 0,0:02:36.32,0:02:38.94,Dollchestra,,0,0,0,karaoke,{\k17}ko{\k18}no {\k26}mi {\k9}ni {\k15}ya{\k19}do{\k37}se {\k15}hi{\k15}ka{\k22}ri {\k13}wo {\k18}ya{\k19}do{\k19}se
+Comment: 0,0:02:39.09,0:02:40.51,Kosuzu,,0,0,0,karaoke,{\k19}ma{\k18}da {\k23}wa{\k11}ra{\k17}e{\k15}ru {\k39}ka?
+Comment: 0,0:02:40.80,0:02:41.83,Dollchestra,,0,0,0,karaoke,{\k20}saa{\k10}sa {\k8}go{\k19}ran{\k15}ji{\k31}ro
+Comment: 0,0:02:41.86,0:02:44.50,Dollchestra,,0,0,0,karaoke,{\k17}so{\k18}no {\k26}me {\k11}ni {\k16}u{\k19}tsu{\k34}se {\k18}na{\k16}ya{\k26}mi {\k12}wo {\k15}u{\k17}tsu{\k19}se
+Comment: 0,0:02:44.67,0:02:46.17,Sayaka,,0,0,0,karaoke,{\k17}mo{\k16}ya{\k30}shi{\k7}tsu{\k17}ku{\k18}su {\k45}wa
+Comment: 0,0:02:46.23,0:02:49.03,Dollchestra,,0,0,0,karaoke,{\k17}ma{\k28}wa{\k26}re {\k16}ma{\k28}wa{\k26}re {\k17}ha{\k26}nat{\k26}ta {\k17}hi{\k18}ka{\k17}ri {\k18}yo
+Comment: 0,0:02:49.03,0:02:51.22,Dollchestra,,0,0,0,karaoke,{\k17}to{\k28}do{\k25}ke {\k17}to{\k26}do{\k27}ke {\k16}tsu{\k24}ki {\k39}he
+Comment: 0,0:02:51.82,0:02:54.86,Dollchestra,,0,0,0,karaoke,{\k15}ko{\k30}ko {\k25}de {\k18}ko{\k25}ko {\k27}de {\k17}o{\k25}dot{\k27}te {\k15}mi{\k20}se{\k18}ru {\k16}ka{\k21}ra
+Comment: 0,0:02:54.94,0:02:56.22,Kosuzu,,0,0,0,karaoke,{\k9}ki{\k10}na{\k17}sai {\k17}na {\k18}DON'T {\k17}BE {\k40}SHY
+Comment: 0,0:02:56.33,0:02:57.57,Sayaka,,0,0,0,karaoke,{\k9}a{\k10}bi{\k19}you {\k14}ka {\k17}dai{\k18}kas{\k37}sai
+Dialogue: 0,0:00:00.85,0:00:02.95,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}saa{\k10}sa {\k9}ga{\k17}ran{\k17}dou {\k30}no
+Dialogue: 0,0:00:01.90,0:00:05.61,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ko{\k18}no {\k27}mi {\k8}ni {\k18}ya{\k16}do{\k36}se {\k17}hi{\k17}ka{\k25}ri {\k11}wo {\k16}ya{\k15}do{\k19}se
+Dialogue: 0,0:00:04.70,0:00:07.31,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k18}tsu{\k15}ki{\k20}yo {\k9}ni {\k8}ga{\k15}ran{\k19}do {\k47}FLASH
+Dialogue: 0,0:00:17.41,0:00:20.86,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k20}HEL{\k51}LO {\k17}GAZ {\k20}tou {\k14}ni {\k18}hi {\k17}wo {\k27}tsu{\k28}ke{\k23}te
+Dialogue: 0,0:00:19.87,0:00:23.62,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ko{\k34}yoi {\k54}mo {\k10}ka{\k8}ga{\k18}ya{\k16}ki{\k36}mas' {\k73}ka
+Dialogue: 0,0:00:23.01,0:00:26.50,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ai {\k53}no {\k17}IN{\k17}K {\k18}yu{\k17}bi {\k19}ni {\k26}tsu{\k25}ke{\k30}te
+Dialogue: 0,0:00:25.44,0:00:29.65,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k18}e{\k34}gai{\k73}ta{\k49} {\k18}yu{\k20}me {\k13}no {\k21}tsu{\k18}zu{\k47}ki
+Dialogue: 0,0:00:28.96,0:00:32.70,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k15}i{\k16}ro{\k19}to{\k18}ri{\k16}do{\k19}ri {\k16}no {\k17}RHY{\k17}TH{\k21}M {\k33}na{\k17}ra{\k17}se{\k23}ba
+Dialogue: 0,0:00:31.72,0:00:35.15,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k9}i{\k10}ka{\k13}ri {\k19}mo {\k18}shi{\k18}zu{\k29}mu {\k7}TA{\k16}-RA{\k17}-TA{\k19}-TA {\k16}no {\k42}TA
+Dialogue: 0,0:00:34.53,0:00:37.58,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ne{\k35}gai {\k16}go{\k18}to {\k18}wa {\k33}ko{\k19}ko{\k17}ro {\k23}ni
+Dialogue: 0,0:00:36.59,0:00:40.51,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k12}to{\k7}ke{\k19}te {\k13}shi{\k26}mat{\k25}ta {\k21}hon{\k29}tou {\k23}wa {\k19}ka{\k25}ku{\k26}shi{\k37}ta
+Dialogue: 0,0:00:39.92,0:00:42.18,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ten{\k11}gu {\k18}ni {\k18}wa {\k17}chuu{\k27}i
+Dialogue: 0,0:00:41.18,0:00:43.52,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k15}is{\k20}sou {\k14}ken{\k17}kyo{\k18}na {\k20}TUN{\k20}NING
+Dialogue: 0,0:00:42.53,0:00:46.59,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k17}tou{\k17}shin{\k19}dai {\k16}no {\k10}shi{\k10}a{\k32}wa{\k18}se {\k18}wo {\rSayaka}{\k17}ku{\k17}da{\k34}sai {\rKosuzu}{\k19}ku{\k18}da{\k34}sai
+Dialogue: 0,0:00:45.49,0:00:49.08,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k28}dou{\k10}se {\k18}i{\k16}tsu{\k19}ka {\k33}wa {\k17}mo{\k35}ets'{\k18}ki{\k16}ru {\k17}de{\k22}sho
+Dialogue: 0,0:00:48.10,0:00:51.74,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k9}na{\k8}ra{\k55}ba {\k19}ta{\k51}da {\k9}o{\k9}do{\kf94}re
+Dialogue: 0,0:00:51.08,0:00:53.17,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k21}saa{\k7}sa {\k7}ga{\k16}ran{\k18}dou {\k30}no
+Dialogue: 0,0:00:52.14,0:00:55.88,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ko{\k17}no {\k25}mi {\k10}ni {\k17}ya{\k15}do{\k37}se {\k16}hi{\k21}ka{\k23}ri {\k11}wo {\k13}ya{\k18}do{\k22}se
+Dialogue: 0,0:00:54.91,0:00:57.50,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ma{\k19}da {\k25}wa{\k11}ra{\k16}e{\k17}ru {\k44}ka?
+Dialogue: 0,0:00:56.67,0:00:58.71,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}saa{\k10}sa {\k8}go{\k18}ran{\k16}ji{\k25}ro
+Dialogue: 0,0:00:57.70,0:01:01.49,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k18}so{\k18}no {\k27}me {\k10}ni {\k15}u{\k16}tsu{\k36}se {\k16}na{\k20}ya{\k25}mi {\k9}wo {\k18}u{\k18}tsu{\k23}se
+Dialogue: 0,0:01:00.51,0:01:03.04,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k16}mo{\k22}ya{\k23}shi{\k9}tsu{\k17}ku{\k16}su {\k40}wa
+Dialogue: 0,0:01:02.07,0:01:05.96,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k28}wa{\k24}re {\k17}ma{\k29}wa{\k26}re {\k15}ha{\k27}nat{\k23}ta {\k19}hi{\k19}ka{\k15}ri {\k18}yo
+Dialogue: 0,0:01:04.87,0:01:08.19,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k16}to{\k30}do{\k25}ke {\k17}to{\k26}do{\k27}ke {\k14}tsu{\k26}ki {\k41}he
+Dialogue: 0,0:01:07.66,0:01:11.75,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ko{\k30}ko {\k22}de {\k20}ko{\k25}ko {\k26}de {\k18}o{\k28}dot{\k23}te {\k18}mi{\k18}se{\k17}ru {\k18}ka{\k19}ra
+Dialogue: 0,0:01:10.79,0:01:13.14,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k8}ki{\k12}na{\k16}sai {\k17}na {\k17}DON'T {\k16}BE {\k39}SHY
+Dialogue: 0,0:01:12.19,0:01:14.51,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k9}a{\k10}bi{\k18}you {\k13}ka {\k16}dai{\k19}kas{\k37}sai
+Dialogue: 0,0:01:15.70,0:01:19.17,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k16}G{\k18}LAS{\k17}S {\k53}go{\k17}shi {\k51}no {\k18}ho{\k47}nou
+Dialogue: 0,0:01:18.12,0:01:22.29,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k17}yo{\k18}zo{\k20}ra {\k15}mi{\k17}a{\k53}ge {\k17}tsu{\k51}bu{\k17}ya{\k82}ku
+Dialogue: 0,0:01:21.78,0:01:28.08,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k51}o{\k20}no{\k52}ga {\k17}ta{\k53}me {\k18}i{\k17}chi{\k13}ba{\k21}n{\k18}bo{\k51}shi {\k18}ni {\k51}na{\k18}ru {\kf102}to
+Dialogue: 0,0:01:27.33,0:01:29.55,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k27}aa {\k10}sho{\k18}gyou {\k16}mu{\k20}jou {\k19}na
+Dialogue: 0,0:01:28.58,0:01:30.96,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k18}se{\k25}kai {\k10}ni {\k18}ko{\k16}ri{\k18}go{\k23}ri
+Dialogue: 0,0:01:30.00,0:01:32.65,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k16}se{\k16}no{\k8}bi{\k12}ga{\k16}chi{\k9}na {\k9}ro{\k34}man {\k16}de{\k19}mo
+Dialogue: 0,0:01:31.55,0:01:33.96,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ii {\k17}ja{\k34}nai {\rSayaka}{\k17}ii {\k16}ja{\k29}nai
+Dialogue: 0,0:01:32.94,0:01:36.60,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k26}san{\k7}pi {\k20}ryou{\k14}ron {\k20}dou{\k37}zo {\k16}a{\k26}ri{\k9}ga{\k16}ta{\k19}ku {\k16}gas{\k30}shou
+Dialogue: 0,0:01:35.58,0:01:39.14,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k8}yu{\k9}me {\k52}wo {\k19}i{\k50}za {\k7}tsu{\k11}ka{\kf90}me
+Dialogue: 0,0:01:38.52,0:01:40.66,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k16}saa{\k9}sa {\k11}mu{\k18}gen{\k18}dai {\k32}no
+Dialogue: 0,0:01:39.60,0:01:43.34,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}to{\k16}bi{\k22}ra {\k10}wo {\k21}i{\k17}ra{\k34}ke {\k19}mi{\k15}ra{\k24}i {\k14}wo {\k15}i{\k16}ra{\k24}ke
+Dialogue: 0,0:01:42.36,0:01:44.93,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k17}na{\k19}ni {\k25}ga {\k11}mi{\k16}e{\k17}ru {\k42}ka?
+Dialogue: 0,0:01:44.10,0:01:46.15,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}saa{\k10}sa {\k7}mu{\k19}te{\k17}pou {\k25}na
+Dialogue: 0,0:01:45.13,0:01:48.90,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k20}so{\k18}no {\k19}me {\k14}wo {\k19}ko{\k17}ra{\k34}se {\k17}ku{\k20}fu{\k25}u {\k10}wo {\k17}ko{\k18}ra{\k19}se
+Dialogue: 0,0:01:47.93,0:01:50.50,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k20}o{\k16}do{\k27}ro{\k9} ka{\k18}se{\k17}ru {\k40}wa
+Dialogue: 0,0:01:49.50,0:01:53.42,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k19}su{\k28}su{\k24}me {\k17}su{\k28}su{\k27}me {\k15}to{\k28}bi{\k26}not{\k14}ta {\k20}BU{\k17}S {\k19}ni
+Dialogue: 0,0:01:52.34,0:01:55.72,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k14}yu{\k28}ra{\k25}re {\k18}yu{\k31}ra{\k27}re {\k17}tsu{\k21}gi {\k47}he
+Dialogue: 0,0:01:55.10,0:01:59.20,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k15}yo{\k28}ka{\k27}ze {\k17}fu{\k27}ka{\k26}re {\k17}wa{\k25}rat{\k28}te {\k16}mi{\k17}se{\k18}ru {\k19}ka{\k20}ra
+Dialogue: 0,0:01:58.23,0:02:00.55,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k7}o{\k11}te{\k17}hon {\k18}wa {\k18}NO {\k17}THANK {\k34}YOU
+Dialogue: 0,0:01:59.63,0:02:02.03,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k18}sai{\k18}kou{\k16}ten {\k19}kou{\k17}shin {\k42}chuu
+Dialogue: 0,0:02:11.84,0:02:14.13,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ich'{\k15}do{\k9}ki{\k11}ri {\k15}no {\k19}jin{\k32}sei
+Dialogue: 0,0:02:13.25,0:02:15.87,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k8}su{\k9}ki {\k15}ni {\k11}i{\k8}ki{\k17}tai {\k19}to {\k32}'mot{\k20}te {\k13}mo
+Dialogue: 0,0:02:14.82,0:02:18.66,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k17}zen{\k9}bu {\k10}ga {\k15}zen{\k17}bu {\k18}han{\k8}pa {\k12}ni {\k15}o{\k21}wa{\k22}ri{\k30}sou {\k80}de
+Dialogue: 0,0:02:17.77,0:02:22.96,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k10}u{\k9}tsu{\k19}mu{\k15}ki {\k30}sou {\k25}na {\k15}yo{\k29}ru {\k24}dat{\k36}te {\k15}o{\k18}do{\k17}ru {\kf147}no
+Dialogue: 0,0:02:23.16,0:02:25.28,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k19}hon{\k8}ki {\k7}na{\k20}ra {\k17}dou{\k31}dou
+Dialogue: 0,0:02:24.25,0:02:28.00,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k14}ko{\k16}ko{\k28}ro {\k9}ni {\k18}ma{\k15}ka{\k37}se {\k17}i{\k17}ma {\k28}wa {\k6}de {\k14}ma{\k19}ka{\k27}se
+Dialogue: 0,0:02:27.00,0:02:29.64,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k18}yu{\k16}me {\k27}wa {\k10}i{\k20}e{\k14}ru {\k49}ka?
+Dialogue: 0,0:02:28.76,0:02:30.82,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ron {\k8}yo{\k7}ri {\k18}mo {\k17}shou{\k30}ko
+Dialogue: 0,0:02:29.80,0:02:33.57,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ko{\k16}to{\k24}ba {\k12}wo {\k18}tsu{\k15}na{\k37}ge {\k16}ka{\k19}ta{\k25}chi {\k13}ni {\k13}tsu{\k14}na{\k27}ge
+Dialogue: 0,0:02:32.58,0:02:35.15,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k17}yo{\k17}ru {\k28}ga {\k9}a{\k16}ke{\k19}ru {\k41}wa
+Dialogue: 0,0:02:34.34,0:02:36.45,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k19}saa{\k9}sa {\k7}ga{\k18}ran{\k18}do {\k30}no
+Dialogue: 0,0:02:35.42,0:02:39.14,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ko{\k18}no {\k26}mi {\k9}ni {\k15}ya{\k19}do{\k37}se {\k15}hi{\k15}ka{\k22}ri {\k13}wo {\k18}ya{\k19}do{\k19}se
+Dialogue: 0,0:02:38.19,0:02:40.71,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k18}da {\k23}wa{\k11}ra{\k17}e{\k15}ru {\k39}ka?
+Dialogue: 0,0:02:39.90,0:02:42.03,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k20}saa{\k10}sa {\k8}go{\k19}ran{\k15}ji{\k31}ro
+Dialogue: 0,0:02:40.96,0:02:44.70,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}so{\k18}no {\k26}me {\k11}ni {\k16}u{\k19}tsu{\k34}se {\k18}na{\k16}ya{\k26}mi {\k12}wo {\k15}u{\k17}tsu{\k19}se
+Dialogue: 0,0:02:43.77,0:02:46.37,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k17}mo{\k16}ya{\k30}shi{\k7}tsu{\k17}ku{\k18}su {\k45}wa
+Dialogue: 0,0:02:45.33,0:02:49.23,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ma{\k28}wa{\k26}re {\k16}ma{\k28}wa{\k26}re {\k17}ha{\k26}nat{\k26}ta {\k17}hi{\k18}ka{\k17}ri {\k18}yo
+Dialogue: 0,0:02:48.13,0:02:51.42,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k17}to{\k28}do{\k25}ke {\k17}to{\k26}do{\k27}ke {\k16}tsu{\k24}ki {\k39}he
+Dialogue: 0,0:02:50.92,0:02:55.06,Dollchestra,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ko{\k30}ko {\k25}de {\k18}ko{\k25}ko {\k27}de {\k17}o{\k25}dot{\k27}te {\k15}mi{\k20}se{\k18}ru {\k16}ka{\k21}ra
+Dialogue: 0,0:02:54.04,0:02:56.42,Kosuzu,,0,0,0,fx,{\k90\fad(300,200)}{\k9}ki{\k10}na{\k17}sai {\k17}na {\k18}DON'T {\k17}BE {\k40}SHY
+Dialogue: 0,0:02:55.43,0:02:57.77,Sayaka,,0,0,0,fx,{\k90\fad(300,200)}{\k9}a{\k10}bi{\k19}you {\k14}ka {\k17}dai{\k18}kas{\k37}sai
