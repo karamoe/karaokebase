@@ -1,0 +1,101 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 0
+LayoutResY: 0
+Title: Full Bloom
+Original Timing: Uwhipa
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Japanese,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: English,Arial,24,&H00FFFFFF,&H00FFB858,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:20.57,0:00:26.68,Japanese,,0,0,0,karaoke,{\k18}tsu{\k26}ki {\k84}no {\k42}yo{\k34}ru {\k135}ni {\k21}ya{\k22}sa{\k84}shii {\k43}ka{\k23}ze {\k79}ga
+Comment: 0,0:00:27.28,0:00:33.19,Japanese,,0,0,0,karaoke,{\k28}a{\k21}ka{\k83}i {\k44}ha{\k30}na {\k138}ga {\k21}ma{\k21}i{\k64}o{\k22}ri{\k43}te {\k20}ki{\k56}ta
+Comment: 0,0:00:34.04,0:00:40.34,Japanese,,0,0,0,karaoke,{\k30}so{\k20}re {\k62}wo {\k22}mi{\k41}tsu{\k31}me{\k118}te {\k20}mu{\k22}se{\k22}i {\k83}no {\k42}ne{\k26}ga{\k91}i
+Comment: 0,0:00:40.62,0:00:47.38,Japanese,,0,0,0,karaoke,{\k24}da{\k22}re {\k20}ni {\k62}mo {\k23}fu{\k41}re{\k23}sa{\k43}se{\k38}nai {\k23}ka{\k35}ga{\k29}ya{\k21}ku {\kf272}hi
+Comment: 0,0:00:47.38,0:00:53.53,Japanese,,0,0,0,karaoke,{\k24}fu{\k22}ru{\k19}e{\k62}ru {\k66}te {\k149}de {\k21}to{\k21}bi{\k21}ra {\k42}wo {\k20}a{\k64}ke{\k84}te
+Comment: 0,0:00:53.74,0:01:00.42,Japanese,,0,0,0,karaoke,{\k22}i{\k22}ma {\k21}na{\k19}ra {\k22}i{\k64}ke{\kf190}ru {\k42}mou {\k24}ma{\k42}yo{\k21}wa{\kf179}nai
+Comment: 0,0:01:00.46,0:01:03.90,Japanese,,0,0,0,karaoke,{\k26}sa{\k23}ki{\k21}ho{\k23}ko{\k78}re! {\k25}ko{\k20}no {\k22}ko{\k20}e {\k22}wo {\k22}ki{\k12}mi {\k30}ni
+Comment: 0,0:01:03.90,0:01:07.24,Japanese,,0,0,0,karaoke,{\k21}sa{\k23}ki{\k19}ho{\k22}ko{\k83}re! {\k21}ko{\k23}kor' {\k9}ni {\k32}a{\k20}ru {\k23}hi{\k10}ka{\k28}ri
+Comment: 0,0:01:07.24,0:01:12.15,Japanese,,0,0,0,karaoke,{\k24}sa{\k22}ki{\k21}ho{\k22}ko{\k83}re! {\k21}ma{\k31}yo{\k33}wa{\k20}zu {\k65}ni {\k21}yu{\k31}me {\k31}no {\k22}sa{\k44}ki
+Comment: 0,0:01:12.32,0:01:18.43,English,,0,0,0,karaoke,{\k23}Be{\k31}lieve {\k33}in {\k23}be{\k42}lie{\k59}vin' {\k24}{\rJapanese}sai{\k21}go {\k22}ma{\kf333}de
+Comment: 0,0:01:18.43,0:01:22.07,English,,0,0,0,karaoke,{\kf364}Yeah!
+Comment: 0,0:01:28.18,0:01:34.08,Japanese,,0,0,0,karaoke,{\k18}ki{\k26}zu{\k85}da{\k41}ra{\k27}ke {\k142}no {\k22}ji{\k21}bu{\k62}n {\k20}wo {\k43}'da{\k23}i{\k60}te
+Comment: 0,0:01:34.95,0:01:40.84,Japanese,,0,0,0,karaoke,{\k21}ma{\k22}ta {\k62}wa{\k23}ra{\k43}er' {\k21}no {\k166}mo {\k23}o{\k59}mo{\k25}i{\k42}da{\k21}shi{\k61}te
+Comment: 0,0:01:41.50,0:01:47.57,Japanese,,0,0,0,karaoke,{\k21}no{\k20}mi{\k24}ko{\k40}n{\k44}da {\k41}ko{\k31}to{\k116}ba {\k26}ze{\k17}n{\k83}bu {\k22}a{\k43}tsu{\k22}me{\k57}te
+Comment: 0,0:01:47.80,0:01:55.07,Japanese,,0,0,0,karaoke,{\k24}so{\k22}ra {\k20}ni {\k22}na{\k21}ge{\k127}te {\k24}mi{\k124}you {\k63}wa{\k105}su{\k65}re{\k110}ro
+Comment: 0,0:01:55.11,0:02:01.15,Japanese,,0,0,0,karaoke,{\k12}fu{\k25}ru{\k17}e{\k63}ru {\k64}te {\k146}de {\k25}to{\k20}bi{\k21}ra {\k42}wo {\k20}a{\k64}ke{\k85}te
+Comment: 0,0:02:01.35,0:02:07.98,Japanese,,0,0,0,karaoke,{\k22}i{\k22}ma {\k19}na{\k19}ra {\k24}i{\k63}ke{\kf191}ru {\k42}mou {\k22}ma{\k42}yo{\k20}wa{\kf177}nai
+Comment: 0,0:02:08.10,0:02:11.48,Japanese,,0,0,0,karaoke,{\k23}sa{\k19}ki{\k23}ho{\k22}ko{\k84}re! {\k18}i{\k22}ki{\k23}ru {\k21}so{\k21}no {\k29}yuu{\k33}ki
+Comment: 0,0:02:11.48,0:02:14.82,Japanese,,0,0,0,karaoke,{\k22}sa{\k19}ki{\k23}ho{\k26}ko{\k82}re! {\k19}mu{\k18}ne {\k12}wo {\k35}hat{\k20}ta {\k22}ma{\k9}ma {\k27}ni
+Comment: 0,0:02:14.82,0:02:19.71,Japanese,,0,0,0,karaoke,{\k26}sa{\k22}ki{\k20}ho{\k22}ko{\k79}re! {\k24}ka{\k28}na{\k37}shi{\k22}mi {\k64}ni {\k22}mou {\k31}ma{\k31}ke{\k21}zu {\k40}ni
+Comment: 0,0:02:19.92,0:02:26.03,English,,0,0,0,karaoke,{\k24}Your {\k32}worth {\k32}is {\k22}in {\k41}li{\k63}vin' {\k22}{\rJapanese}sai{\k20}go {\k25}ma{\kf330}de
+Comment: 0,0:02:26.03,0:02:29.82,English,,0,0,0,karaoke,{\kf379}Yeah!
+Comment: 0,0:02:43.16,0:02:44.65,English,,0,0,0,karaoke,{\k21}To {\k22}those {\k11}who {\k11}have {\k22}gi{\k11}ven {\k22}up {\k9}their {\k20}light
+Comment: 0,0:02:44.88,0:02:46.44,English,,0,0,0,karaoke,{\k10}Don't {\k10}for{\k23}get {\k23}that {\k19}beau{\k11}ty {\k19}be {\k11}in{\k30}side
+Comment: 0,0:02:46.54,0:02:48.16,English,,0,0,0,karaoke,{\k24}Your {\k22}bloom {\k10}is {\k10}the {\k22}brigh{\k14}test {\k20}star {\k15}to{\k25}night
+Comment: 0,0:02:56.86,0:03:00.03,Japanese,,0,0,0,karaoke,{\k20}mo{\k27}shi {\k20}mo {\k22}se{\k22}ka{\k22}i {\k43}ga {\k22}se {\k19}wo {\k21}mu{\k21}ke{\k24}te {\k34}mo
+Comment: 0,0:03:00.30,0:03:03.37,Japanese,,0,0,0,karaoke,{\k25}ji{\k17}bu{\k21}n {\k21}wo {\k22}hi{\k62}tei {\k24}sa{\k19}re{\k24}te {\k19}i{\k21}te {\k32}mo
+Comment: 0,0:03:03.68,0:03:06.81,Japanese,,0,0,0,karaoke,{\k23}sa{\k20}i{\k24}sho {\k17}no {\k43}ip{\k42}po {\k22}fu{\k20}mi{\k42}da{\k20}sh'ta{\k40}ra
+Comment: 0,0:03:07.06,0:03:12.95,Japanese,,0,0,0,karaoke,{\k21}da{\k22}re {\k20}ni {\k20}mo {\k23}ke{\k43}se{\k40}nai {\k22}so{\k22}no {\k20}hi{\k27}ka{\kf309}ri
+Comment: 0,0:03:12.95,0:03:17.89,English,,0,0,0,karaoke,{\kf494}Yeah!
+Comment: 0,0:03:22.47,0:03:25.81,Japanese,,0,0,0,karaoke,{\k24}sa{\k22}ki{\k19}ho{\k22}ko{\k78}re! {\k24}ko{\k21}no {\k23}ko{\k20}e {\k22}wo {\k20}ki{\k12}mi {\k27}ni
+Comment: 0,0:03:25.85,0:03:29.21,Japanese,,0,0,0,karaoke,{\k22}sa{\k22}ki{\k21}ho{\k24}ko{\k76}re! {\k25}ko{\k26}kor' {\k9}ni {\k32}a{\k19}ru {\k21}hi{\k12}ka{\k27}ri
+Comment: 0,0:03:29.21,0:03:34.11,Japanese,,0,0,0,karaoke,{\k26}sa{\k17}ki{\k24}ho{\k21}ko{\k84}re! {\k21}ma{\k34}yo{\k35}wa{\k17}zu {\k62}ni {\k21}yu{\k32}me {\k33}no {\k20}sa{\k43}ki
+Comment: 0,0:03:34.31,0:03:36.30,English,,0,0,0,karaoke,{\k21}Be{\k34}lieve {\k31}in {\k20}be{\k43}lie{\k50}vin'
+Comment: 0,0:03:35.96,0:03:39.37,Japanese,,0,0,0,karaoke,{\k27}sa{\k21}ki{\k21}ho{\k22}ko{\k81}re! {\k19}i{\k23}ki{\k23}ru {\k22}so{\k21}no {\k29}yuu{\k32}ki
+Comment: 0,0:03:39.37,0:03:42.72,Japanese,,0,0,0,karaoke,{\k22}sa{\k20}ki{\k22}ho{\k24}ko{\k83}re! {\k20}mu{\k16}ne {\k14}wo {\k35}hat{\k20}ta {\k22}ma{\k11}ma {\k26}ni
+Comment: 0,0:03:42.74,0:03:47.62,Japanese,,0,0,0,karaoke,{\k23}sa{\k20}ki{\k22}ho{\k22}ko{\k84}re! {\k21}ka{\k35}na{\k29}shi{\k20}mi {\k67}ni {\k18}mou {\k32}ma{\k33}ke{\k21}zu {\k41}ni
+Comment: 0,0:03:47.83,0:03:53.92,English,,0,0,0,karaoke,{\k23}Your {\k30}worth {\k33}is {\k21}in {\k42}li{\k64}vin' {\k21}{\rJapanese}sai{\k20}go {\k22}ma{\kf333}de
+Comment: 0,0:03:53.92,0:03:56.69,English,,0,0,0,karaoke,{\kf277}Yeah!
+Comment: 0,0:03:56.69,0:03:57.65,English,,0,0,0,karaoke,{\k23}Till {\k22}the {\k51}end
+Comment: 0,0:04:03.43,0:04:04.50,English,,0,0,0,karaoke,{\k25}Till {\k21}the {\k61}end
+Dialogue: 0,0:00:19.67,0:00:26.88,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k18}tsu{\k26}ki {\k84}no {\k42}yo{\k34}ru {\k135}ni {\k21}ya{\k22}sa{\k84}shii {\k43}ka{\k23}ze {\k79}ga
+Dialogue: 0,0:00:26.38,0:00:33.39,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k28}a{\k21}ka{\k83}i {\k44}ha{\k30}na {\k138}ga {\k21}ma{\k21}i{\k64}o{\k22}ri{\k43}te {\k20}ki{\k56}ta
+Dialogue: 0,0:00:33.14,0:00:40.54,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k30}so{\k20}re {\k62}wo {\k22}mi{\k41}tsu{\k31}me{\k118}te {\k20}mu{\k22}se{\k22}i {\k83}no {\k42}ne{\k26}ga{\k91}i
+Dialogue: 0,0:00:39.72,0:00:47.58,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k24}da{\k22}re {\k20}ni {\k62}mo {\k23}fu{\k41}re{\k23}sa{\k43}se{\k38}nai {\k23}ka{\k35}ga{\k29}ya{\k21}ku {\kf272}hi
+Dialogue: 0,0:00:46.48,0:00:53.73,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k24}fu{\k22}ru{\k19}e{\k62}ru {\k66}te {\k149}de {\k21}to{\k21}bi{\k21}ra {\k42}wo {\k20}a{\k64}ke{\k84}te
+Dialogue: 0,0:00:52.84,0:01:00.62,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k22}ma {\k21}na{\k19}ra {\k22}i{\k64}ke{\kf190}ru {\k42}mou {\k24}ma{\k42}yo{\k21}wa{\kf179}nai
+Dialogue: 0,0:00:59.56,0:01:04.10,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k26}sa{\k23}ki{\k21}ho{\k23}ko{\k78}re! {\k25}ko{\k20}no {\k22}ko{\k20}e {\k22}wo {\k22}ki{\k12}mi {\k30}ni
+Dialogue: 0,0:01:03.00,0:01:07.44,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k21}sa{\k23}ki{\k19}ho{\k22}ko{\k83}re! {\k21}ko{\k23}kor' {\k9}ni {\k32}a{\k20}ru {\k23}hi{\k10}ka{\k28}ri
+Dialogue: 0,0:01:06.34,0:01:12.35,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k24}sa{\k22}ki{\k21}ho{\k22}ko{\k83}re! {\k21}ma{\k31}yo{\k33}wa{\k20}zu {\k65}ni {\k21}yu{\k31}me {\k31}no {\k22}sa{\k44}ki
+Dialogue: 0,0:01:11.42,0:01:18.63,English,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Be{\k31}lieve {\k33}in {\k23}be{\k42}lie{\k59}vin' {\k24}{\rJapanese}sai{\k21}go {\k22}ma{\kf333}de
+Dialogue: 0,0:01:17.53,0:01:22.27,English,,0,0,0,fx,{\k90\fad(300,200)}{\kf364}Yeah!
+Dialogue: 0,0:01:27.28,0:01:34.28,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ki{\k26}zu{\k85}da{\k41}ra{\k27}ke {\k142}no {\k22}ji{\k21}bu{\k62}n {\k20}wo {\k43}'da{\k23}i{\k60}te
+Dialogue: 0,0:01:34.05,0:01:41.04,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ma{\k22}ta {\k62}wa{\k23}ra{\k43}er' {\k21}no {\k166}mo {\k23}o{\k59}mo{\k25}i{\k42}da{\k21}shi{\k61}te
+Dialogue: 0,0:01:40.60,0:01:47.77,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k21}no{\k20}mi{\k24}ko{\k40}n{\k44}da {\k41}ko{\k31}to{\k116}ba {\k26}ze{\k17}n{\k83}bu {\k22}a{\k43}tsu{\k22}me{\k57}te
+Dialogue: 0,0:01:46.90,0:01:55.27,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k24}so{\k22}ra {\k20}ni {\k22}na{\k21}ge{\k127}te {\k24}mi{\k124}you {\k63}wa{\k105}su{\k65}re{\k110}ro
+Dialogue: 0,0:01:54.21,0:02:01.35,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k12}fu{\k25}ru{\k17}e{\k63}ru {\k64}te {\k146}de {\k25}to{\k20}bi{\k21}ra {\k42}wo {\k20}a{\k64}ke{\k85}te
+Dialogue: 0,0:02:00.45,0:02:08.18,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k22}ma {\k19}na{\k19}ra {\k24}i{\k63}ke{\kf191}ru {\k42}mou {\k22}ma{\k42}yo{\k20}wa{\kf177}nai
+Dialogue: 0,0:02:07.20,0:02:11.68,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k23}sa{\k19}ki{\k23}ho{\k22}ko{\k84}re! {\k18}i{\k22}ki{\k23}ru {\k21}so{\k21}no {\k29}yuu{\k33}ki
+Dialogue: 0,0:02:10.58,0:02:15.02,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k22}sa{\k19}ki{\k23}ho{\k26}ko{\k82}re! {\k19}mu{\k18}ne {\k12}wo {\k35}hat{\k20}ta {\k22}ma{\k9}ma {\k27}ni
+Dialogue: 0,0:02:13.92,0:02:19.91,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k26}sa{\k22}ki{\k20}ho{\k22}ko{\k79}re! {\k24}ka{\k28}na{\k37}shi{\k22}mi {\k64}ni {\k22}mou {\k31}ma{\k31}ke{\k21}zu {\k40}ni
+Dialogue: 0,0:02:19.02,0:02:26.23,English,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Your {\k32}worth {\k32}is {\k22}in {\k41}li{\k63}vin' {\k22}{\rJapanese}sai{\k20}go {\k25}ma{\kf330}de
+Dialogue: 0,0:02:25.13,0:02:30.02,English,,0,0,0,fx,{\k90\fad(300,200)}{\kf379}Yeah!
+Dialogue: 0,0:02:42.26,0:02:44.85,English,,0,0,0,fx,{\k90\fad(300,200)}{\k21}To {\k22}those {\k11}who {\k11}have {\k22}gi{\k11}ven {\k22}up {\k9}their {\k20}light
+Dialogue: 0,0:02:43.98,0:02:46.64,English,,0,0,0,fx,{\k90\fad(300,200)}{\k10}Don't {\k10}for{\k23}get {\k23}that {\k19}beau{\k11}ty {\k19}be {\k11}in{\k30}side
+Dialogue: 0,0:02:45.64,0:02:48.36,English,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Your {\k22}bloom {\k10}is {\k10}the {\k22}brigh{\k14}test {\k20}star {\k15}to{\k25}night
+Dialogue: 0,0:02:55.96,0:03:00.23,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k20}mo{\k27}shi {\k20}mo {\k22}se{\k22}ka{\k22}i {\k43}ga {\k22}se {\k19}wo {\k21}mu{\k21}ke{\k24}te {\k34}mo
+Dialogue: 0,0:02:59.40,0:03:03.57,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ji{\k17}bu{\k21}n {\k21}wo {\k22}hi{\k62}tei {\k24}sa{\k19}re{\k24}te {\k19}i{\k21}te {\k32}mo
+Dialogue: 0,0:03:02.78,0:03:07.01,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k23}sa{\k20}i{\k24}sho {\k17}no {\k43}ip{\k42}po {\k22}fu{\k20}mi{\k42}da{\k20}sh'ta{\k40}ra
+Dialogue: 0,0:03:06.16,0:03:13.15,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k21}da{\k22}re {\k20}ni {\k20}mo {\k23}ke{\k43}se{\k40}nai {\k22}so{\k22}no {\k20}hi{\k27}ka{\kf309}ri
+Dialogue: 0,0:03:12.05,0:03:18.09,English,,0,0,0,fx,{\k90\fad(300,200)}{\kf494}Yeah!
+Dialogue: 0,0:03:21.57,0:03:26.01,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k24}sa{\k22}ki{\k19}ho{\k22}ko{\k78}re! {\k24}ko{\k21}no {\k23}ko{\k20}e {\k22}wo {\k20}ki{\k12}mi {\k27}ni
+Dialogue: 0,0:03:24.95,0:03:29.41,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k22}sa{\k22}ki{\k21}ho{\k24}ko{\k76}re! {\k25}ko{\k26}kor' {\k9}ni {\k32}a{\k19}ru {\k21}hi{\k12}ka{\k27}ri
+Dialogue: 0,0:03:28.31,0:03:34.31,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k26}sa{\k17}ki{\k24}ho{\k21}ko{\k84}re! {\k21}ma{\k34}yo{\k35}wa{\k17}zu {\k62}ni {\k21}yu{\k32}me {\k33}no {\k20}sa{\k43}ki
+Dialogue: 0,0:03:33.41,0:03:36.50,English,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Be{\k34}lieve {\k31}in {\k20}be{\k43}lie{\k50}vin'
+Dialogue: 0,0:03:35.06,0:03:39.57,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k27}sa{\k21}ki{\k21}ho{\k22}ko{\k81}re! {\k19}i{\k23}ki{\k23}ru {\k22}so{\k21}no {\k29}yuu{\k32}ki
+Dialogue: 0,0:03:38.47,0:03:42.92,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k22}sa{\k20}ki{\k22}ho{\k24}ko{\k83}re! {\k20}mu{\k16}ne {\k14}wo {\k35}hat{\k20}ta {\k22}ma{\k11}ma {\k26}ni
+Dialogue: 0,0:03:41.84,0:03:47.82,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k23}sa{\k20}ki{\k22}ho{\k22}ko{\k84}re! {\k21}ka{\k35}na{\k29}shi{\k20}mi {\k67}ni {\k18}mou {\k32}ma{\k33}ke{\k21}zu {\k41}ni
+Dialogue: 0,0:03:46.93,0:03:54.12,English,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Your {\k30}worth {\k33}is {\k21}in {\k42}li{\k64}vin' {\k21}{\rJapanese}sai{\k20}go {\k22}ma{\kf333}de
+Dialogue: 0,0:03:53.02,0:03:56.89,English,,0,0,0,fx,{\k90\fad(300,200)}{\kf277}Yeah!
+Dialogue: 0,0:03:55.79,0:03:57.85,English,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Till {\k22}the {\k51}end
+Dialogue: 0,0:04:02.53,0:04:04.70,English,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Till {\k21}the {\k61}end
