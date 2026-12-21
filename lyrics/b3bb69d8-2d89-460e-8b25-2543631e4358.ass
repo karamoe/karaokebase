@@ -1,0 +1,125 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 0
+LayoutResY: 0
+Title: BITE ME
+Original Timing: Himbeeerchen
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H0064FFFE,-1,0,0,0,100,100,0,0,1,1.5,0.01,8,2,2,20,1
+Style: Sample KM Duo [Voice 1],Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM Duo [Voice 2],Arial,24,&H00FFFFFF,&H005757FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:04.77,0:00:13.82,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf905}Ahh
+Comment: 0,0:00:14.23,0:00:15.51,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}As {\k19}she {\k27}waits {\k28}at {\k32}dawn
+Comment: 0,0:00:15.76,0:00:17.00,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k15}Look{\k23}ing {\k26}for {\k24}a {\k36}way
+Comment: 0,0:00:17.18,0:00:19.26,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k16}To {\k27}es{\k24}cape {\k25}her {\k26}lone{\k27}ly {\k63}heart
+Comment: 0,0:00:22.06,0:00:26.01,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k33}Let {\k22}them {\k30}swal{\k25}low {\kf285}you
+Comment: 0,0:00:26.01,0:00:27.43,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k23}I {\k26}won't {\k46}fall {\k47}down
+Comment: 0,0:00:27.43,0:00:28.98,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k47}You {\k47}need {\k61}me
+Comment: 0,0:00:29.78,0:00:31.22,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k25}We {\k22}don't {\k24}fol{\k23}low {\k50}crowds
+Comment: 0,0:00:31.22,0:00:33.19,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k45}We {\k47}mold {\k46}them {\k59}new
+Comment: 0,0:00:33.55,0:00:34.96,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k46}I'm {\k47}not {\k48}done
+Comment: 0,0:00:34.96,0:00:36.37,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k47}Be{\k47}lieve {\k47}me
+Comment: 0,0:00:37.31,0:00:38.72,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}We {\k26}won't {\k23}set{\k24}tle {\k46}down
+Comment: 0,0:00:38.72,0:00:40.85,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k48}We'll {\k47}make {\k47}them {\k71}move
+Comment: 0,0:00:41.08,0:00:44.14,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k46}Make {\k48}them {\kf212}mine
+Comment: 0,0:00:41.08,0:00:42.96,Sample KM Duo [Voice 2],,0,0,60,karaoke,{\k94}Uh, {\k23}I {\k24}won't {\k23}let {\k24}them
+Comment: 0,0:00:42.96,0:00:44.86,Sample KM Duo [Voice 2],,0,0,80,karaoke,{\k24}I {\k23}re{\k24}pent {\k24}them, {\k18}I {\k23}won't {\k24}let {\k30}them
+Comment: 0,0:00:44.86,0:00:45.57,Sample KM Duo [Voice 2],,0,0,100,karaoke,{\k23}Swal{\k17}low {\k31}you
+Comment: 0,0:00:50.34,0:00:51.33,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k23}I {\k23}won't {\k22}let {\k31}them
+Comment: 0,0:00:55.46,0:00:59.69,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k20}Swal{\k26}low {\kf377}you
+Comment: 0,0:01:00.17,0:01:01.00,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k18}As {\k18}it {\k47}stands
+Comment: 0,0:01:01.11,0:01:02.82,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k14}You {\k23}are {\k23}no {\k24}long{\k22}er {\k26}my {\k39}friend
+Comment: 0,0:01:03.02,0:01:03.78,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k12}Eat {\k24}my {\k40}heart
+Comment: 0,0:01:03.94,0:01:04.72,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k17}Take {\k27}my {\k34}soul
+Comment: 0,0:01:04.88,0:01:06.59,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k17}Let {\k24}it {\k36}burn {\k94}you
+Comment: 0,0:01:06.34,0:01:07.55,Sample KM Duo [Voice 2],,0,0,60,karaoke,{\k26}I {\k24}won't {\k25}let {\k46}go
+Comment: 0,0:01:07.55,0:01:08.50,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k24}What's {\k18}on {\k22}my {\k31}mind?
+Comment: 0,0:01:08.50,0:01:10.44,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k23}Well {\k14}I'm {\k23}the {\k25}farth{\k23}est {\k22}gone {\k26}you'll {\k38}find
+Comment: 0,0:01:10.61,0:01:12.22,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k16}You {\k23}should {\k25}take {\k23}a {\k18}look {\k29}in{\k27}side
+Comment: 0,0:01:12.47,0:01:14.48,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k19}You {\k21}should {\k24}tear {\k22}a{\k22}part {\k27}my {\k66}mind
+Comment: 0,0:01:12.87,0:01:14.48,Sample KM Duo [Voice 2],,0,0,60,karaoke,{\k24}Tear {\k22}a{\k22}part {\k27}my {\k66}mind
+Comment: 0,0:01:21.89,0:01:25.88,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k48}Take {\k51}my {\kf300}mind
+Comment: 0,0:01:40.95,0:01:42.33,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k23}I {\k27}won't {\k43}fall {\k45}down
+Comment: 0,0:01:42.40,0:01:43.96,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k40}You {\k46}need {\k70}me
+Comment: 0,0:01:44.64,0:01:46.05,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k22}We {\k25}don't {\k22}fol{\k24}low {\k48}crowds
+Comment: 0,0:01:46.11,0:01:47.99,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k38}We {\k46}mold {\k47}them {\k57}new
+Comment: 0,0:01:48.30,0:01:49.71,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k50}I'm {\k46}not {\k45}done
+Comment: 0,0:01:49.71,0:01:51.20,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k47}Be{\k46}lieve {\k56}me
+Comment: 0,0:01:52.02,0:01:53.41,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k20}We {\k27}won't {\k19}set{\k28}tle {\k45}down
+Comment: 0,0:01:53.41,0:01:55.37,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k46}We'll {\k46}make {\k47}them {\k57}move
+Comment: 0,0:01:55.37,0:01:57.17,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k36}We'll {\k47}make {\k49}them {\k48}move
+Comment: 0,0:01:57.17,0:02:00.18,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k48}Make {\k50}them {\kf203}mine
+Comment: 0,0:01:57.66,0:02:01.65,Sample KM Duo [Voice 2],,0,0,60,karaoke,{\k49}Them {\kf350}mine
+Comment: 0,0:02:04.61,0:02:11.09,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k46}Make {\k54}them {\kf170}mi-{\kf177}i-{\kf201}ine
+Comment: 0,0:02:13.54,0:02:15.03,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k27}You {\k25}should {\k24}let {\k25}me {\k48}go
+Comment: 0,0:02:15.25,0:02:17.27,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k24}I'm {\k27}not {\k25}worth {\k48}sav{\k78}ing
+Comment: 0,0:02:17.48,0:02:18.95,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k23}We {\k25}won't {\k23}let {\k26}them {\k50}know
+Comment: 0,0:02:18.95,0:02:20.43,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\kf148}Uh
+Comment: 0,0:02:20.88,0:02:22.60,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k19}Let {\k21}them {\k33}car{\k25}ry {\k24}o{\k50}n
+Comment: 0,0:02:22.80,0:02:24.58,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k28}Let {\k24}them {\k25}swal{\k24}low {\k77}you
+Comment: 0,0:02:24.71,0:02:26.87,Sample KM Duo [Voice 1],,0,0,0,karaoke,{\k28}You {\k29}won't {\k48}save {\k44}me {\k67}too
+Comment: 0,0:02:28.21,0:02:30.22,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k24}We {\k24}won't {\k23}let {\k23}them {\k29}swal{\k23}low {\k55}you
+Comment: 0,0:02:51.06,0:02:56.06,Sample KM Duo [Voice 2],,0,0,0,karaoke,{\k26}Let {\k28}them {\k24}swal{\k24}low {\kf398}you
+Dialogue: 0,0:00:03.87,0:00:14.02,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf905}Ahh
+Dialogue: 0,0:00:13.33,0:00:15.71,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}As {\k19}she {\k27}waits {\k28}at {\k32}dawn
+Dialogue: 0,0:00:14.86,0:00:17.20,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k15}Look{\k23}ing {\k26}for {\k24}a {\k36}way
+Dialogue: 0,0:00:16.28,0:00:19.46,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k16}To {\k27}es{\k24}cape {\k25}her {\k26}lone{\k27}ly {\k63}heart
+Dialogue: 0,0:00:21.16,0:00:26.21,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Let {\k22}them {\k30}swal{\k25}low {\kf285}you
+Dialogue: 0,0:00:25.11,0:00:27.63,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k23}I {\k26}won't {\k46}fall {\k47}down
+Dialogue: 0,0:00:26.53,0:00:29.18,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k47}You {\k47}need {\k61}me
+Dialogue: 0,0:00:28.88,0:00:31.42,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k25}We {\k22}don't {\k24}fol{\k23}low {\k50}crowds
+Dialogue: 0,0:00:30.32,0:00:33.39,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k45}We {\k47}mold {\k46}them {\k59}new
+Dialogue: 0,0:00:32.65,0:00:35.16,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k46}I'm {\k47}not {\k48}done
+Dialogue: 0,0:00:34.06,0:00:36.57,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k47}Be{\k47}lieve {\k47}me
+Dialogue: 0,0:00:36.41,0:00:38.92,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}We {\k26}won't {\k23}set{\k24}tle {\k46}down
+Dialogue: 0,0:00:37.82,0:00:41.05,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k48}We'll {\k47}make {\k47}them {\k71}move
+Dialogue: 0,0:00:40.18,0:00:44.34,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Make {\k48}them {\kf212}mine
+Dialogue: 0,0:00:40.18,0:00:43.16,Sample KM Duo [Voice 2],,0,0,60,fx,{\k90\fad(300,200)}{\k94}Uh, {\k23}I {\k24}won't {\k23}let {\k24}them
+Dialogue: 0,0:00:42.06,0:00:45.06,Sample KM Duo [Voice 2],,0,0,80,fx,{\k90\fad(300,200)}{\k24}I {\k23}re{\k24}pent {\k24}them, {\k18}I {\k23}won't {\k24}let {\k30}them
+Dialogue: 0,0:00:43.96,0:00:45.77,Sample KM Duo [Voice 2],,0,0,100,fx,{\k90\fad(300,200)}{\k23}Swal{\k17}low {\k31}you
+Dialogue: 0,0:00:49.44,0:00:51.53,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k23}I {\k23}won't {\k22}let {\k31}them
+Dialogue: 0,0:00:54.56,0:00:59.89,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Swal{\k26}low {\kf377}you
+Dialogue: 0,0:00:59.27,0:01:01.20,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k18}As {\k18}it {\k47}stands
+Dialogue: 0,0:01:00.21,0:01:03.02,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k14}You {\k23}are {\k23}no {\k24}long{\k22}er {\k26}my {\k39}friend
+Dialogue: 0,0:01:02.12,0:01:03.98,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k12}Eat {\k24}my {\k40}heart
+Dialogue: 0,0:01:03.04,0:01:04.92,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Take {\k27}my {\k34}soul
+Dialogue: 0,0:01:03.98,0:01:06.79,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Let {\k24}it {\k36}burn {\k94}you
+Dialogue: 0,0:01:05.44,0:01:07.75,Sample KM Duo [Voice 2],,0,0,60,fx,{\k90\fad(300,200)}{\k26}I {\k24}won't {\k25}let {\k46}go
+Dialogue: 0,0:01:06.65,0:01:08.70,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k24}What's {\k18}on {\k22}my {\k31}mind?
+Dialogue: 0,0:01:07.60,0:01:10.64,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Well {\k14}I'm {\k23}the {\k25}farth{\k23}est {\k22}gone {\k26}you'll {\k38}find
+Dialogue: 0,0:01:09.71,0:01:12.42,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k16}You {\k23}should {\k25}take {\k23}a {\k18}look {\k29}in{\k27}side
+Dialogue: 0,0:01:11.57,0:01:14.68,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k19}You {\k21}should {\k24}tear {\k22}a{\k22}part {\k27}my {\k66}mind
+Dialogue: 0,0:01:11.97,0:01:14.68,Sample KM Duo [Voice 2],,0,0,60,fx,{\k90\fad(300,200)}{\k24}Tear {\k22}a{\k22}part {\k27}my {\k66}mind
+Dialogue: 0,0:01:20.99,0:01:26.08,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Take {\k51}my {\kf300}mind
+Dialogue: 0,0:01:40.05,0:01:42.53,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k23}I {\k27}won't {\k43}fall {\k45}down
+Dialogue: 0,0:01:41.50,0:01:44.16,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k40}You {\k46}need {\k70}me
+Dialogue: 0,0:01:43.74,0:01:46.25,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k22}We {\k25}don't {\k22}fol{\k24}low {\k48}crowds
+Dialogue: 0,0:01:45.21,0:01:48.19,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k38}We {\k46}mold {\k47}them {\k57}new
+Dialogue: 0,0:01:47.40,0:01:49.91,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k50}I'm {\k46}not {\k45}done
+Dialogue: 0,0:01:48.81,0:01:51.40,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k47}Be{\k46}lieve {\k56}me
+Dialogue: 0,0:01:51.12,0:01:53.61,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k20}We {\k27}won't {\k19}set{\k28}tle {\k45}down
+Dialogue: 0,0:01:52.51,0:01:55.57,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k46}We'll {\k46}make {\k47}them {\k57}move
+Dialogue: 0,0:01:54.47,0:01:57.37,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k36}We'll {\k47}make {\k49}them {\k48}move
+Dialogue: 0,0:01:56.27,0:02:00.38,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Make {\k50}them {\kf203}mine
+Dialogue: 0,0:01:56.76,0:02:01.85,Sample KM Duo [Voice 2],,0,0,60,fx,{\k90\fad(300,200)}{\k49}Them {\kf350}mine
+Dialogue: 0,0:02:03.71,0:02:11.29,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Make {\k54}them {\kf170}mi-{\kf177}i-{\kf201}ine
+Dialogue: 0,0:02:12.64,0:02:15.23,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k27}You {\k25}should {\k24}let {\k25}me {\k48}go
+Dialogue: 0,0:02:14.35,0:02:17.47,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k24}I'm {\k27}not {\k25}worth {\k48}sav{\k78}ing
+Dialogue: 0,0:02:16.58,0:02:19.15,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k23}We {\k25}won't {\k23}let {\k26}them {\k50}know
+Dialogue: 0,0:02:18.05,0:02:20.63,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\kf148}Uh
+Dialogue: 0,0:02:19.98,0:02:22.80,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Let {\k21}them {\k33}car{\k25}ry {\k24}o{\k50}n
+Dialogue: 0,0:02:21.90,0:02:24.78,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Let {\k24}them {\k25}swal{\k24}low {\k77}you
+Dialogue: 0,0:02:23.81,0:02:27.07,Sample KM Duo [Voice 1],,0,0,0,fx,{\k90\fad(300,200)}{\k28}You {\k29}won't {\k48}save {\k44}me {\k67}too
+Dialogue: 0,0:02:27.31,0:02:30.42,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k24}We {\k24}won't {\k23}let {\k23}them {\k29}swal{\k23}low {\k55}you
+Dialogue: 0,0:02:50.16,0:02:56.26,Sample KM Duo [Voice 2],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Let {\k28}them {\k24}swal{\k24}low {\kf398}you
