@@ -1,70 +1,73 @@
 ﻿[Script Info]
-Title: C'est magique
 ScriptType: v4.00+
 WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
 ScaledBorderAndShadow: yes
-Original Timing: Kara.moe
+Title: C'est magique
+Original Timing: NikoNikoD
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 1,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 1,0:00:07.07,0:00:11.58,Default,,0,0,0,karaoke,{\k20}au{\k33}tour {\k27}de {\k20}moi {\k20}{\k27}je {\k17}{\k23}vois {\k17}{\k27}l'om{\k23}{\k30}bre {\k20}{\k33}pla{\k17}{\k97}ner
-Comment: 1,0:00:14.11,0:00:16.78,Default,,0,0,0,karaoke,{\k20}sou{\k27}dai{\k17}{\k23}ne{\k40}ment {\k53}sans {\k33}rai{\k53}son
-Comment: 1,0:00:17.68,0:00:19.79,Default,,0,0,0,karaoke,{\k17}je {\k17}me {\k13}sens {\k17}{\k23}a{\k43}ban{\k10}don{\k23}{\k47}née
-Comment: 1,0:00:21.22,0:00:23.16,Default,,0,0,0,karaoke,{\k20}je {\k20}gar{\k17}{\k13}de{\k17}{\k20}rai {\k17}{\k13}pour {\k17}{\k20}tou{\k20}jours
-Comment: 1,0:00:23.36,0:00:25.86,Default,,0,0,0,karaoke,{\k33}l'es{\k20}pé{\k20}rance {\k17}{\k23}au {\k20}{\k40}fond {\k20}de {\k57}moi
-Comment: 1,0:00:28.09,0:00:29.60,Default,,0,0,0,karaoke,{\k23}main{\k20}te{\k17}nant {\k20}{\k27}je {\k20}sais {\k23}que
-Comment: 1,0:00:29.60,0:00:31.63,Default,,0,0,0,karaoke,{\k20}dans {\k27}ses {\k23}mo{\k17}{\k27}ments {\k27}{\k20}ma{\k20}lheu{\k23}reux
-Comment: 1,0:00:31.90,0:00:34.17,Default,,0,0,0,karaoke,{\k33}je {\k27}pour{\k27}rai {\k23}comp{\k17}{\k20}ter {\k23}sur {\k57}toi
-Comment: 1,0:00:34.70,0:00:36.84,Default,,0,0,0,karaoke,{\k20}quand {\k17}{\k30}tu {\k20}{\k40}me {\k27}di{\k23}sais {\k17}{\k20}que
-Comment: 1,0:00:37.00,0:00:39.81,Default,,0,0,0,karaoke,{\k10}tu {\k20}{\k20}pour{\k20}rais {\k37}{\k23}dis{\k17}{\k27}pa{\k17}{\k40}raî{\k17}{\k33}tre
-Comment: 1,0:00:39.81,0:00:41.14,Default,,0,0,0,karaoke,{\k23}j'ou{\k23}bli{\k20}ais {\k27}tes {\k40}mots
-Comment: 1,0:00:41.57,0:00:43.41,Default,,0,0,0,karaoke,{\k23}l'a{\k23}mour {\k23}est {\k20}si {\k33}près, {\k33}re{\k27}garde
-Comment: 1,0:00:43.88,0:00:47.91,Default,,0,0,0,karaoke,{\k13}il {\k27}{\k27}pour{\k17}{\k23}rait {\k20}{\k33}bien {\k17}{\k43}re{\k163}naî{\k20}tre
-Comment: 1,0:00:49.35,0:00:50.15,Default,,0,0,0,karaoke,{\k23}c'est {\k23}ma{\k23}gi{\k10}que !
-Comment: 1,0:00:50.32,0:00:52.59,Default,,0,0,0,karaoke,{\k27}une {\k30}é{\k43}mo{\k80}tion {\k27}lé{\k20}gère
-Comment: 1,0:00:52.82,0:00:53.52,Default,,0,0,0,karaoke,{\k23}fan{\k27}tas{\k20}tique !
-Comment: 1,0:00:53.79,0:00:57.32,Default,,0,0,0,karaoke,{\k23}et {\k40}ta {\k27}lu{\k17}{\k40}mière {\k23}{\k13}va {\k17}{\k47}m'em{\k43}por{\k63}ter
-Comment: 1,0:00:58.46,0:01:00.99,Default,,0,0,0,karaoke,{\k20}elle {\k13}me {\k27}don{\k27}ne{\k20}ra {\k20}{\k20}la {\k23}{\k33}force {\k30}{\k20}de
-Comment: 1,0:01:00.99,0:01:03.10,Default,,0,0,0,karaoke,{\k17}chas{\k20}ser {\k20}{\k23}tous {\k23}les {\k23}ma{\k17}{\k67}lheurs
-Comment: 1,0:01:03.56,0:01:04.20,Default,,0,0,0,karaoke,{\k20}c'est {\k23}ma{\k20}gique !
-Comment: 1,0:01:04.46,0:01:06.87,Default,,0,0,0,karaoke,{\k23}sou{\k23}dain {\k17}{\k23}je {\k17}{\k70}me {\k17}{\k23}li{\k27}bère
-Comment: 1,0:01:07.07,0:01:07.80,Default,,0,0,0,karaoke,{\k23}fan{\k23}tas{\k27}tique !
-Comment: 1,0:01:08.00,0:01:11.67,Default,,0,0,0,karaoke,{\k27}je {\k40}sais {\k40}d'où {\k37}vient {\k23}{\k13}ma {\k17}{\k43}vo{\k33}lon{\k17}{\k77}té
-Comment: 1,0:01:12.61,0:01:14.85,Default,,0,0,0,karaoke,{\k23}et {\k13}je {\k23}vis {\k30}in{\k23}ten{\k20}{\k23}sé{\k23}{\k23}ment {\k23}
-Comment: 1,0:01:14.85,0:01:17.44,Default,,0,0,0,karaoke,{\k10}ce {\k17}{\k33}nou{\k27}{\k27}veau {\k20}{\k43}bon{\k80}heur
-Comment: 1,0:01:17.94,0:01:19.71,Default,,0,0,0,karaoke,{\k23}main{\k13}te{\k27}nant {\k30}je {\k20}sais {\k17}{\k30}que {\k17}
-Comment: 1,0:01:19.71,0:01:23.15,Default,,0,0,0,karaoke,{\k30}tu {\k17}{\k27}es {\k17}{\k30}tout {\k17}{\k33}pour {\k17}{\k157}moi
-Comment: 1,0:01:27.05,0:01:29.96,Default,,0,0,0,karaoke,{\k23}res{\k20}te {\k20}{\k30}près {\k17}{\k40}de {\k140}moi !
-Dialogue: 1,0:00:06.17,0:00:11.78,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}au{\k33}tour {\k27}de {\k20}moi {\k20}{\k27}je {\k17}{\k23}vois {\k17}{\k27}l'om{\k23}{\k30}bre {\k20}{\k33}pla{\k17}{\k97}ner
-Dialogue: 1,0:00:13.21,0:00:16.98,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}sou{\k27}dai{\k17}{\k23}ne{\k40}ment {\k53}sans {\k33}rai{\k53}son
-Dialogue: 1,0:00:16.78,0:00:19.99,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k17}je {\k17}me {\k13}sens {\k17}{\k23}a{\k43}ban{\k10}don{\k23}{\k47}née
-Dialogue: 1,0:00:20.32,0:00:23.36,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}je {\k20}gar{\k17}{\k13}de{\k17}{\k20}rai {\k17}{\k13}pour {\k17}{\k20}tou{\k20}jours
-Dialogue: 1,0:00:22.46,0:00:26.06,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k33}l'es{\k20}pé{\k20}rance {\k17}{\k23}au {\k20}{\k40}fond {\k20}de {\k57}moi
-Dialogue: 1,0:00:27.19,0:00:29.80,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}main{\k20}te{\k17}nant {\k20}{\k27}je {\k20}sais {\k23}que
-Dialogue: 1,0:00:28.70,0:00:31.83,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}dans {\k27}ses {\k23}mo{\k17}{\k27}ments {\k27}{\k20}ma{\k20}lheu{\k23}reux
-Dialogue: 1,0:00:31.00,0:00:34.37,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k33}je {\k27}pour{\k27}rai {\k23}comp{\k17}{\k20}ter {\k23}sur {\k57}toi
-Dialogue: 1,0:00:33.80,0:00:37.04,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}quand {\k17}{\k30}tu {\k20}{\k40}me {\k27}di{\k23}sais {\k17}{\k20}que
-Dialogue: 1,0:00:36.10,0:00:40.01,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k10}tu {\k20}{\k20}pour{\k20}rais {\k37}{\k23}dis{\k17}{\k27}pa{\k17}{\k40}raî{\k17}{\k33}tre
-Dialogue: 1,0:00:38.91,0:00:41.34,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}j'ou{\k23}bli{\k20}ais {\k27}tes {\k40}mots
-Dialogue: 1,0:00:40.67,0:00:43.61,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}l'a{\k23}mour {\k23}est {\k20}si {\k33}près, {\k33}re{\k27}garde
-Dialogue: 1,0:00:42.98,0:00:48.11,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k13}il {\k27}{\k27}pour{\k17}{\k23}rait {\k20}{\k33}bien {\k17}{\k43}re{\k163}naî{\k20}tre
-Dialogue: 1,0:00:48.45,0:00:50.35,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}c'est {\k23}ma{\k23}gi{\k10}que !
-Dialogue: 1,0:00:49.42,0:00:52.79,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k27}une {\k30}é{\k43}mo{\k80}tion {\k27}lé{\k20}gère
-Dialogue: 1,0:00:51.92,0:00:53.72,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}fan{\k27}tas{\k20}tique !
-Dialogue: 1,0:00:52.89,0:00:57.52,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}et {\k40}ta {\k27}lu{\k17}{\k40}mière {\k23}{\k13}va {\k17}{\k47}m'em{\k43}por{\k63}ter
-Dialogue: 1,0:00:57.56,0:01:01.19,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}elle {\k13}me {\k27}don{\k27}ne{\k20}ra {\k20}{\k20}la {\k23}{\k33}force {\k30}{\k20}de
-Dialogue: 1,0:01:00.09,0:01:03.30,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k17}chas{\k20}ser {\k20}{\k23}tous {\k23}les {\k23}ma{\k17}{\k67}lheurs
-Dialogue: 1,0:01:02.66,0:01:04.40,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}c'est {\k23}ma{\k20}gique !
-Dialogue: 1,0:01:03.56,0:01:07.07,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}sou{\k23}dain {\k17}{\k23}je {\k17}{\k70}me {\k17}{\k23}li{\k27}bère
-Dialogue: 1,0:01:06.17,0:01:08.00,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}fan{\k23}tas{\k27}tique !
-Dialogue: 1,0:01:07.10,0:01:11.87,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k27}je {\k40}sais {\k40}d'où {\k37}vient {\k23}{\k13}ma {\k17}{\k43}vo{\k33}lon{\k17}{\k77}té
-Dialogue: 1,0:01:11.71,0:01:15.05,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}et {\k13}je {\k23}vis {\k30}in{\k23}ten{\k20}{\k23}sé{\k23}{\k23}ment {\k23}
-Dialogue: 1,0:01:13.95,0:01:17.64,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ce {\k17}{\k33}nou{\k27}{\k27}veau {\k20}{\k43}bon{\k80}heur
-Dialogue: 1,0:01:17.04,0:01:19.91,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}main{\k13}te{\k27}nant {\k30}je {\k20}sais {\k17}{\k30}que {\k17}
-Dialogue: 1,0:01:18.81,0:01:23.35,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k30}tu {\k17}{\k27}es {\k17}{\k30}tout {\k17}{\k33}pour {\k17}{\k157}moi
-Dialogue: 1,0:01:26.15,0:01:30.16,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}res{\k20}te {\k20}{\k30}près {\k17}{\k40}de {\k140}moi !
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:07.08,0:00:11.63,Sample KM [Up],,0,0,0,karaoke,{\k20}Au{\k46}tour {\k21}de {\k48}moi {\k42}je {\k42}vois {\k48}l'om{\k45}bre {\k43}pla{\kf100}ner
+Comment: 0,0:00:14.11,0:00:17.07,Sample KM [Up],,0,0,0,karaoke,{\k29}Sou{\k42}dai{\k25}ne{\k38}ment {\k52}sans {\k40}rai{\k70}son
+Comment: 0,0:00:17.66,0:00:19.75,Sample KM [Up],,0,0,0,karaoke,{\k26}Je {\k47}m'sens {\k25}a{\k39}ban{\k25}don{\k47}née
+Comment: 0,0:00:21.22,0:00:23.37,Sample KM [Up],,0,0,0,karaoke,{\k26}Je {\k47}gar{\k23}de{\k41}rai {\k24}pour {\k22}tou{\k32}jours
+Comment: 0,0:00:23.47,0:00:25.72,Sample KM [Up],,0,0,0,karaoke,{\k23}L'es{\k24}pé{\k45}rance {\k40}au {\k35}fond {\k13}de {\k45}moi
+Comment: 0,0:00:28.11,0:00:29.71,Sample KM [Up],,0,0,0,karaoke,{\k27}Main{\k23}te{\k42}nant {\k21}je {\k23}sais {\k24}que
+Comment: 0,0:00:29.71,0:00:31.73,Sample KM [Up],,0,0,0,karaoke,{\k20}Dans {\k24}ces {\k43}mo{\k44}ments {\k23}mal{\k24}heu{\k24}reux
+Comment: 0,0:00:31.91,0:00:34.27,Sample KM [Up],,0,0,0,karaoke,{\k45}Je {\k23}pour{\k22}rai {\k43}comp{\k24}ter {\k24}sur {\k55}toi
+Comment: 0,0:00:34.77,0:00:37.14,Sample KM [Up],,0,0,0,karaoke,{\k46}Quand {\k47}tu {\k43}me {\k22}di{\k42}sais {\k37}que
+Comment: 0,0:00:37.20,0:00:39.69,Sample KM [Up],,0,0,0,karaoke,{\k27}Tu {\k26}pour{\k37}rais {\k48}dis{\k44}pa{\k67}raître
+Comment: 0,0:00:39.86,0:00:41.23,Sample KM [Up],,0,0,0,karaoke,{\k25}J'ou{\k24}bli{\k23}ais {\k21}les {\k44}mots
+Comment: 0,0:00:41.65,0:00:43.60,Sample KM [Up],,0,0,0,karaoke,{\k25}L'a{\k21}mour {\k21}est {\k24}si {\k24}près {\k43}re{\k37}garde
+Comment: 0,0:00:43.90,0:00:47.86,Sample KM [Up],,0,0,0,karaoke,{\k43}Il {\k45}pour{\k43}rait {\k44}bien {\k44}re{\kf153}naî{\k24}tre
+Comment: 0,0:00:49.39,0:00:50.27,Sample KM [Choir],,0,0,0,karaoke,{\k26}C'est {\k24}ma{\k38}gique !
+Comment: 0,0:00:50.33,0:00:53.22,Sample KM [Up],,0,0,0,karaoke,{\k27}Une {\k40}é{\k37}mo{\kf100}tion {\k18}lé{\k67}gère
+Comment: 0,0:00:52.97,0:00:53.80,Sample KM [Choir],,0,0,0,karaoke,{\k25}Fan{\k23}tas{\k35}tique !
+Comment: 0,0:00:53.84,0:00:57.38,Sample KM [Up],,0,0,0,karaoke,{\k26}Et {\k45}ta {\k44}lu{\k66}mière {\k27}va {\k40}m'em{\k44}por{\k62}ter
+Comment: 0,0:00:58.52,0:01:00.73,Sample KM [Up],,0,0,0,karaoke,{\k13}Elle {\k11}me {\k21}don{\k44}ne{\k45}ra {\k44}la {\k43}force
+Comment: 0,0:01:00.73,0:01:03.23,Sample KM [Up],,0,0,0,karaoke,{\k25}De {\k26}chas{\k39}ser {\k23}tous {\k22}les {\k47}mal{\k68}heurs
+Comment: 0,0:01:03.57,0:01:04.38,Sample KM [Choir],,0,0,0,karaoke,{\k27}C'est {\k25}ma{\k29}gique !
+Comment: 0,0:01:04.48,0:01:07.16,Sample KM [Up],,0,0,0,karaoke,{\k26}Sou{\k43}dain {\k43}je {\k93}me {\k19}li{\k44}bère
+Comment: 0,0:01:07.16,0:01:07.97,Sample KM [Choir],,0,0,0,karaoke,{\k25}Fan{\k23}tas{\k33}tique !
+Comment: 0,0:01:08.05,0:01:11.64,Sample KM [Up],,0,0,0,karaoke,{\k25}Je {\k43}sais {\k44}d'où {\k69}vient {\k23}ma {\k42}vo{\k45}lon{\k68}té
+Comment: 0,0:01:12.72,0:01:14.83,Sample KM [Up],,0,0,0,karaoke,{\k11}Et {\k12}je {\k23}vis {\k41}in{\k47}ten{\k44}sé{\k33}ment
+Comment: 0,0:01:14.91,0:01:17.59,Sample KM [Up],,0,0,0,karaoke,{\k50}Ce {\k40}nou{\k46}veau {\k49}bon{\k83}heur
+Comment: 0,0:01:18.03,0:01:19.76,Sample KM [Up],,0,0,0,karaoke,{\k13}Main{\k13}te{\k36}nant {\k31}je {\k42}sais {\k38}que
+Comment: 0,0:01:19.83,0:01:23.17,Sample KM [Up],,0,0,0,karaoke,{\k43}Tu {\k46}es {\k44}tout {\k44}pour {\kf157}moi
+Comment: 0,0:01:27.11,0:01:29.74,Sample KM [Up],,0,0,0,karaoke,{\k28}Res{\k37}te {\k49}près {\k42}de {\kf107}moi
+Dialogue: 0,0:00:06.18,0:00:11.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Au{\k46}tour {\k21}de {\k48}moi {\k42}je {\k42}vois {\k48}l'om{\k45}bre {\k43}pla{\kf100}ner
+Dialogue: 0,0:00:13.21,0:00:17.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}Sou{\k42}dai{\k25}ne{\k38}ment {\k52}sans {\k40}rai{\k70}son
+Dialogue: 0,0:00:16.76,0:00:19.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Je {\k47}m'sens {\k25}a{\k39}ban{\k25}don{\k47}née
+Dialogue: 0,0:00:20.32,0:00:23.57,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Je {\k47}gar{\k23}de{\k41}rai {\k24}pour {\k22}tou{\k32}jours
+Dialogue: 0,0:00:22.57,0:00:25.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}L'es{\k24}pé{\k45}rance {\k40}au {\k35}fond {\k13}de {\k45}moi
+Dialogue: 0,0:00:27.21,0:00:29.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Main{\k23}te{\k42}nant {\k21}je {\k23}sais {\k24}que
+Dialogue: 0,0:00:28.81,0:00:31.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Dans {\k24}ces {\k43}mo{\k44}ments {\k23}mal{\k24}heu{\k24}reux
+Dialogue: 0,0:00:31.01,0:00:34.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k45}Je {\k23}pour{\k22}rai {\k43}comp{\k24}ter {\k24}sur {\k55}toi
+Dialogue: 0,0:00:33.87,0:00:37.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Quand {\k47}tu {\k43}me {\k22}di{\k42}sais {\k37}que
+Dialogue: 0,0:00:36.30,0:00:39.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Tu {\k26}pour{\k37}rais {\k48}dis{\k44}pa{\k67}raître
+Dialogue: 0,0:00:38.96,0:00:41.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}J'ou{\k24}bli{\k23}ais {\k21}les {\k44}mots
+Dialogue: 0,0:00:40.75,0:00:43.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}L'a{\k21}mour {\k21}est {\k24}si {\k24}près {\k43}re{\k37}garde
+Dialogue: 0,0:00:43.00,0:00:48.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Il {\k45}pour{\k43}rait {\k44}bien {\k44}re{\kf153}naî{\k24}tre
+Dialogue: 0,0:00:48.49,0:00:50.47,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k26}C'est {\k24}ma{\k38}gique !
+Dialogue: 0,0:00:49.43,0:00:53.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Une {\k40}é{\k37}mo{\kf100}tion {\k18}lé{\k67}gère
+Dialogue: 0,0:00:52.07,0:00:54.00,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Fan{\k23}tas{\k35}tique !
+Dialogue: 0,0:00:52.94,0:00:57.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Et {\k45}ta {\k44}lu{\k66}mière {\k27}va {\k40}m'em{\k44}por{\k62}ter
+Dialogue: 0,0:00:57.62,0:01:00.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Elle {\k11}me {\k21}don{\k44}ne{\k45}ra {\k44}la {\k43}force
+Dialogue: 0,0:00:59.83,0:01:03.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}De {\k26}chas{\k39}ser {\k23}tous {\k22}les {\k47}mal{\k68}heurs
+Dialogue: 0,0:01:02.67,0:01:04.58,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}C'est {\k25}ma{\k29}gique !
+Dialogue: 0,0:01:03.58,0:01:07.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Sou{\k43}dain {\k43}je {\k93}me {\k19}li{\k44}bère
+Dialogue: 0,0:01:06.26,0:01:08.17,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Fan{\k23}tas{\k33}tique !
+Dialogue: 0,0:01:07.15,0:01:11.84,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Je {\k43}sais {\k44}d'où {\k69}vient {\k23}ma {\k42}vo{\k45}lon{\k68}té
+Dialogue: 0,0:01:11.82,0:01:15.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}Et {\k12}je {\k23}vis {\k41}in{\k47}ten{\k44}sé{\k33}ment
+Dialogue: 0,0:01:14.01,0:01:17.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k50}Ce {\k40}nou{\k46}veau {\k49}bon{\k83}heur
+Dialogue: 0,0:01:17.13,0:01:19.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Main{\k13}te{\k36}nant {\k31}je {\k42}sais {\k38}que
+Dialogue: 0,0:01:18.93,0:01:23.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Tu {\k46}es {\k44}tout {\k44}pour {\kf157}moi
+Dialogue: 0,0:01:26.21,0:01:29.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Res{\k37}te {\k49}près {\k42}de {\kf107}moi
