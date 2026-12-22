@@ -1,0 +1,127 @@
+﻿[Script Info]
+Title: Senro no Saki mo Kyou no Sora
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: Azurys
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kanon,Arial,24,&H00FFFFFF,&H00277FFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Keke,Arial,24,&H00FFFFFF,&H00D4DD7D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Sumire,Arial,24,&H00FFFFFF,&H0066F474,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Chisato,Arial,24,&H00FFFFFF,&H00906EFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Ren,Arial,24,&H00FFFFFF,&H00FF7C4B,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Liella UP,Arial,24,&H00FFFFFF,&H00D36BBF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: COLOR CODE,Arial,20,&H0000B4FF,&H0000B4FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Liella Choir,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Dialogue: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,legend,{\an2\k1000}{\k0}{\rLiella UP}{\1c&HD36BBF&}Liella! {\2cHFFFFFF}\N {\rKanon}{\1c&H277FFF&}Kanon {\2cHFFFFFF}| {\rKeke}{\1c&HD4DD7D&}Keke {\2cHFFFFFF}| {\rSumire}{\1c&H66F474&}Sumire {\2cHFFFFFF}| {\rChisato}{\1c&H906EFF&}Chisato {\2cHFFFFFF}| {\rRen}{\1c&HFF7C4B&}Ren
+Comment: 0,0:00:22.59,0:00:25.93,Keke,,0,0,0,karaoke,{\k49}yap{\k46}pa {\k23}ha{\k20}ya{\k25}su{\k23}gi {\k25}ma{\k21}da {\k22}ku{\k47}rai {\k33}ne
+Comment: 0,0:00:26.29,0:00:29.72,Keke,,0,0,0,karaoke,{\k22}i{\k20}ku{\k29}tsu {\k21}ka {\k24}no {\k22}e{\k26}ki {\k21}wo {\k23}ko{\k24}e{\k23}te {\k23}wa{\k24}ra{\k22}t{\k19}ta
+Comment: 0,0:00:29.99,0:00:33.39,Ren,,0,0,0,karaoke,{\k25}o{\k22}ni{\k24}gi{\k22}ri {\k23}to {\k22}pa{\k23}n {\k47}kou{\k23}ka{\k23}n {\k21}ko{\k25}shi{\k19}te {\k21}sa
+Comment: 0,0:00:33.69,0:00:37.04,Ren,,0,0,0,karaoke,{\k23}u{\k22}to{\k23}u{\k21}to {\k27}shi{\k22}te{\k23}ru {\k24}mu{\k44}ri {\k24}mo {\k45}nai {\k25}yo {\k12}ne
+Comment: 0,0:00:37.39,0:00:40.82,Kanon,,0,0,0,karaoke,{\k46}kou {\k46}iu {\k44}no {\k25}shi{\k23}ba{\k23}ra{\k23}ku {\k22}na{\k48}kat{\k19}ta{\k24}shi
+Comment: 0,0:00:41.08,0:00:44.40,Kanon,,0,0,0,karaoke,{\k24}na{\k18}ni {\k27}shi{\k23}te {\k19}a{\k26}so{\k24}bu {\k23}ka {\k23}ma{\k23}yo{\k20}c{\k49}chau {\k33}yo
+Comment: 0,0:00:44.77,0:00:48.16,Sumire,,0,0,0,karaoke,{\k22}i{\k23}chi {\k23}ni{\k24}chi {\k21}da{\k25}ke {\k19}no {\k27}sho{\k24}u{\k22}ryo{\k22}ko{\k25}u {\k18}da{\k25}shi {\k19}sa
+Comment: 0,0:00:48.43,0:00:51.21,Sumire,,0,0,0,karaoke,{\k26}ze{\k22}n{\k20}bu {\k26}ka{\k24}na{\k23}e{\k24}yo{\k21}u {\kf92}yo
+Comment: 0,0:00:52.15,0:00:54.48,Chisato,,0,0,0,karaoke,{\k23}o{\k23}to{\k23}na{\k23}bi{\k21}ta {\k23}ka{\k23}o {\k24}to {\k50}ka
+Comment: 0,0:00:55.83,0:00:58.91,Chisato,,0,0,0,karaoke,{\k48}kyou {\k22}wa {\k23}shi{\k24}na{\k23}ku{\k23}te {\k24}mo {\k66}ii {\k55}yo
+Comment: 0,0:00:59.53,0:01:05.77,Chisato,,0,0,0,karaoke,{\k23}de{\k23}a{\k24}t{\k44}ta {\k25}ko{\k22}ro {\k46}no {\k24}wa{\k22}ta{\k25}shi {\k43}to {\k25}{\rLiella UP}ki{\k23}mi {\k46}de {\k46}i{\k47}ta{\k47}i {\k69}no
+Comment: 0,0:01:06.92,0:01:10.04,Liella UP,,0,0,0,karaoke,{\k47}ei{\k45}en {\k23}mi{\k23}ta{\k23}i {\k23}na {\k22}a{\k22}ka{\k27}tsu{\k22}ki {\k35}ni
+Comment: 0,0:01:10.61,0:01:13.51,Liella UP,,0,0,0,karaoke,{\k41}den{\k51}sha {\k24}yu{\k22}ra{\k23}re{\k23}te {\k24}ta{\k23}bi {\k23}ni {\k23}de{\k13}ru
+Comment: 0,0:01:13.85,0:01:17.41,Liella UP,,0,0,0,karaoke,{\k23}ma{\k69}da{\k24}ma{\k67}da {\k21}ha{\k26}ji{\k24}ma{\k23}ri {\k22}da {\k57}yo
+Comment: 0,0:01:17.74,0:01:20.99,Liella UP,,0,0,0,karaoke,{\k25}se{\k24}n{\k23}ro {\k23}wa {\k23}no{\k23}bi{\k23}te{\k25}ku {\k21}do{\k24}ko {\k22}ma{\k46}de {\k23}mo
+Comment: 0,0:01:21.65,0:01:24.76,Liella UP,,0,0,0,karaoke,{\k46}sai{\k50}sho {\k24}wa {\k20}i{\k20}s{\k26}sho{\k25}ku {\k20}no {\k27}so{\k53}ra
+Comment: 0,0:01:25.37,0:01:28.12,Liella UP,,0,0,0,karaoke,{\k46}dan{\k45}dan {\k25}fu{\k23}e{\k24}te {\k18}i{\k24}tsu{\k27}tsu {\k23}i{\k20}ro
+Comment: 0,0:01:28.37,0:01:32.52,Liella UP,,0,0,0,karaoke,{\k23}to{\k23}ke{\k70}at{\k25}te{\k43}ku {\k24}hi{\k25}ka{\k22}ru {\k20}MA{\k27}G{\k21}I{\k47}C {\k24}HO{\k21}UR
+Comment: 0,0:01:32.76,0:01:35.41,Liella UP,,0,0,0,karaoke,{\k25}ka{\k21}ta {\k24}wo {\k22}na{\k25}ra{\k22}be {\k22}mi{\k24}te{\k80}ru
+Comment: 0,0:01:36.44,0:01:39.87,Ren,,0,0,0,karaoke,{\k49}nee{\k42} {\k27}shi{\k22}o{\k23}ka{\k24}ze {\k20}ga {\k25}ki{\k20}mo{\k27}chi {\k25}i{\k22}i {\k17}ne
+Comment: 0,0:01:40.13,0:01:43.57,Keke,,0,0,0,karaoke,{\k25}to{\k26}ri{\k24}a{\k16}e{\k23}zu {\k47}JUM{\k26}P {\k21}de {\k23}ki{\k26}ne{\k19}n {\k24}sa{\k26}tsu{\k18}ei
+Comment: 0,0:01:43.81,0:01:45.38,Sumire,,0,0,0,karaoke,{\k12}ja{\k13}re{\k19}te {\k15}ha{\k9}shi {\k13}wo {\k15}wa{\k23}tat{\k24}ta{\k14}ra
+Comment: 0,0:01:45.69,0:01:47.25,Chisato,,0,0,0,karaoke,{\k11}ta{\k12}be{\k21}you {\k12}su{\k11}ki {\k13}na {\k12}no {\k24}ip{\k22}pa{\k18}i
+Comment: 0,0:01:47.51,0:01:50.70,Kanon,,0,0,0,karaoke,{\k70}hai {\k48}it{\k47}tan {\k19}o{\k26}chi{\k24}tsu{\k45}kou {\k40}ka
+Comment: 0,0:01:51.23,0:01:54.63,Sumire,,0,0,0,karaoke,{\k22}na{\k24}ra{\k24}n{\k23}de {\k22}o{\k23}ne{\k26}ga{\k19}i{\k24}go{\k22}to {\k24}wo {\k22}i{\k23}no{\k24}ru {\k18}no
+Comment: 0,0:01:54.90,0:01:58.32,Keke,,0,0,0,karaoke,{\k19}i{\k28}tsu{\k24}ka {\k23}mo {\k23}ko{\k22}n{\k23}na {\k24}ko{\k46}to {\k26}a{\k21}t{\k23}ta {\k23}yo {\k17}ne
+Comment: 0,0:01:58.61,0:02:00.38,Chisato,,0,0,0,karaoke,{\k12}a{\k11}no {\k9}ko{\k14}ro {\k24}don{\k21}na {\k12}ki{\k12}mo{\k23}chi {\k23}dat{\k16}ta
+Comment: 0,0:02:00.44,0:02:01.98,Kanon,,0,0,0,karaoke,{\k13}i{\k10}ma {\k12}da{\k12}ka{\k24}ra {\k10}i{\k13}e{\k24}ru{\k21}ke{\k15}do
+Comment: 0,0:02:02.30,0:02:04.92,Ren,,0,0,0,karaoke,{\k23}to{\k24}gi{\k23}re{\k23}ta {\k23}ko{\k45}to{\kf101}ba
+Comment: 0,0:02:05.99,0:02:08.22,Liella UP,,0,0,0,karaoke,{\k21}i{\k26}tsu{\k23}de{\k23}mo {\k23}ta{\k18}no{\k26}shi{\k25}ku{\k38}te
+Comment: 0,0:02:09.68,0:02:12.93,Kanon,,0,0,0,karaoke,{\k46}hon{\k24}to {\k20}wa {\k26}fu{\k27}a{\k20}n {\k22}mo {\k70}at{\k23}ta {\k47}yo
+Comment: 0,0:02:13.38,0:02:19.80,Ren,,0,0,0,karaoke,{\k23}de{\k24}mo {\k23}ne {\k41}no {\k24}tsu{\k26}zu{\k47}ki {\rLiella UP}{\k23}na{\k23}mi {\k23}no {\k46}o{\k23}to {\k21}ga {\k46}ka{\k47}ki{\k43}ke{\k51}su {\kf88}no
+Comment: 0,0:02:20.77,0:02:23.90,Liella UP,,0,0,0,karaoke,{\k45}ei{\k47}en {\k23}mi{\k24}ta{\k22}i {\k22}ni {\k24}yu{\k24}me {\k22}wo {\k24}mi{\k36}te
+Comment: 0,0:02:24.43,0:02:27.40,Liella UP,,0,0,0,karaoke,{\k49}zut{\k46}to {\k20}i{\k23}s{\k27}sho {\k22}ni {\k24}ta{\k23}bi {\k17}wo {\k28}shi{\k18}ta
+Comment: 0,0:02:27.69,0:02:31.30,Liella UP,,0,0,0,karaoke,{\k24}ma{\k68}da{\k24}ma{\k68}da {\k23}o{\k24}wa{\k24}ra{\k23}na{\k22}i {\k61}yo
+Comment: 0,0:02:31.59,0:02:35.05,Chisato,,0,0,0,karaoke,{\k24}ki{\k24}mi {\k23}to {\k21}ha{\k26}shi{\k22}ri{\k25}ta{\k22}i {\k20}i{\k27}tsu{\k23}ma{\k45}de{\k44}mo
+Comment: 0,0:02:35.54,0:02:38.63,Liella UP,,0,0,0,karaoke,{\k45}nan{\k47}kai {\k24}mo {\k22}na{\k23}mi{\k23}da {\k25}na{\k18}ga{\k26}shi{\k19}ta {\k37}shi
+Comment: 0,0:02:39.23,0:02:41.96,Liella UP,,0,0,0,karaoke,{\k45}nan{\k46}kai {\k24}mo {\k23}wa{\k25}ra{\k22}i{\k23}a{\k23}t{\k23}ta {\k19}ne
+Comment: 0,0:02:42.23,0:02:46.35,Liella UP,,0,0,0,karaoke,{\k22}o{\k24}mo{\k69}i{\k24}de {\k44}wa {\k23}hi{\k25}ka{\k22}ru {\k21}MA{\k26}G{\k22}I{\k47}C {\k23}HO{\k20}UR
+Comment: 0,0:02:46.61,0:02:49.24,Liella UP,,0,0,0,karaoke,{\k24}ki{\k22}ra{\k23}ki{\k23}ra {\k23}ki{\k25}re{\k22}i {\k23}da {\k78}yo
+Comment: 0,0:02:50.07,0:02:53.93,Sumire,,0,0,0,karaoke,{\k21}i{\k25}tsu {\k47}no {\k23}ma {\k23}ni {\k43}ka {\k27}hi{\k23}gu{\k45}re {\k23}ka{\k24}e{\k22}ra{\k22}na{\k18}kya
+Comment: 0,0:02:53.96,0:02:57.44,Kanon,,0,0,0,karaoke,{\k27}fu{\k46}to {\k23}ki{\k23}mi {\k46}ga {\k23}jo{\k24}u{\k45}danp{\k23}po{\k22}ku {\k23}i{\k23}u
+Comment: 0,0:02:57.66,0:03:00.68,Keke,,0,0,0,karaoke,{\k26}ko{\k23}no {\k18}ma{\k28}ma {\k24}a{\k21}no {\k22}ho{\k26}shi {\k23}no {\k22}mu{\k24}ko{\k45}u
+Comment: 0,0:03:01.36,0:03:04.84,Keke,,0,0,0,karaoke,{\k70}to{\k25}n{\k67}de {\k45}ic{\k27}cha{\k45}ou {\k69}ka
+Comment: 0,0:03:06.20,0:03:10.10,Liella UP,,0,0,0,karaoke,{\k26}kyo{\k23}u {\k23}mo {\k46}ei{\k48}en {\k23}mi{\k26}ta{\k19}i {\k23}ni {\k23}wa{\k18}ta{\k27}shi{\k20}ta{\k45}chi
+Comment: 0,0:03:10.60,0:03:13.56,Liella UP,,0,0,0,karaoke,{\k41}den{\k51}sha {\k25}yu{\k23}ra{\k23}re{\k23}te {\k23}ta{\k18}bi {\k27}shi{\k23}te{\k19}ru
+Comment: 0,0:03:13.85,0:03:17.32,Ren,,0,0,0,karaoke,{\k23}ma{\k70}da{\k23}ma{\k65}da {\k24}tsu{\k24}zu{\k24}ku{\k24}n{\k21}da {\k49}yo
+Comment: 0,0:03:17.72,0:03:21.22,Liella UP,,0,0,0,karaoke,{\k28}se{\k23}n{\k23}ro {\k24}wa {\k22}no{\k23}bi{\k21}te{\k25}ku {\k21}do{\k25}ko{\k24}ma{\k45}de{\k46}mo
+Comment: 0,0:03:21.65,0:03:24.80,Liella UP,,0,0,0,karaoke,{\k46}sai{\k49}sho {\k24}mi{\k23}te{\k20}ta {\k26}ki{\k23}mi {\k19}no {\k28}so{\k57}ra
+Comment: 0,0:03:25.38,0:03:28.12,Liella UP,,0,0,0,karaoke,{\k46}dan{\k47}dan {\k23}e{\k23}ga{\k22}ku {\k23}G{\k25}RA{\k21}D{\k19}A{\k25}TION
+Comment: 0,0:03:28.38,0:03:32.49,Liella UP,,0,0,0,karaoke,{\k23}ko{\k23}re{\k69}ka{\k24}ra {\k44}mo {\k24}hi{\k24}ka{\k23}ru {\k21}MA{\k26}G{\k21}I{\k47}C {\k24}HO{\k18}UR
+Comment: 0,0:03:32.73,0:03:35.58,Liella UP,,0,0,0,karaoke,{\k49}zut{\k24}to {\k23}te {\k20}wo {\k26}tsu{\k26}na{\k21}i{\kf96}de
+Dialogue: 0,0:00:21.69,0:00:26.13,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k49}yap{\k46}pa {\k23}ha{\k20}ya{\k25}su{\k23}gi {\k25}ma{\k21}da {\k22}ku{\k47}rai {\k33}ne
+Dialogue: 0,0:00:25.39,0:00:29.92,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k20}ku{\k29}tsu {\k21}ka {\k24}no {\k22}e{\k26}ki {\k21}wo {\k23}ko{\k24}e{\k23}te {\k23}wa{\k24}ra{\k22}t{\k19}ta
+Dialogue: 0,0:00:29.09,0:00:33.59,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k25}o{\k22}ni{\k24}gi{\k22}ri {\k23}to {\k22}pa{\k23}n {\k47}kou{\k23}ka{\k23}n {\k21}ko{\k25}shi{\k19}te {\k21}sa
+Dialogue: 0,0:00:32.79,0:00:37.24,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k23}u{\k22}to{\k23}u{\k21}to {\k27}shi{\k22}te{\k23}ru {\k24}mu{\k44}ri {\k24}mo {\k45}nai {\k25}yo {\k12}ne
+Dialogue: 0,0:00:36.49,0:00:41.02,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k46}kou {\k46}iu {\k44}no {\k25}shi{\k23}ba{\k23}ra{\k23}ku {\k22}na{\k48}kat{\k19}ta{\k24}shi
+Dialogue: 0,0:00:40.18,0:00:44.60,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k18}ni {\k27}shi{\k23}te {\k19}a{\k26}so{\k24}bu {\k23}ka {\k23}ma{\k23}yo{\k20}c{\k49}chau {\k33}yo
+Dialogue: 0,0:00:43.87,0:00:48.36,Sumire,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k23}chi {\k23}ni{\k24}chi {\k21}da{\k25}ke {\k19}no {\k27}sho{\k24}u{\k22}ryo{\k22}ko{\k25}u {\k18}da{\k25}shi {\k19}sa
+Dialogue: 0,0:00:47.53,0:00:51.41,Sumire,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ze{\k22}n{\k20}bu {\k26}ka{\k24}na{\k23}e{\k24}yo{\k21}u {\kf92}yo
+Dialogue: 0,0:00:51.25,0:00:54.68,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k23}o{\k23}to{\k23}na{\k23}bi{\k21}ta {\k23}ka{\k23}o {\k24}to {\k50}ka
+Dialogue: 0,0:00:54.93,0:00:59.11,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k48}kyou {\k22}wa {\k23}shi{\k24}na{\k23}ku{\k23}te {\k24}mo {\k66}ii {\k55}yo
+Dialogue: 0,0:00:58.63,0:01:05.97,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k23}de{\k23}a{\k24}t{\k44}ta {\k25}ko{\k22}ro {\k46}no {\k24}wa{\k22}ta{\k25}shi {\k43}to {\k25}{\rLiella UP}ki{\k23}mi {\k46}de {\k46}i{\k47}ta{\k47}i {\k69}no
+Dialogue: 0,0:01:06.02,0:01:10.24,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k47}ei{\k45}en {\k23}mi{\k23}ta{\k23}i {\k23}na {\k22}a{\k22}ka{\k27}tsu{\k22}ki {\k35}ni
+Dialogue: 0,0:01:09.71,0:01:13.71,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k41}den{\k51}sha {\k24}yu{\k22}ra{\k23}re{\k23}te {\k24}ta{\k23}bi {\k23}ni {\k23}de{\k13}ru
+Dialogue: 0,0:01:12.95,0:01:17.61,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k69}da{\k24}ma{\k67}da {\k21}ha{\k26}ji{\k24}ma{\k23}ri {\k22}da {\k57}yo
+Dialogue: 0,0:01:16.84,0:01:21.19,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k25}se{\k24}n{\k23}ro {\k23}wa {\k23}no{\k23}bi{\k23}te{\k25}ku {\k21}do{\k24}ko {\k22}ma{\k46}de {\k23}mo
+Dialogue: 0,0:01:20.75,0:01:24.96,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}sai{\k50}sho {\k24}wa {\k20}i{\k20}s{\k26}sho{\k25}ku {\k20}no {\k27}so{\k53}ra
+Dialogue: 0,0:01:24.47,0:01:28.32,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}dan{\k45}dan {\k25}fu{\k23}e{\k24}te {\k18}i{\k24}tsu{\k27}tsu {\k23}i{\k20}ro
+Dialogue: 0,0:01:27.47,0:01:32.72,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k23}ke{\k70}at{\k25}te{\k43}ku {\k24}hi{\k25}ka{\k22}ru {\k20}MA{\k27}G{\k21}I{\k47}C {\k24}HO{\k21}UR
+Dialogue: 0,0:01:31.86,0:01:35.61,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k21}ta {\k24}wo {\k22}na{\k25}ra{\k22}be {\k22}mi{\k24}te{\k80}ru
+Dialogue: 0,0:01:35.54,0:01:40.07,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k49}nee{\k42} {\k27}shi{\k22}o{\k23}ka{\k24}ze {\k20}ga {\k25}ki{\k20}mo{\k27}chi {\k25}i{\k22}i {\k17}ne
+Dialogue: 0,0:01:39.23,0:01:43.77,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k25}to{\k26}ri{\k24}a{\k16}e{\k23}zu {\k47}JUM{\k26}P {\k21}de {\k23}ki{\k26}ne{\k19}n {\k24}sa{\k26}tsu{\k18}ei
+Dialogue: 0,0:01:42.91,0:01:45.58,Sumire,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ja{\k13}re{\k19}te {\k15}ha{\k9}shi {\k13}wo {\k15}wa{\k23}tat{\k24}ta{\k14}ra
+Dialogue: 0,0:01:44.79,0:01:47.45,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k11}ta{\k12}be{\k21}you {\k12}su{\k11}ki {\k13}na {\k12}no {\k24}ip{\k22}pa{\k18}i
+Dialogue: 0,0:01:46.61,0:01:50.90,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k70}hai {\k48}it{\k47}tan {\k19}o{\k26}chi{\k24}tsu{\k45}kou {\k40}ka
+Dialogue: 0,0:01:50.33,0:01:54.83,Sumire,,0,0,0,fx,{\k90\fad(300,200)}{\k22}na{\k24}ra{\k24}n{\k23}de {\k22}o{\k23}ne{\k26}ga{\k19}i{\k24}go{\k22}to {\k24}wo {\k22}i{\k23}no{\k24}ru {\k18}no
+Dialogue: 0,0:01:54.00,0:01:58.52,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k19}i{\k28}tsu{\k24}ka {\k23}mo {\k23}ko{\k22}n{\k23}na {\k24}ko{\k46}to {\k26}a{\k21}t{\k23}ta {\k23}yo {\k17}ne
+Dialogue: 0,0:01:57.71,0:02:00.58,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k12}a{\k11}no {\k9}ko{\k14}ro {\k24}don{\k21}na {\k12}ki{\k12}mo{\k23}chi {\k23}dat{\k16}ta
+Dialogue: 0,0:01:59.54,0:02:02.18,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k13}i{\k10}ma {\k12}da{\k12}ka{\k24}ra {\k10}i{\k13}e{\k24}ru{\k21}ke{\k15}do
+Dialogue: 0,0:02:01.40,0:02:05.12,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k24}gi{\k23}re{\k23}ta {\k23}ko{\k45}to{\kf101}ba
+Dialogue: 0,0:02:05.09,0:02:08.42,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k26}tsu{\k23}de{\k23}mo {\k23}ta{\k18}no{\k26}shi{\k25}ku{\k38}te
+Dialogue: 0,0:02:08.78,0:02:13.13,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k46}hon{\k24}to {\k20}wa {\k26}fu{\k27}a{\k20}n {\k22}mo {\k70}at{\k23}ta {\k47}yo
+Dialogue: 0,0:02:12.48,0:02:20.00,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k23}de{\k24}mo {\k23}ne {\k41}no {\k24}tsu{\k26}zu{\k47}ki {\rLiella UP}{\k23}na{\k23}mi {\k23}no {\k46}o{\k23}to {\k21}ga {\k46}ka{\k47}ki{\k43}ke{\k51}su {\kf88}no
+Dialogue: 0,0:02:19.87,0:02:24.10,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k45}ei{\k47}en {\k23}mi{\k24}ta{\k22}i {\k22}ni {\k24}yu{\k24}me {\k22}wo {\k24}mi{\k36}te
+Dialogue: 0,0:02:23.53,0:02:27.60,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k49}zut{\k46}to {\k20}i{\k23}s{\k27}sho {\k22}ni {\k24}ta{\k23}bi {\k17}wo {\k28}shi{\k18}ta
+Dialogue: 0,0:02:26.79,0:02:31.50,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ma{\k68}da{\k24}ma{\k68}da {\k23}o{\k24}wa{\k24}ra{\k23}na{\k22}i {\k61}yo
+Dialogue: 0,0:02:30.69,0:02:35.25,Chisato,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k24}mi {\k23}to {\k21}ha{\k26}shi{\k22}ri{\k25}ta{\k22}i {\k20}i{\k27}tsu{\k23}ma{\k45}de{\k44}mo
+Dialogue: 0,0:02:34.64,0:02:38.83,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k45}nan{\k47}kai {\k24}mo {\k22}na{\k23}mi{\k23}da {\k25}na{\k18}ga{\k26}shi{\k19}ta {\k37}shi
+Dialogue: 0,0:02:38.33,0:02:42.16,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k45}nan{\k46}kai {\k24}mo {\k23}wa{\k25}ra{\k22}i{\k23}a{\k23}t{\k23}ta {\k19}ne
+Dialogue: 0,0:02:41.33,0:02:46.55,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k22}o{\k24}mo{\k69}i{\k24}de {\k44}wa {\k23}hi{\k25}ka{\k22}ru {\k21}MA{\k26}G{\k22}I{\k47}C {\k23}HO{\k20}UR
+Dialogue: 0,0:02:45.71,0:02:49.44,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k22}ra{\k23}ki{\k23}ra {\k23}ki{\k25}re{\k22}i {\k23}da {\k78}yo
+Dialogue: 0,0:02:49.17,0:02:54.13,Sumire,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k25}tsu {\k47}no {\k23}ma {\k23}ni {\k43}ka {\k27}hi{\k23}gu{\k45}re {\k23}ka{\k24}e{\k22}ra{\k22}na{\k18}kya
+Dialogue: 0,0:02:53.06,0:02:57.64,Kanon,,0,0,0,fx,{\k90\fad(300,200)}{\k27}fu{\k46}to {\k23}ki{\k23}mi {\k46}ga {\k23}jo{\k24}u{\k45}danp{\k23}po{\k22}ku {\k23}i{\k23}u
+Dialogue: 0,0:02:56.76,0:03:00.88,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ko{\k23}no {\k18}ma{\k28}ma {\k24}a{\k21}no {\k22}ho{\k26}shi {\k23}no {\k22}mu{\k24}ko{\k45}u
+Dialogue: 0,0:03:00.46,0:03:05.04,Keke,,0,0,0,fx,{\k90\fad(300,200)}{\k70}to{\k25}n{\k67}de {\k45}ic{\k27}cha{\k45}ou {\k69}ka
+Dialogue: 0,0:03:05.30,0:03:10.30,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k26}kyo{\k23}u {\k23}mo {\k46}ei{\k48}en {\k23}mi{\k26}ta{\k19}i {\k23}ni {\k23}wa{\k18}ta{\k27}shi{\k20}ta{\k45}chi
+Dialogue: 0,0:03:09.70,0:03:13.76,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k41}den{\k51}sha {\k25}yu{\k23}ra{\k23}re{\k23}te {\k23}ta{\k18}bi {\k27}shi{\k23}te{\k19}ru
+Dialogue: 0,0:03:12.95,0:03:17.52,Ren,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\k70}da{\k23}ma{\k65}da {\k24}tsu{\k24}zu{\k24}ku{\k24}n{\k21}da {\k49}yo
+Dialogue: 0,0:03:16.82,0:03:21.42,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k28}se{\k23}n{\k23}ro {\k24}wa {\k22}no{\k23}bi{\k21}te{\k25}ku {\k21}do{\k25}ko{\k24}ma{\k45}de{\k46}mo
+Dialogue: 0,0:03:20.75,0:03:25.00,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}sai{\k49}sho {\k24}mi{\k23}te{\k20}ta {\k26}ki{\k23}mi {\k19}no {\k28}so{\k57}ra
+Dialogue: 0,0:03:24.48,0:03:28.32,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k46}dan{\k47}dan {\k23}e{\k23}ga{\k22}ku {\k23}G{\k25}RA{\k21}D{\k19}A{\k25}TION
+Dialogue: 0,0:03:27.48,0:03:32.69,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ko{\k23}re{\k69}ka{\k24}ra {\k44}mo {\k24}hi{\k24}ka{\k23}ru {\k21}MA{\k26}G{\k21}I{\k47}C {\k24}HO{\k18}UR
+Dialogue: 0,0:03:31.83,0:03:35.78,Liella UP,,0,0,0,fx,{\k90\fad(300,200)}{\k49}zut{\k24}to {\k23}te {\k20}wo {\k26}tsu{\k26}na{\k21}i{\kf96}de
