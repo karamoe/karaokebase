@@ -1,0 +1,42 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: flame of love
+Original Timing: HayatoKurokami
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:22.71,0:00:27.52,Sample KM [Up],,0,0,0,karaoke,{\k44}TELL {\kf179}ME?{\k54} {\k24}mi{\k15}tsu{\k65}me{\k33}te{\k41}ru {\k26}no?
+Comment: 0,0:00:28.23,0:00:33.02,Sample KM [Up],,0,0,0,karaoke,{\k37}ko{\kf134}wa{\k37}re{\k67}ta {\k35}ko{\k69}ko{\k27}ro {\k73}wo
+Comment: 0,0:00:33.73,0:00:38.66,Sample KM [Up],,0,0,0,karaoke,{\k37}MY {\kf204}EYES{\k36} {\k32}u{\k54}tsu{\k17}shi{\k33}ta {\k39}ka{\k41}ge
+Comment: 0,0:00:39.23,0:00:43.49,Sample KM [Up],,0,0,0,karaoke,{\k39}na{\kf133}mi {\k35}no {\k56}you {\k16}ni {\k32}yu{\k68}re{\k47}ru
+Comment: 0,0:00:43.69,0:00:48.84,Sample KM [Up],,0,0,0,karaoke,{\k41}mo{\kf99}t{\k68}to {\k33}hi{\k36}ka{\k68}ri {\k35}a{\k35}ta{\k67}e{\k33}te
+Comment: 0,0:00:49.19,0:00:54.08,Sample KM [Up],,0,0,0,karaoke,{\k71}ka{\k35}wa{\k33}i{\k34}ta {\k35}PRI{\k66}VATE {\kf215}SPACE
+Comment: 0,0:00:54.72,0:00:59.97,Sample KM [Up],,0,0,0,karaoke,{\k138}hi{\k67}mi{\k36}tsu {\k34}no {\k71}ka{\k32}gi {\k24}mou {\k12}su{\k66}te{\k45}te
+Comment: 0,0:01:00.21,0:01:05.70,Sample KM [Up],,0,0,0,karaoke,{\k69}ta{\k35}do{\k23}ri{\k12}tsu{\k67}ke{\k35}ru {\k35}yo{\k137}u {\kf136}ni
+Comment: 0,0:01:06.07,0:01:09.84,Sample KM [Up],,0,0,0,karaoke,{\kf135}I'LL {\k36}FIND {\k36}OUT {\k36}HEA{\kf102}VEN {\k32}THERE
+Comment: 0,0:01:09.84,0:01:12.90,Sample KM [Up],,0,0,0,karaoke,{\k72}ON {\k65}THIS {\kf169}EARTH
+Comment: 0,0:01:12.94,0:01:18.17,Sample KM [Up],,0,0,0,karaoke,{\k34}ko{\k35}do{\k53}ku {\k86}na {\k43}yu{\k60}me {\k68}de{\kf144}mo
+Comment: 0,0:01:18.43,0:01:23.78,Sample KM [Up],,0,0,0,karaoke,{\k36}chi{\k33}i{\k36}sa{\kf105}ku {\k34}ka{\k67}ga{\k74}ya{\kf150}ku
+Comment: 0,0:01:23.94,0:01:28.23,Sample KM [Up],,0,0,0,karaoke,{\kf103}FLAME {\k72}OF {\kf254}LOVE
+Dialogue: 0,0:00:21.81,0:00:27.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k44}TELL {\kf179}ME?{\k54} {\k24}mi{\k15}tsu{\k65}me{\k33}te{\k41}ru {\k26}no?
+Dialogue: 0,0:00:27.33,0:00:33.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k37}ko{\kf134}wa{\k37}re{\k67}ta {\k35}ko{\k69}ko{\k27}ro {\k73}wo
+Dialogue: 0,0:00:32.83,0:00:38.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k37}MY {\kf204}EYES{\k36} {\k32}u{\k54}tsu{\k17}shi{\k33}ta {\k39}ka{\k41}ge
+Dialogue: 0,0:00:38.33,0:00:43.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}na{\kf133}mi {\k35}no {\k56}you {\k16}ni {\k32}yu{\k68}re{\k47}ru
+Dialogue: 0,0:00:42.79,0:00:49.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}mo{\kf99}t{\k68}to {\k33}hi{\k36}ka{\k68}ri {\k35}a{\k35}ta{\k67}e{\k33}te
+Dialogue: 0,0:00:48.29,0:00:54.28,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k71}ka{\k35}wa{\k33}i{\k34}ta {\k35}PRI{\k66}VATE {\kf215}SPACE
+Dialogue: 0,0:00:53.82,0:01:00.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k138}hi{\k67}mi{\k36}tsu {\k34}no {\k71}ka{\k32}gi {\k24}mou {\k12}su{\k66}te{\k45}te
+Dialogue: 0,0:00:59.31,0:01:05.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k69}ta{\k35}do{\k23}ri{\k12}tsu{\k67}ke{\k35}ru {\k35}yo{\k137}u {\kf136}ni
+Dialogue: 0,0:01:05.17,0:01:10.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\kf135}I'LL {\k36}FIND {\k36}OUT {\k36}HEA{\kf102}VEN {\k32}THERE
+Dialogue: 0,0:01:08.94,0:01:13.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k72}ON {\k65}THIS {\kf169}EARTH
+Dialogue: 0,0:01:12.04,0:01:18.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}ko{\k35}do{\k53}ku {\k86}na {\k43}yu{\k60}me {\k68}de{\kf144}mo
+Dialogue: 0,0:01:17.53,0:01:23.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}chi{\k33}i{\k36}sa{\kf105}ku {\k34}ka{\k67}ga{\k74}ya{\kf150}ku
+Dialogue: 0,0:01:23.04,0:01:28.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\kf103}FLAME {\k72}OF {\kf254}LOVE
