@@ -1,0 +1,61 @@
+﻿[Script Info]
+Title: My time
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: No 1 feel alone,Arial,24,&H00FFFFFF,&H00FF9735,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Yuika,Arial,24,&H00FFFFFF,&H00C6903B,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Koito,Arial,24,&H00FFFFFF,&H00C36779,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Rinze,Arial,24,&H00FFFFFF,&H00EBC389,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Amana,Arial,24,&H00FFFFFF,&H007542F5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,No 1 feel alone,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&HFF9735&}No 1 feel alone{\c} | {\c&HC6903B&}Yuika{\c} | {\c&HEBC389&}Rinze{\c} | {\c&H7542F5&}Amana{\c} | {\c&HC36779&}Koito
+Comment: 0,0:00:12.36,0:00:13.30,Yuika,,0,0,0,karaoke,{\k34}Ney {\k34}Ney {\k26}Ney
+Comment: 0,0:00:13.36,0:00:15.37,Yuika,,0,0,0,karaoke,{\k35}nee {\k21}bi{\k11}ru {\k23}ga {\k13}u{\k14}ba{\k19}u {\k20}wa {\k13}so{\k32}ra
+Comment: 0,0:00:15.69,0:00:17.97,Yuika,,0,0,0,karaoke,{\k19}ko{\k15}ko{\k34}ro {\k21}da{\k13}ke {\k19}ga {\k12}a{\k19}o{\k16}i {\k32}CO{\k28}LOR
+Comment: 0,0:00:18.04,0:00:20.20,Yuika,,0,0,0,karaoke,{\k17}a{\k14}no {\k22}ro{\k13}ji {\k19}u{\k14}ra {\k17}no {\k17}shi{\k18}zu{\k16}ke{\k33}sa{\k16}~
+Comment: 0,0:00:20.35,0:00:22.83,Yuika,,0,0,0,karaoke,{\k24}CA{\k15}FE {\k15}LAT{\k16}TE {\k14}ga {\k15}sa{\k22}me{\k14}te {\k19}ku {\k16}ji{\k32}kan {\k31}da{\k15}~
+Comment: 0,0:00:23.02,0:00:25.87,Rinze,,0,0,0,karaoke,{\k17}go{\k16}ze{\k17}n {\k17}ju{\k17}u {\k18}ji {\k33}nan{\k34}te {\k22}yu{\k10}me {\k21}ni {\k12}i{\k34}cha{\k17}tte
+Comment: 0,0:00:26.04,0:00:28.83,Rinze,,0,0,0,karaoke,{\k20}da{\k13}re {\k22}ka {\k12}no {\k18}su{\k15}ki {\k21}yo{\k9}ri {\k17}ji{\k18}bu{\k19}n {\k10}de {\k6}i{\k19}ta{\k15}ku{\k45}te
+Comment: 0,0:00:29.05,0:00:31.39,Rinze,,0,0,0,karaoke,{\k16}bi{\k16}ne{\k33}tsup{\k33}poi {\k22}ko{\k13}no {\k20}ma{\k13}chi {\k21}no {\k13}su{\k34}mi
+Comment: 0,0:00:31.36,0:00:34.01,Amana,,0,0,0,karaoke,{\k35}chot{\k15}to {\k17}wa{\k13}ra{\k19}e{\k12}ta{\k14}ra {\k42}ii {\k15}ku{\k32}rai {\k11}de {\k40}ii
+Comment: 0,0:00:34.04,0:00:36.49,Koito,,0,0,0,karaoke,{\k23}ROU{\k28}GH {\k33}ni {\k14}ku{\k19}zu{\k15}su {\k21}ka{\k13}mi{\k34}ga{\k45}ta
+Comment: 0,0:00:36.37,0:00:39.24,Amana,,0,0,0,karaoke,{\k20}ne{\k14}mu{\k33}tai {\k20}me {\k14}de {\k19}se{\k14}ka{\k22}i {\k10}wo {\k20}mi{\k14}te{\k34}tan{\k53}da
+Comment: 0,0:00:39.03,0:00:41.53,Koito,,0,0,0,karaoke,{\k32}nan{\k20}ka {\k32}kuu{\k16}ha{\k22}ku {\k13}no {\k19}ko{\k11}ko{\k22}ro {\k14}de {\k33}ka{\k16}ku
+Comment: 0,0:00:41.71,0:00:44.82,Koito,,0,0,0,karaoke,{\k17}ma{\k16}ji{\k18}me {\k14}na {\k34}yo{\k13}te{\k20}i {\k34}CA{\k36}LE{\k29}N{\k80}DAR
+Comment: 0,0:00:44.69,0:00:47.13,No 1 feel alone,,0,0,0,karaoke,{\k25}ka{\k31}ze {\k31}ni {\k14}yu{\k22}ra{\k13}re{\k33}ru {\k34}MY {\k41}LIFE
+Comment: 0,0:00:47.33,0:00:49.80,No 1 feel alone,,0,0,0,karaoke,{\k26}ki{\k32}mi {\k34}ni {\k13}a{\k21}e{\k12}ba {\k33}chot{\k34}to {\k42}SMILE
+Comment: 0,0:00:50.03,0:00:55.06,No 1 feel alone,,0,0,0,karaoke,{\k23}ko{\k31}ta{\k48}e {\k20}wa {\k11}na{\k35}i {\k102}na {\k18}a{\k26}se{\k53}ra{\k21}zu {\k13}ma {\k33}ik{\k34}ka{\k35}~
+Comment: 0,0:00:55.37,0:00:57.71,No 1 feel alone,,0,0,0,karaoke,{\k20}su{\k33}ko{\k33}shi {\k14}da{\k23}ke {\k12}hi{\k20}ka{\k11}ru {\k33}MY {\k35}TIME
+Comment: 0,0:00:58.03,0:01:00.46,No 1 feel alone,,0,0,0,karaoke,{\k22}so{\k33}re {\k33}de {\k13}wa{\k20}ta{\k14}shi {\k32}wa {\k34}sei{\k42}kai
+Comment: 0,0:01:00.70,0:01:06.81,No 1 feel alone,,0,0,0,karaoke,{\k21}ko{\k33}do{\k47}ku {\k18}na {\k16}ki{\k33}bun {\k97}wa {\k22}o{\k33}so{\k47}ro{\k18}i {\k16}na {\k34}ki {\k33}ga {\k33}shi{\k33}te{\k34}ru {\k43}yo
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&HFF9735&}No 1 feel alone{\c} | {\c&HC6903B&}Yuika{\c} | {\c&HEBC389&}Rinze{\c} | {\c&H7542F5&}Amana{\c} | {\c&HC36779&}Koito
+Dialogue: 0,0:00:11.46,0:00:13.50,Yuika,,0,0,0,fx,{\k90\fad(300,200)}{\k34}Ney {\k34}Ney {\k26}Ney
+Dialogue: 0,0:00:12.46,0:00:15.57,Yuika,,0,0,0,fx,{\k90\fad(300,200)}{\k35}nee {\k21}bi{\k11}ru {\k23}ga {\k13}u{\k14}ba{\k19}u {\k20}wa {\k13}so{\k32}ra
+Dialogue: 0,0:00:14.79,0:00:18.17,Yuika,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ko{\k15}ko{\k34}ro {\k21}da{\k13}ke {\k19}ga {\k12}a{\k19}o{\k16}i {\k32}CO{\k28}LOR
+Dialogue: 0,0:00:17.14,0:00:20.40,Yuika,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k14}no {\k22}ro{\k13}ji {\k19}u{\k14}ra {\k17}no {\k17}shi{\k18}zu{\k16}ke{\k33}sa{\k16}~
+Dialogue: 0,0:00:19.45,0:00:23.03,Yuika,,0,0,0,fx,{\k90\fad(300,200)}{\k24}CA{\k15}FE {\k15}LAT{\k16}TE {\k14}ga {\k15}sa{\k22}me{\k14}te {\k19}ku {\k16}ji{\k32}kan {\k31}da{\k15}~
+Dialogue: 0,0:00:22.12,0:00:26.07,Rinze,,0,0,0,fx,{\k90\fad(300,200)}{\k17}go{\k16}ze{\k17}n {\k17}ju{\k17}u {\k18}ji {\k33}nan{\k34}te {\k22}yu{\k10}me {\k21}ni {\k12}i{\k34}cha{\k17}tte
+Dialogue: 0,0:00:25.14,0:00:29.03,Rinze,,0,0,0,fx,{\k90\fad(300,200)}{\k20}da{\k13}re {\k22}ka {\k12}no {\k18}su{\k15}ki {\k21}yo{\k9}ri {\k17}ji{\k18}bu{\k19}n {\k10}de {\k6}i{\k19}ta{\k15}ku{\k45}te
+Dialogue: 0,0:00:28.15,0:00:31.59,Rinze,,0,0,0,fx,{\k90\fad(300,200)}{\k16}bi{\k16}ne{\k33}tsup{\k33}poi {\k22}ko{\k13}no {\k20}ma{\k13}chi {\k21}no {\k13}su{\k34}mi
+Dialogue: 0,0:00:30.46,0:00:34.21,Amana,,0,0,0,fx,{\k90\fad(300,200)}{\k35}chot{\k15}to {\k17}wa{\k13}ra{\k19}e{\k12}ta{\k14}ra {\k42}ii {\k15}ku{\k32}rai {\k11}de {\k40}ii
+Dialogue: 0,0:00:33.14,0:00:36.69,Koito,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ROU{\k28}GH {\k33}ni {\k14}ku{\k19}zu{\k15}su {\k21}ka{\k13}mi{\k34}ga{\k45}ta
+Dialogue: 0,0:00:35.47,0:00:39.44,Amana,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ne{\k14}mu{\k33}tai {\k20}me {\k14}de {\k19}se{\k14}ka{\k22}i {\k10}wo {\k20}mi{\k14}te{\k34}tan{\k53}da
+Dialogue: 0,0:00:38.13,0:00:41.73,Koito,,0,0,0,fx,{\k90\fad(300,200)}{\k32}nan{\k20}ka {\k32}kuu{\k16}ha{\k22}ku {\k13}no {\k19}ko{\k11}ko{\k22}ro {\k14}de {\k33}ka{\k16}ku
+Dialogue: 0,0:00:40.81,0:00:45.02,Koito,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ma{\k16}ji{\k18}me {\k14}na {\k34}yo{\k13}te{\k20}i {\k34}CA{\k36}LE{\k29}N{\k80}DAR
+Dialogue: 0,0:00:43.79,0:00:47.33,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k31}ze {\k31}ni {\k14}yu{\k22}ra{\k13}re{\k33}ru {\k34}MY {\k41}LIFE
+Dialogue: 0,0:00:46.43,0:00:50.00,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ki{\k32}mi {\k34}ni {\k13}a{\k21}e{\k12}ba {\k33}chot{\k34}to {\k42}SMILE
+Dialogue: 0,0:00:49.13,0:00:55.26,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ko{\k31}ta{\k48}e {\k20}wa {\k11}na{\k35}i {\k102}na {\k18}a{\k26}se{\k53}ra{\k21}zu {\k13}ma {\k33}ik{\k34}ka{\k35}~
+Dialogue: 0,0:00:54.47,0:00:57.91,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k20}su{\k33}ko{\k33}shi {\k14}da{\k23}ke {\k12}hi{\k20}ka{\k11}ru {\k33}MY {\k35}TIME
+Dialogue: 0,0:00:57.13,0:01:00.66,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k22}so{\k33}re {\k33}de {\k13}wa{\k20}ta{\k14}shi {\k32}wa {\k34}sei{\k42}kai
+Dialogue: 0,0:00:59.80,0:01:07.01,No 1 feel alone,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ko{\k33}do{\k47}ku {\k18}na {\k16}ki{\k33}bun {\k97}wa {\k22}o{\k33}so{\k47}ro{\k18}i {\k16}na {\k34}ki {\k33}ga {\k33}shi{\k33}te{\k34}ru {\k43}yo
