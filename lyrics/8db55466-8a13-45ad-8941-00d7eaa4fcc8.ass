@@ -1,0 +1,70 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 1920
+LayoutResY: 1080
+Title: LINK HEARTS
+Original Timing: Timmy Does
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: All,Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Kamiya,Arial,24,&H00FFFFFF,&H0028D19C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Haruna,Arial,24,&H00FFFFFF,&H00EB4DC1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Nakada,Arial,24,&H00FFFFFF,&H00FF843C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sub,Arial,24,&H00FFFFFF,&H00E8DC46,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Legend,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,2,2,2,20,1
+Style: Kamiya Sym,Arial,24,&H0028D19C,&H0028D19C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Nakada Sym,Arial,24,&H00FF843C,&H00FF843C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Haruna Sym,Arial,24,&H00EB4DC1,&H00EB4DC1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,All,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:08.00,Legend,,0,0,0,karaoke,{\k1000}{\k0} ALL {\2cFFFFFF}| {\rSub}Subgroup {\2cFFFFFF} \N {\rHaruna}♥ Haruna {\2cFFFFFF}| {\rKamiya}♠ Amane Kamiya {\2cFFFFFF}| {\rNakada}♦ Noa Nakada {\2cFFFFFF}
+Comment: 0,0:00:08.52,0:00:11.39,Kamiya,,0,0,0,karaoke,{\rKamiya Sym}♠ {\r}{\k20}“de{\k22}a{\k19}i {\k64}wa {\k21}ki{\k21}se{\k21}ki” {\k42}na{\k20}n{\k37}te
+Comment: 0,0:00:11.84,0:00:14.73,Nakada,,0,0,0,karaoke,{\rNakada Sym}♦ {\r}{\k21}ko{\k22}to{\k24}ba {\k59}wa {\k22}tsu{\k19}ki{\k23}na{\k39}mi {\k22}de{\k38}mo
+Comment: 0,0:00:15.18,0:00:21.05,Haruna,,0,0,0,karaoke,{\rHaruna Sym}♥ {\r}{\k23}gi{\k20}n{\k22}ga {\k61}wo {\k23}ko{\k18}e{\k23}te {\k40}me{\k20}gu{\k22}ri{\k21}a{\k60}e{\kf234}ta
+Comment: 0,0:00:21.84,0:00:24.77,Kamiya,,0,0,0,karaoke,{\k0}{\rKamiya Sym}♠ {\r}{\k22}chi{\k21}ga{\k20}i {\k63}wa {\k21}o{\k20}ta{\k24}ga{\k21}i{\k19}-{\k20}sa{\k42}ma
+Comment: 0,0:00:25.17,0:00:27.93,Nakada,,0,0,0,karaoke,{\rNakada Sym}♦ {\r}{\k22}da{\k21}re{\k21}ka {\k61}no {\k23}ma{\k21}ne {\k20}wo {\k42}shi{\k20}te{\k25}mo
+Comment: 0,0:00:28.52,0:00:34.36,Haruna,,0,0,0,karaoke,{\rHaruna Sym}♥ {\r}{\k20}ji{\k21}bu{\k23}n {\k61}ni {\k22}u{\k20}so {\k25}wa {\k38}tsu{\k19}ke{\k23}na{\k23}i {\k57}ka{\kf232}ra
+Comment: 0,0:00:35.18,0:00:41.05,Sub,,0,0,0,karaoke,{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k43}kyou{\k20}ka{\k41}sho {\k63}ni {\k46}na{\k36}i {\k44}U{\k81}N{\k23}RE{\k41}A{\kf149}L
+Comment: 0,0:00:39.79,0:00:42.74,Haruna,,0,0,0,karaoke,{\rHaruna Sym}♥ {\r}{\k43}U{\k38}N{\k21}RE{\k42}A{\kf151}L
+Comment: 0,0:00:41.85,0:00:48.07,Sub,,0,0,0,karaoke,{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k21}ma{\k20}sa{\k21}ka {\k43}no {\k62}mi{\k46}ra{\k38}i {\k41}so{\k83}ko {\k21}ni {\k41}a{\kf185}ru
+Comment: 0,0:00:46.37,0:00:49.42,Haruna,,0,0,0,karaoke,{\rHaruna Sym}♥ {\r}{\k49}so{\k46}ko {\k35}ni {\k44}a{\kf131}ru
+Comment: 0,0:00:48.51,0:00:51.43,Sub,,0,0,0,karaoke,{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k22}ko{\k19}no {\k23}ho{\k41}shi {\k62}ji{\k42}shi{\k41}n {\k42}ga
+Comment: 0,0:00:51.85,0:00:54.75,Sub,,0,0,0,karaoke,{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k23}i{\k14}bu{\k26}i{\k41}te {\k62}i{\k42}ru {\k43}na{\k39}ra
+Comment: 0,0:00:54.78,0:01:03.00,All,,0,0,0,karaoke,{\k63}i{\k101}no{\k64}chi {\k105}wa {\k62}me{\k103}za{\k63}me{\kf261}ru
+Comment: 0,0:01:04.77,0:01:07.67,All,,0,0,0,karaoke,{\k41}LINK {\k42}YOU! {\k23}so{\k19}no {\k22}ka{\k39}na{\k22}shi{\k21}mi {\k61}mo
+Comment: 0,0:01:08.10,0:01:11.01,All,,0,0,0,karaoke,{\k41}LINK {\k43}YOU! {\k21}i{\k20}e{\k20}na{\k41}i {\k22}ki{\k21}zu {\k62}mo
+Comment: 0,0:01:11.44,0:01:14.38,All,,0,0,0,karaoke,{\k42}ki{\k21}mi {\k103}wo {\k17}o{\k25}mo{\k22}e{\k64}ba
+Comment: 0,0:01:14.77,0:01:17.67,All,,0,0,0,karaoke,{\k18}ko{\k24}ko{\k20}ro {\k43}wa {\k18}tsu{\k22}yo{\k43}ku {\k19}na{\k22}re{\k61}ru
+Comment: 0,0:01:18.08,0:01:21.02,All,,0,0,0,karaoke,{\k44}FEEL {\k41}YOU! {\k45}DO{\k20}NUT{\k40}S {\k20}no {\k23}you {\k61}ni
+Comment: 0,0:01:21.42,0:01:24.13,All,,0,0,0,karaoke,{\k43}FEEL {\k39}YOU! {\k21}wa{\k23}ka{\k19}chi{\k40}a{\k23}i{\k25}ta{\k38}i
+Comment: 0,0:01:24.13,0:01:28.02,All,,0,0,0,karaoke,{\k21}i{\k23}ma {\k40}wo {\k21}i{\k22}ma {\k40}wo {\k21}i{\k21}ma {\k40}wo {\k23}i{\k19}ki{\k21}te {\k44}i{\k33}ru
+Comment: 0,0:01:28.10,0:01:33.15,All,,0,0,0,karaoke,{\k42}TE{\k42}O {\k41}to{\k21}mo {\k105}ni {\k19}ha{\k21}shi{\k22}ru {\kf192}yo
+Dialogue: 0,0:00:00.00,0:00:08.20,Legend,,0,0,0,fx,{\k0\fad(0,200)}{\k1000}{\k0} ALL {\2cFFFFFF}| {\rSub}Subgroup {\2cFFFFFF} \N {\rHaruna}♥ Haruna {\2cFFFFFF}| {\rKamiya}♠ Amane Kamiya {\2cFFFFFF}| {\rNakada}♦ Noa Nakada {\2cFFFFFF}
+Dialogue: 0,0:00:07.62,0:00:11.59,Kamiya,,0,0,0,fx,{\k90\fad(300,200)}{\rKamiya Sym}♠ {\r}{\k20}“de{\k22}a{\k19}i {\k64}wa {\k21}ki{\k21}se{\k21}ki” {\k42}na{\k20}n{\k37}te
+Dialogue: 0,0:00:10.94,0:00:14.93,Nakada,,0,0,0,fx,{\k90\fad(300,200)}{\rNakada Sym}♦ {\r}{\k21}ko{\k22}to{\k24}ba {\k59}wa {\k22}tsu{\k19}ki{\k23}na{\k39}mi {\k22}de{\k38}mo
+Dialogue: 0,0:00:14.28,0:00:21.25,Haruna,,0,0,0,fx,{\k90\fad(300,200)}{\rHaruna Sym}♥ {\r}{\k23}gi{\k20}n{\k22}ga {\k61}wo {\k23}ko{\k18}e{\k23}te {\k40}me{\k20}gu{\k22}ri{\k21}a{\k60}e{\kf234}ta
+Dialogue: 0,0:00:20.94,0:00:24.97,Kamiya,,0,0,0,fx,{\k90\fad(300,200)}{\k0}{\rKamiya Sym}♠ {\r}{\k22}chi{\k21}ga{\k20}i {\k63}wa {\k21}o{\k20}ta{\k24}ga{\k21}i{\k19}-{\k20}sa{\k42}ma
+Dialogue: 0,0:00:24.27,0:00:28.13,Nakada,,0,0,0,fx,{\k90\fad(300,200)}{\rNakada Sym}♦ {\r}{\k22}da{\k21}re{\k21}ka {\k61}no {\k23}ma{\k21}ne {\k20}wo {\k42}shi{\k20}te{\k25}mo
+Dialogue: 0,0:00:27.62,0:00:34.56,Haruna,,0,0,0,fx,{\k90\fad(300,200)}{\rHaruna Sym}♥ {\r}{\k20}ji{\k21}bu{\k23}n {\k61}ni {\k22}u{\k20}so {\k25}wa {\k38}tsu{\k19}ke{\k23}na{\k23}i {\k57}ka{\kf232}ra
+Dialogue: 0,0:00:34.28,0:00:41.25,Sub,,0,0,0,fx,{\k90\fad(300,200)}{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k43}kyou{\k20}ka{\k41}sho {\k63}ni {\k46}na{\k36}i {\k44}U{\k81}N{\k23}RE{\k41}A{\kf149}L
+Dialogue: 0,0:00:38.89,0:00:42.94,Haruna,,0,0,0,fx,{\k90\fad(300,200)}{\rHaruna Sym}♥ {\r}{\k43}U{\k38}N{\k21}RE{\k42}A{\kf151}L
+Dialogue: 0,0:00:40.95,0:00:48.27,Sub,,0,0,0,fx,{\k90\fad(300,200)}{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k21}ma{\k20}sa{\k21}ka {\k43}no {\k62}mi{\k46}ra{\k38}i {\k41}so{\k83}ko {\k21}ni {\k41}a{\kf185}ru
+Dialogue: 0,0:00:45.47,0:00:49.62,Haruna,,0,0,0,fx,{\k90\fad(300,200)}{\rHaruna Sym}♥ {\r}{\k49}so{\k46}ko {\k35}ni {\k44}a{\kf131}ru
+Dialogue: 0,0:00:47.61,0:00:51.63,Sub,,0,0,0,fx,{\k90\fad(300,200)}{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k22}ko{\k19}no {\k23}ho{\k41}shi {\k62}ji{\k42}shi{\k41}n {\k42}ga
+Dialogue: 0,0:00:50.95,0:00:54.95,Sub,,0,0,0,fx,{\k90\fad(300,200)}{\rKamiya Sym}♠ {\rNakada Sym}♦ {\r}{\k23}i{\k14}bu{\k26}i{\k41}te {\k62}i{\k42}ru {\k43}na{\k39}ra
+Dialogue: 0,0:00:53.88,0:01:03.20,All,,0,0,0,fx,{\k90\fad(300,200)}{\k63}i{\k101}no{\k64}chi {\k105}wa {\k62}me{\k103}za{\k63}me{\kf261}ru
+Dialogue: 0,0:01:03.87,0:01:07.87,All,,0,0,0,fx,{\k90\fad(300,200)}{\k41}LINK {\k42}YOU! {\k23}so{\k19}no {\k22}ka{\k39}na{\k22}shi{\k21}mi {\k61}mo
+Dialogue: 0,0:01:07.20,0:01:11.21,All,,0,0,0,fx,{\k90\fad(300,200)}{\k41}LINK {\k43}YOU! {\k21}i{\k20}e{\k20}na{\k41}i {\k22}ki{\k21}zu {\k62}mo
+Dialogue: 0,0:01:10.54,0:01:14.58,All,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ki{\k21}mi {\k103}wo {\k17}o{\k25}mo{\k22}e{\k64}ba
+Dialogue: 0,0:01:13.87,0:01:17.87,All,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ko{\k24}ko{\k20}ro {\k43}wa {\k18}tsu{\k22}yo{\k43}ku {\k19}na{\k22}re{\k61}ru
+Dialogue: 0,0:01:17.18,0:01:21.22,All,,0,0,0,fx,{\k90\fad(300,200)}{\k44}FEEL {\k41}YOU! {\k45}DO{\k20}NUT{\k40}S {\k20}no {\k23}you {\k61}ni
+Dialogue: 0,0:01:20.52,0:01:24.33,All,,0,0,0,fx,{\k90\fad(300,200)}{\k43}FEEL {\k39}YOU! {\k21}wa{\k23}ka{\k19}chi{\k40}a{\k23}i{\k25}ta{\k38}i
+Dialogue: 0,0:01:23.23,0:01:28.22,All,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k23}ma {\k40}wo {\k21}i{\k22}ma {\k40}wo {\k21}i{\k21}ma {\k40}wo {\k23}i{\k19}ki{\k21}te {\k44}i{\k33}ru
+Dialogue: 0,0:01:27.20,0:01:33.35,All,,0,0,0,fx,{\k90\fad(300,200)}{\k42}TE{\k42}O {\k41}to{\k21}mo {\k105}ni {\k19}ha{\k21}shi{\k22}ru {\kf192}yo
