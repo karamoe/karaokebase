@@ -1,0 +1,39 @@
+﻿[Script Info]
+Title: Aion no Uta
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+Original Timing: Hanaku
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kanata,Arial,24,&H00A064A6,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Kanata,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:15.02,0:00:20.81,Kanata,,0,0,0,karaoke,{\k42}ko{\k41}rae{\k43}ta {\k41}na{\k38}mi{\k81}da {\k42}na{\k35}ga{\k44}shi{\k41}ta{\k42}i {\k40}na{\k49}ra
+Comment: 0,0:00:21.13,0:00:27.64,Kanata,,0,0,0,karaoke,{\k39}o{\k42}bo{\k40}re{\k40}ru {\k41}ku{\k42}ra{\k80}i {\k42}na{\k38}ga{\k42}shi {\k39}ki{\k42}re{\k42}ba {\k82}ii
+Comment: 0,0:00:28.02,0:00:33.74,Kanata,,0,0,0,karaoke,{\k37}i{\k43}tsu{\k38}ka {\k45}kyo{\k38}u {\k82}wo {\k40}o{\k43}mo{\k38}i{\k40}da{\k39}shi{\k46}ta{\k43}ra
+Comment: 0,0:00:34.11,0:00:40.31,Kanata,,0,0,0,karaoke,{\k40}da{\k37}re{\k42}ka {\k43}ni {\k37}ya{\k42}sa{\k83}sh'ku {\k41}ta{\k39}da {\k42}na{\k40}re{\k40}re{\k39}ba {\k55}ii
+Comment: 0,0:00:40.57,0:00:46.74,Kanata,,0,0,0,karaoke,{\k42}chi{\k39}to{\k80}se {\k83}ko{\k79}e {\k44}ka{\k40}ga{\k38}ya{\k42}ku {\k40}a{\k42}i {\k48}wo
+Comment: 0,0:00:47.08,0:00:56.44,Kanata,,0,0,0,karaoke,{\k37}chi{\k40}sa{\k83}to {\k81}ko{\k80}e {\k41}o{\k19}mo{\kf227}i {\k37}ko{\k45}me{\kf159}ru {\k39}ka{\k48}ra
+Comment: 0,0:00:56.80,0:01:03.07,Kanata,,0,0,0,karaoke,{\k40}wa{\k37}bi{\kf124}shi {\k41}ta{\k121}bi {\k42}ka{\kf162}na{\k60}de
+Comment: 0,0:01:03.26,0:01:09.47,Kanata,,0,0,0,karaoke,{\k42}tsu{\k20}tsu{\kf183}mi {\k41}ko{\k40}mi{\k39}ma{\k43}sho{\kf213}u
+Comment: 0,0:01:09.78,0:01:16.04,Kanata,,0,0,0,karaoke,{\k40}nu{\k41}ku{\kf121}mo{\k39}ri {\k121}wo {\k44}tsu{\kf166}ta{\k54}e
+Comment: 0,0:01:16.24,0:01:27.01,Kanata,,0,0,0,karaoke,{\k44}da{\k43}re {\k76}yo{\k82}ri {\k82}so{\k81}ba {\k116}de {\k44}u{\k40}ta{\k40}t{\k39}te {\k26}yu{\kf364}kou
+Dialogue: 0,0:00:14.12,0:00:21.01,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ko{\k41}rae{\k43}ta {\k41}na{\k38}mi{\k81}da {\k42}na{\k35}ga{\k44}shi{\k41}ta{\k42}i {\k40}na{\k49}ra
+Dialogue: 0,0:00:20.23,0:00:27.84,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k39}o{\k42}bo{\k40}re{\k40}ru {\k41}ku{\k42}ra{\k80}i {\k42}na{\k38}ga{\k42}shi {\k39}ki{\k42}re{\k42}ba {\k82}ii
+Dialogue: 0,0:00:27.12,0:00:33.94,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k37}i{\k43}tsu{\k38}ka {\k45}kyo{\k38}u {\k82}wo {\k40}o{\k43}mo{\k38}i{\k40}da{\k39}shi{\k46}ta{\k43}ra
+Dialogue: 0,0:00:33.21,0:00:40.51,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k40}da{\k37}re{\k42}ka {\k43}ni {\k37}ya{\k42}sa{\k83}sh'ku {\k41}ta{\k39}da {\k42}na{\k40}re{\k40}re{\k39}ba {\k55}ii
+Dialogue: 0,0:00:39.67,0:00:46.94,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k42}chi{\k39}to{\k80}se {\k83}ko{\k79}e {\k44}ka{\k40}ga{\k38}ya{\k42}ku {\k40}a{\k42}i {\k48}wo
+Dialogue: 0,0:00:46.18,0:00:56.64,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k37}chi{\k40}sa{\k83}to {\k81}ko{\k80}e {\k41}o{\k19}mo{\kf227}i {\k37}ko{\k45}me{\kf159}ru {\k39}ka{\k48}ra
+Dialogue: 0,0:00:55.90,0:01:03.27,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k40}wa{\k37}bi{\kf124}shi {\k41}ta{\k121}bi {\k42}ka{\kf162}na{\k60}de
+Dialogue: 0,0:01:02.36,0:01:09.67,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k42}tsu{\k20}tsu{\kf183}mi {\k41}ko{\k40}mi{\k39}ma{\k43}sho{\kf213}u
+Dialogue: 0,0:01:08.88,0:01:16.24,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k40}nu{\k41}ku{\kf121}mo{\k39}ri {\k121}wo {\k44}tsu{\kf166}ta{\k54}e
+Dialogue: 0,0:01:15.34,0:01:27.21,Kanata,,0,0,0,fx,{\k90\fad(300,200)}{\k44}da{\k43}re {\k76}yo{\k82}ri {\k82}so{\k81}ba {\k116}de {\k44}u{\k40}ta{\k40}t{\k39}te {\k26}yu{\kf364}kou
