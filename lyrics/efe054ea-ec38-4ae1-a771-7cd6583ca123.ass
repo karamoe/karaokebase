@@ -1,0 +1,113 @@
+﻿[Script Info]
+Title: Niji ni Nare
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: illumination STARS,Arial,24,&H00FFFFFF,&H0065C6CF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Mano,Arial,24,&H00FFFFFF,&H00D8B9FC,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Hiori,Arial,24,&H00FFFFFF,&H00BB672D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Meguru,Arial,24,&H00FFFFFF,&H0074EDFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,100,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,illumination STARS,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&H65C6CF&}illumination STARS{\c} |\N{\c&HD8B9FC&}Mano{\c} | {\c&HBB672D&}Hiori{\c} | {\c&H74EDFF&}Meguru
+Comment: 0,0:00:00.90,0:00:04.84,Mano,,0,0,0,karaoke,{\k12}ha{\k11}shi{\k21}ri {\k21}da{\k23}su {\k18}yo {\k27}ki{\k19}mi {\k22}no {\k42}mi{\k21}ra{\k20}i {\k45}ga {\k23}i{\k69}ma
+Comment: 0,0:00:05.23,0:00:08.41,illumination STARS,,0,0,0,karaoke,{\k6}tsu{\k13}ba{\k23}sa {\k19}wo {\k22}te {\k42}ni {\k21}i{\k21}re{\k41}ta{\k25}ka{\k85}ra
+Comment: 0,0:00:09.24,0:00:13.95,illumination STARS,,0,0,0,karaoke,{\k44}ki{\k42}ra{\k44}me{\k65}ku {\k22}ni{\k33}ji {\k31}ni {\k20}na{\kf170}re
+Comment: 0,0:00:29.84,0:00:32.82,Meguru,,0,0,0,karaoke,{\k41}ga{\k44}n{\k43}ba{\k62}ru {\k25}ki{\k20}mi {\k20}no {\k21}ko{\k22}to
+Comment: 0,0:00:33.03,0:00:36.30,Meguru,,0,0,0,karaoke,{\k23}zu{\k23}t{\k40}to {\k25}mi{\k18}te{\k44}ta {\k22}mi{\k22}ma{\k21}mo{\k22}t{\k21}te{\k22}ta {\k24}yo
+Comment: 0,0:00:36.70,0:00:42.27,Meguru,,0,0,0,karaoke,{\k43}wa{\k42}ta{\k41}shi {\k65}mo {\k19}ma{\k24}ke{\k22}na{\k21}i{\k44}to {\k25}gyu{\k17}t{\k42}to {\k22}chi{\k22}ka{\k22}t{\k86}ta
+Comment: 0,0:00:42.48,0:00:45.60,Hiori,,0,0,0,karaoke,{\k20}i{\k23}ki {\k19}wo {\k45}ki{\k19}ra{\k44}shi{\k22}ta{\k22}ka{\kf98}ra
+Comment: 0,0:00:45.05,0:00:48.04,Sample KM [Choir],,0,0,0,karaoke,{\k21}ta{\k23}do{\k18}ri{\k23}tsu{\k23}i{\k20}ta {\k20}sa{\kf151}ki
+Comment: 0,0:00:45.93,0:00:49.12,Hiori,,0,0,0,karaoke,{\k20}mi{\k21}e{\k19}ru {\k43}ke{\k21}shi{\k44}ki {\k23}ga {\k22}a{\kf106}ru
+Comment: 0,0:00:48.49,0:00:50.15,Sample KM [Choir],,0,0,0,karaoke,{\k19}mi{\k23}a{\k43}ge{\k20}ta{\k61}ra
+Comment: 0,0:00:49.79,0:00:55.19,Hiori,,0,0,0,karaoke,{\k8}tsu{\k13}yo{\k19}i {\k22}ki{\k21}mo{\k86}chi {\k11}a{\k16}tsu{\k15}i {\k23}ku{\k20}mo {\k41}wo {\k24}ki{\k21}ri{\k22}hi{\k44}ra{\k19}i{\kf115}te
+Comment: 0,0:00:55.77,0:00:59.85,illumination STARS,,0,0,0,karaoke,{\k10}ka{\k14}ze {\k16}ni {\k23}no{\k23}t{\k22}te {\k19}do{\k21}ko {\k22}ma{\k45}de {\k21}mo {\k19}i{\k45}ke{\k19}ru {\kf89}yo
+Comment: 0,0:01:00.06,0:01:03.34,illumination STARS,,0,0,0,karaoke,{\k10}i{\k10}ki{\k22}do{\k23}ma{\k20}ri {\k43}mo {\k20}to{\k21}bi{\k46}ko{\k18}e{\kf95}you
+Comment: 0,0:01:04.11,0:01:08.12,Mano,,0,0,0,karaoke,{\k45}hi{\k41}ka{\k46}ri {\k63}wo {\k22}mi {\k29}ni {\k34}ma{\k21}to{\kf100}i
+Comment: 0,0:01:09.48,0:01:13.50,illumination STARS,,0,0,0,karaoke,{\k10}ta{\k10}do{\k23}ri{\k20}tsu{\k23}ke{\k21}ru {\k23}ya{\k19}ku{\k20}so{\k45}ku {\k22}no {\k22}mi{\k42}ra{\k20}i {\k82}he
+Comment: 0,0:01:13.77,0:01:16.96,illumination STARS,,0,0,0,karaoke,{\k10}mo{\k11}ku{\k19}te{\k23}ki {\k22}chi {\k42}wa {\k22}ma{\k20}bo{\k44}ro{\k21}shi {\k23}ja {\k62}nai
+Comment: 0,0:01:17.20,0:01:22.91,Meguru,,0,0,0,karaoke,{\k20}a{\k61}no {\k69}hi {\k42}mi{\k41}tsu{\k23}me{\k84}ta {\k24}yu{\k43}me {\k21}ni {\k45}ko{\k22}no {\k20}te {\k56}ga
+Comment: 0,0:01:23.19,0:01:26.89,illumination STARS,,0,0,0,karaoke,{\k23}to{\k30}do{\k33}ki {\k22}so{\kf262}u
+Comment: 0,0:01:38.40,0:01:41.39,Hiori,,0,0,0,karaoke,{\k42}kak{\k43}ko {\k44}yo{\k65}ku {\k21}de{\k21}ki{\k21}na{\k21}ku{\k21}te
+Comment: 0,0:01:41.61,0:01:44.91,Hiori,,0,0,0,karaoke,{\k22}ku{\k22}ya{\k41}shii {\k22}ki{\k22}mo{\k44}chi {\k22}mu{\k21}ne {\k20}ni {\k23}hi{\k21}ro{\k24}ga{\k26}ru
+Comment: 0,0:01:45.26,0:01:50.84,Hiori,,0,0,0,karaoke,{\k43}ho{\k44}n{\k43}to {\k63}ni {\k22}ko{\k23}no {\k20}ma{\k21}ma {\k43}de {\k22}i{\k21}i {\k42}no {\k22}ka {\k21}na{\k24}t{\k84}te
+Comment: 0,0:01:51.05,0:01:54.04,Mano,,0,0,0,karaoke,{\k44}CUR{\k20}TAI{\k43}N {\k20}shi{\k42}me{\k24}ki{\k23}t{\k83}ta
+Comment: 0,0:01:53.61,0:01:56.62,Sample KM [Choir],,0,0,0,karaoke,{\k24}ki{\k20}mi {\k21}no {\k43}MES{\k21}SA{\k21}~{\kf151}GE
+Comment: 0,0:01:54.48,0:01:57.66,Mano,,0,0,0,karaoke,{\k21}he{\k23}ya {\k20}no {\k45}su{\k19}mi {\k44}no {\k22}na{\k21}mi{\kf103}da
+Comment: 0,0:01:57.06,0:01:58.59,Sample KM [Choir],,0,0,0,karaoke,{\k21}to{\k22}do{\k42}i{\k22}ta {\k46}no
+Comment: 0,0:01:58.33,0:02:03.69,Mano,,0,0,0,karaoke,{\k12}to{\k12}ji{\k19}ko{\k22}mo{\k22}c{\k88}cha {\k8}S{\k10}TO{\k22}~{\k21}RY{\k21}~ {\k42}wa {\k23}ha{\k21}ji{\k22}ma{\k42}ra{\k22}na{\kf107}i
+Comment: 0,0:02:04.33,0:02:08.35,illumination STARS,,0,0,0,karaoke,{\k16}DOOR {\k27}wo {\k20}a{\k26}ke{\k19}te {\k19}se{\k23}ka{\k22}i {\k43}ni {\k23}to{\k20}bi{\k44}ko{\k22}mo{\k78}u
+Comment: 0,0:02:08.60,0:02:11.85,illumination STARS,,0,0,0,karaoke,{\k12}ki{\k14}bo{\k20}u {\k20}ga {\k22}KNO{\k41}~{\k23}CK {\k23}shi{\k43}te {\k22}i{\k85}ru
+Comment: 0,0:02:12.64,0:02:16.64,Meguru,,0,0,0,karaoke,{\k48}hi{\k41}to{\k45}ri {\k66}ja{\k18}na{\k27}i{\k39}n{\k22}da {\kf94}yo
+Comment: 0,0:02:18.07,0:02:21.97,illumination STARS,,0,0,0,karaoke,{\k9}mi{\k38}kan{\k18}se{\k19}i {\k20}no {\k21}chi{\k22}zu {\k22}wo {\k44}so{\k21}t{\k16}to {\k47}hi{\k22}ra{\k71}ki
+Comment: 0,0:02:22.33,0:02:25.45,illumination STARS,,0,0,0,karaoke,{\k13}te{\k10}sa{\k21}gu{\k22}ri {\k21}de {\k40}mo {\k24}i{\k22}i {\k41}su{\k23}su{\k23}mo{\k52}u
+Comment: 0,0:02:25.77,0:02:31.54,Hiori,,0,0,0,karaoke,{\k21}hi{\k63}ka{\k64}ri {\k42}no {\k46}yo{\k21}i{\k85}n {\k22}so{\k44}ra {\k20}ni {\k45}no{\k18}ko{\k23}shi{\k63}te
+Comment: 0,0:02:31.75,0:02:34.64,illumination STARS,,0,0,0,karaoke,{\k22}ni{\k32}ji {\k33}ni {\k23}na{\kf179}re
+Comment: 0,0:02:33.91,0:02:39.37,Meguru,,0,0,0,karaoke,{\k19}o{\k21}o{\k25}ki{\k41}na {\k22}ko{\k45}e {\k20}de {\k41}sa{\k104}a {\k29}hi{\k19}bi{\k21}ka{\k43}se{\k21}yo{\k41}u {\k34}yo
+Comment: 0,0:02:39.69,0:02:46.63,Meguru,,0,0,0,karaoke,{\k24}ne{\k12}ga{\k137}i {\k21}i{\k9}no{\k119}ri {\k21}a{\k43}no {\k23}o{\k39}o{\k45}zo{\k24}ra {\kf177}he
+Comment: 0,0:02:47.19,0:02:51.29,illumination STARS,,0,0,0,karaoke,{\k22}to{\k25}do{\k18}ku {\k44}you {\kf301}ni
+Comment: 0,0:02:40.55,0:02:41.24,Hiori,,0,0,0,karaoke,{\k23}na{\k20}ga{\k26}i
+Comment: 0,0:02:42.25,0:02:42.93,Mano,,0,0,0,karaoke,{\k23}i{\k13}no{\k32}ri
+Comment: 0,0:03:16.35,0:03:20.32,Mano,,0,0,0,karaoke,{\k10}ka{\k14}ze {\k19}ni {\k20}no{\k23}t{\k22}te {\k19}do{\k21}ko {\k22}ma{\k45}de {\k21}mo {\k19}i{\k45}ke{\k19}ru {\kf78}yo
+Comment: 0,0:03:20.64,0:03:23.86,Meguru,,0,0,0,karaoke,{\k10}i{\k10}ki{\k22}do{\k23}ma{\k20}ri {\k43}mo {\k20}to{\k21}bi{\k45}ko{\k19}e{\kf89}you
+Comment: 0,0:03:24.66,0:03:28.59,Hiori,,0,0,0,karaoke,{\k45}hi{\k41}ka{\k46}ri {\k63}wo {\k22}mi {\k29}ni {\k34}ma{\k21}to{\kf92}i
+Comment: 0,0:03:30.06,0:03:34.05,illumination STARS,,0,0,0,karaoke,{\k10}ta{\k10}do{\k23}ri{\k20}tsu{\k23}ke{\k21}ru {\k23}ya{\k19}ku{\k20}so{\k45}ku {\k22}no {\k22}mi{\k42}ra{\k20}i {\k79}he
+Comment: 0,0:03:34.34,0:03:37.53,illumination STARS,,0,0,0,karaoke,{\k10}mo{\k11}ku{\k19}te{\k23}ki {\k22}chi {\k42}wa {\k22}ma{\k20}bo{\k44}ro{\k21}shi {\k23}ja{\k62}nai
+Comment: 0,0:03:37.77,0:03:43.55,illumination STARS,,0,0,0,karaoke,{\k20}a{\k61}no {\k69}hi {\k42}mi{\k41}tsu{\k23}me{\k84}ta {\k24}yu{\k43}me {\k21}ni {\k45}ko{\k22}no {\k20}te {\k63}ga
+Comment: 0,0:03:43.76,0:03:48.35,illumination STARS,,0,0,0,karaoke,{\k23}to{\k30}do{\k33}ki {\k22}so{\kf351}u
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&H65C6CF&}illumination STARS{\c} |\N{\c&HD8B9FC&}Mano{\c} | {\c&HBB672D&}Hiori{\c} | {\c&H74EDFF&}Meguru
+Dialogue: 0,0:00:00.00,0:00:05.04,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ha{\k11}shi{\k21}ri {\k21}da{\k23}su {\k18}yo {\k27}ki{\k19}mi {\k22}no {\k42}mi{\k21}ra{\k20}i {\k45}ga {\k23}i{\k69}ma
+Dialogue: 0,0:00:04.33,0:00:08.61,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k6}tsu{\k13}ba{\k23}sa {\k19}wo {\k22}te {\k42}ni {\k21}i{\k21}re{\k41}ta{\k25}ka{\k85}ra
+Dialogue: 0,0:00:08.34,0:00:14.15,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ki{\k42}ra{\k44}me{\k65}ku {\k22}ni{\k33}ji {\k31}ni {\k20}na{\kf170}re
+Dialogue: 0,0:00:28.94,0:00:33.02,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ga{\k44}n{\k43}ba{\k62}ru {\k25}ki{\k20}mi {\k20}no {\k21}ko{\k22}to
+Dialogue: 0,0:00:32.13,0:00:36.50,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k23}zu{\k23}t{\k40}to {\k25}mi{\k18}te{\k44}ta {\k22}mi{\k22}ma{\k21}mo{\k22}t{\k21}te{\k22}ta {\k24}yo
+Dialogue: 0,0:00:35.80,0:00:42.47,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k43}wa{\k42}ta{\k41}shi {\k65}mo {\k19}ma{\k24}ke{\k22}na{\k21}i{\k44}to {\k25}gyu{\k17}t{\k42}to {\k22}chi{\k22}ka{\k22}t{\k86}ta
+Dialogue: 0,0:00:41.58,0:00:45.80,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k20}i{\k23}ki {\k19}wo {\k45}ki{\k19}ra{\k44}shi{\k22}ta{\k22}ka{\kf98}ra
+Dialogue: 0,0:00:44.15,0:00:48.24,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ta{\k23}do{\k18}ri{\k23}tsu{\k23}i{\k20}ta {\k20}sa{\kf151}ki
+Dialogue: 0,0:00:45.03,0:00:49.32,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k20}mi{\k21}e{\k19}ru {\k43}ke{\k21}shi{\k44}ki {\k23}ga {\k22}a{\kf106}ru
+Dialogue: 0,0:00:47.59,0:00:50.35,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k19}mi{\k23}a{\k43}ge{\k20}ta{\k61}ra
+Dialogue: 0,0:00:48.89,0:00:55.39,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k8}tsu{\k13}yo{\k19}i {\k22}ki{\k21}mo{\k86}chi {\k11}a{\k16}tsu{\k15}i {\k23}ku{\k20}mo {\k41}wo {\k24}ki{\k21}ri{\k22}hi{\k44}ra{\k19}i{\kf115}te
+Dialogue: 0,0:00:54.87,0:01:00.05,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ka{\k14}ze {\k16}ni {\k23}no{\k23}t{\k22}te {\k19}do{\k21}ko {\k22}ma{\k45}de {\k21}mo {\k19}i{\k45}ke{\k19}ru {\kf89}yo
+Dialogue: 0,0:00:59.16,0:01:03.54,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}i{\k10}ki{\k22}do{\k23}ma{\k20}ri {\k43}mo {\k20}to{\k21}bi{\k46}ko{\k18}e{\kf95}you
+Dialogue: 0,0:01:03.21,0:01:08.32,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k45}hi{\k41}ka{\k46}ri {\k63}wo {\k22}mi {\k29}ni {\k34}ma{\k21}to{\kf100}i
+Dialogue: 0,0:01:08.58,0:01:13.70,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ta{\k10}do{\k23}ri{\k20}tsu{\k23}ke{\k21}ru {\k23}ya{\k19}ku{\k20}so{\k45}ku {\k22}no {\k22}mi{\k42}ra{\k20}i {\k82}he
+Dialogue: 0,0:01:12.87,0:01:17.16,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}mo{\k11}ku{\k19}te{\k23}ki {\k22}chi {\k42}wa {\k22}ma{\k20}bo{\k44}ro{\k21}shi {\k23}ja {\k62}nai
+Dialogue: 0,0:01:16.30,0:01:23.11,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k20}a{\k61}no {\k69}hi {\k42}mi{\k41}tsu{\k23}me{\k84}ta {\k24}yu{\k43}me {\k21}ni {\k45}ko{\k22}no {\k20}te {\k56}ga
+Dialogue: 0,0:01:22.29,0:01:27.09,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k30}do{\k33}ki {\k22}so{\kf262}u
+Dialogue: 0,0:01:37.50,0:01:41.59,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k42}kak{\k43}ko {\k44}yo{\k65}ku {\k21}de{\k21}ki{\k21}na{\k21}ku{\k21}te
+Dialogue: 0,0:01:40.71,0:01:45.11,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ku{\k22}ya{\k41}shii {\k22}ki{\k22}mo{\k44}chi {\k22}mu{\k21}ne {\k20}ni {\k23}hi{\k21}ro{\k24}ga{\k26}ru
+Dialogue: 0,0:01:44.36,0:01:51.04,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k43}ho{\k44}n{\k43}to {\k63}ni {\k22}ko{\k23}no {\k20}ma{\k21}ma {\k43}de {\k22}i{\k21}i {\k42}no {\k22}ka {\k21}na{\k24}t{\k84}te
+Dialogue: 0,0:01:50.15,0:01:54.24,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k44}CUR{\k20}TAI{\k43}N {\k20}shi{\k42}me{\k24}ki{\k23}t{\k83}ta
+Dialogue: 0,0:01:52.71,0:01:56.82,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k20}mi {\k21}no {\k43}MES{\k21}SA{\k21}~{\kf151}GE
+Dialogue: 0,0:01:53.58,0:01:57.86,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k21}he{\k23}ya {\k20}no {\k45}su{\k19}mi {\k44}no {\k22}na{\k21}mi{\kf103}da
+Dialogue: 0,0:01:56.16,0:01:58.79,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}to{\k22}do{\k42}i{\k22}ta {\k46}no
+Dialogue: 0,0:01:57.43,0:02:03.89,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k12}to{\k12}ji{\k19}ko{\k22}mo{\k22}c{\k88}cha {\k8}S{\k10}TO{\k22}~{\k21}RY{\k21}~ {\k42}wa {\k23}ha{\k21}ji{\k22}ma{\k42}ra{\k22}na{\kf107}i
+Dialogue: 0,0:02:03.43,0:02:08.55,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k16}DOOR {\k27}wo {\k20}a{\k26}ke{\k19}te {\k19}se{\k23}ka{\k22}i {\k43}ni {\k23}to{\k20}bi{\k44}ko{\k22}mo{\k78}u
+Dialogue: 0,0:02:07.70,0:02:12.05,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k12}ki{\k14}bo{\k20}u {\k20}ga {\k22}KNO{\k41}~{\k23}CK {\k23}shi{\k43}te {\k22}i{\k85}ru
+Dialogue: 0,0:02:11.74,0:02:16.84,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k48}hi{\k41}to{\k45}ri {\k66}ja{\k18}na{\k27}i{\k39}n{\k22}da {\kf94}yo
+Dialogue: 0,0:02:17.17,0:02:22.17,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k9}mi{\k38}kan{\k18}se{\k19}i {\k20}no {\k21}chi{\k22}zu {\k22}wo {\k44}so{\k21}t{\k16}to {\k47}hi{\k22}ra{\k71}ki
+Dialogue: 0,0:02:21.43,0:02:25.65,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k13}te{\k10}sa{\k21}gu{\k22}ri {\k21}de {\k40}mo {\k24}i{\k22}i {\k41}su{\k23}su{\k23}mo{\k52}u
+Dialogue: 0,0:02:24.87,0:02:31.74,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k21}hi{\k63}ka{\k64}ri {\k42}no {\k46}yo{\k21}i{\k85}n {\k22}so{\k44}ra {\k20}ni {\k45}no{\k18}ko{\k23}shi{\k63}te
+Dialogue: 0,0:02:30.85,0:02:34.84,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ni{\k32}ji {\k33}ni {\k23}na{\kf179}re
+Dialogue: 0,0:02:33.01,0:02:39.57,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k19}o{\k21}o{\k25}ki{\k41}na {\k22}ko{\k45}e {\k20}de {\k41}sa{\k104}a {\k29}hi{\k19}bi{\k21}ka{\k43}se{\k21}yo{\k41}u {\k34}yo
+Dialogue: 0,0:02:38.79,0:02:46.83,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ne{\k12}ga{\k137}i {\k21}i{\k9}no{\k119}ri {\k21}a{\k43}no {\k23}o{\k39}o{\k45}zo{\k24}ra {\kf177}he
+Dialogue: 0,0:02:46.29,0:02:51.49,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k22}to{\k25}do{\k18}ku {\k44}you {\kf301}ni
+Dialogue: 0,0:02:39.65,0:02:41.44,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k23}na{\k20}ga{\k26}i
+Dialogue: 0,0:02:41.35,0:02:43.13,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k23}i{\k13}no{\k32}ri
+Dialogue: 0,0:03:15.45,0:03:20.52,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ka{\k14}ze {\k19}ni {\k20}no{\k23}t{\k22}te {\k19}do{\k21}ko {\k22}ma{\k45}de {\k21}mo {\k19}i{\k45}ke{\k19}ru {\kf78}yo
+Dialogue: 0,0:03:19.74,0:03:24.06,Meguru,,0,0,0,fx,{\k90\fad(300,200)}{\k10}i{\k10}ki{\k22}do{\k23}ma{\k20}ri {\k43}mo {\k20}to{\k21}bi{\k45}ko{\k19}e{\kf89}you
+Dialogue: 0,0:03:23.76,0:03:28.79,Hiori,,0,0,0,fx,{\k90\fad(300,200)}{\k45}hi{\k41}ka{\k46}ri {\k63}wo {\k22}mi {\k29}ni {\k34}ma{\k21}to{\kf92}i
+Dialogue: 0,0:03:29.16,0:03:34.25,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}ta{\k10}do{\k23}ri{\k20}tsu{\k23}ke{\k21}ru {\k23}ya{\k19}ku{\k20}so{\k45}ku {\k22}no {\k22}mi{\k42}ra{\k20}i {\k79}he
+Dialogue: 0,0:03:33.44,0:03:37.73,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k10}mo{\k11}ku{\k19}te{\k23}ki {\k22}chi {\k42}wa {\k22}ma{\k20}bo{\k44}ro{\k21}shi {\k23}ja{\k62}nai
+Dialogue: 0,0:03:36.87,0:03:43.75,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k20}a{\k61}no {\k69}hi {\k42}mi{\k41}tsu{\k23}me{\k84}ta {\k24}yu{\k43}me {\k21}ni {\k45}ko{\k22}no {\k20}te {\k63}ga
+Dialogue: 0,0:03:42.86,0:03:48.55,illumination STARS,,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k30}do{\k33}ki {\k22}so{\kf351}u
