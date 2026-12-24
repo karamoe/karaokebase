@@ -1,0 +1,33 @@
+﻿[Script Info]
+Title: Iori - Aiwa Istumo
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 0
+PlayResY: 0
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H006F72F0,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:38.79,0:00:44.47,Default,,0,0,0,karaoke,{\k29}a{\k64}no {\k30}hi {\k62}ka{\k57}ra {\k108}{\k33}ka{\k55}n{\k33}ji{\k60}te{\k37}ta
+Comment: 0,0:00:44.76,0:00:50.96,Default,,0,0,0,karaoke,{\k22}fu{\k29}ta{\kf169}ri {\k55}{\k58}ha{\k27}na{\k27}re{\k58}te{\kf175}mo
+Comment: 0,0:00:52.51,0:00:58.16,Default,,0,0,0,karaoke,{\k38}ko{\k56}no {\k29}o{\k58}mo{\k75}i {\k89}{\k31}a{\k55}na{\k36}ta {\k57}he {\k41}to
+Comment: 0,0:00:58.27,0:01:05.85,Default,,0,0,0,karaoke,{\k31}ki{\k26}t{\kf263}to {\k31}{\k32}to{\k29}do{\kf346}ku
+Comment: 0,0:01:06.55,0:01:18.54,Default,,0,0,0,karaoke,{\k39}to{\k24}o{\k27}ri{\k26}su{\k29}gi{\k30}ru {\k28}{\k29}ki{\k37}se{\k57}tsu {\k100}ni {\k31}{\k34}ne{\k31}ga{\k57}i {\kf199}wo {\k54}{\k28}ta{\k33}ku{\k30}shi{\kf276}ta
+Comment: 0,0:01:19.16,0:01:32.17,Default,,0,0,0,karaoke,{\k27}a{\k52}i {\k49}wa {\k38}{\k31}i{\k55}tsu{\k32}mo {\k31}{\k24}ha{\k32}ka{\kf256}na{\k88}ku{\kf215}te {\k41}{\k34}se{\k28}tsu{\k25}na{\kf243}i
+Comment: 0,0:01:32.72,0:01:42.48,Default,,0,0,0,karaoke,{\k41}na{\k58}mi{\k31}da {\k53}{\k31}hi{\k60}to{\k26}tsu {\k25}{\k34}na{\k28}ga{\kf271}re {\k106}bo{\kf212}shi
+Dialogue: 0,0:00:37.89,0:00:44.67,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k29}a{\k64}no {\k30}hi {\k62}ka{\k57}ra {\k108}{\k33}ka{\k55}n{\k33}ji{\k60}te{\k37}ta
+Dialogue: 0,0:00:43.86,0:00:51.16,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}fu{\k29}ta{\kf169}ri {\k55}{\k58}ha{\k27}na{\k27}re{\k58}te{\kf175}mo
+Dialogue: 0,0:00:51.61,0:00:58.36,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k38}ko{\k56}no {\k29}o{\k58}mo{\k75}i {\k89}{\k31}a{\k55}na{\k36}ta {\k57}he {\k41}to
+Dialogue: 0,0:00:57.37,0:01:06.05,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k31}ki{\k26}t{\kf263}to {\k31}{\k32}to{\k29}do{\kf346}ku
+Dialogue: 0,0:01:05.65,0:01:18.74,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k39}to{\k24}o{\k27}ri{\k26}su{\k29}gi{\k30}ru {\k28}{\k29}ki{\k37}se{\k57}tsu {\k100}ni {\k31}{\k34}ne{\k31}ga{\k57}i {\kf199}wo {\k54}{\k28}ta{\k33}ku{\k30}shi{\kf276}ta
+Dialogue: 0,0:01:18.26,0:01:32.37,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k27}a{\k52}i {\k49}wa {\k38}{\k31}i{\k55}tsu{\k32}mo {\k31}{\k24}ha{\k32}ka{\kf256}na{\k88}ku{\kf215}te {\k41}{\k34}se{\k28}tsu{\k25}na{\kf243}i
+Dialogue: 0,0:01:31.82,0:01:42.68,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}na{\k58}mi{\k31}da {\k53}{\k31}hi{\k60}to{\k26}tsu {\k25}{\k34}na{\k28}ga{\kf271}re {\k106}bo{\kf212}shi
