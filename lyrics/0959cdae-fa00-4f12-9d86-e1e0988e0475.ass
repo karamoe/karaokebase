@@ -1,57 +1,45 @@
 ﻿[Script Info]
-Title: Blooming Lily
+Title: Saori Oonishi - Blooming Lily
 ScriptType: v4.00+
 WrapStyle: 0
-PlayResX: 1280
-PlayResY: 720
+PlayResX: 0
+PlayResY: 0
 ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.709
-Original Timing: KuroSensei
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,53,&H00008AFF,&H00FFFFFF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,4,0,8,15,15,40,1
-Style: Default - Kanji,Arial,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,3,2,20,20,15,1
+Style: Default,Arial,24,&H006F72F0,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 0,0:00:14.68,0:00:20.18,Default,,0,0,0,karaoke,{\k38}ho{\k43}n{\k46}tou {\k42}wa {\k13}da{\k73}ki{\k42}a{\k34}ge{\k28}te {\k34}ho{\k49}shi{\k108}i
-Comment: 0,0:00:21.03,0:00:27.13,Default,,0,0,0,karaoke,{\k37}wa{\k29}ka{\k57}t{\k45}te {\k43}ku{\k16}re{\k67}ru {\k12}i{\k31}chi{\k88}ban {\k37}no {\k19}hi{\k25}to {\k104}ni
-Comment: 0,0:00:27.37,0:00:29.55,Default,,0,0,0,karaoke,{\k26}an{\k17}o {\k62}hi {\k40}do{\k12}u{\k33}shi{\k28}te
-Comment: 0,0:00:30.33,0:00:33.01,Default,,0,0,0,karaoke,{\k38}te {\k43}wo {\k101}ha{\k22}na{\k22}shi{\k42}ta
-Comment: 0,0:00:34.11,0:00:36.82,Default,,0,0,0,karaoke,{\k23}to{\k22}o{\k60}i {\k22}hi{\k17}mi{\k27}tsu {\k19}ki{\k81}chi
-Comment: 0,0:00:37.28,0:00:40.47,Default,,0,0,0,karaoke,{\k22}mou {\k18}i{\k20}chi{\k57}do {\k30}su{\k43}be{\k20}te {\k109}wo
-Comment: 0,0:00:40.89,0:00:43.48,Default,,0,0,0,karaoke,{\k18}ya{\k19}ri{\k64}na{\k16}o{\k51}shi{\k20}ta{\k71}i
-Comment: 0,0:00:44.05,0:00:47.16,Default,,0,0,0,karaoke,{\k17}da{\k24}ke{\k21}do {\k18}yu{\k38}ru{\k52}shi{\k19}te {\k22}a{\k37}ge{\k21}na{\k42}i
-Comment: 0,0:00:48.03,0:00:50.39,Default,,0,0,0,karaoke,{\k19}na{\k20}ku{\k77}shi{\k15}ka{\k20}ke{\k44}tan{\k41}da
-Comment: 0,0:00:51.48,0:00:57.09,Default,,0,0,0,karaoke,{\k29}fu{\k31}ta{\k41}ri {\k15}ni {\k30}shi{\k84}ka {\k9}e{\k17}ga{\k26}ke {\k12}na {\k40}sou {\k64}na {\k20}mi{\k36}ra{\k26}i{\k81}zu
-Comment: 0,0:00:57.56,0:01:00.56,Default,,0,0,0,karaoke,{\k21}i{\k14}ba{\k32}sho {\k17}ni {\k38}nat{\k47}te {\k22}tte {\k25}i{\k45}wa{\k14}na{\k25}i
-Comment: 0,0:01:01.58,0:01:03.92,Default,,0,0,0,karaoke,{\k27}yo{\k33}wa{\k48}sa {\k20}mi{\k19}se{\k50}sou {\k37}da
-Comment: 0,0:01:04.96,0:01:11.86,Default,,0,0,0,karaoke,{\k17}LI{\k49}LY {\k36}no {\k22}ha{\k44}na {\k69}wa {\k21}ke{\k14}da{\k24}ka{\k45}ku {\k145}BLOO{\k204}MING
-Comment: 0,0:00:14.68,0:00:20.18,Default - Kanji,,0,0,0,,{\k81}本{\k46}当{\k42}は{\k13}抱{\k73}き{\k42}あ{\k34}げ{\k28}て{\k34}欲{\k49}し{\k108}い
-Comment: 0,0:00:21.03,0:00:27.13,Default - Kanji,,0,0,0,,{\k37}わ{\k29}か{\k57}っ{\k45}て{\k43}く{\k16}れ{\k67}る{\k43}一{\k88}番{\k37}の{\k44}人{\k104}に
-Comment: 0,0:00:27.37,0:00:29.55,Default - Kanji,,0,0,0,,{\k43}あの{\k62}日{\k40}ど{\k12}う{\k33}し{\k28}て
-Comment: 0,0:00:30.33,0:00:33.01,Default - Kanji,,0,0,0,,{\k38}手{\k43}を{\k123}離{\k22}し{\k42}た
-Comment: 0,0:00:34.11,0:00:36.82,Default - Kanji,,0,0,0,,{\k45}遠{\k60}い{\k22}秘{\k17}密{\k27}基{\k100}地
-Comment: 0,0:00:37.28,0:00:40.47,Default - Kanji,,0,0,0,,{\k22}もう{\k38}一{\k57}度{\k30}す{\k43}べ{\k20}て{\k109}を
-Comment: 0,0:00:40.89,0:00:43.48,Default - Kanji,,0,0,0,,{\k18}や{\k19}り{\k64}な{\k16}お{\k51}し{\k20}た{\k71}い
-Comment: 0,0:00:44.05,0:00:47.16,Default - Kanji,,0,0,0,,{\k17}だ{\k24}け{\k21}ど{\k56}許{\k52}し{\k19}て{\k22}あ{\k37}げ{\k21}な{\k42}い
-Comment: 0,0:00:48.03,0:00:50.39,Default - Kanji,,0,0,0,,{\k19}失{\k20}く{\k77}し{\k15}か{\k20}け{\k44}たん{\k41}だ
-Comment: 0,0:00:51.48,0:00:57.09,Default - Kanji,,0,0,0,,{\k60}二{\k41}人{\k15}に{\k30}し{\k84}か{\k26}描{\k26}け{\k12}な{\k40}そう{\k64}な{\k20}未{\k62}来{\k81}図
-Comment: 0,0:00:57.56,0:01:00.56,Default - Kanji,,0,0,0,,{\k21}居{\k14}場{\k32}所{\k17}に{\k38}な{\k47}って{\k22}って{\k25}言{\k45}わ{\k14}な{\k25}い
-Comment: 0,0:01:01.58,0:01:03.92,Default - Kanji,,0,0,0,,{\k60}弱{\k48}さ{\k20}見{\k19}せ{\k50}そう{\k37}だ
-Comment: 0,0:01:04.96,0:01:11.86,Default - Kanji,,0,0,0,,{\k17}Li{\k49}ly{\k36}の{\k66}花{\k69}は{\k35}気{\k24}高{\k45}く{\k145}Bloo{\k204}ming
-Dialogue: 0,0:00:13.78,0:00:20.38,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k38}ho{\k43}n{\k46}tou {\k42}wa {\k13}da{\k73}ki{\k42}a{\k34}ge{\k28}te {\k34}ho{\k49}shi{\k108}i
-Dialogue: 0,0:00:20.13,0:00:27.33,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k37}wa{\k29}ka{\k57}t{\k45}te {\k43}ku{\k16}re{\k67}ru {\k12}i{\k31}chi{\k88}ban {\k37}no {\k19}hi{\k25}to {\k104}ni
-Dialogue: 0,0:00:26.47,0:00:29.75,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k26}an{\k17}o {\k62}hi {\k40}do{\k12}u{\k33}shi{\k28}te
-Dialogue: 0,0:00:29.43,0:00:33.21,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k38}te {\k43}wo {\k101}ha{\k22}na{\k22}shi{\k42}ta
-Dialogue: 0,0:00:33.21,0:00:37.02,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k22}o{\k60}i {\k22}hi{\k17}mi{\k27}tsu {\k19}ki{\k81}chi
-Dialogue: 0,0:00:36.38,0:00:40.67,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}mou {\k18}i{\k20}chi{\k57}do {\k30}su{\k43}be{\k20}te {\k109}wo
-Dialogue: 0,0:00:39.99,0:00:43.68,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ya{\k19}ri{\k64}na{\k16}o{\k51}shi{\k20}ta{\k71}i
-Dialogue: 0,0:00:43.15,0:00:47.36,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k17}da{\k24}ke{\k21}do {\k18}yu{\k38}ru{\k52}shi{\k19}te {\k22}a{\k37}ge{\k21}na{\k42}i
-Dialogue: 0,0:00:47.13,0:00:50.59,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k19}na{\k20}ku{\k77}shi{\k15}ka{\k20}ke{\k44}tan{\k41}da
-Dialogue: 0,0:00:50.58,0:00:57.29,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k29}fu{\k31}ta{\k41}ri {\k15}ni {\k30}shi{\k84}ka {\k9}e{\k17}ga{\k26}ke {\k12}na {\k40}sou {\k64}na {\k20}mi{\k36}ra{\k26}i{\k81}zu
-Dialogue: 0,0:00:56.66,0:01:00.76,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k14}ba{\k32}sho {\k17}ni {\k38}nat{\k47}te {\k22}tte {\k25}i{\k45}wa{\k14}na{\k25}i
-Dialogue: 0,0:01:00.68,0:01:04.12,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k27}yo{\k33}wa{\k48}sa {\k20}mi{\k19}se{\k50}sou {\k37}da
-Dialogue: 0,0:01:04.06,0:01:12.06,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k17}LI{\k49}LY {\k36}no {\k22}ha{\k44}na {\k69}wa {\k21}ke{\k14}da{\k24}ka{\k45}ku {\k145}BLOO{\k204}MING
+Comment: 0,0:00:14.57,0:00:20.34,Default,,0,0,0,karaoke,{\k34}ho{\k50}n{\k42}tou {\k42}wa {\k21}da{\k64}ki{\k42}a{\k43}ge{\k22}te {\k41}ho{\k42}shi{\kf134}i
+Comment: 0,0:00:20.84,0:00:26.98,Default,,0,0,0,karaoke,{\k48}wa{\k22}ka{\k63}t{\k43}te {\k41}ku{\k20}re{\k37}ru {\k29}{\k21}i{\k21}chi {\kf99}ban {\k28}no {\k21}hi{\k20}to {\kf101}ni
+Comment: 0,0:00:27.25,0:00:29.46,Default,,0,0,0,karaoke,{\k31}a{\k17}no {\k56}hi {\k43}do{\k22}u {\k20}shi{\k32}te
+Comment: 0,0:00:30.20,0:00:32.84,Default,,0,0,0,karaoke,{\k42}te {\k43}wo {\kf106}ha{\k21}na{\k20}shi{\k32}ta
+Comment: 0,0:00:34.00,0:00:36.95,Default,,0,0,0,karaoke,{\k21}to{\k22}o{\k67}i {\k18}hi{\k22}mi{\k19}tsu {\k22}ki{\kf104}chi
+Comment: 0,0:00:37.17,0:00:40.39,Default,,0,0,0,karaoke,{\k21}mou {\k22}i{\k21}chi {\k63}do {\k23}su{\k40}be{\k22}te {\kf110}wo
+Comment: 0,0:00:40.76,0:00:43.36,Default,,0,0,0,karaoke,{\k22}ya{\k20}ri{\k62}na{\k24}o{\k42}shi{\k21}ta{\k69}i
+Comment: 0,0:00:43.93,0:00:46.83,Default,,0,0,0,karaoke,{\k22}da{\k21}ke{\k21}do {\k23}yu{\k39}ru{\k43}shi{\k21}te {\k21}a{\k43}ge{\k36}nai
+Comment: 0,0:00:47.93,0:00:50.27,Default,,0,0,0,karaoke,{\k24}na{\k38}ku{\k45}shi {\k20}ka{\k21}ke{\k43}tan{\k43}da
+Comment: 0,0:00:51.38,0:00:56.95,Default,,0,0,0,karaoke,{\k18}fu{\k40}ta{\k42}ri {\k26}ni {\k20}shi{\k78}ka {\k8}e{\k17}ga{\k19}ke{\k23}na {\k22}so{\k20}u {\k42}na {\k21}{\k21}mi{\k43}ra{\k21}i {\k76}zu
+Comment: 0,0:00:57.45,0:01:00.33,Default,,0,0,0,karaoke,{\k22}i{\k20}ba{\k21}sho {\k22}ni {\k41}nat{\k43}te {\k22}tte {\k21}i{\k38}wa{\k38}nai
+Comment: 0,0:01:01.44,0:01:03.74,Default,,0,0,0,karaoke,{\k30}yo{\k27}wa{\k51}sa {\k19}mi{\k22}se {\k23}so{\k22}u {\k36}da
+Comment: 0,0:01:04.85,0:01:11.77,Default,,0,0,0,karaoke,{\k15}Li{\k45}ly {\k46}no {\k20}ha{\k40}na {\k40}wa {\k27}{\k20}ke{\k23}da{\k18}ka{\k36}ku {\kf138}BLO{\k18}O{\kf206}MING
+Dialogue: 0,0:00:13.67,0:00:20.54,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k34}ho{\k50}n{\k42}tou {\k42}wa {\k21}da{\k64}ki{\k42}a{\k43}ge{\k22}te {\k41}ho{\k42}shi{\kf134}i
+Dialogue: 0,0:00:19.94,0:00:27.18,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k48}wa{\k22}ka{\k63}t{\k43}te {\k41}ku{\k20}re{\k37}ru {\k29}{\k21}i{\k21}chi {\kf99}ban {\k28}no {\k21}hi{\k20}to {\kf101}ni
+Dialogue: 0,0:00:26.35,0:00:29.66,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k31}a{\k17}no {\k56}hi {\k43}do{\k22}u {\k20}shi{\k32}te
+Dialogue: 0,0:00:29.30,0:00:33.04,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k42}te {\k43}wo {\kf106}ha{\k21}na{\k20}shi{\k32}ta
+Dialogue: 0,0:00:33.10,0:00:37.15,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}to{\k22}o{\k67}i {\k18}hi{\k22}mi{\k19}tsu {\k22}ki{\kf104}chi
+Dialogue: 0,0:00:36.27,0:00:40.59,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mou {\k22}i{\k21}chi {\k63}do {\k23}su{\k40}be{\k22}te {\kf110}wo
+Dialogue: 0,0:00:39.86,0:00:43.56,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ya{\k20}ri{\k62}na{\k24}o{\k42}shi{\k21}ta{\k69}i
+Dialogue: 0,0:00:43.03,0:00:47.03,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}da{\k21}ke{\k21}do {\k23}yu{\k39}ru{\k43}shi{\k21}te {\k21}a{\k43}ge{\k36}nai
+Dialogue: 0,0:00:47.03,0:00:50.47,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k24}na{\k38}ku{\k45}shi {\k20}ka{\k21}ke{\k43}tan{\k43}da
+Dialogue: 0,0:00:50.48,0:00:57.15,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k18}fu{\k40}ta{\k42}ri {\k26}ni {\k20}shi{\k78}ka {\k8}e{\k17}ga{\k19}ke{\k23}na {\k22}so{\k20}u {\k42}na {\k21}{\k21}mi{\k43}ra{\k21}i {\k76}zu
+Dialogue: 0,0:00:56.55,0:01:00.53,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}i{\k20}ba{\k21}sho {\k22}ni {\k41}nat{\k43}te {\k22}tte {\k21}i{\k38}wa{\k38}nai
+Dialogue: 0,0:01:00.54,0:01:03.94,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k30}yo{\k27}wa{\k51}sa {\k19}mi{\k22}se {\k23}so{\k22}u {\k36}da
+Dialogue: 0,0:01:03.95,0:01:11.97,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k15}Li{\k45}ly {\k46}no {\k20}ha{\k40}na {\k40}wa {\k27}{\k20}ke{\k23}da{\k18}ka{\k36}ku {\kf138}BLO{\k18}O{\kf206}MING
