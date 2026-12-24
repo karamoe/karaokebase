@@ -1,0 +1,48 @@
+﻿[Script Info]
+Title: Eri Sugai - I'll Be There
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 0
+PlayResY: 0
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H006F72F0,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Italic,Arial,24,&H0018A8EB,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.86,0:00:07.69,Default,,0,0,0,karaoke,{\k39}Yes, {\k104}I {\k110}know, {\k95}it’s {\kf335}love
+Comment: 0,0:00:05.67,0:00:07.69,Italic,,0,0,0,karaoke,{\kf202}Love
+Comment: 0,0:00:07.97,0:00:15.66,Default,,0,0,0,karaoke,{\kf136}I’d {\k40}give {\k30}the {\kf153}world {\k22}{\k36}to {\kf352}you
+Comment: 0,0:00:16.94,0:00:25.03,Default,,0,0,0,karaoke,{\k117}I’ll {\k112}be {\k120}there {\k65}{\k50}when {\k96}you {\kf249}need
+Comment: 0,0:00:25.48,0:00:33.89,Default,,0,0,0,karaoke,{\k57}And {\k104}you {\k117}not {\k94}as {\k37}{\k103}al{\kf329}one
+Comment: 0,0:00:34.93,0:00:43.54,Default,,0,0,0,karaoke,{\k106}Yes, {\k110}I {\k123}know, {\k114}it’s {\kf408}love
+Comment: 0,0:00:40.67,0:00:43.67,Italic,,0,0,0,karaoke,{\k104}Uh, {\k111}uh, {\k85}uh
+Comment: 0,0:00:43.96,0:00:50.69,Default,,0,0,0,karaoke,{\k111}You {\k117}will {\k146}find {\k41}{\k32}the {\kf226}way
+Comment: 0,0:00:51.22,0:00:53.86,Default,,0,0,0,karaoke,{\k63}All {\k48}in {\kf153}all
+Comment: 0,0:00:54.03,0:01:01.85,Default,,0,0,0,karaoke,{\k107}My {\k156}love {\k49}{\k42}is {\k14}the {\k218}an{\kf196}swer
+Comment: 0,0:01:02.09,0:01:10.36,Default,,0,0,0,karaoke,{\k100}Yes, {\k115}I {\k104}know, {\k108}it’s {\kf400}love
+Comment: 0,0:01:07.93,0:01:10.88,Italic,,0,0,0,karaoke,{\k85}Uh, {\k125}uh, {\k91}uh
+Comment: 0,0:01:11.03,0:01:18.31,Default,,0,0,0,karaoke,{\k112}If {\k101}you {\k118}look {\k77}{\k30}in{\k110}side {\k67}your {\k113}heart
+Comment: 0,0:01:19.39,0:01:33.48,Default,,0,0,0,karaoke,{\k167}Where {\k118}there {\k109}is {\k119}love, {\kf161}I’ll {\k79}{\kf193}be {\k29}{\kf434}there
+Dialogue: 0,0:00:00.00,0:00:07.89,Default,,0,0,0,fx,{\k86\fad(860,200)}{\k39}Yes, {\k104}I {\k110}know, {\k95}it’s {\kf335}love
+Dialogue: 0,0:00:04.77,0:00:07.89,Italic,,0,0,0,fx,{\k90\fad(300,200)}{\kf202}Love
+Dialogue: 0,0:00:07.07,0:00:15.86,Default,,0,0,0,fx,{\k90\fad(300,200)}{\kf136}I’d {\k40}give {\k30}the {\kf153}world {\k22}{\k36}to {\kf352}you
+Dialogue: 0,0:00:16.04,0:00:25.23,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k117}I’ll {\k112}be {\k120}there {\k65}{\k50}when {\k96}you {\kf249}need
+Dialogue: 0,0:00:24.58,0:00:34.09,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k57}And {\k104}you {\k117}not {\k94}as {\k37}{\k103}al{\kf329}one
+Dialogue: 0,0:00:34.03,0:00:43.74,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k106}Yes, {\k110}I {\k123}know, {\k114}it’s {\kf408}love
+Dialogue: 0,0:00:39.77,0:00:43.87,Italic,,0,0,0,fx,{\k90\fad(300,200)}{\k104}Uh, {\k111}uh, {\k85}uh
+Dialogue: 0,0:00:43.06,0:00:50.89,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k111}You {\k117}will {\k146}find {\k41}{\k32}the {\kf226}way
+Dialogue: 0,0:00:50.32,0:00:54.06,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k63}All {\k48}in {\kf153}all
+Dialogue: 0,0:00:53.13,0:01:02.05,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k107}My {\k156}love {\k49}{\k42}is {\k14}the {\k218}an{\kf196}swer
+Dialogue: 0,0:01:01.19,0:01:10.56,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k100}Yes, {\k115}I {\k104}know, {\k108}it’s {\kf400}love
+Dialogue: 0,0:01:07.03,0:01:11.08,Italic,,0,0,0,fx,{\k90\fad(300,200)}{\k85}Uh, {\k125}uh, {\k91}uh
+Dialogue: 0,0:01:10.13,0:01:18.51,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k112}If {\k101}you {\k118}look {\k77}{\k30}in{\k110}side {\k67}your {\k113}heart
+Dialogue: 0,0:01:18.49,0:01:33.68,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k167}Where {\k118}there {\k109}is {\k119}love, {\kf161}I’ll {\k79}{\kf193}be {\k29}{\kf434}there
