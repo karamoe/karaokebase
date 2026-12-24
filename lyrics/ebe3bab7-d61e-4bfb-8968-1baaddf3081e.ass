@@ -1,0 +1,137 @@
+﻿[Script Info]
+Title: Saori Onishi, Ai Kayano - DOUBLE RAINBOW DREAMS
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default - Group,Arial,24,&H00FFFFFF,&H0018A8EB,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Eriri,Arial,24,&H00FFFFFF,&H009BC2DD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Utaha,Arial,24,&H00FFFFFF,&H00AB8BBE,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+Style: Eriri Symbol,Arial,24,&H009BC2DD,&H009BC2DD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: Utaha Symbol,Arial,24,&H00AB8BBE,&H00AB8BBE,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default - Group,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:00.00,Eriri,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rEriri Symbol\\fs30}♦{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,Utaha,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}!"{\\rUtaha Symbol\\fs30}●{\\r\\fs\\4a&HFF&} "!
+Comment: 0,0:00:00.00,0:00:00.00,COLOR CODE,,0,0,0,template pre-line keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&H9BC2DD&}♦ Eriri{\c} | {\c&HAB8BBE&}● Utaha\N\N{\c&H18A8EB&\i1}All{\i0}
+Comment: 0,0:00:21.67,0:00:23.97,Eriri,,0,0,0,karaoke,{\k25}mu{\k19}ne {\k22}no {\k41}o{\k43}ku {\k80}no
+Comment: 0,0:00:25.03,0:00:27.20,Eriri,,0,0,0,karaoke,{\k25}yu{\k19}me {\k20}no {\k38}to{\k44}bi{\k71}ra
+Comment: 0,0:00:28.38,0:00:31.30,Eriri,,0,0,0,karaoke,{\k21}fu{\k21}i {\k24}u{\k40}chi {\k39}no {\k42}KI{\k41}CK {\k64}de
+Comment: 0,0:00:31.71,0:00:35.04,Eriri,,0,0,0,karaoke,{\k62}a{\k22}ke{\k78}te {\k24}{\k21}ku{\k23}re{\k18}te {\k45}THANK {\k40}YOU
+Comment: 0,0:00:34.95,0:00:40.64,Utaha,,0,0,0,karaoke,{\k51}dou{\k22}bu{\k40}tsu{\k40}te{\k65}ki {\k123}{\k23}so{\k21}no {\k19}jo{\k37}u{\k49}ne{\k79}tsu
+Comment: 0,0:00:41.70,0:00:44.63,Utaha,,0,0,0,karaoke,{\k22}su{\k18}i{\k27}ze{\k34}n {\k43}mo{\k43}no {\k42}da {\k64}wa
+Comment: 0,0:00:44.99,0:00:48.39,Utaha,,0,0,0,karaoke,{\k66}mik{\k23}ka {\k74}bouz’ {\k25}{\k26}na{\k20}ra {\k20}NO {\k46}THANK {\k40}YOU
+Comment: 0,0:00:48.80,0:00:54.13,Eriri,,0,0,0,karaoke,{\k41}se{\k41}na{\k42}ka{\k42}a{\k22}wa{\k40}se {\k63}de {\k105}i{\k19}i {\k22}ka{\kf96}ra
+Comment: 0,0:00:54.42,0:00:57.94,Utaha,,0,0,0,karaoke,{\k25}a{\k14}tsu{\k64}ku{\k42}ru{\k43}shii {\k20}ho{\k41}do {\k20}yu{\k23}me {\k60}wo
+Comment: 0,0:00:58.36,0:01:04.05,Utaha,,0,0,0,karaoke,{\k85}ka{\k72}sa{\k73}ne{\k43}nu{\k42}ri {\k41}shi{\k20}ma{\kf193}shou
+Comment: 0,0:01:04.40,0:01:07.24,Default - Group,,0,0,0,karaoke,{\k18}ke{\k26}mo{\k39}no {\k23}mi{\k41}chi {\k21}STEP {\k42}BY {\k74}STEP
+Comment: 0,0:01:07.29,0:01:09.64,Default - Group,,0,0,0,karaoke,{\k46}DOU{\k20}B{\k22}LE {\k20}RA{\k43}IN{\k37}BOW {\k47}DREAMS
+Comment: 0,0:01:09.84,0:01:13.74,Default - Group,,0,0,0,karaoke,{\k41}wa{\k20}ta{\k42}shi{\k43}ta{\k40}chi {\k43}ka{\k19}ga{\k42}ya{\k44}ko{\k56}u
+Comment: 0,0:01:14.01,0:01:20.32,Eriri,,0,0,0,karaoke,{\k40}a{\k21}za{\k20}ya{\k22}ka {\k52}na {\k31}{\k63}CO{\k63}LOR {\k40}ki{\k43}so{\k40}u {\k84}yo{\k64}u {\k48}ni
+Comment: 0,0:01:20.63,0:01:23.04,Default - Group,,0,0,0,karaoke,{\k44}DOU{\k23}B{\k19}LE {\k22}RA{\k41}IN{\k41}BOW {\k51}DREAMS
+Comment: 0,0:01:23.16,0:01:27.97,Utaha,,0,0,0,karaoke,{\k63}sou{\k42}dai {\k42}de {\k41}hou{\k43}gai {\k20}de {\k39}kan{\k44}nou{\k41}tek’ {\k22}cho{\k20}u{\k64}sen
+Comment: 0,0:01:28.37,0:01:32.07,Default - Group,,0,0,0,karaoke,{\k23}a{\k19}no {\k21}so{\k39}ra {\k40}no {\k45}mu{\k43}kou{\k36}ga{\k27}wa {\k77}he
+Comment: 0,0:01:32.33,0:01:35.26,Eriri,,0,0,0,karaoke,{\k22}a{\k16}ru{\k25}ki{\k19}de {\k23}so{\kf188}u
+Comment: 0,0:01:46.69,0:01:49.11,Utaha,,0,0,0,karaoke,{\k30}ki{\k17}zu{\k18}i{\k42}te{\k39}ta {\k96}wa
+Comment: 0,0:01:50.02,0:01:52.14,Utaha,,0,0,0,karaoke,{\k41}kak’{\k23}shi{\k43}ta {\k35}tsu{\k70}me
+Comment: 0,0:01:53.38,0:01:56.25,Utaha,,0,0,0,karaoke,{\k21}ze{\k21}tsu{\k21}me{\k39}tsu {\k42}ki{\k43}gu {\k41}shu {\k59}wo
+Comment: 0,0:01:56.64,0:02:00.06,Utaha,,0,0,0,karaoke,{\k69}no{\k20}ba{\k74}nash’ {\k26}{\k27}na{\k21}n{\k20}te {\k39}N{\k46}G
+Comment: 0,0:02:00.02,0:02:02.11,Eriri,,0,0,0,karaoke,{\k21}ku{\k22}ya{\k21}shi{\k42}i {\k42}ke{\k61}do
+Comment: 0,0:02:03.41,0:02:05.45,Eriri,,0,0,0,karaoke,{\k18}hi{\k19}ki {\k21}ko{\k39}ma{\k24}re{\k21}te{\k62}ku
+Comment: 0,0:02:06.69,0:02:09.63,Eriri,,0,0,0,karaoke,{\k22}wa{\k22}ki{\k22}mi{\k41}zu {\k41}mi{\k42}ta{\k39}i {\k65}na
+Comment: 0,0:02:10.02,0:02:13.38,Eriri,,0,0,0,karaoke,{\k67}nou{\k19}na{\k70}i {\k33}{\k20}mou{\k21}sou {\k23}I{\k43}N{\k40}G
+Comment: 0,0:02:13.78,0:02:19.11,Utaha,,0,0,0,karaoke,{\k44}so{\k40}ro{\k43}so{\k41}ro {\k21}bu{\k42}so{\k61}u {\kf106}kai{\k20}jo {\k19}shi{\k96}te
+Comment: 0,0:02:19.43,0:02:22.97,Eriri,,0,0,0,karaoke,{\k19}u{\k20}shi{\k64}ro{\k41}ga{\k43}mi {\k18}hi{\k44}ka{\k20}re{\k20}te {\k65}mo
+Comment: 0,0:02:23.39,0:02:28.92,Eriri,,0,0,0,karaoke,{\k82}fu{\k79}ri{\k66}mu{\k42}i{\k40}te {\k42}a{\k21}ge{\kf181}nai
+Comment: 0,0:02:29.41,0:02:32.05,Default - Group,,0,0,0,karaoke,{\k21}i{\k19}za {\k44}ka{\k22}ta{\k20}ya{\k22}bu{\k20}ri {\k20}DAY {\k22}BY {\k54}DAY
+Comment: 0,0:02:32.34,0:02:34.61,Default - Group,,0,0,0,karaoke,{\k40}DOU{\k23}B{\k20}LE {\k19}RA{\k42}IN{\k39}BOW {\k44}DREAMS
+Comment: 0,0:02:34.78,0:02:38.79,Default - Group,,0,0,0,karaoke,{\k47}mi{\k21}ra{\k42}i {\k40}wo {\k41}ka{\k43}ki{\k22}ka{\k40}e{\k41}yo{\k64}u
+Comment: 0,0:02:39.01,0:02:45.33,Utaha,,0,0,0,karaoke,{\k42}PE{\k20}N {\k20}de {\k22}na{\k53}zo{\k25}{\k67}re{\k38}ba {\k24}{\k43}ki{\k41}e{\k43}na{\k76}i {\k69}ni{\k49}ji
+Comment: 0,0:02:45.59,0:02:47.96,Default - Group,,0,0,0,karaoke,{\k49}DOU{\k22}B{\k19}LE {\k22}RA{\k42}IN{\k40}BOW {\k43}DREAMS
+Comment: 0,0:02:48.17,0:02:53.02,Eriri,,0,0,0,karaoke,{\k58}des{\k43}san {\k45}no{\k39}chi {\k44}san{\k20}zan {\k43}no{\k41}chi {\k42}ji{\k22}ga {\k19}ji{\k69}san
+Comment: 0,0:02:53.35,0:02:56.99,Default - Group,,0,0,0,karaoke,{\k24}ki{\k20}no{\k17}u {\k46}ni {\k40}wa {\k44}ka{\k37}e{\k42}re{\k25}na{\k69}i
+Comment: 0,0:02:57.33,0:02:59.66,Utaha,,0,0,0,karaoke,{\k21}su{\k20}su{\k19}mi{\k23}ma{\k23}sho{\kf127}u
+Comment: 0,0:02:58.79,0:03:03.12,Eriri,,0,0,0,karaoke,{\k24}do{\k20}n{\k40}na {\k42}i{\k34}ro {\k28}ma{\k37}ze{\k46}re{\kf162}ba
+Comment: 0,0:03:02.12,0:03:06.77,Utaha,,0,0,0,karaoke,{\k43}ko{\k42}to{\k42}ba {\k40}wo {\k21}e{\k41}ra{\k43}be{\kf193}ba
+Comment: 0,0:03:05.48,0:03:10.96,Eriri,,0,0,0,karaoke,{\k41}so{\k37}no {\k39}mu{\k49}ne {\k40}ni {\k42}sa{\k41}se{\k91}ru {\k14}{\k20}no {\k21}da{\kf113}rou
+Comment: 0,0:03:11.93,0:03:15.22,Eriri,,0,0,0,karaoke,{\k19}mu{\k21}sho{\k42}ku {\k22}to{\k18}u{\k42}mei {\k22}ni {\k18}wa {\k46}na{\k20}re{\k22}na{\k37}i
+Comment: 0,0:03:15.22,0:03:18.66,Utaha,,0,0,0,karaoke,{\k25}mu{\k19}do{\k37}ku {\k25}no {\k21}do{\k35}ku {\k28}na{\k20}do {\k42}i{\k23}ra{\k21}na{\k48}i
+Comment: 0,0:03:18.38,0:03:19.69,Eriri,,0,0,0,karaoke,{\k31}a{\k31}kai {\k21}ku{\k48}tsu
+Comment: 0,0:03:20.06,0:03:23.07,Default - Group,,0,0,0,karaoke,{\k32}ha{\k29}i{\k21}te {\k30}shi{\k30}ma{\k23}t{\k61}tan{\k21}de{\k54}shou
+Comment: 0,0:03:23.35,0:03:27.45,Default - Group,,0,0,0,karaoke,{\k45}ya{\k21}ri {\k42}tsu{\k39}zu{\k43}ke{\k20}ma{\kf200}shou
+Comment: 0,0:03:40.67,0:03:42.96,Default - Group,,0,0,0,karaoke,{\k41}DOU{\k20}B{\k22}LE {\k19}RA{\k44}IN{\k39}BOW {\k44}DREAMS
+Comment: 0,0:03:43.14,0:03:47.13,Default - Group,,0,0,0,karaoke,{\k42}wa{\k22}ta{\k41}shi{\k44}ta{\k41}chi {\k40}ka{\k24}ga{\k39}ya{\k42}ko{\k64}u
+Comment: 0,0:03:47.35,0:03:50.24,Eriri,,0,0,0,karaoke,{\k40}a{\k22}za{\k20}ya{\k22}ka {\k56}na {\k26}{\k63}CO{\k40}LOR
+Comment: 0,0:03:50.45,0:03:53.83,Eriri,,0,0,0,karaoke,{\k42}ki{\k41}so{\k43}u {\k82}you {\k57}ni {\k48}mot{\k25}to
+Comment: 0,0:03:53.96,0:03:56.38,Default - Group,,0,0,0,karaoke,{\k45}DOU{\k21}B{\k20}LE {\k21}RA{\k44}IN{\k40}BOW {\k51}DREAMS
+Comment: 0,0:03:56.50,0:04:01.30,Utaha,,0,0,0,karaoke,{\k62}sou{\k43}dai {\k42}de {\k40}hou{\k42}gai {\k21}de {\k42}kan{\k41}nou{\k42}tek’ {\k21}cho{\k21}u{\k63}sen
+Comment: 0,0:04:01.71,0:04:04.46,Eriri,,0,0,0,karaoke,{\k21}te {\k21}wo {\k19}tsu{\k43}na{\k42}i{\kf129}de
+Comment: 0,0:04:05.04,0:04:08.74,Utaha,,0,0,0,karaoke,{\k21}a{\k20}no {\k23}so{\k41}ra {\k39}no {\k43}mu{\k41}kou{\k40}ga{\k25}wa {\k77}he
+Comment: 0,0:04:09.00,0:04:11.29,Default - Group,,0,0,0,karaoke,{\k23}a{\k15}ru{\k25}ki{\k18}de {\k24}so{\kf124}u
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&H9BC2DD&}♦ Eriri{\c} | {\c&HAB8BBE&}● Utaha\N\N{\c&H18A8EB&\i1}All{\i0}
+Dialogue: 0,0:00:20.77,0:00:24.17,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k25}mu{\k19}ne {\k22}no {\k41}o{\k43}ku {\k80}no
+Dialogue: 0,0:00:24.13,0:00:27.40,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k25}yu{\k19}me {\k20}no {\k38}to{\k44}bi{\k71}ra
+Dialogue: 0,0:00:27.48,0:00:31.50,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k21}fu{\k21}i {\k24}u{\k40}chi {\k39}no {\k42}KI{\k41}CK {\k64}de
+Dialogue: 0,0:00:30.81,0:00:35.24,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k62}a{\k22}ke{\k78}te {\k24}{\k21}ku{\k23}re{\k18}te {\k45}THANK {\k40}YOU
+Dialogue: 0,0:00:34.05,0:00:40.84,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k51}dou{\k22}bu{\k40}tsu{\k40}te{\k65}ki {\k123}{\k23}so{\k21}no {\k19}jo{\k37}u{\k49}ne{\k79}tsu
+Dialogue: 0,0:00:40.80,0:00:44.83,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k22}su{\k18}i{\k27}ze{\k34}n {\k43}mo{\k43}no {\k42}da {\k64}wa
+Dialogue: 0,0:00:44.09,0:00:48.59,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k66}mik{\k23}ka {\k74}bouz’ {\k25}{\k26}na{\k20}ra {\k20}NO {\k46}THANK {\k40}YOU
+Dialogue: 0,0:00:47.90,0:00:54.33,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k41}se{\k41}na{\k42}ka{\k42}a{\k22}wa{\k40}se {\k63}de {\k105}i{\k19}i {\k22}ka{\kf96}ra
+Dialogue: 0,0:00:53.52,0:00:58.14,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k25}a{\k14}tsu{\k64}ku{\k42}ru{\k43}shii {\k20}ho{\k41}do {\k20}yu{\k23}me {\k60}wo
+Dialogue: 0,0:00:57.46,0:01:04.25,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k85}ka{\k72}sa{\k73}ne{\k43}nu{\k42}ri {\k41}shi{\k20}ma{\kf193}shou
+Dialogue: 0,0:01:03.50,0:01:07.44,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ke{\k26}mo{\k39}no {\k23}mi{\k41}chi {\k21}STEP {\k42}BY {\k74}STEP
+Dialogue: 0,0:01:06.39,0:01:09.84,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k46}DOU{\k20}B{\k22}LE {\k20}RA{\k43}IN{\k37}BOW {\k47}DREAMS
+Dialogue: 0,0:01:08.94,0:01:13.94,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k41}wa{\k20}ta{\k42}shi{\k43}ta{\k40}chi {\k43}ka{\k19}ga{\k42}ya{\k44}ko{\k56}u
+Dialogue: 0,0:01:13.11,0:01:20.52,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k40}a{\k21}za{\k20}ya{\k22}ka {\k52}na {\k31}{\k63}CO{\k63}LOR {\k40}ki{\k43}so{\k40}u {\k84}yo{\k64}u {\k48}ni
+Dialogue: 0,0:01:19.73,0:01:23.24,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k44}DOU{\k23}B{\k19}LE {\k22}RA{\k41}IN{\k41}BOW {\k51}DREAMS
+Dialogue: 0,0:01:22.26,0:01:28.17,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k63}sou{\k42}dai {\k42}de {\k41}hou{\k43}gai {\k20}de {\k39}kan{\k44}nou{\k41}tek’ {\k22}cho{\k20}u{\k64}sen
+Dialogue: 0,0:01:27.47,0:01:32.27,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k23}a{\k19}no {\k21}so{\k39}ra {\k40}no {\k45}mu{\k43}kou{\k36}ga{\k27}wa {\k77}he
+Dialogue: 0,0:01:31.43,0:01:35.46,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k22}a{\k16}ru{\k25}ki{\k19}de {\k23}so{\kf188}u
+Dialogue: 0,0:01:45.79,0:01:49.31,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k30}ki{\k17}zu{\k18}i{\k42}te{\k39}ta {\k96}wa
+Dialogue: 0,0:01:49.12,0:01:52.34,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k41}kak’{\k23}shi{\k43}ta {\k35}tsu{\k70}me
+Dialogue: 0,0:01:52.48,0:01:56.45,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k21}ze{\k21}tsu{\k21}me{\k39}tsu {\k42}ki{\k43}gu {\k41}shu {\k59}wo
+Dialogue: 0,0:01:55.74,0:02:00.26,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k69}no{\k20}ba{\k74}nash’ {\k26}{\k27}na{\k21}n{\k20}te {\k39}N{\k46}G
+Dialogue: 0,0:01:59.12,0:02:02.31,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k21}ku{\k22}ya{\k21}shi{\k42}i {\k42}ke{\k61}do
+Dialogue: 0,0:02:02.51,0:02:05.65,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k18}hi{\k19}ki {\k21}ko{\k39}ma{\k24}re{\k21}te{\k62}ku
+Dialogue: 0,0:02:05.79,0:02:09.83,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k22}wa{\k22}ki{\k22}mi{\k41}zu {\k41}mi{\k42}ta{\k39}i {\k65}na
+Dialogue: 0,0:02:09.12,0:02:13.58,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k67}nou{\k19}na{\k70}i {\k33}{\k20}mou{\k21}sou {\k23}I{\k43}N{\k40}G
+Dialogue: 0,0:02:12.88,0:02:19.31,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k44}so{\k40}ro{\k43}so{\k41}ro {\k21}bu{\k42}so{\k61}u {\kf106}kai{\k20}jo {\k19}shi{\k96}te
+Dialogue: 0,0:02:18.53,0:02:23.17,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k19}u{\k20}shi{\k64}ro{\k41}ga{\k43}mi {\k18}hi{\k44}ka{\k20}re{\k20}te {\k65}mo
+Dialogue: 0,0:02:22.49,0:02:29.12,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k82}fu{\k79}ri{\k66}mu{\k42}i{\k40}te {\k42}a{\k21}ge{\kf181}nai
+Dialogue: 0,0:02:28.51,0:02:32.25,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k21}i{\k19}za {\k44}ka{\k22}ta{\k20}ya{\k22}bu{\k20}ri {\k20}DAY {\k22}BY {\k54}DAY
+Dialogue: 0,0:02:31.44,0:02:34.81,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k40}DOU{\k23}B{\k20}LE {\k19}RA{\k42}IN{\k39}BOW {\k44}DREAMS
+Dialogue: 0,0:02:33.88,0:02:38.99,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k47}mi{\k21}ra{\k42}i {\k40}wo {\k41}ka{\k43}ki{\k22}ka{\k40}e{\k41}yo{\k64}u
+Dialogue: 0,0:02:38.11,0:02:45.53,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k42}PE{\k20}N {\k20}de {\k22}na{\k53}zo{\k25}{\k67}re{\k38}ba {\k24}{\k43}ki{\k41}e{\k43}na{\k76}i {\k69}ni{\k49}ji
+Dialogue: 0,0:02:44.69,0:02:48.16,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k49}DOU{\k22}B{\k19}LE {\k22}RA{\k42}IN{\k40}BOW {\k43}DREAMS
+Dialogue: 0,0:02:47.27,0:02:53.22,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k58}des{\k43}san {\k45}no{\k39}chi {\k44}san{\k20}zan {\k43}no{\k41}chi {\k42}ji{\k22}ga {\k19}ji{\k69}san
+Dialogue: 0,0:02:52.45,0:02:57.19,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ki{\k20}no{\k17}u {\k46}ni {\k40}wa {\k44}ka{\k37}e{\k42}re{\k25}na{\k69}i
+Dialogue: 0,0:02:56.43,0:02:59.86,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k21}su{\k20}su{\k19}mi{\k23}ma{\k23}sho{\kf127}u
+Dialogue: 0,0:02:57.89,0:03:03.32,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k24}do{\k20}n{\k40}na {\k42}i{\k34}ro {\k28}ma{\k37}ze{\k46}re{\kf162}ba
+Dialogue: 0,0:03:01.22,0:03:06.97,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k43}ko{\k42}to{\k42}ba {\k40}wo {\k21}e{\k41}ra{\k43}be{\kf193}ba
+Dialogue: 0,0:03:04.58,0:03:11.16,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k41}so{\k37}no {\k39}mu{\k49}ne {\k40}ni {\k42}sa{\k41}se{\k91}ru {\k14}{\k20}no {\k21}da{\kf113}rou
+Dialogue: 0,0:03:11.03,0:03:15.42,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k19}mu{\k21}sho{\k42}ku {\k22}to{\k18}u{\k42}mei {\k22}ni {\k18}wa {\k46}na{\k20}re{\k22}na{\k37}i
+Dialogue: 0,0:03:14.32,0:03:18.86,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k25}mu{\k19}do{\k37}ku {\k25}no {\k21}do{\k35}ku {\k28}na{\k20}do {\k42}i{\k23}ra{\k21}na{\k48}i
+Dialogue: 0,0:03:17.48,0:03:19.89,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k31}a{\k31}kai {\k21}ku{\k48}tsu
+Dialogue: 0,0:03:19.16,0:03:23.27,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k32}ha{\k29}i{\k21}te {\k30}shi{\k30}ma{\k23}t{\k61}tan{\k21}de{\k54}shou
+Dialogue: 0,0:03:22.45,0:03:27.65,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k45}ya{\k21}ri {\k42}tsu{\k39}zu{\k43}ke{\k20}ma{\kf200}shou
+Dialogue: 0,0:03:39.77,0:03:43.16,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k41}DOU{\k20}B{\k22}LE {\k19}RA{\k44}IN{\k39}BOW {\k44}DREAMS
+Dialogue: 0,0:03:42.24,0:03:47.33,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k42}wa{\k22}ta{\k41}shi{\k44}ta{\k41}chi {\k40}ka{\k24}ga{\k39}ya{\k42}ko{\k64}u
+Dialogue: 0,0:03:46.45,0:03:50.44,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k40}a{\k22}za{\k20}ya{\k22}ka {\k56}na {\k26}{\k63}CO{\k40}LOR
+Dialogue: 0,0:03:49.55,0:03:54.03,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k42}ki{\k41}so{\k43}u {\k82}you {\k57}ni {\k48}mot{\k25}to
+Dialogue: 0,0:03:53.06,0:03:56.58,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k45}DOU{\k21}B{\k20}LE {\k21}RA{\k44}IN{\k40}BOW {\k51}DREAMS
+Dialogue: 0,0:03:55.60,0:04:01.50,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k62}sou{\k43}dai {\k42}de {\k40}hou{\k42}gai {\k21}de {\k42}kan{\k41}nou{\k42}tek’ {\k21}cho{\k21}u{\k63}sen
+Dialogue: 0,0:04:00.81,0:04:04.66,Eriri,,0,0,0,fx,{\k90\fad(300,200)}{\rEriri Symbol\fs30}♦{\r\fs\4a&HFF&} {\k21}te {\k21}wo {\k19}tsu{\k43}na{\k42}i{\kf129}de
+Dialogue: 0,0:04:04.14,0:04:08.94,Utaha,,0,0,0,fx,{\k90\fad(300,200)}{\rUtaha Symbol\fs30}●{\r\fs\4a&HFF&} {\k21}a{\k20}no {\k23}so{\k41}ra {\k39}no {\k43}mu{\k41}kou{\k40}ga{\k25}wa {\k77}he
+Dialogue: 0,0:04:08.10,0:04:11.49,Default - Group,,0,0,0,fx,{\k90\fad(300,200)}{\k23}a{\k15}ru{\k25}ki{\k18}de {\k24}so{\kf124}u
