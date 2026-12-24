@@ -1,0 +1,51 @@
+﻿[Script Info]
+Title: Luna Haruna - Stella Breeze - TV broadcast
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: Kylian
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H006F72F0,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:16.07,0:00:18.96,Default,,0,0,0,karaoke,{\k21}ku{\k21}ri{\k22}ka{\k20}e{\k19}shi {\k18}no {\k43}ma{\k20}i{\k43}ni{\k38}chi {\k24}ni
+Comment: 0,0:00:19.33,0:00:22.17,Default,,0,0,0,karaoke,{\k20}PAL{\k20}L{\k21}E{\k20}T {\k21}de {\k19}i{\k30}ro {\k32}wo {\k40}ta{\k21}shi{\k19}te{\k21}ku
+Comment: 0,0:00:22.55,0:00:27.77,Default,,0,0,0,karaoke,{\k23}so{\k40}yo{\k44}ka{\k38}ze {\k54}ga {\k27}{\k18}fu{\k21}ki{\k20}nu{\k41}ke{\k21}te{\k41}ku {\k21}yo{\k19}u {\k94}ni
+Comment: 0,0:00:29.04,0:00:34.14,Default,,0,0,0,karaoke,{\k26}ki{\k15}t{\k22}to {\k19}a{\k23}no {\k19}hi {\k41}de{\k21}a{\k40}e{\k21}ta {\k17}{\k21}ko{\k40}no {\k21}ki{\k39}se{\k44}ki {\k81}ga
+Comment: 0,0:00:34.56,0:00:40.73,Default,,0,0,0,karaoke,{\k16}wa{\k20}ta{\k19}shi {\k43}no {\k21}a{\k59}shi{\k42}ta {\k47}wo {\k34}{\k41}te{\k21}ra{\k81}shi{\k21}da{\kf152}su
+Comment: 0,0:00:41.62,0:00:44.35,Default,,0,0,0,karaoke,{\k39}to{\k24}ma{\k37}do{\k22}u {\k20}shu{\k18}n{\k66}ka{\k20}n {\k27}mo
+Comment: 0,0:00:44.47,0:00:50.37,Default,,0,0,0,karaoke,{\k22}da{\k19}re {\k33}ka {\k27}no {\k19}to{\k33}ki{\k31}me{\k19}ki {\k22}ni {\k17}{\k43}na{\k39}ru{\k42}t{\kf224}te
+Comment: 0,0:00:50.77,0:00:53.04,Default,,0,0,0,karaoke,{\k20}shi{\k21}n{\k20}ji{\kf98}te{\k21}ru{\k22}ka{\k25}ra
+Comment: 0,0:00:54.21,0:00:57.20,Default,,0,0,0,karaoke,{\k42}i{\k35}tsu {\k42}mo {\k43}mi{\k21}tsu{\k40}me{\k40}te{\k36}ta
+Comment: 0,0:00:57.45,0:01:00.39,Default,,0,0,0,karaoke,{\k41}a{\k40}no {\k41}so{\k38}ra {\k21}no {\k40}mu{\k41}ko{\k32}u
+Comment: 0,0:01:00.70,0:01:03.90,Default,,0,0,0,karaoke,{\k39}i{\k30}tsu {\k26}da{\k25}t{\k42}te {\k20}{\k16}yu{\k35}me{\k29}mi{\k21}te{\k37}ta
+Comment: 0,0:01:04.14,0:01:06.83,Default,,0,0,0,karaoke,{\k21}ke{\k37}shi{\k41}ki {\k41}ga {\k20}ma{\k41}t{\k21}te{\k18}ru {\k29}no
+Comment: 0,0:01:07.17,0:01:10.10,Default,,0,0,0,karaoke,{\k40}ma{\k39}do {\k41}wo {\k39}a{\k25}ke{\k36}ru {\k23}yo{\k17}u {\k33}ni
+Comment: 0,0:01:10.38,0:01:15.63,Default,,0,0,0,karaoke,{\k44}ko{\k41}ko{\k38}ro {\k43}wo {\k21}hi{\k40}ra{\k41}i{\k39}te {\k43}ki{\k35}mi {\k21}no {\k23}ko{\k22}to {\k74}wo
+Comment: 0,0:01:15.88,0:01:20.03,Default,,0,0,0,karaoke,{\k21}mo{\k21}t{\kf99}to {\k20}{\k22}mo{\k22}t{\k58}to {\k21}shi{\k41}ri{\k20}ta{\k21}i {\k49}na
+Comment: 0,0:01:20.36,0:01:28.96,Default,,0,0,0,karaoke,{\k20}da{\k32}re {\k29}yo{\k19}ri {\kf188}mo {\k35}{\k20}to{\k42}na{\k39}ri {\kf114}ni {\k29}{\k41}i{\k20}ru{\k21}ka{\kf211}ra
+Dialogue: 0,0:00:15.17,0:00:19.16,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ku{\k21}ri{\k22}ka{\k20}e{\k19}shi {\k18}no {\k43}ma{\k20}i{\k43}ni{\k38}chi {\k24}ni
+Dialogue: 0,0:00:18.43,0:00:22.37,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}PAL{\k20}L{\k21}E{\k20}T {\k21}de {\k19}i{\k30}ro {\k32}wo {\k40}ta{\k21}shi{\k19}te{\k21}ku
+Dialogue: 0,0:00:21.65,0:00:27.97,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}so{\k40}yo{\k44}ka{\k38}ze {\k54}ga {\k27}{\k18}fu{\k21}ki{\k20}nu{\k41}ke{\k21}te{\k41}ku {\k21}yo{\k19}u {\k94}ni
+Dialogue: 0,0:00:28.14,0:00:34.34,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k26}ki{\k15}t{\k22}to {\k19}a{\k23}no {\k19}hi {\k41}de{\k21}a{\k40}e{\k21}ta {\k17}{\k21}ko{\k40}no {\k21}ki{\k39}se{\k44}ki {\k81}ga
+Dialogue: 0,0:00:33.66,0:00:40.93,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k16}wa{\k20}ta{\k19}shi {\k43}no {\k21}a{\k59}shi{\k42}ta {\k47}wo {\k34}{\k41}te{\k21}ra{\k81}shi{\k21}da{\kf152}su
+Dialogue: 0,0:00:40.72,0:00:44.55,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k39}to{\k24}ma{\k37}do{\k22}u {\k20}shu{\k18}n{\k66}ka{\k20}n {\k27}mo
+Dialogue: 0,0:00:43.57,0:00:50.57,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}da{\k19}re {\k33}ka {\k27}no {\k19}to{\k33}ki{\k31}me{\k19}ki {\k22}ni {\k17}{\k43}na{\k39}ru{\k42}t{\kf224}te
+Dialogue: 0,0:00:49.87,0:00:53.24,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}shi{\k21}n{\k20}ji{\kf98}te{\k21}ru{\k22}ka{\k25}ra
+Dialogue: 0,0:00:53.31,0:00:57.40,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k42}i{\k35}tsu {\k42}mo {\k43}mi{\k21}tsu{\k40}me{\k40}te{\k36}ta
+Dialogue: 0,0:00:56.55,0:01:00.59,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}a{\k40}no {\k41}so{\k38}ra {\k21}no {\k40}mu{\k41}ko{\k32}u
+Dialogue: 0,0:00:59.80,0:01:04.10,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k39}i{\k30}tsu {\k26}da{\k25}t{\k42}te {\k20}{\k16}yu{\k35}me{\k29}mi{\k21}te{\k37}ta
+Dialogue: 0,0:01:03.24,0:01:07.03,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ke{\k37}shi{\k41}ki {\k41}ga {\k20}ma{\k41}t{\k21}te{\k18}ru {\k29}no
+Dialogue: 0,0:01:06.27,0:01:10.30,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k40}ma{\k39}do {\k41}wo {\k39}a{\k25}ke{\k36}ru {\k23}yo{\k17}u {\k33}ni
+Dialogue: 0,0:01:09.48,0:01:15.83,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k44}ko{\k41}ko{\k38}ro {\k43}wo {\k21}hi{\k40}ra{\k41}i{\k39}te {\k43}ki{\k35}mi {\k21}no {\k23}ko{\k22}to {\k74}wo
+Dialogue: 0,0:01:14.98,0:01:20.23,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}mo{\k21}t{\kf99}to {\k20}{\k22}mo{\k22}t{\k58}to {\k21}shi{\k41}ri{\k20}ta{\k21}i {\k49}na
+Dialogue: 0,0:01:19.46,0:01:29.16,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}da{\k32}re {\k29}yo{\k19}ri {\kf188}mo {\k35}{\k20}to{\k42}na{\k39}ri {\kf114}ni {\k29}{\k41}i{\k20}ru{\k21}ka{\kf211}ra
