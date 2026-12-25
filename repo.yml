@@ -37,6 +37,14 @@ rules:
         - 'authors'
       requiredTagTypesGroup:
         - ['singers', 'singergroups', 'series']
+      tagCountLimits:
+        - label: Too many tags of type AI # optional, this will be shown in the error for the user
+          max: 2
+          tags:
+            - ec5fee75-71fb-45b4-9772-2ca374b4b600
+            - ec6fee75-71fb-45b4-9772-2ca374b4b600
+            - ec7fee75-71fb-45b4-9772-2ca374b4b600
+            - ec8fee75-71fb-45b4-9772-2ca374b4b600
   videoFile:
     containers:
       mandatory: true
