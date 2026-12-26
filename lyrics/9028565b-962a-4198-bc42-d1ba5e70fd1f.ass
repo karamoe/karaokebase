@@ -1,0 +1,183 @@
+﻿[Script Info]
+Title: Houraira
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: Spotty Len
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:09.51,0:00:12.37,Sample KM [Up],,0,0,0,karaoke,{\k39}o{\k40}tsu{\k15}ki{\k30}sa{\k15}ma {\k23}wo {\k58}mi{\k20}a{\k46}ge
+Comment: 0,0:00:12.68,0:00:15.82,Sample KM [Up],,0,0,0,karaoke,{\k39}te {\k23}wo {\k37}ni{\k18}gi{\k20}ri{\k41}shi{\k21}me{\k20}te{\k19}mi{\k17}ma{\k22}shi{\k37}ta
+Comment: 0,0:00:15.82,0:00:18.59,Sample KM [Up],,0,0,0,karaoke,{\k41}fu{\k43}ta{\k21}ri {\k19}no {\k22}de{\k16}a{\k59}i {\k15}wa {\k41}sou!
+Comment: 0,0:00:18.79,0:00:21.77,Sample KM [Up],,0,0,0,karaoke,{\k22}ki{\k55}se{\k43}ki {\k40}mi{\k40}tai {\k18}na {\k23}mo{\k57}no!
+Comment: 0,0:00:21.95,0:00:24.35,Sample KM [Up],,0,0,0,karaoke,{\k22}fu{\kf138}an{\k80}na
+Comment: 0,0:00:25.11,0:00:27.49,Sample KM [Up],,0,0,0,karaoke,{\k21}ko{\kf137}to {\k80}wa
+Comment: 0,0:00:28.48,0:00:30.83,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k19}rai{\k20}ra{\k19}ra{\k20}ra{\k21}ra {\k19}Hou{\k20}rai{\k19}ra{\k19}ra{\k19}ra{\k20}ra
+Comment: 0,0:00:30.83,0:00:34.84,Sample KM [Up],,0,0,0,karaoke,{\k21}Hou{\k19}rai{\k20}ra{\k20}ra {\k59}nan {\k40}mo {\k20}na{\k20}i {\k20}ka{\kf162}ra!
+Comment: 0,0:00:35.58,0:00:38.69,Sample KM [Up],,0,0,0,karaoke,{\k41}a{\k39}na{\k59}ta {\k19}do{\k39}u {\k19}de{\k20}su {\k75}ka?
+Comment: 0,0:00:39.11,0:00:41.96,Sample KM [Up],,0,0,0,karaoke,{\k23}ko{\k20}i {\k61}wo {\k15}shi{\k41}te{\k17}ma{\k23}su {\k85}ka?
+Comment: 0,0:00:42.27,0:00:45.25,Sample KM [Up],,0,0,0,karaoke,{\k21}tsu{\k21}ki{\k58}at{\k19}te{\k22}ku{\k18}re{\k21}ta{\k20}ra {\k19}u{\k11}re{\k14}shi{\k14}i {\k20}de{\k20}su
+Comment: 0,0:00:45.42,0:00:48.32,Sample KM [Up],,0,0,0,karaoke,{\k22}tsu{\k22}ki {\k58}des'! {\k16}su{\k39}ki {\k24}na{\k20}n {\k89}des'!
+Comment: 0,0:00:48.61,0:00:51.30,Sample KM [Up],,0,0,0,karaoke,{\k19}a{\k21}na{\k59}ta {\k18}do{\k41}u {\k20}de{\k19}su {\k72}ka?
+Comment: 0,0:00:51.76,0:00:54.60,Sample KM [Up],,0,0,0,karaoke,{\k21}a{\k19}i {\k60}wa {\k20}a{\k38}ri{\k21}ma{\k18}su {\k87}ka?
+Comment: 0,0:00:54.88,0:00:58.04,Sample KM [Up],,0,0,0,karaoke,{\k24}ta{\k21}ma {\k59}ni {\k17}wa {\k22}shi{\k20}p{\k19}pa{\k14}i {\k23}shi{\k12}te {\k15}mo {\k11}i{\k22}i {\k37}sa
+Comment: 0,0:00:58.04,0:01:01.41,Sample KM [Up],,0,0,0,karaoke,{\k19}a{\k25}ra{\k59}ra? {\k19}I {\k39}LOVE {\k21}Hou{\k20}rai{\kf135}ra!
+Comment: 0,0:01:01.57,0:01:03.22,Sample KM [Up],,0,0,0,karaoke,{\k31}wa{\k35}ta{\k20}shi {\k79}ni
+Comment: 0,0:01:03.22,0:01:04.80,Sample KM [Choir],,0,0,0,karaoke,{\k41}Hou{\k38}rai! {\k39}Hou{\k40}rai!
+Comment: 0,0:01:04.80,0:01:07.05,Sample KM [Up],,0,0,0,karaoke,{\k27}ma{\k40}ka{\k12}se{\kf146}te
+Comment: 0,0:01:06.37,0:01:07.96,Sample KM [Choir],,0,0,0,karaoke,{\k41}Hou{\k39}rai! {\k40}Hou{\k39}rai!
+Comment: 0,0:01:07.96,0:01:10.17,Sample KM [Up],,0,0,0,karaoke,{\k27}ko{\k39}mat{\k15}ta{\kf140}ra
+Comment: 0,0:01:09.54,0:01:11.12,Sample KM [Choir],,0,0,0,karaoke,{\k28}Hou{\k51}rai! {\k40}Hou{\k39}rai!
+Comment: 0,0:01:11.12,0:01:13.73,Sample KM [Up],,0,0,0,karaoke,{\k41}Hou{\k38}rai{\kf182}ra
+Comment: 0,0:01:12.69,0:01:14.23,Sample KM [Choir],,0,0,0,karaoke,{\k42}Hou{\k39}rai{\k73}ra
+Comment: 0,0:01:14.23,0:01:15.84,Sample KM [Up],,0,0,0,karaoke,{\k28}ko{\k13}shi {\k21}fut{\k20}te {\k24}ko{\k14}shi {\k22}fut{\k19}te
+Comment: 0,0:01:15.84,0:01:17.39,Sample KM [Up],,0,0,0,karaoke,{\k21}a{\k12}i {\k23}wo {\k23}tsu{\k22}ta{\k19}e{\k17}ma{\k18}shou
+Comment: 0,0:01:17.39,0:01:18.99,Sample KM [Up],,0,0,0,karaoke,{\k28}u{\k15}de {\k19}fut{\k20}te {\k21}u{\k18}de {\k20}fut{\k19}te
+Comment: 0,0:01:18.99,0:01:20.40,Sample KM [Up],,0,0,0,karaoke,{\k40}Ei{\k38}rin! {\k36}Ei{\k27}rin!
+Comment: 0,0:01:20.56,0:01:22.17,Sample KM [Up],,0,0,0,karaoke,{\k22}ko{\k17}e {\k24}dash'{\k18}te {\k24}ko{\k16}e {\k18}dash'{\k22}te
+Comment: 0,0:01:22.17,0:01:23.73,Sample KM [Up],,0,0,0,karaoke,{\k28}a{\k10}i {\k20}wo {\k18}sa{\k25}ke{\k11}bi{\k22}ma{\k22}shou
+Comment: 0,0:01:23.73,0:01:25.32,Sample KM [Up],,0,0,0,karaoke,{\k28}u{\k12}de {\k18}fut{\k19}te {\k23}u{\k20}de {\k18}fut{\k21}te
+Comment: 0,0:01:25.32,0:01:26.90,Sample KM [Up],,0,0,0,karaoke,{\k39}Ei{\kf119}rin!!
+Comment: 0,0:01:26.90,0:01:29.71,Sample KM [Up],,0,0,0,karaoke,{\k39}o{\k39}tsu{\k15}ki{\k26}sa{\k18}ma {\k22}ga {\k57}mi{\k30}te{\k35}ru
+Comment: 0,0:01:30.05,0:01:33.21,Sample KM [Up],,0,0,0,karaoke,{\k41}wa{\k19}ru{\k39}i {\k19}ko{\k21}to {\k40}wa {\k17}shi{\k22}cha {\k20}da{\k19}me {\k20}de{\k39}su
+Comment: 0,0:01:33.21,0:01:35.99,Sample KM [Up],,0,0,0,karaoke,{\k38}o{\k42}te{\k20}n{\k15}tou{\k24}sa{\k20}ma {\k61}mo {\k17}ho{\k41}ra
+Comment: 0,0:01:35.68,0:01:36.44,Sample KM [Choir],,0,0,0,karaoke,{\k21}Hou{\k55}rai
+Comment: 0,0:01:36.18,0:01:39.07,Sample KM [Up],,0,0,0,karaoke,{\k21}Gen{\k58}sou{\k40}kyou {\k37}ni {\k41}SU{\k20}N {\k21}SU{\k51}N
+Comment: 0,0:01:38.65,0:01:39.38,Sample KM [Choir],,0,0,0,karaoke,{\k42}ZUN {\k31}ZUN
+Comment: 0,0:01:39.38,0:01:41.61,Sample KM [Up],,0,0,0,karaoke,{\k14}fu{\kf139}an{\k70}na
+Comment: 0,0:01:42.49,0:01:44.72,Sample KM [Up],,0,0,0,karaoke,{\k22}to{\kf137}ki {\k64}mo
+Comment: 0,0:01:45.82,0:01:48.20,Sample KM [Up],,0,0,0,karaoke,{\k21}Hou{\k19}rai{\k21}ra{\k20}ra{\k17}ra{\k23}ra {\k19}Hou{\k20}rai{\k19}ra{\k20}ra{\k19}ra{\k20}ra
+Comment: 0,0:01:48.20,0:01:52.22,Sample KM [Up],,0,0,0,karaoke,{\k21}Hou{\k17}rai{\k23}ra{\k20}ra {\k59}nan{\k39}te {\k16}ko{\k25}to {\k19}na{\kf163}i!
+Comment: 0,0:01:52.93,0:01:55.91,Sample KM [Up],,0,0,0,karaoke,{\k43}a{\k36}na{\k60}ta {\k21}do{\k41}u {\k14}de{\k22}su {\k61}ka?
+Comment: 0,0:01:56.48,0:01:59.17,Sample KM [Up],,0,0,0,karaoke,{\k23}ka{\k20}ga{\k59}ya{\k17}i{\k42}te{\k18}ma{\k19}su {\k71}ka?
+Comment: 0,0:01:59.65,0:02:02.77,Sample KM [Up],,0,0,0,karaoke,{\k22}mi{\k19}n{\k59}na {\k18}ni {\k21}a{\k18}e{\k22}ta{\k18}ra {\k20}shi{\k7}a{\k14}wa{\k20}se {\k22}de{\k32}su
+Comment: 0,0:02:02.88,0:02:05.57,Sample KM [Up],,0,0,0,karaoke,{\k14}ta{\k21}i{\k58}you! {\k19}a{\k38}i{\k21}ta{\k21}i {\k77}you!
+Comment: 0,0:02:05.94,0:02:08.55,Sample KM [Up],,0,0,0,karaoke,{\k23}a{\k21}na{\k59}ta {\k20}do{\k38}u {\k16}de{\k24}su {\k60}ka?
+Comment: 0,0:02:09.13,0:02:11.69,Sample KM [Up],,0,0,0,karaoke,{\k21}yu{\k18}me {\k60}wa {\k20}mi{\k38}te{\k16}ma{\k25}su {\k58}ka?
+Comment: 0,0:02:12.27,0:02:15.36,Sample KM [Up],,0,0,0,karaoke,{\k23}jyu{\k19}u {\k59}nen {\k18}ni{\k21}jyu{\k20}u {\k20}ne{\k18}n {\k39}san{\k22}jyu{\k20}u {\k30}nen
+Comment: 0,0:02:15.36,0:02:18.51,Sample KM [Up],,0,0,0,karaoke,{\k33}se{\k17}n{\k57}nen! {\k19}a{\k42}ki{\k18}ra{\k20}me{\k109}nai!
+Comment: 0,0:02:44.34,0:02:47.42,Sample KM [Up],,0,0,0,karaoke,{\k15}Hou{\k18}rai{\k17}ra{\k21}ra{\k21}ra{\k19}ra {\k20}Hou{\k20}rai{\k19}ra{\k21}ra{\k20}ra{\k19}ra {\k17}Hou{\k20}rai{\k41}ra
+Comment: 0,0:02:47.42,0:02:50.58,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Comment: 0,0:02:50.58,0:02:53.74,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k22}ra{\k19}ra {\k19}Hou{\k21}rai{\k19}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k20}rai{\k39}ra
+Comment: 0,0:02:53.74,0:02:56.90,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k21}rai{\k17}ra{\k20}ra{\k21}ra{\k20}ra {\k19}Hou{\k20}rai{\k20}ra{\k21}ra{\k18}ra{\k18}ra {\k22}Hou{\k18}rai{\k41}ra
+Comment: 0,0:02:56.90,0:03:00.07,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k21}ra{\k20}ra {\k19}Hou{\k21}rai{\k19}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k20}rai{\k40}ra
+Comment: 0,0:03:00.07,0:03:03.22,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k20}rai{\k18}ra{\k22}ra{\k17}ra{\k22}ra {\k19}Hou{\k20}rai{\k20}ra{\k21}ra{\k18}ra{\k20}ra {\k20}Hou{\k18}rai{\k40}ra
+Comment: 0,0:03:03.22,0:03:06.38,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Comment: 0,0:03:06.38,0:03:09.56,Sample KM [Up],,0,0,0,karaoke,{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Comment: 0,0:03:14.27,0:03:17.16,Sample KM [Up],,0,0,0,karaoke,{\k42}o{\k36}tsu{\k17}ki{\k23}sa{\k21}ma {\k20}no {\k60}u{\k21}ra {\k49}ni
+Comment: 0,0:03:17.41,0:03:20.60,Sample KM [Up],,0,0,0,karaoke,{\k35}u{\k29}sa{\k35}gi {\k22}ta{\k21}chi {\k37}ka{\k21}ku{\k19}re{\k22}te{\k15}ma{\k23}shi{\k40}ta
+Comment: 0,0:03:20.60,0:03:23.35,Sample KM [Up],,0,0,0,karaoke,{\k38}ho{\k40}ra {\k20}ko{\k20}wa{\k20}ga{\k22}ra{\k34}na{\k20}ku{\k21}te {\k40}ii
+Comment: 0,0:03:23.56,0:03:26.53,Sample KM [Up],,0,0,0,karaoke,{\k19}is{\k62}shou {\k39}ni {\k37}o{\k40}do{\k19}ri{\k21}ma{\k60}shou
+Comment: 0,0:03:26.70,0:03:28.95,Sample KM [Up],,0,0,0,karaoke,{\k23}fu{\kf138}an {\k64}mo
+Comment: 0,0:03:29.86,0:03:32.15,Sample KM [Up],,0,0,0,karaoke,{\k21}ki{\kf138}tai {\k70}mo
+Comment: 0,0:03:33.20,0:03:35.56,Sample KM [Up],,0,0,0,karaoke,{\k21}Hou{\k19}rai{\k21}ra{\k20}ra{\k20}ra{\k20}ra {\k19}Hou{\k20}rai{\k19}ra{\k20}ra{\k19}ra{\k18}ra
+Comment: 0,0:03:35.56,0:03:39.53,Sample KM [Up],,0,0,0,karaoke,{\k23}Hou{\k18}rai{\k21}ra{\k26}ra {\k52}nan{\k39}te {\k23}mo {\k17}i{\k23}i {\kf155}yo!
+Comment: 0,0:03:40.32,0:03:43.27,Sample KM [Up],,0,0,0,karaoke,{\k42}a{\k37}na{\k59}ta {\k20}do{\k41}u {\k15}de{\k23}su {\k58}ka?
+Comment: 0,0:03:43.86,0:03:46.63,Sample KM [Up],,0,0,0,karaoke,{\k21}ku{\k21}i {\k59}wa {\k15}na{\k44}i {\k15}de{\k23}su {\k79}ka?
+Comment: 0,0:03:47.04,0:03:50.09,Sample KM [Up],,0,0,0,karaoke,{\k19}a{\k23}ta{\k56}t{\k22}te {\k17}ku{\k21}da{\k19}ke{\k20}te {\k20}wa{\k12}ra{\k9}i{\k18}ba{\k22}na{\k27}shi
+Comment: 0,0:03:50.18,0:03:53.04,Sample KM [Up],,0,0,0,karaoke,{\k21}ko{\k19}u{\k59}kai, {\k25}da{\k36}i {\k19}ko{\k20}u{\k87}kai
+Comment: 0,0:03:53.35,0:03:55.78,Sample KM [Up],,0,0,0,karaoke,{\k20}a{\k19}na{\k58}ta {\k22}do{\k40}u {\k15}de{\k23}su {\k46}ka?
+Comment: 0,0:03:56.50,0:03:58.98,Sample KM [Up],,0,0,0,karaoke,{\k20}ma{\k20}e {\k59}wo {\k20}mu{\k18}i{\k22}te {\k15}ma{\k23}su {\k51}ka?
+Comment: 0,0:03:59.76,0:04:02.76,Sample KM [Up],,0,0,0,karaoke,{\k10}ma{\k25}e {\k39}mu{\k15}i{\k26}te {\k11}u{\k22}e {\k12}mu{\k8}i{\k16}te {\k16}su{\k15}su{\k13}n{\k19}de {\k19}yu{\k34}ke
+Comment: 0,0:04:02.76,0:04:06.44,Sample KM [Up],,0,0,0,karaoke,{\k31}WE{\k13}I {\k58}WEI! {\k23}ta{\k17}no{\k21}shi{\k22}ku {\k18}na{\kf165}re
+Comment: 0,0:04:07.11,0:04:10.30,Sample KM [Up],,0,0,0,karaoke,{\k43}Hou{\k41}rai{\k59}rai {\k20}Hou{\k37}rai{\k23}ra{\k20}ra{\k76}rai
+Comment: 0,0:04:10.69,0:04:13.38,Sample KM [Up],,0,0,0,karaoke,{\k21}ko{\k21}i {\k58}wo {\k21}shi{\k39}te{\k20}ma{\k21}su {\k68}ka?
+Comment: 0,0:04:13.84,0:04:17.02,Sample KM [Up],,0,0,0,karaoke,{\k23}de{\k29}a{\k50}t{\k20}te {\k19}go {\k20}byo{\k20}u {\k21}de {\k21}Hou{\k22}rai{\k15}ra{\k17}i{\k41}ra
+Comment: 0,0:04:17.02,0:04:19.93,Sample KM [Up],,0,0,0,karaoke,{\k21}ko{\k20}no {\k57}hi{\k22}to {\k40}ga {\k19}i{\k20}i {\k92}des'!
+Comment: 0,0:04:20.18,0:04:22.81,Sample KM [Up],,0,0,0,karaoke,{\k21}Hou{\k21}rai{\k57}rai {\k22}Hou{\k38}rai{\k20}ra{\k20}ra{\k64}rai
+Comment: 0,0:04:23.35,0:04:26.16,Sample KM [Up],,0,0,0,karaoke,{\k19}a{\k20}i {\k60}wa {\k23}a{\k34}ri{\k21}ma{\k20}su {\k84}ka?
+Comment: 0,0:04:26.55,0:04:29.66,Sample KM [Up],,0,0,0,karaoke,{\k16}ma{\k23}go{\k55}ko{\k20}ro {\k40}ko{\k20}me{\k18}te {\k22}Hou{\k20}rai{\k38}rai{\k39}ra
+Comment: 0,0:04:29.66,0:04:32.48,Sample KM [Up],,0,0,0,karaoke,{\k40}YAY {\k60}YAY! {\k19}e{\k39}i{\k20}e{\k20}n {\k84}ni!!
+Comment: 0,0:04:32.86,0:04:36.53,Sample KM [Up],,0,0,0,karaoke,{\k17}Hou{\k18}rai{\k56}ra {\k21}I {\k37}LOVE {\k25}Hou{\k19}rai{\kf174}ra
+Dialogue: 0,0:00:08.61,0:00:12.57,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}o{\k40}tsu{\k15}ki{\k30}sa{\k15}ma {\k23}wo {\k58}mi{\k20}a{\k46}ge
+Dialogue: 0,0:00:11.78,0:00:16.02,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}te {\k23}wo {\k37}ni{\k18}gi{\k20}ri{\k41}shi{\k21}me{\k20}te{\k19}mi{\k17}ma{\k22}shi{\k37}ta
+Dialogue: 0,0:00:14.92,0:00:18.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}fu{\k43}ta{\k21}ri {\k19}no {\k22}de{\k16}a{\k59}i {\k15}wa {\k41}sou!
+Dialogue: 0,0:00:17.89,0:00:21.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}ki{\k55}se{\k43}ki {\k40}mi{\k40}tai {\k18}na {\k23}mo{\k57}no!
+Dialogue: 0,0:00:21.05,0:00:24.55,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}fu{\kf138}an{\k80}na
+Dialogue: 0,0:00:24.21,0:00:27.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ko{\kf137}to {\k80}wa
+Dialogue: 0,0:00:27.58,0:00:31.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k19}rai{\k20}ra{\k19}ra{\k20}ra{\k21}ra {\k19}Hou{\k20}rai{\k19}ra{\k19}ra{\k19}ra{\k20}ra
+Dialogue: 0,0:00:29.93,0:00:35.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k19}rai{\k20}ra{\k20}ra {\k59}nan {\k40}mo {\k20}na{\k20}i {\k20}ka{\kf162}ra!
+Dialogue: 0,0:00:34.68,0:00:38.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}a{\k39}na{\k59}ta {\k19}do{\k39}u {\k19}de{\k20}su {\k75}ka?
+Dialogue: 0,0:00:38.21,0:00:42.16,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}ko{\k20}i {\k61}wo {\k15}shi{\k41}te{\k17}ma{\k23}su {\k85}ka?
+Dialogue: 0,0:00:41.37,0:00:45.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}tsu{\k21}ki{\k58}at{\k19}te{\k22}ku{\k18}re{\k21}ta{\k20}ra {\k19}u{\k11}re{\k14}shi{\k14}i {\k20}de{\k20}su
+Dialogue: 0,0:00:44.52,0:00:48.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}tsu{\k22}ki {\k58}des'! {\k16}su{\k39}ki {\k24}na{\k20}n {\k89}des'!
+Dialogue: 0,0:00:47.71,0:00:51.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}a{\k21}na{\k59}ta {\k18}do{\k41}u {\k20}de{\k19}su {\k72}ka?
+Dialogue: 0,0:00:50.86,0:00:54.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}a{\k19}i {\k60}wa {\k20}a{\k38}ri{\k21}ma{\k18}su {\k87}ka?
+Dialogue: 0,0:00:53.98,0:00:58.24,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}ta{\k21}ma {\k59}ni {\k17}wa {\k22}shi{\k20}p{\k19}pa{\k14}i {\k23}shi{\k12}te {\k15}mo {\k11}i{\k22}i {\k37}sa
+Dialogue: 0,0:00:57.14,0:01:01.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}a{\k25}ra{\k59}ra? {\k19}I {\k39}LOVE {\k21}Hou{\k20}rai{\kf135}ra!
+Dialogue: 0,0:01:00.67,0:01:03.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k31}wa{\k35}ta{\k20}shi {\k79}ni
+Dialogue: 0,0:01:02.32,0:01:05.00,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k41}Hou{\k38}rai! {\k39}Hou{\k40}rai!
+Dialogue: 0,0:01:03.90,0:01:07.25,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}ma{\k40}ka{\k12}se{\kf146}te
+Dialogue: 0,0:01:05.47,0:01:08.16,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k41}Hou{\k39}rai! {\k40}Hou{\k39}rai!
+Dialogue: 0,0:01:07.06,0:01:10.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}ko{\k39}mat{\k15}ta{\kf140}ra
+Dialogue: 0,0:01:08.64,0:01:11.32,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k28}Hou{\k51}rai! {\k40}Hou{\k39}rai!
+Dialogue: 0,0:01:10.22,0:01:13.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}Hou{\k38}rai{\kf182}ra
+Dialogue: 0,0:01:11.79,0:01:14.43,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k42}Hou{\k39}rai{\k73}ra
+Dialogue: 0,0:01:13.33,0:01:16.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}ko{\k13}shi {\k21}fut{\k20}te {\k24}ko{\k14}shi {\k22}fut{\k19}te
+Dialogue: 0,0:01:14.94,0:01:17.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}a{\k12}i {\k23}wo {\k23}tsu{\k22}ta{\k19}e{\k17}ma{\k18}shou
+Dialogue: 0,0:01:16.49,0:01:19.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}u{\k15}de {\k19}fut{\k20}te {\k21}u{\k18}de {\k20}fut{\k19}te
+Dialogue: 0,0:01:18.09,0:01:20.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k40}Ei{\k38}rin! {\k36}Ei{\k27}rin!
+Dialogue: 0,0:01:19.66,0:01:22.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}ko{\k17}e {\k24}dash'{\k18}te {\k24}ko{\k16}e {\k18}dash'{\k22}te
+Dialogue: 0,0:01:21.27,0:01:23.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}a{\k10}i {\k20}wo {\k18}sa{\k25}ke{\k11}bi{\k22}ma{\k22}shou
+Dialogue: 0,0:01:22.83,0:01:25.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}u{\k12}de {\k18}fut{\k19}te {\k23}u{\k20}de {\k18}fut{\k21}te
+Dialogue: 0,0:01:24.42,0:01:27.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}Ei{\kf119}rin!!
+Dialogue: 0,0:01:26.00,0:01:29.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}o{\k39}tsu{\k15}ki{\k26}sa{\k18}ma {\k22}ga {\k57}mi{\k30}te{\k35}ru
+Dialogue: 0,0:01:29.15,0:01:33.41,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}wa{\k19}ru{\k39}i {\k19}ko{\k21}to {\k40}wa {\k17}shi{\k22}cha {\k20}da{\k19}me {\k20}de{\k39}su
+Dialogue: 0,0:01:32.31,0:01:36.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}o{\k42}te{\k20}n{\k15}tou{\k24}sa{\k20}ma {\k61}mo {\k17}ho{\k41}ra
+Dialogue: 0,0:01:34.78,0:01:36.64,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k55}rai
+Dialogue: 0,0:01:35.28,0:01:39.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Gen{\k58}sou{\k40}kyou {\k37}ni {\k41}SU{\k20}N {\k21}SU{\k51}N
+Dialogue: 0,0:01:37.75,0:01:39.58,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k42}ZUN {\k31}ZUN
+Dialogue: 0,0:01:38.48,0:01:41.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}fu{\kf139}an{\k70}na
+Dialogue: 0,0:01:41.59,0:01:44.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}to{\kf137}ki {\k64}mo
+Dialogue: 0,0:01:44.92,0:01:48.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k19}rai{\k21}ra{\k20}ra{\k17}ra{\k23}ra {\k19}Hou{\k20}rai{\k19}ra{\k20}ra{\k19}ra{\k20}ra
+Dialogue: 0,0:01:47.30,0:01:52.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k17}rai{\k23}ra{\k20}ra {\k59}nan{\k39}te {\k16}ko{\k25}to {\k19}na{\kf163}i!
+Dialogue: 0,0:01:52.03,0:01:56.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}a{\k36}na{\k60}ta {\k21}do{\k41}u {\k14}de{\k22}su {\k61}ka?
+Dialogue: 0,0:01:55.58,0:01:59.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}ka{\k20}ga{\k59}ya{\k17}i{\k42}te{\k18}ma{\k19}su {\k71}ka?
+Dialogue: 0,0:01:58.75,0:02:02.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}mi{\k19}n{\k59}na {\k18}ni {\k21}a{\k18}e{\k22}ta{\k18}ra {\k20}shi{\k7}a{\k14}wa{\k20}se {\k22}de{\k32}su
+Dialogue: 0,0:02:01.98,0:02:05.77,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}ta{\k21}i{\k58}you! {\k19}a{\k38}i{\k21}ta{\k21}i {\k77}you!
+Dialogue: 0,0:02:05.04,0:02:08.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}a{\k21}na{\k59}ta {\k20}do{\k38}u {\k16}de{\k24}su {\k60}ka?
+Dialogue: 0,0:02:08.23,0:02:11.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}yu{\k18}me {\k60}wa {\k20}mi{\k38}te{\k16}ma{\k25}su {\k58}ka?
+Dialogue: 0,0:02:11.37,0:02:15.56,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}jyu{\k19}u {\k59}nen {\k18}ni{\k21}jyu{\k20}u {\k20}ne{\k18}n {\k39}san{\k22}jyu{\k20}u {\k30}nen
+Dialogue: 0,0:02:14.46,0:02:18.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}se{\k17}n{\k57}nen! {\k19}a{\k42}ki{\k18}ra{\k20}me{\k109}nai!
+Dialogue: 0,0:02:43.44,0:02:47.62,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}Hou{\k18}rai{\k17}ra{\k21}ra{\k21}ra{\k19}ra {\k20}Hou{\k20}rai{\k19}ra{\k21}ra{\k20}ra{\k19}ra {\k17}Hou{\k20}rai{\k41}ra
+Dialogue: 0,0:02:46.52,0:02:50.78,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Dialogue: 0,0:02:49.68,0:02:53.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k22}ra{\k19}ra {\k19}Hou{\k21}rai{\k19}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k20}rai{\k39}ra
+Dialogue: 0,0:02:52.84,0:02:57.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k21}rai{\k17}ra{\k20}ra{\k21}ra{\k20}ra {\k19}Hou{\k20}rai{\k20}ra{\k21}ra{\k18}ra{\k18}ra {\k22}Hou{\k18}rai{\k41}ra
+Dialogue: 0,0:02:56.00,0:03:00.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k21}ra{\k20}ra {\k19}Hou{\k21}rai{\k19}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k20}rai{\k40}ra
+Dialogue: 0,0:02:59.17,0:03:03.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k20}rai{\k18}ra{\k22}ra{\k17}ra{\k22}ra {\k19}Hou{\k20}rai{\k20}ra{\k21}ra{\k18}ra{\k20}ra {\k20}Hou{\k18}rai{\k40}ra
+Dialogue: 0,0:03:02.32,0:03:06.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Dialogue: 0,0:03:05.48,0:03:09.76,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Hou{\k17}rai{\k21}ra{\k20}ra{\k19}ra{\k20}ra {\k21}Hou{\k18}rai{\k22}ra{\k19}ra{\k20}ra{\k20}ra {\k20}Hou{\k18}rai{\k41}ra
+Dialogue: 0,0:03:13.37,0:03:17.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k42}o{\k36}tsu{\k17}ki{\k23}sa{\k21}ma {\k20}no {\k60}u{\k21}ra {\k49}ni
+Dialogue: 0,0:03:16.51,0:03:20.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}u{\k29}sa{\k35}gi {\k22}ta{\k21}chi {\k37}ka{\k21}ku{\k19}re{\k22}te{\k15}ma{\k23}shi{\k40}ta
+Dialogue: 0,0:03:19.70,0:03:23.55,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}ho{\k40}ra {\k20}ko{\k20}wa{\k20}ga{\k22}ra{\k34}na{\k20}ku{\k21}te {\k40}ii
+Dialogue: 0,0:03:22.66,0:03:26.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}is{\k62}shou {\k39}ni {\k37}o{\k40}do{\k19}ri{\k21}ma{\k60}shou
+Dialogue: 0,0:03:25.80,0:03:29.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}fu{\kf138}an {\k64}mo
+Dialogue: 0,0:03:28.96,0:03:32.35,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\kf138}tai {\k70}mo
+Dialogue: 0,0:03:32.30,0:03:35.76,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k19}rai{\k21}ra{\k20}ra{\k20}ra{\k20}ra {\k19}Hou{\k20}rai{\k19}ra{\k20}ra{\k19}ra{\k18}ra
+Dialogue: 0,0:03:34.66,0:03:39.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Hou{\k18}rai{\k21}ra{\k26}ra {\k52}nan{\k39}te {\k23}mo {\k17}i{\k23}i {\kf155}yo!
+Dialogue: 0,0:03:39.42,0:03:43.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k42}a{\k37}na{\k59}ta {\k20}do{\k41}u {\k15}de{\k23}su {\k58}ka?
+Dialogue: 0,0:03:42.96,0:03:46.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ku{\k21}i {\k59}wa {\k15}na{\k44}i {\k15}de{\k23}su {\k79}ka?
+Dialogue: 0,0:03:46.14,0:03:50.29,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}a{\k23}ta{\k56}t{\k22}te {\k17}ku{\k21}da{\k19}ke{\k20}te {\k20}wa{\k12}ra{\k9}i{\k18}ba{\k22}na{\k27}shi
+Dialogue: 0,0:03:49.28,0:03:53.24,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ko{\k19}u{\k59}kai, {\k25}da{\k36}i {\k19}ko{\k20}u{\k87}kai
+Dialogue: 0,0:03:52.45,0:03:55.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}a{\k19}na{\k58}ta {\k22}do{\k40}u {\k15}de{\k23}su {\k46}ka?
+Dialogue: 0,0:03:55.60,0:03:59.18,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ma{\k20}e {\k59}wo {\k20}mu{\k18}i{\k22}te {\k15}ma{\k23}su {\k51}ka?
+Dialogue: 0,0:03:58.86,0:04:02.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k10}ma{\k25}e {\k39}mu{\k15}i{\k26}te {\k11}u{\k22}e {\k12}mu{\k8}i{\k16}te {\k16}su{\k15}su{\k13}n{\k19}de {\k19}yu{\k34}ke
+Dialogue: 0,0:04:01.86,0:04:06.64,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k31}WE{\k13}I {\k58}WEI! {\k23}ta{\k17}no{\k21}shi{\k22}ku {\k18}na{\kf165}re
+Dialogue: 0,0:04:06.21,0:04:10.50,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Hou{\k41}rai{\k59}rai {\k20}Hou{\k37}rai{\k23}ra{\k20}ra{\k76}rai
+Dialogue: 0,0:04:09.79,0:04:13.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ko{\k21}i {\k58}wo {\k21}shi{\k39}te{\k20}ma{\k21}su {\k68}ka?
+Dialogue: 0,0:04:12.94,0:04:17.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}de{\k29}a{\k50}t{\k20}te {\k19}go {\k20}byo{\k20}u {\k21}de {\k21}Hou{\k22}rai{\k15}ra{\k17}i{\k41}ra
+Dialogue: 0,0:04:16.12,0:04:20.13,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ko{\k20}no {\k57}hi{\k22}to {\k40}ga {\k19}i{\k20}i {\k92}des'!
+Dialogue: 0,0:04:19.28,0:04:23.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Hou{\k21}rai{\k57}rai {\k22}Hou{\k38}rai{\k20}ra{\k20}ra{\k64}rai
+Dialogue: 0,0:04:22.45,0:04:26.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}a{\k20}i {\k60}wa {\k23}a{\k34}ri{\k21}ma{\k20}su {\k84}ka?
+Dialogue: 0,0:04:25.65,0:04:29.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}ma{\k23}go{\k55}ko{\k20}ro {\k40}ko{\k20}me{\k18}te {\k22}Hou{\k20}rai{\k38}rai{\k39}ra
+Dialogue: 0,0:04:28.76,0:04:32.68,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k40}YAY {\k60}YAY! {\k19}e{\k39}i{\k20}e{\k20}n {\k84}ni!!
+Dialogue: 0,0:04:31.96,0:04:36.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Hou{\k18}rai{\k56}ra {\k21}I {\k37}LOVE {\k25}Hou{\k19}rai{\kf174}ra
