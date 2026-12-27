@@ -1,0 +1,69 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Title: Gary komm Heim
+Original Timing: Kirihum
+LayoutResX: 0
+LayoutResY: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+Style: Default,Arial,24,&H00FFFFFF,&H000088EF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:05.93,0:00:08.48,Default,,0,0,0,karaoke,{\k20}Ga{\k36}ry, {\k21}ich {\k40}weiß, {\k14}es {\k11}war {\k45}falsch {\k21}von {\k47}mir
+Comment: 0,0:00:08.69,0:00:11.86,Default,,0,0,0,karaoke,{\k20}Nun {\k38}sitz {\k13}ich {\k56}ganz {\k25}al{\k57}lei{\k19}ne {\k89}hier
+Comment: 0,0:00:17.08,0:00:20.33,Default,,0,0,0,karaoke,{\k16}Ga{\k24}ry, {\k29}es {\k31}tut {\k22}mir {\k67}leid, {\k17}ich {\k50}war {\k17}ge{\k52}mein
+Comment: 0,0:00:20.44,0:00:23.35,Default,,0,0,0,karaoke,{\k34}Und {\k33}un{\k40}acht{\k34}sam, {\k36}das {\k41}darf {\k31}nicht {\k42}sein
+Comment: 0,0:00:23.57,0:00:25.97,Default,,0,0,0,karaoke,{\k22}Nun {\k29}bist {\k21}du {\k53}weg {\k37}und {\k41}al{\k37}les
+Comment: 0,0:00:25.97,0:00:28.42,Default,,0,0,0,karaoke,{\k31}ist {\k31}so {\k49}leer {\k34}in {\k100}mir
+Comment: 0,0:00:29.69,0:00:32.24,Default,,0,0,0,karaoke,{\k28}Dein {\k26}Mi{\k59}au{\k30}en {\k31}war {\k35}für {\k46}mich
+Comment: 0,0:00:32.24,0:00:34.51,Default,,0,0,0,karaoke,{\k24}die {\k42}schön{\k47}ste {\k16}Me{\k18}lo{\k80}die
+Comment: 0,0:00:35.19,0:00:36.73,Default,,0,0,0,karaoke,{\k32}Komm {\k51}Heim, {\k17}denn {\k54}ich
+Comment: 0,0:00:36.73,0:00:40.04,Default,,0,0,0,karaoke,{\k23}ver{\k52}miss {\k32}dich {\k39}so, {\k25}Ga{\k160}ry
+Comment: 0,0:00:40.01,0:00:42.31,Sample KM [Choir],,0,0,0,karaoke,{\k46}Ga{\k31}ry {\k34}komm {\k119}heim
+Comment: 0,0:00:44.50,0:00:45.76,Default,,0,0,0,karaoke,{\k20}Ga{\k17}ry, {\k30}kannst {\k10}du {\k49}mir
+Comment: 0,0:00:45.76,0:00:47.10,Default,,0,0,0,karaoke,{\k25}denn {\k30}nicht {\k18}ver{\k61}zeih'n?
+Comment: 0,0:00:47.27,0:00:50.34,Default,,0,0,0,karaoke,{\k18}Ich {\k40}fleh {\k23}dich {\k48}an: {\k18}lass {\k26}mich {\k32}nicht {\k32}al{\k70}lein
+Comment: 0,0:00:56.18,0:00:57.43,Default,,0,0,0,karaoke,{\k21}Du {\k39}warst {\k23}mein {\k42}Freund,
+Comment: 0,0:00:57.43,0:00:58.92,Default,,0,0,0,karaoke,{\k28}mein {\k28}gan{\k40}zes {\k53}Glück
+Comment: 0,0:00:58.98,0:01:03.42,Default,,0,0,0,karaoke,{\k16}Bit{\k13}te {\k38}komm {\k36}zu{\k40}rück, {\k24}du {\k55}weißt {\k37}doch, {\k35}du {\k31}ge{\k45}hörst {\k18}zu {\k56}mir
+Comment: 0,0:01:03.48,0:01:04.82,Default,,0,0,0,karaoke,{\k33}Es {\k37}tut {\k25}mir {\k39}Leid,
+Comment: 0,0:01:04.82,0:01:07.17,Default,,0,0,0,karaoke,{\k36}be{\k44}grab {\k39}doch {\k22}dei{\k23}nen {\k71}Groll
+Comment: 0,0:01:07.46,0:01:10.42,Default,,0,0,0,karaoke,{\k31}Denn {\k30}nun {\k58}schlägt {\k23}mein {\k44}Herz {\k35}ganz {\k37}trau{\k38}rig
+Comment: 0,0:01:10.50,0:01:13.02,Default,,0,0,0,karaoke,{\k28}Wie {\k45}ein {\k28}Me{\k26}tro{\k31}nom {\k27}in {\k67}Moll
+Comment: 0,0:01:13.86,0:01:18.99,Default,,0,0,0,karaoke,{\k31}Ich {\k39}wid{\k39}me {\k35}dir {\k33}die{\k41}ses {\k38}Ge{\k34}dicht, {\k26}lei{\k15}der {\k36}hat {\k24}es {\k28}kei{\k23}nen {\k71}Reim
+Comment: 0,0:01:21.59,0:01:24.45,Default,,0,0,0,karaoke,{\k46}Ga{\k26}ry {\k32}komm {\k182}heim!
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,karaoke,
+Dialogue: 0,0:00:05.03,0:00:08.68,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Ga{\k36}ry, {\k21}ich {\k40}weiß, {\k14}es {\k11}war {\k45}falsch {\k21}von {\k47}mir
+Dialogue: 0,0:00:07.79,0:00:12.06,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Nun {\k38}sitz {\k13}ich {\k56}ganz {\k25}al{\k57}lei{\k19}ne {\k89}hier
+Dialogue: 0,0:00:16.18,0:00:20.53,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Ga{\k24}ry, {\k29}es {\k31}tut {\k22}mir {\k67}leid, {\k17}ich {\k50}war {\k17}ge{\k52}mein
+Dialogue: 0,0:00:19.54,0:00:23.55,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k34}Und {\k33}un{\k40}acht{\k34}sam, {\k36}das {\k41}darf {\k31}nicht {\k42}sein
+Dialogue: 0,0:00:22.67,0:00:26.17,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k22}Nun {\k29}bist {\k21}du {\k53}weg {\k37}und {\k41}al{\k37}les
+Dialogue: 0,0:00:25.07,0:00:28.62,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k31}ist {\k31}so {\k49}leer {\k34}in {\k100}mir
+Dialogue: 0,0:00:28.79,0:00:32.44,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Dein {\k26}Mi{\k59}au{\k30}en {\k31}war {\k35}für {\k46}mich
+Dialogue: 0,0:00:31.34,0:00:34.71,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k24}die {\k42}schön{\k47}ste {\k16}Me{\k18}lo{\k80}die
+Dialogue: 0,0:00:34.29,0:00:36.93,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k32}Komm {\k51}Heim, {\k17}denn {\k54}ich
+Dialogue: 0,0:00:35.83,0:00:40.24,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ver{\k52}miss {\k32}dich {\k39}so, {\k25}Ga{\k160}ry
+Dialogue: 0,0:00:39.11,0:00:42.51,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Ga{\k31}ry {\k34}komm {\k119}heim
+Dialogue: 0,0:00:43.60,0:00:45.96,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Ga{\k17}ry, {\k30}kannst {\k10}du {\k49}mir
+Dialogue: 0,0:00:44.86,0:00:47.30,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k25}denn {\k30}nicht {\k18}ver{\k61}zeih'n?
+Dialogue: 0,0:00:46.37,0:00:50.54,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k18}Ich {\k40}fleh {\k23}dich {\k48}an: {\k18}lass {\k26}mich {\k32}nicht {\k32}al{\k70}lein
+Dialogue: 0,0:00:55.28,0:00:57.63,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}Du {\k39}warst {\k23}mein {\k42}Freund,
+Dialogue: 0,0:00:56.53,0:00:59.12,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k28}mein {\k28}gan{\k40}zes {\k53}Glück
+Dialogue: 0,0:00:58.08,0:01:03.62,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k16}Bit{\k13}te {\k38}komm {\k36}zu{\k40}rück, {\k24}du {\k55}weißt {\k37}doch, {\k35}du {\k31}ge{\k45}hörst {\k18}zu {\k56}mir
+Dialogue: 0,0:01:02.58,0:01:05.02,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k33}Es {\k37}tut {\k25}mir {\k39}Leid,
+Dialogue: 0,0:01:03.92,0:01:07.37,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k36}be{\k44}grab {\k39}doch {\k22}dei{\k23}nen {\k71}Groll
+Dialogue: 0,0:01:06.56,0:01:10.62,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k31}Denn {\k30}nun {\k58}schlägt {\k23}mein {\k44}Herz {\k35}ganz {\k37}trau{\k38}rig
+Dialogue: 0,0:01:09.60,0:01:13.22,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Wie {\k45}ein {\k28}Me{\k26}tro{\k31}nom {\k27}in {\k67}Moll
+Dialogue: 0,0:01:12.96,0:01:19.19,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k31}Ich {\k39}wid{\k39}me {\k35}dir {\k33}die{\k41}ses {\k38}Ge{\k34}dicht, {\k26}lei{\k15}der {\k36}hat {\k24}es {\k28}kei{\k23}nen {\k71}Reim
+Dialogue: 0,0:01:20.69,0:01:24.65,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k46}Ga{\k26}ry {\k32}komm {\k182}heim!
+Dialogue: 0,0:00:00.00,0:00:00.20,Sample KM [Up],,0,0,0,fx,{\k0\fad(0,200)}
