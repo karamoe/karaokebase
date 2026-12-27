@@ -1,0 +1,97 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 1920
+LayoutResY: 1080
+YCbCr Matrix: TV.709
+Title: My Horizon
+Original Timing: Uwhipa
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: English,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Japanese,Arial,24,&H00FFFFFF,&H00FFB858,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Choir,Arial,24,&H00FFFFFF,&H005757FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:02.62,0:00:06.20,English,,0,0,0,karaoke,{\k38}Woah-{\k23}oh-{\k27}oh-{\k109}oh, {\k37}woah-{\k25}oh-{\k25}oh-{\k74}oh
+Comment: 0,0:00:06.57,0:00:11.55,English,,0,0,0,karaoke,{\k33}Woah-{\k26}oh-{\k22}oh-{\k67}oh-{\k48}oh-{\k49}oh-{\k47}oh-{\kf206}oh
+Comment: 0,0:00:11.93,0:00:13.27,English,,0,0,0,karaoke,{\k17}Hear {\k12}my {\k10}de{\k39}cree! {\k18}Dare {\k6}to {\k13}be {\k19}free!
+Comment: 0,0:00:13.41,0:00:19.29,English,,0,0,0,karaoke,{\k17}Cou{\k13}rage {\k12}to {\k36}reach! {\k34}{\rJapanese}tsu{\k39}ka{\k51}me!{\r} {\k51}Rise {\kf335}on!
+Comment: 0,0:00:20.33,0:00:23.63,Choir,,0,0,0,karaoke,{\k97}saa, {\k21}FOR {\k30}MY {\k38}HO{\k36}RI{\k108}ZON
+Comment: 0,0:00:24.01,0:00:25.60,English,,0,0,0,karaoke,{\k25}The {\k17}night {\k19}has {\k29}come, {\k24}the {\k26}dark, {\k19}oh
+Comment: 0,0:00:25.60,0:00:27.63,English,,0,0,0,karaoke,{\k15}It {\k24}haunts {\k28}my {\k24}eve{\k22}ry {\k90}step
+Comment: 0,0:00:27.96,0:00:31.58,English,,0,0,0,karaoke,{\k28}Whis{\k20}pers {\k14}of {\k27}old {\k27}re{\k22}grets {\k20}that {\k14}I've {\k51}tried {\k47}to {\k50}for{\k42}get
+Comment: 0,0:00:31.89,0:00:33.50,English,,0,0,0,karaoke,{\k26}Was{\k10}ted {\k28}on {\k23}this {\k25}bar{\k24}ren {\k25}land
+Comment: 0,0:00:33.50,0:00:35.51,English,,0,0,0,karaoke,{\k12}That {\k24}drowned {\k26}our {\k24}figh{\k26}ting {\k89}flame
+Comment: 0,0:00:34.85,0:00:35.80,Choir,,0,0,0,karaoke,{\kf95}Woah
+Comment: 0,0:00:35.83,0:00:37.88,English,,0,0,0,karaoke,{\k24}All {\k12}for {\k24}one, {\k14}but {\k23}when {\k13}they're {\k25}gone {\k15}now {\k23}I {\k32}know
+Comment: 0,0:00:38.27,0:00:39.93,English,,0,0,0,karaoke,{\k13}We {\k13}were {\k25}all {\k25}the {\k24}ve{\k25}ry {\k41}same
+Comment: 0,0:00:40.25,0:00:43.99,Japanese,,0,0,0,karaoke,{\k26}tsu{\k23}yo{\k15}i {\k23}ka{\k12}ze {\k95}ni {\k25}ko{\k28}ko{\k13}ro {\k21}i{\k13}do{\k80}me
+Comment: 0,0:00:44.19,0:00:47.12,Japanese,,0,0,0,karaoke,{\k25}ni{\k23}gi{\k15}ru {\k25}so{\k11}no {\k98}te, {\k25}tsu{\k24}me{\k24}ta{\k23}i
+Comment: 0,0:00:47.12,0:00:49.07,English,,0,0,0,karaoke,{\k26}Your {\k38}soul {\k37}will {\k94}know
+Comment: 0,0:00:48.36,0:00:50.10,Choir,,0,0,0,karaoke,{\k42}Soul {\k34}will {\k98}know
+Comment: 0,0:00:49.36,0:00:51.31,English,,0,0,0,karaoke,{\k42}Where {\k33}to {\k49}go {\k21}so {\k28}come {\k22}now
+Comment: 0,0:00:51.32,0:00:52.62,English,,0,0,0,karaoke,{\k12}If {\k12}you {\k11}be{\k36}lieve, {\k13}get {\k11}on {\k14}your {\k21}feet
+Comment: 0,0:00:52.77,0:00:55.25,English,,0,0,0,karaoke,{\k15}Heart {\k9}on {\k16}your {\k36}sleeve, {\k37}time {\k36}to {\k99}roll!
+Comment: 0,0:00:55.25,0:00:55.56,Choir,,0,0,0,karaoke,{\k31}Hey!
+Comment: 0,0:00:55.71,0:00:57.17,English,,0,0,0,karaoke,{\k28}Run {\k14}'em {\k23}one {\k25}by {\k56}one
+Comment: 0,0:00:57.21,0:00:57.64,Choir,,0,0,0,karaoke,{\k43}Hey!
+Comment: 0,0:00:57.70,0:00:59.09,English,,0,0,0,karaoke,{\k14}Pro{\k22}mi{\k26}ses {\k22}to {\k55}none
+Comment: 0,0:00:59.15,0:00:59.61,Choir,,0,0,0,karaoke,{\k46}Hey!
+Comment: 0,0:00:59.65,0:01:00.84,English,,0,0,0,karaoke,{\k28}Go {\k13}ig{\k22}nite {\k26}that {\k30}sun!
+Comment: 0,0:01:00.88,0:01:03.03,English,,0,0,0,karaoke,{\k27}Oh, {\k12}run {\k13}it {\k23}up, {\k14}run {\k10}it {\k26}up, {\k26}fight's {\k24}be{\k40}gun
+Comment: 0,0:01:03.11,0:01:03.51,Choir,,0,0,0,karaoke,{\k40}Hey!
+Comment: 0,0:01:03.59,0:01:05.08,English,,0,0,0,karaoke,{\k27}Run {\k15}un{\k24}til {\k27}day {\k56}breaks
+Comment: 0,0:01:05.08,0:01:05.49,Choir,,0,0,0,karaoke,{\k41}Hey!
+Comment: 0,0:01:05.56,0:01:06.78,English,,0,0,0,karaoke,{\k26}Life {\k15}is {\k26}yours {\k21}to {\k34}take
+Comment: 0,0:01:06.79,0:01:08.39,English,,0,0,0,karaoke,{\k27}To {\k74}feel! {\k23}To {\k36}ache!
+Comment: 0,0:01:07.27,0:01:08.71,Choir,,0,0,0,karaoke,{\k27}To {\k74}feel! {\k23}To {\k36}ache!
+Comment: 0,0:01:08.76,0:01:10.97,English,,0,0,0,karaoke,{\k26}Keep {\k13}run{\k12}ning {\k24}and {\k13}run{\k13}ning, {\k23}your {\k25}fate {\k24}a{\k48}waits!
+Comment: 0,0:01:10.97,0:01:14.18,Japanese,,0,0,0,karaoke,{\k27}a{\k12}shi{\k24}ta {\k34}no {\k28}hi{\k25}ka{\k25}ri {\k13}ni {\k11}i{\k23}ma {\k13}ka{\k25}ga{\k28}ya{\k33}ke
+Comment: 0,0:01:14.43,0:01:18.06,Japanese,,0,0,0,karaoke,{\k25}don{\k24}na {\k23}mi{\k14}chi {\k26}dat{\k23}te {\k15}{\rEnglish}we {\k22}shout {\k16}out{\r} {\k22}sa{\k29}ke{\kf124}be
+Comment: 0,0:01:18.35,0:01:22.79,English,,0,0,0,karaoke,{\k29}Are {\k19}you {\k27}rea{\k18}dy? {\k21}{\rJapanese}i{\k19}za {\k13}ha{\k26}shi{\k14}re{\r} {\k21}Ri{\k32}se {\kf205}on!
+Comment: 0,0:01:23.27,0:01:26.59,Choir,,0,0,0,karaoke,{\k97}saa, {\k21}FOR {\k30}MY {\k38}HO{\k36}RI{\k110}ZON
+Dialogue: 0,0:00:01.72,0:00:06.40,English,,0,0,0,fx,{\k90\fad(300,200)}{\k38}Woah-{\k23}oh-{\k27}oh-{\k109}oh, {\k37}woah-{\k25}oh-{\k25}oh-{\k74}oh
+Dialogue: 0,0:00:05.67,0:00:11.75,English,,0,0,0,fx,{\k90\fad(300,200)}{\k33}Woah-{\k26}oh-{\k22}oh-{\k67}oh-{\k48}oh-{\k49}oh-{\k47}oh-{\kf206}oh
+Dialogue: 0,0:00:11.03,0:00:13.47,English,,0,0,0,fx,{\k90\fad(300,200)}{\k17}Hear {\k12}my {\k10}de{\k39}cree! {\k18}Dare {\k6}to {\k13}be {\k19}free!
+Dialogue: 0,0:00:12.51,0:00:19.49,English,,0,0,0,fx,{\k90\fad(300,200)}{\k17}Cou{\k13}rage {\k12}to {\k36}reach! {\k34}{\rJapanese}tsu{\k39}ka{\k51}me!{\r} {\k51}Rise {\kf335}on!
+Dialogue: 0,0:00:19.43,0:00:23.83,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k97}saa, {\k21}FOR {\k30}MY {\k38}HO{\k36}RI{\k108}ZON
+Dialogue: 0,0:00:23.11,0:00:25.80,English,,0,0,0,fx,{\k90\fad(300,200)}{\k25}The {\k17}night {\k19}has {\k29}come, {\k24}the {\k26}dark, {\k19}oh
+Dialogue: 0,0:00:24.70,0:00:27.83,English,,0,0,0,fx,{\k90\fad(300,200)}{\k15}It {\k24}haunts {\k28}my {\k24}eve{\k22}ry {\k90}step
+Dialogue: 0,0:00:27.06,0:00:31.78,English,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Whis{\k20}pers {\k14}of {\k27}old {\k27}re{\k22}grets {\k20}that {\k14}I've {\k51}tried {\k47}to {\k50}for{\k42}get
+Dialogue: 0,0:00:30.99,0:00:33.70,English,,0,0,0,fx,{\k90\fad(300,200)}{\k26}Was{\k10}ted {\k28}on {\k23}this {\k25}bar{\k24}ren {\k25}land
+Dialogue: 0,0:00:32.60,0:00:35.71,English,,0,0,0,fx,{\k90\fad(300,200)}{\k12}That {\k24}drowned {\k26}our {\k24}figh{\k26}ting {\k89}flame
+Dialogue: 0,0:00:33.95,0:00:36.00,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\kf95}Woah
+Dialogue: 0,0:00:34.93,0:00:38.08,English,,0,0,0,fx,{\k90\fad(300,200)}{\k24}All {\k12}for {\k24}one, {\k14}but {\k23}when {\k13}they're {\k25}gone {\k15}now {\k23}I {\k32}know
+Dialogue: 0,0:00:37.37,0:00:40.13,English,,0,0,0,fx,{\k90\fad(300,200)}{\k13}We {\k13}were {\k25}all {\k25}the {\k24}ve{\k25}ry {\k41}same
+Dialogue: 0,0:00:39.35,0:00:44.19,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k26}tsu{\k23}yo{\k15}i {\k23}ka{\k12}ze {\k95}ni {\k25}ko{\k28}ko{\k13}ro {\k21}i{\k13}do{\k80}me
+Dialogue: 0,0:00:43.29,0:00:47.32,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ni{\k23}gi{\k15}ru {\k25}so{\k11}no {\k98}te, {\k25}tsu{\k24}me{\k24}ta{\k23}i
+Dialogue: 0,0:00:46.22,0:00:49.27,English,,0,0,0,fx,{\k90\fad(300,200)}{\k26}Your {\k38}soul {\k37}will {\k94}know
+Dialogue: 0,0:00:47.46,0:00:50.30,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k42}Soul {\k34}will {\k98}know
+Dialogue: 0,0:00:48.46,0:00:51.51,English,,0,0,0,fx,{\k90\fad(300,200)}{\k42}Where {\k33}to {\k49}go {\k21}so {\k28}come {\k22}now
+Dialogue: 0,0:00:50.42,0:00:52.82,English,,0,0,0,fx,{\k90\fad(300,200)}{\k12}If {\k12}you {\k11}be{\k36}lieve, {\k13}get {\k11}on {\k14}your {\k21}feet
+Dialogue: 0,0:00:51.87,0:00:55.45,English,,0,0,0,fx,{\k90\fad(300,200)}{\k15}Heart {\k9}on {\k16}your {\k36}sleeve, {\k37}time {\k36}to {\k99}roll!
+Dialogue: 0,0:00:54.35,0:00:55.76,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k31}Hey!
+Dialogue: 0,0:00:54.81,0:00:57.37,English,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Run {\k14}'em {\k23}one {\k25}by {\k56}one
+Dialogue: 0,0:00:56.31,0:00:57.84,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k43}Hey!
+Dialogue: 0,0:00:56.80,0:00:59.29,English,,0,0,0,fx,{\k90\fad(300,200)}{\k14}Pro{\k22}mi{\k26}ses {\k22}to {\k55}none
+Dialogue: 0,0:00:58.25,0:00:59.81,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k46}Hey!
+Dialogue: 0,0:00:58.75,0:01:01.04,English,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Go {\k13}ig{\k22}nite {\k26}that {\k30}sun!
+Dialogue: 0,0:00:59.98,0:01:03.23,English,,0,0,0,fx,{\k90\fad(300,200)}{\k27}Oh, {\k12}run {\k13}it {\k23}up, {\k14}run {\k10}it {\k26}up, {\k26}fight's {\k24}be{\k40}gun
+Dialogue: 0,0:01:02.21,0:01:03.71,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k40}Hey!
+Dialogue: 0,0:01:02.69,0:01:05.28,English,,0,0,0,fx,{\k90\fad(300,200)}{\k27}Run {\k15}un{\k24}til {\k27}day {\k56}breaks
+Dialogue: 0,0:01:04.18,0:01:05.69,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k41}Hey!
+Dialogue: 0,0:01:04.66,0:01:06.98,English,,0,0,0,fx,{\k90\fad(300,200)}{\k26}Life {\k15}is {\k26}yours {\k21}to {\k34}take
+Dialogue: 0,0:01:05.89,0:01:08.59,English,,0,0,0,fx,{\k90\fad(300,200)}{\k27}To {\k74}feel! {\k23}To {\k36}ache!
+Dialogue: 0,0:01:06.37,0:01:08.91,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k27}To {\k74}feel! {\k23}To {\k36}ache!
+Dialogue: 0,0:01:07.86,0:01:11.17,English,,0,0,0,fx,{\k90\fad(300,200)}{\k26}Keep {\k13}run{\k12}ning {\k24}and {\k13}run{\k13}ning, {\k23}your {\k25}fate {\k24}a{\k48}waits!
+Dialogue: 0,0:01:10.07,0:01:14.38,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k27}a{\k12}shi{\k24}ta {\k34}no {\k28}hi{\k25}ka{\k25}ri {\k13}ni {\k11}i{\k23}ma {\k13}ka{\k25}ga{\k28}ya{\k33}ke
+Dialogue: 0,0:01:13.53,0:01:18.26,Japanese,,0,0,0,fx,{\k90\fad(300,200)}{\k25}don{\k24}na {\k23}mi{\k14}chi {\k26}dat{\k23}te {\k15}{\rEnglish}we {\k22}shout {\k16}out{\r} {\k22}sa{\k29}ke{\kf124}be
+Dialogue: 0,0:01:17.45,0:01:22.99,English,,0,0,0,fx,{\k90\fad(300,200)}{\k29}Are {\k19}you {\k27}rea{\k18}dy? {\k21}{\rJapanese}i{\k19}za {\k13}ha{\k26}shi{\k14}re{\r} {\k21}Ri{\k32}se {\kf205}on!
+Dialogue: 0,0:01:22.37,0:01:26.79,Choir,,0,0,0,fx,{\k90\fad(300,200)}{\k97}saa, {\k21}FOR {\k30}MY {\k38}HO{\k36}RI{\k110}ZON
