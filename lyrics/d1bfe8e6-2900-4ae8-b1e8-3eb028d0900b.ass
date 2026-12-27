@@ -7,75 +7,73 @@ YCbCr Matrix: TV.601
 PlayResX: 0
 PlayResY: 0
 Original Timing: meulahke, Karaoke Mugen
+LayoutResX: 0
+LayoutResY: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main,Arial,24,&H00FFFFFF,&H000088EF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
-Style: Second,Arial,24,&H00FFFFFF,&H00FF9467,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
-Style: Main - Bottom,Arial,24,&H00FFFFFF,&H000088EF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,200,1
+Style: Main,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,5,5,20,1
+Style: Second,Arial,24,&H00FF9467,&H00FFFFFF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,5,5,20,1
+Style: Main - Bottom,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00666666,-1,0,0,0,100,100,0,0,1,1.5,0,8,5,5,205,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 1,0:00:13.93,0:00:15.51,Main,,0,0,0,karaoke,{\k29}ON {\k33}TOP {\k17}TO {\k29}BREAK {\k17}THE {\k33}CHAIN,
-Comment: 1,0:00:15.57,0:00:16.16,Main,,0,0,0,karaoke,{\k18}NO {\k32}PAIN
-Comment: 1,0:00:16.20,0:00:17.14,Main,,0,0,0,karaoke,{\k36}DON'T {\k13}BE {\k21}A{\k17}FRAID
-Comment: 1,0:00:17.22,0:00:18.09,Main,,0,0,0,karaoke,{\k27}BUT {\k13}ka{\k17}wa{\k17}ra{\k13}na{\k22}i
-Comment: 1,0:00:18.11,0:00:18.99,Main,,0,0,0,karaoke,{\k38}SAME {\k13}OLD {\k17}DAYS
-Comment: 1,0:00:19.06,0:00:19.93,Main,,0,0,0,karaoke,{\k38}SAME {\k13}AL{\k38}WAYS
-Comment: 1,0:00:19.93,0:00:21.56,Main,,0,0,0,karaoke,{\k21}ma{\k13}wa{\k21}ri{\k13}tsu{\k17}zu{\k17}ke{\k17}ru {\k13}IS {\k13}O{\k21}KAY,
-Comment: 1,0:00:22.19,0:00:23.83,Main,,0,0,0,karaoke,{\k17}ka{\k17}wa{\k21}ki{\k25}kit{\k21}ta {\k21}ko{\k21}u{\k17}kei
-Comment: 1,0:00:24.07,0:00:26.99,Main,,0,0,0,karaoke,{\kf74}R{\kf23}E{\k13}PEA{\k18}T {\k17}sa{\k17}re{\k17}ta {\k15}ma{\k14}i{\k19}ni{\k18}chi {\k23}zu{\k8}t{\k11}to
-Comment: 1,0:00:27.01,0:00:29.15,Main,,0,0,0,karaoke,{\k17}nu{\k17}ke{\k13}da{\k21}se{\k19}na{\k10}i {\k17}ko{\k24}no {\k11}ho{\k6}u{\k16}te{\k11}i{\k18}shi{\k13}ki
-Comment: 1,0:00:29.44,0:00:30.42,Main,,0,0,0,karaoke,{\k13}ka{\k17}ko{\k7}no {\k13}na{\k13}ka{\k29}de
-Comment: 1,0:00:30.44,0:00:31.68,Main,,0,0,0,karaoke,{\k12}a{\k17}ya{\k11}tsu{\k9}ra{\k15}re{\k13}ta {\k17}PU{\k30}PPET
-Comment: 1,0:00:31.71,0:00:33.03,Main,,0,0,0,karaoke,{\k25}ka{\k17}ki{\k13}ke{\k13}su{\k17}no {\k13}mo{\k17}shi{\k33}ka
-Comment: 1,0:00:33.03,0:00:34.07,Main - Bottom,,0,0,0,karaoke,{\k17}I {\k21}HEAR {\k17}YOUR {\k17}VOI{\k25}CE
-Comment: 1,0:00:33.11,0:00:38.03,Second,,0,0,0,karaoke,{\k33}ha{\k29}i{\k38}i{\k33}ro {\kf108}ni {\k25}{\k29}tsu{\k33}tsu{\k33}ma{\k29}re{\kf100}ta
-Comment: 1,0:00:38.37,0:00:43.29,Second,,0,0,0,karaoke,{\k29}ta{\k29}i{\k33}yo{\k38}u {\kf67}wo {\k58}yo{\kf67}bi{\k67}sa{\k33}ma{\kf50}su
-Comment: 1,0:00:43.58,0:00:48.47,Second,,0,0,0,karaoke,{\k33}ha{\k29}i{\k33}bo{\k33}ku {\kf92}wo {\k29}{\k38}ko{\k33}ro{\k33}ga{\k33}shi{\kf92}te
-Comment: 1,0:00:48.75,0:00:53.73,Second,,0,0,0,karaoke,{\k29}a{\k38}su {\k29}he {\k38}to {\kf67}tsu{\k63}na{\kf75}gu {\k21}{\k33}MY {\kf92}WI{\k13}SH
-Comment: 1,0:00:53.71,0:00:58.01,Second,,0,0,0,karaoke,{\k29}sa{\k38}a {\k15}i{\k42}ko{\k34}u{\kf9}z{\kf263}e
-Comment: 1,0:00:58.91,0:01:03.84,Second,,0,0,0,karaoke,{\k33}ku{\k29}sa{\k25}ri {\k33}ha{\k33}zu{\kf50}shi{\kf292}te
-Comment: 1,0:01:04.14,0:01:09.14,Second,,0,0,0,karaoke,{\k29}tsu{\k33}ba{\k17}sa {\k46}hi{\k40}ro{\kf8}g{\kf327}e
-Comment: 1,0:01:09.34,0:01:15.98,Second,,0,0,0,karaoke,{\k17}a{\k17}o{\k33}i {\k21}se{\k42}ka{\k71}i {\kf467}he
-Comment: 1,0:00:55.70,0:00:57.54,Main - Bottom,,0,0,0,karaoke,{\k42}ON {\k29}TOP {\k21}TO {\k29}BREAK {\k17}THE {\k38}CHAIN
-Comment: 1,0:00:57.58,0:00:58.92,Main - Bottom,,0,0,0,karaoke,{\k21}NO {\k25}PAIN, {\k25}DON'T {\k21}BE {\k17}A{\k29}FRAID
-Comment: 1,0:01:01.38,0:01:02.95,Main - Bottom,,0,0,0,karaoke,{\k21}ki{\k17}mi {\k17}wa {\k21}go{\k25}men {\k17}to {\k21}bou{\k29}ken
-Comment: 1,0:01:03.27,0:01:04.37,Main - Bottom,,0,0,0,karaoke,{\k17}da{\k21}i{\k25}tai {\k25}ou{\k33}en
-Comment: 1,0:01:06.60,0:01:07.35,Main - Bottom,,0,0,0,karaoke,{\k25}THAT'S {\k17}THE {\k33}SIGN
-Comment: 1,0:01:07.35,0:01:08.54,Main - Bottom,,0,0,0,karaoke,{\k17}IT'S {\k38}TI{\k17}ME {\k21}TO {\k29}TRY
-Comment: 1,0:01:08.54,0:01:09.47,Main - Bottom,,0,0,0,karaoke,{\k21}YOU {\k17}GO{\k21}TTA {\k33}PRIDE
-Comment: 1,0:01:11.85,0:01:13.14,Main - Bottom,,0,0,0,karaoke,{\k17}u{\k21}e {\k21}mo {\k17}shi{\k17}ta {\k17}mo {\k21}nai
-Comment: 1,0:01:13.14,0:01:14.85,Main - Bottom,,0,0,0,karaoke,{\k21}YOU {\k17}GO{\k29}TTA {\k17}GRAB {\k17}THE {\k71}SKY
-Dialogue: 0,0:00:13.03,0:00:15.71,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k29}ON {\k33}TOP {\k17}TO {\k29}BREAK {\k17}THE {\k33}CHAIN,
-Dialogue: 0,0:00:14.67,0:00:16.36,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k18}NO {\k32}PAIN
-Dialogue: 0,0:00:15.30,0:00:17.34,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k36}DON'T {\k13}BE {\k21}A{\k17}FRAID
-Dialogue: 0,0:00:16.32,0:00:18.29,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k27}BUT {\k13}ka{\k17}wa{\k17}ra{\k13}na{\k22}i
-Dialogue: 0,0:00:17.21,0:00:19.19,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k38}SAME {\k13}OLD {\k17}DAYS
-Dialogue: 0,0:00:18.16,0:00:20.13,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k38}SAME {\k13}AL{\k38}WAYS
-Dialogue: 0,0:00:19.03,0:00:21.76,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ma{\k13}wa{\k21}ri{\k13}tsu{\k17}zu{\k17}ke{\k17}ru {\k13}IS {\k13}O{\k21}KAY,
-Dialogue: 0,0:00:21.29,0:00:24.03,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ka{\k17}wa{\k21}ki{\k25}kit{\k21}ta {\k21}ko{\k21}u{\k17}kei
-Dialogue: 0,0:00:23.17,0:00:27.19,Main,,0,0,0,fx,{\k90\fad(300,200)}{\kf74}R{\kf23}E{\k13}PEA{\k18}T {\k17}sa{\k17}re{\k17}ta {\k15}ma{\k14}i{\k19}ni{\k18}chi {\k23}zu{\k8}t{\k11}to
-Dialogue: 0,0:00:26.11,0:00:29.35,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k17}nu{\k17}ke{\k13}da{\k21}se{\k19}na{\k10}i {\k17}ko{\k24}no {\k11}ho{\k6}u{\k16}te{\k11}i{\k18}shi{\k13}ki
-Dialogue: 0,0:00:28.54,0:00:30.62,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k13}ka{\k17}ko{\k7}no {\k13}na{\k13}ka{\k29}de
-Dialogue: 0,0:00:29.54,0:00:31.88,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k12}a{\k17}ya{\k11}tsu{\k9}ra{\k15}re{\k13}ta {\k17}PU{\k30}PPET
-Dialogue: 0,0:00:30.81,0:00:33.23,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k17}ki{\k13}ke{\k13}su{\k17}no {\k13}mo{\k17}shi{\k33}ka
-Dialogue: 0,0:00:32.13,0:00:34.27,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k17}I {\k21}HEAR {\k17}YOUR {\k17}VOI{\k25}CE
-Dialogue: 0,0:00:32.21,0:00:38.23,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ha{\k29}i{\k38}i{\k33}ro {\kf108}ni {\k25}{\k29}tsu{\k33}tsu{\k33}ma{\k29}re{\kf100}ta
-Dialogue: 0,0:00:37.47,0:00:43.49,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k29}ta{\k29}i{\k33}yo{\k38}u {\kf67}wo {\k58}yo{\kf67}bi{\k67}sa{\k33}ma{\kf50}su
-Dialogue: 0,0:00:42.68,0:00:48.67,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ha{\k29}i{\k33}bo{\k33}ku {\kf92}wo {\k29}{\k38}ko{\k33}ro{\k33}ga{\k33}shi{\kf92}te
-Dialogue: 0,0:00:47.85,0:00:53.93,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k29}a{\k38}su {\k29}he {\k38}to {\kf67}tsu{\k63}na{\kf75}gu {\k21}{\k33}MY {\kf92}WI{\k13}SH
-Dialogue: 0,0:00:52.81,0:00:58.21,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k29}sa{\k38}a {\k15}i{\k42}ko{\k34}u{\kf9}z{\kf263}e
-Dialogue: 0,0:00:58.01,0:01:04.04,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k33}ku{\k29}sa{\k25}ri {\k33}ha{\k33}zu{\kf50}shi{\kf292}te
-Dialogue: 0,0:01:03.24,0:01:09.34,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k29}tsu{\k33}ba{\k17}sa {\k46}hi{\k40}ro{\kf8}g{\kf327}e
-Dialogue: 0,0:01:08.44,0:01:16.18,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k17}o{\k33}i {\k21}se{\k42}ka{\k71}i {\kf467}he
-Dialogue: 0,0:00:54.80,0:00:57.74,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k42}ON {\k29}TOP {\k21}TO {\k29}BREAK {\k17}THE {\k38}CHAIN
-Dialogue: 0,0:00:56.68,0:00:59.12,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k21}NO {\k25}PAIN, {\k25}DON'T {\k21}BE {\k17}A{\k29}FRAID
-Dialogue: 0,0:01:00.48,0:01:03.15,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k17}mi {\k17}wa {\k21}go{\k25}men {\k17}to {\k21}bou{\k29}ken
-Dialogue: 0,0:01:02.37,0:01:04.57,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k17}da{\k21}i{\k25}tai {\k25}ou{\k33}en
-Dialogue: 0,0:01:05.70,0:01:07.55,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k25}THAT'S {\k17}THE {\k33}SIGN
-Dialogue: 0,0:01:06.45,0:01:08.74,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k17}IT'S {\k38}TI{\k17}ME {\k21}TO {\k29}TRY
-Dialogue: 0,0:01:07.64,0:01:09.67,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k21}YOU {\k17}GO{\k21}TTA {\k33}PRIDE
-Dialogue: 0,0:01:10.95,0:01:13.34,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k17}u{\k21}e {\k21}mo {\k17}shi{\k17}ta {\k17}mo {\k21}nai
-Dialogue: 0,0:01:12.24,0:01:15.05,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k21}YOU {\k17}GO{\k29}TTA {\k17}GRAB {\k17}THE {\k71}SKY
+Comment: 1,0:00:13.91,0:00:15.53,Main,,0,0,0,karaoke,{\k32}OH {\k35}TIME {\k15}TO {\k32}BREAK {\k19}DA {\k29}CHAIN,
+Comment: 1,0:00:15.57,0:00:17.14,Main,,0,0,0,karaoke,{\k20}NO {\k43}PAIN {\k35}DON'T {\k16}BE {\k18}A{\k25}FRAID
+Comment: 1,0:00:17.18,0:00:18.08,Main,,0,0,0,karaoke,{\k17}BUT {\k17}ka{\k15}wa{\k20}ra{\k21}nai
+Comment: 1,0:00:18.14,0:00:19.93,Main,,0,0,0,karaoke,{\k36}SAME {\k18}OL' {\k39}DAYS, {\k40}SAME {\k19}OL' {\k27}WAYS
+Comment: 1,0:00:19.93,0:00:21.56,Main,,0,0,0,karaoke,{\k20}ma{\k18}wa{\k13}ri{\k16}tsu{\k17}zu{\k19}ke{\k12}ru {\k21}to{\k27}kei
+Comment: 1,0:00:21.71,0:00:23.79,Main,,0,0,0,karaoke,{\k53}UH {\k19}ka{\k17}wa{\k14}ki{\k28}kit{\k26}ta {\k25}kou{\k26}kei
+Comment: 1,0:00:23.97,0:00:26.94,Main,,0,0,0,karaoke,{\kf90}R{\k15}E{\k15}PEA{\k15}T {\k16}sa{\k17}re{\k19}ta {\k33}mai{\k17}ni{\k19}chi {\k28}zut{\k13}to
+Comment: 1,0:00:26.94,0:00:29.17,Main,,0,0,0,karaoke,{\k20}nu{\k18}ke{\k15}da{\k18}se{\k30}nai {\k15}ko{\k20}no {\k18}hou{\k26}tei{\k20}shi{\k23}ki
+Comment: 1,0:00:29.44,0:00:30.26,Main,,0,0,0,karaoke,{\k17}ka{\k10}go {\k10}no {\k11}na{\k18}ka {\k16}de
+Comment: 1,0:00:30.42,0:00:31.54,Main,,0,0,0,karaoke,{\k14}a{\k18}ya{\k8}tsu{\k8}ra{\k17}re{\k15}ta {\k18}PUP{\k14}PET
+Comment: 1,0:00:31.70,0:00:32.83,Main,,0,0,0,karaoke,{\k19}ka{\k15}ki{\k16}ke{\k17}sun{\k14}da {\k32}NOISE
+Comment: 1,0:00:32.83,0:00:34.20,Main - Bottom,,0,0,0,karaoke,{\k18}CAN {\k14}YOU {\k21}HEAR {\k17}MY {\k67}VOICE
+Comment: 1,0:00:33.11,0:00:38.08,Second,,0,0,0,karaoke,{\k36}ha{\k29}i{\k36}i{\k38}ro {\kf102}ni {\k23}{\k35}tsu{\k34}tsu{\k30}ma{\k31}re{\kf103}ta
+Comment: 1,0:00:38.31,0:00:43.29,Second,,0,0,0,karaoke,{\k38}ta{\k29}i{\k35}yo{\k37}u {\k62}wo {\k64}yo{\k67}bi{\k67}sa{\k33}ma{\k66}su
+Comment: 1,0:00:43.60,0:00:48.47,Second,,0,0,0,karaoke,{\k34}ha{\k31}i{\k30}bo{\k35}ku {\kf98}wo {\k32}{\k32}ko{\k32}ro{\k34}ga{\k31}shi{\kf98}te
+Comment: 1,0:00:48.80,0:00:54.05,Second,,0,0,0,karaoke,{\k30}a{\k33}su {\k36}he {\k34}to {\k64}tsu{\k67}na{\k98}gu {\k32}MY {\k121}WI{\k10}SH
+Comment: 1,0:00:53.71,0:00:57.98,Second,,0,0,0,karaoke,{\k34}sa{\k36}a {\k12}i{\k42}ko{\k39}u {\kf100}z{\kf164}e
+Comment: 1,0:00:58.92,0:01:03.85,Second,,0,0,0,karaoke,{\k30}ku{\k37}sa{\k17}ri {\k34}ha{\k31}zu{\k62}shi{\kf282}te
+Comment: 1,0:01:04.14,0:01:09.11,Second,,0,0,0,karaoke,{\k34}tsu{\k28}ba{\k18}sa {\k48}hi{\k36}ro{\kf100}g{\kf233}e
+Comment: 1,0:01:09.37,0:01:15.88,Second,,0,0,0,karaoke,{\k17}a{\k14}o{\k33}i {\k18}se{\k47}ka{\k68}i {\kf454}he
+Comment: 1,0:00:55.68,0:00:57.47,Main - Bottom,,0,0,0,karaoke,{\k49}UH {\k33}TIME {\k13}TO {\k35}BREAK {\k19}DA {\k30}CHAIN
+Comment: 1,0:00:57.41,0:00:58.93,Main - Bottom,,0,0,0,karaoke,{\k23}NO {\k33}PAIN {\k31}DON'T {\k14}BE {\k16}A{\k35}FRAID
+Comment: 1,0:01:01.38,0:01:02.95,Main - Bottom,,0,0,0,karaoke,{\k15}ji{\k18}yuu {\k15}mo{\k17}to{\k30}me {\k21}ho{\k20}do{\k21}ke
+Comment: 1,0:01:03.01,0:01:04.37,Main - Bottom,,0,0,0,karaoke,{\k16}mu{\k17}ka{\k14}e {\k32}kai{\k28}hou {\k29}he
+Comment: 1,0:01:06.12,0:01:07.40,Main - Bottom,,0,0,0,karaoke,{\k51}UH {\k33}THAT'S {\k11}DA {\k33}SIGN
+Comment: 1,0:01:07.40,0:01:08.54,Main - Bottom,,0,0,0,karaoke,{\k33}IT'S {\k32}TIME {\k14}TO {\k35}TRY
+Comment: 1,0:01:08.54,0:01:09.47,Main - Bottom,,0,0,0,karaoke,{\k16}YOU {\k15}GO{\k15}TTA {\k47}FLY
+Comment: 1,0:01:11.31,0:01:13.08,Main - Bottom,,0,0,0,karaoke,{\k50}UH {\k15}u{\k18}e {\k22}mo {\k12}shi{\k13}ta {\k17}mo {\k30}nai
+Comment: 1,0:01:13.08,0:01:14.85,Main - Bottom,,0,0,0,karaoke,{\k20}YOU {\k12}GO{\k21}TTA {\k32}GRAB {\k17}DA {\k75}SKY
+Dialogue: 0,0:00:13.01,0:00:15.73,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k32}OH {\k35}TIME {\k15}TO {\k32}BREAK {\k19}DA {\k29}CHAIN,
+Dialogue: 0,0:00:14.67,0:00:17.34,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k20}NO {\k43}PAIN {\k35}DON'T {\k16}BE {\k18}A{\k25}FRAID
+Dialogue: 0,0:00:16.28,0:00:18.28,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k17}BUT {\k17}ka{\k15}wa{\k20}ra{\k21}nai
+Dialogue: 0,0:00:17.24,0:00:20.13,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k36}SAME {\k18}OL' {\k39}DAYS, {\k40}SAME {\k19}OL' {\k27}WAYS
+Dialogue: 0,0:00:19.03,0:00:21.76,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ma{\k18}wa{\k13}ri{\k16}tsu{\k17}zu{\k19}ke{\k12}ru {\k21}to{\k27}kei
+Dialogue: 0,0:00:20.81,0:00:23.99,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k53}UH {\k19}ka{\k17}wa{\k14}ki{\k28}kit{\k26}ta {\k25}kou{\k26}kei
+Dialogue: 0,0:00:23.07,0:00:27.14,Main,,0,0,0,fx,{\k90\fad(300,200)}{\kf90}R{\k15}E{\k15}PEA{\k15}T {\k16}sa{\k17}re{\k19}ta {\k33}mai{\k17}ni{\k19}chi {\k28}zut{\k13}to
+Dialogue: 0,0:00:26.04,0:00:29.37,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k20}nu{\k18}ke{\k15}da{\k18}se{\k30}nai {\k15}ko{\k20}no {\k18}hou{\k26}tei{\k20}shi{\k23}ki
+Dialogue: 0,0:00:28.54,0:00:30.46,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k17}ka{\k10}go {\k10}no {\k11}na{\k18}ka {\k16}de
+Dialogue: 0,0:00:29.52,0:00:31.74,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k14}a{\k18}ya{\k8}tsu{\k8}ra{\k17}re{\k15}ta {\k18}PUP{\k14}PET
+Dialogue: 0,0:00:30.80,0:00:33.03,Main,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ka{\k15}ki{\k16}ke{\k17}sun{\k14}da {\k32}NOISE
+Dialogue: 0,0:00:31.93,0:00:34.40,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k18}CAN {\k14}YOU {\k21}HEAR {\k17}MY {\k67}VOICE
+Dialogue: 0,0:00:32.21,0:00:38.28,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k36}ha{\k29}i{\k36}i{\k38}ro {\kf102}ni {\k23}{\k35}tsu{\k34}tsu{\k30}ma{\k31}re{\kf103}ta
+Dialogue: 0,0:00:37.41,0:00:43.49,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k38}ta{\k29}i{\k35}yo{\k37}u {\k62}wo {\k64}yo{\k67}bi{\k67}sa{\k33}ma{\k66}su
+Dialogue: 0,0:00:42.70,0:00:48.67,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k34}ha{\k31}i{\k30}bo{\k35}ku {\kf98}wo {\k32}{\k32}ko{\k32}ro{\k34}ga{\k31}shi{\kf98}te
+Dialogue: 0,0:00:47.90,0:00:54.25,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k30}a{\k33}su {\k36}he {\k34}to {\k64}tsu{\k67}na{\k98}gu {\k32}MY {\k121}WI{\k10}SH
+Dialogue: 0,0:00:52.81,0:00:58.18,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k34}sa{\k36}a {\k12}i{\k42}ko{\k39}u {\kf100}z{\kf164}e
+Dialogue: 0,0:00:58.02,0:01:04.05,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k30}ku{\k37}sa{\k17}ri {\k34}ha{\k31}zu{\k62}shi{\kf282}te
+Dialogue: 0,0:01:03.24,0:01:09.31,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k34}tsu{\k28}ba{\k18}sa {\k48}hi{\k36}ro{\kf100}g{\kf233}e
+Dialogue: 0,0:01:08.47,0:01:16.08,Second,,0,0,0,fx,{\k90\fad(300,200)}{\k17}a{\k14}o{\k33}i {\k18}se{\k47}ka{\k68}i {\kf454}he
+Dialogue: 0,0:00:54.78,0:00:57.67,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k49}UH {\k33}TIME {\k13}TO {\k35}BREAK {\k19}DA {\k30}CHAIN
+Dialogue: 0,0:00:56.51,0:00:59.13,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k23}NO {\k33}PAIN {\k31}DON'T {\k14}BE {\k16}A{\k35}FRAID
+Dialogue: 0,0:01:00.48,0:01:03.15,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ji{\k18}yuu {\k15}mo{\k17}to{\k30}me {\k21}ho{\k20}do{\k21}ke
+Dialogue: 0,0:01:02.11,0:01:04.57,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k16}mu{\k17}ka{\k14}e {\k32}kai{\k28}hou {\k29}he
+Dialogue: 0,0:01:05.22,0:01:07.60,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k51}UH {\k33}THAT'S {\k11}DA {\k33}SIGN
+Dialogue: 0,0:01:06.50,0:01:08.74,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k33}IT'S {\k32}TIME {\k14}TO {\k35}TRY
+Dialogue: 0,0:01:07.64,0:01:09.67,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k16}YOU {\k15}GO{\k15}TTA {\k47}FLY
+Dialogue: 0,0:01:10.41,0:01:13.28,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k50}UH {\k15}u{\k18}e {\k22}mo {\k12}shi{\k13}ta {\k17}mo {\k30}nai
+Dialogue: 0,0:01:12.18,0:01:15.05,Main - Bottom,,0,0,0,fx,{\k90\fad(300,200)}{\k20}YOU {\k12}GO{\k21}TTA {\k32}GRAB {\k17}DA {\k75}SKY
