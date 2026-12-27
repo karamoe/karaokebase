@@ -1,43 +1,42 @@
 ﻿[Script Info]
-Title: Resuscitated Hope
 ScriptType: v4.00+
 WrapStyle: 0
-ScaledBorderAndShadow: yes
-YCbCr Matrix: TV.601
 PlayResX: 0
 PlayResY: 0
-Original Timing: Kara.moe
+ScaledBorderAndShadow: yes
+Title: Resuscitated Hope
+Original Timing: NikoNikoD
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Comment: 1,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 1,0:00:00.37,0:00:03.21,Default,,0,0,0,karaoke,{\k25.53127606338615}LONE{\k25}LI{\k38}NESS {\k33}{\k25}FIGH{\k25}{\k21}TING {\k21}BACK {\k25}A{\k46}GAIN
-Comment: 1,0:00:03.42,0:00:07.38,Default,,0,0,0,karaoke,{\k71}SEEMS {\k25}TO {\k21}{\k46}ME {\k21}{\k42}LIKE {\k25}{\k21}IT {\k25}{\k25}NE{\k25}VER {\k50}ENDS
-Comment: 1,0:00:07.71,0:00:10.13,Default,,0,0,0,karaoke,{\k33}GIVE {\k25}US {\k38}HOPE {\k25}{\k29}THROUGH {\k21}{\k25}THE {\k25}LOVE {\k21}OF
-Comment: 1,0:00:10.13,0:00:15.43,Default,,0,0,0,karaoke,{\k38}PEACE{\k25}{\k46}FUL {\k25}{\k46}SHINE {\k179}ON {\k171}ME
-Comment: 1,0:00:23.02,0:00:28.48,Default,,0,0,0,karaoke,{\k50}tsu{\k21}{\k71}yo{\k42}ku {\k21}{\k25}fu{\k21}{\k25}ri{\k25}ya{\k25}ma{\k21}nu {\k25}{\k50}a{\k21}{\k38}me {\k29}{\k38}ni
-Comment: 1,0:00:28.82,0:00:32.19,Default,,0,0,0,karaoke,{\k21}e{\k21}{\k25}ga{\k25}o {\k21}wa{\k21}su{\k25}re{\k50}ta {\k21}{\k46}ma{\k21}{\k42}ma
-Comment: 1,0:00:32.94,0:00:37.45,Default,,0,0,0,karaoke,{\k25}ku{\k25}ru{\k25}shi{\k25}mu {\k17}su{\k63}re{\k67}chi{\k29}ga{\k21}u {\k67}se{\k21}ka{\k67}i
-Comment: 1,0:00:37.70,0:00:44.91,Default,,0,0,0,karaoke,{\k71}a{\k50}ra{\k21}{\k50}so{\k63}i {\k54}to {\k21}{\k25}i{\k21}tsu{\k63}wa{\k75}ri {\k46}no {\k67}na{\k25}ka {\k71}de
-Comment: 1,0:00:45.12,0:00:51.75,Default,,0,0,0,karaoke,{\k71}ko{\k75}ko{\k125}ro {\k29}{\k21}ka{\k25}ra{\k25}su {\k158}no {\k21}na{\k113}ra
-Comment: 1,0:00:52.04,0:00:59.09,Default,,0,0,0,karaoke,{\k29}a{\k21}re{\k67}ku{\k46}ru{\k29}u {\k21}na{\k21}mi {\k63}ni {\k75}u{\k50}ka{\k67}bu {\k46}ha{\k21}{\k29}na {\k21}{\k25}no {\k21}you {\k54}ni
-Comment: 1,0:00:59.42,0:01:06.47,Default,,0,0,0,karaoke,{\k25}LEAD {\k25}THE {\k46}WAY {\k21}{\k50}a{\k21}ra{\k21}shi {\k25}o {\k63}no{\k71}ri{\k50}ko{\k183}e{\k104}te
-Comment: 1,0:01:06.85,0:01:13.81,Default,,0,0,0,karaoke,{\k25}ka{\k21}re {\k71}yu{\k46}ku {\k21}da{\k29}i{\k21}chi {\k67}o {\k71}fu{\k25}mi{\k21}{\k63}shi{\k50}me{\k21}{\k25}ru {\k25}{\k21}yo{\k25}u {\k50}ni
-Comment: 1,0:01:14.19,0:01:24.70,Default,,0,0,0,karaoke,{\k29}GO {\k21}A{\k67}HEAD {\k42}ma{\k29}s{\k25}su{\k21}gu {\k67}a{\k46}yu{\k21}{\k50}mi{\k192}da{\k154}se{\k21}{\k267}ru
-Dialogue: 1,0:00:00.00,0:00:03.41,Default,,0,0,0,fx,{\k37\fad(370,200)}{\k25.53127606338615}LONE{\k25}LI{\k38}NESS {\k33}{\k25}FIGH{\k25}{\k21}TING {\k21}BACK {\k25}A{\k46}GAIN
-Dialogue: 1,0:00:02.52,0:00:07.58,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k71}SEEMS {\k25}TO {\k21}{\k46}ME {\k21}{\k42}LIKE {\k25}{\k21}IT {\k25}{\k25}NE{\k25}VER {\k50}ENDS
-Dialogue: 1,0:00:06.81,0:00:10.33,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k33}GIVE {\k25}US {\k38}HOPE {\k25}{\k29}THROUGH {\k21}{\k25}THE {\k25}LOVE {\k21}OF
-Dialogue: 1,0:00:09.23,0:00:15.63,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k38}PEACE{\k25}{\k46}FUL {\k25}{\k46}SHINE {\k179}ON {\k171}ME
-Dialogue: 1,0:00:22.12,0:00:28.68,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k50}tsu{\k21}{\k71}yo{\k42}ku {\k21}{\k25}fu{\k21}{\k25}ri{\k25}ya{\k25}ma{\k21}nu {\k25}{\k50}a{\k21}{\k38}me {\k29}{\k38}ni
-Dialogue: 1,0:00:27.92,0:00:32.39,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k21}e{\k21}{\k25}ga{\k25}o {\k21}wa{\k21}su{\k25}re{\k50}ta {\k21}{\k46}ma{\k21}{\k42}ma
-Dialogue: 1,0:00:32.04,0:00:37.65,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ku{\k25}ru{\k25}shi{\k25}mu {\k17}su{\k63}re{\k67}chi{\k29}ga{\k21}u {\k67}se{\k21}ka{\k67}i
-Dialogue: 1,0:00:36.80,0:00:45.11,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k71}a{\k50}ra{\k21}{\k50}so{\k63}i {\k54}to {\k21}{\k25}i{\k21}tsu{\k63}wa{\k75}ri {\k46}no {\k67}na{\k25}ka {\k71}de
-Dialogue: 1,0:00:44.22,0:00:51.95,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k71}ko{\k75}ko{\k125}ro {\k29}{\k21}ka{\k25}ra{\k25}su {\k158}no {\k21}na{\k113}ra
-Dialogue: 1,0:00:51.14,0:00:59.29,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k29}a{\k21}re{\k67}ku{\k46}ru{\k29}u {\k21}na{\k21}mi {\k63}ni {\k75}u{\k50}ka{\k67}bu {\k46}ha{\k21}{\k29}na {\k21}{\k25}no {\k21}you {\k54}ni
-Dialogue: 1,0:00:58.52,0:01:06.67,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k25}LEAD {\k25}THE {\k46}WAY {\k21}{\k50}a{\k21}ra{\k21}shi {\k25}o {\k63}no{\k71}ri{\k50}ko{\k183}e{\k104}te
-Dialogue: 1,0:01:05.95,0:01:14.01,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k21}re {\k71}yu{\k46}ku {\k21}da{\k29}i{\k21}chi {\k67}o {\k71}fu{\k25}mi{\k21}{\k63}shi{\k50}me{\k21}{\k25}ru {\k25}{\k21}yo{\k25}u {\k50}ni
-Dialogue: 1,0:01:13.29,0:01:24.90,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k29}GO {\k21}A{\k67}HEAD {\k42}ma{\k29}s{\k25}su{\k21}gu {\k67}a{\k46}yu{\k21}{\k50}mi{\k192}da{\k154}se{\k21}{\k267}ru
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.26,0:00:03.03,Sample KM [Up],,0,0,0,karaoke,{\k23}LONE{\k22}LI{\k72}NESS {\k43}FIGH{\k24}TING {\k20}BACK {\k24}A{\k49}GAIN
+Comment: 0,0:00:03.23,0:00:07.22,Sample KM [Up],,0,0,0,karaoke,{\k70}SEEMS {\k47}TO {\k71}ME {\k66}LIKE {\k46}IT {\k25}NE{\k24}VER {\k50}ENDS
+Comment: 0,0:00:07.61,0:00:09.95,Sample KM [Up],,0,0,0,karaoke,{\k22}GIVE {\k26}US {\k67}HOPE {\k47}THROUGH {\k21}THE {\k29}LOVE {\k22}OF
+Comment: 0,0:00:09.95,0:00:15.13,Sample KM [Up],,0,0,0,karaoke,{\k68}PEACE{\k67}FUL {\k50}SHINE {\kf185}ON {\kf148}ME
+Comment: 0,0:00:22.81,0:00:28.27,Sample KM [Up],,0,0,0,karaoke,{\k75}tsu{\k65}yo{\k72}ku {\k47}fu{\k22}ri{\k24}ya{\k22}ma{\k47}nu {\k70}a{\k68}me {\k34}ni
+Comment: 0,0:00:28.63,0:00:32.20,Sample KM [Up],,0,0,0,karaoke,{\k43}e{\k25}ga{\k24}o {\k19}wa{\k25}su{\k23}re{\k72}ta {\k68}ma{\k58}ma
+Comment: 0,0:00:32.77,0:00:37.16,Sample KM [Up],,0,0,0,karaoke,{\k24}ku{\k19}ru{\k27}shi{\k20}mu {\k25}su{\k71}re{\k67}chi{\k25}ga{\k19}u {\k72}se{\k24}ka{\k46}i
+Comment: 0,0:00:37.62,0:00:44.74,Sample KM [Up],,0,0,0,karaoke,{\k69}a{\k63}ra{\k54}so{\k67}i {\k71}to {\k20}i{\k27}tsu{\k69}wa{\k71}ri {\k42}no {\k69}na{\k25}ka {\k65}de
+Comment: 0,0:00:45.00,0:00:51.50,Sample KM [Up],,0,0,0,karaoke,{\k70}ko{\k70}ko{\kf105}ro{\k54} {\k25}ka{\k20}ra{\k27}su {\kf162}no {\k23}na{\kf94}ra
+Comment: 0,0:00:51.94,0:00:58.85,Sample KM [Up],,0,0,0,karaoke,{\k23}a{\k21}re{\k68}ku{\k50}ru{\k22}u {\k25}na{\k22}mi {\k67}ni {\k69}u{\k49}ka{\k68}bu {\k71}ha{\k45}na {\k23}no {\k25}you {\k43}ni
+Comment: 0,0:00:59.31,0:01:06.27,Sample KM [Up],,0,0,0,karaoke,{\k23}LEAD {\k23}THE {\k70}WAY {\k47}a{\k21}ra{\k24}shi {\k24}wo {\k69}no{\k66}ri{\k51}ko{\kf181}e{\kf97}te
+Comment: 0,0:01:06.66,0:01:13.63,Sample KM [Up],,0,0,0,karaoke,{\k26}ka{\k24}re {\k64}yu{\k53}ku {\k22}da{\k21}i{\k25}chi {\k70}wo {\k68}fu{\k42}mi{\k74}shi{\k69}me{\k46}ru {\k25}yo{\k22}u {\k46}ni
+Comment: 0,0:01:14.08,0:01:24.00,Sample KM [Up],,0,0,0,karaoke,{\k25}GO {\k22}A{\k73}HEAD {\k40}ma{\k22}s{\k25}su{\k26}gu {\k65}a{\k73}yu{\k44}mi{\kf183}da{\kf188}se{\kf206}ru
+Dialogue: 0,0:00:00.00,0:00:03.23,Sample KM [Up],,0,0,0,fx,{\k26\fad(260,200)}{\k23}LONE{\k22}LI{\k72}NESS {\k43}FIGH{\k24}TING {\k20}BACK {\k24}A{\k49}GAIN
+Dialogue: 0,0:00:02.33,0:00:07.42,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k70}SEEMS {\k47}TO {\k71}ME {\k66}LIKE {\k46}IT {\k25}NE{\k24}VER {\k50}ENDS
+Dialogue: 0,0:00:06.71,0:00:10.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}GIVE {\k26}US {\k67}HOPE {\k47}THROUGH {\k21}THE {\k29}LOVE {\k22}OF
+Dialogue: 0,0:00:09.05,0:00:15.33,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k68}PEACE{\k67}FUL {\k50}SHINE {\kf185}ON {\kf148}ME
+Dialogue: 0,0:00:21.91,0:00:28.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k75}tsu{\k65}yo{\k72}ku {\k47}fu{\k22}ri{\k24}ya{\k22}ma{\k47}nu {\k70}a{\k68}me {\k34}ni
+Dialogue: 0,0:00:27.73,0:00:32.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}e{\k25}ga{\k24}o {\k19}wa{\k25}su{\k23}re{\k72}ta {\k68}ma{\k58}ma
+Dialogue: 0,0:00:31.87,0:00:37.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}ku{\k19}ru{\k27}shi{\k20}mu {\k25}su{\k71}re{\k67}chi{\k25}ga{\k19}u {\k72}se{\k24}ka{\k46}i
+Dialogue: 0,0:00:36.72,0:00:44.94,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k69}a{\k63}ra{\k54}so{\k67}i {\k71}to {\k20}i{\k27}tsu{\k69}wa{\k71}ri {\k42}no {\k69}na{\k25}ka {\k65}de
+Dialogue: 0,0:00:44.10,0:00:51.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k70}ko{\k70}ko{\kf105}ro{\k54} {\k25}ka{\k20}ra{\k27}su {\kf162}no {\k23}na{\kf94}ra
+Dialogue: 0,0:00:51.04,0:00:59.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}a{\k21}re{\k68}ku{\k50}ru{\k22}u {\k25}na{\k22}mi {\k67}ni {\k69}u{\k49}ka{\k68}bu {\k71}ha{\k45}na {\k23}no {\k25}you {\k43}ni
+Dialogue: 0,0:00:58.41,0:01:06.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}LEAD {\k23}THE {\k70}WAY {\k47}a{\k21}ra{\k24}shi {\k24}wo {\k69}no{\k66}ri{\k51}ko{\kf181}e{\kf97}te
+Dialogue: 0,0:01:05.76,0:01:13.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}ka{\k24}re {\k64}yu{\k53}ku {\k22}da{\k21}i{\k25}chi {\k70}wo {\k68}fu{\k42}mi{\k74}shi{\k69}me{\k46}ru {\k25}yo{\k22}u {\k46}ni
+Dialogue: 0,0:01:13.18,0:01:24.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}GO {\k22}A{\k73}HEAD {\k40}ma{\k22}s{\k25}su{\k26}gu {\k65}a{\k73}yu{\k44}mi{\kf183}da{\kf188}se{\kf206}ru
