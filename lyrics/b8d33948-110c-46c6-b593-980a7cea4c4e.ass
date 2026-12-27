@@ -1,0 +1,135 @@
+﻿[Script Info]
+Title: My Demons
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: XxoT_Yue
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,20,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:03.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:11.25,0:00:12.92,Sample KM [Up],,0,0,0,karaoke,{\k33}May{\k36}day, {\k69}may{\k29}day
+Comment: 0,0:00:12.99,0:00:16.05,Sample KM [Up],,0,0,0,karaoke,{\k35}This {\k35}ship {\k34}is {\k35}slow{\k35}ly {\k68}sin{\k64}king
+Comment: 0,0:00:16.46,0:00:18.49,Sample KM [Up],,0,0,0,karaoke,{\k33}They {\k36}think {\k30}I'm {\k71}cra{\k33}zy
+Comment: 0,0:00:18.54,0:00:21.60,Sample KM [Up],,0,0,0,karaoke,{\k30}But {\k35}they {\k38}don't {\k34}know {\k34}the {\k69}fee{\k66}ling
+Comment: 0,0:00:21.99,0:00:24.07,Sample KM [Up],,0,0,0,karaoke,{\k35}They're {\k34}all {\k35}a{\k70}round {\k34}me
+Comment: 0,0:00:24.38,0:00:27.17,Sample KM [Up],,0,0,0,karaoke,{\k73}Circl{\k35}ing {\k34}like {\k70}vul{\k67}tures
+Comment: 0,0:00:27.54,0:00:32.71,Sample KM [Up],,0,0,0,karaoke,{\k34}They {\k36}wan{\k31}na {\k73}break {\k34}me {\k35}and {\k40}wash {\k29}a{\k34}way {\k35}my {\k70}co{\k66}lors
+Comment: 0,0:00:32.75,0:00:35.43,Sample KM [Up],,0,0,0,karaoke,{\k36}Wash {\k32}a{\k36}way {\k30}my {\k72}co{\k62}lors
+Comment: 0,0:00:35.46,0:00:37.84,Sample KM [Up],,0,0,0,karaoke,{\k74}Take {\k50}me {\k33}high {\k21}and {\k32}I'll {\k28}sing
+Comment: 0,0:00:37.95,0:00:43.71,Sample KM [Up],,0,0,0,karaoke,{\k38}Oh {\k65}you {\k53}make {\k33}e{\k19}ve{\k34}ry{\k35}thing {\k29}o{\k63}kay, {\k41}o{\k57}kay, {\k47}o{\k62}kay
+Comment: 0,0:00:43.81,0:00:46.31,Sample KM [Choir],,0,0,0,karaoke,{\k57}'Kay, {\k45}o{\k58}kay, {\k46}o{\k44}kay
+Comment: 0,0:00:46.51,0:00:48.86,Sample KM [Up],,0,0,0,karaoke,{\k80}We {\k52}are {\k26}one {\k26}and {\k33}the {\k18}same
+Comment: 0,0:00:49.05,0:00:54.69,Sample KM [Up],,0,0,0,karaoke,{\k34}Oh {\k67}you {\k54}take {\k35}all {\k21}of {\k31}the {\k35}pain {\k35}a{\k58}way, {\k36}a{\k64}way, {\k49}a{\k45}way
+Comment: 0,0:00:54.94,0:00:57.45,Sample KM [Choir],,0,0,0,karaoke,{\k52}Way, {\k44}a{\k60}way, {\k43}a{\k52}way
+Comment: 0,0:00:57.67,0:01:01.21,Sample KM [Up],,0,0,0,karaoke,{\k39}Save {\k69}me {\k40}if {\k65}I {\k28}be{\kf113}come
+Comment: 0,0:01:01.52,0:01:04.00,Sample KM [Up],,0,0,0,karaoke,{\k33}My {\k71}de{\kf144}mons
+Comment: 0,0:01:06.39,0:01:11.51,Sample KM [Up],,0,0,0,karaoke,{\k28}I {\k41}can{\k26}not {\k77}stop {\k69}this {\k36}sick{\k34}ness {\k30}ta{\k40}king {\k68}o{\k63}ver
+Comment: 0,0:01:11.93,0:01:17.16,Sample KM [Up],,0,0,0,karaoke,{\k34}It {\k35}takes {\k33}con{\k72}trol {\k58}and {\k47}drags {\k33}me {\k37}in{\k39}to {\k63}no{\k72}where
+Comment: 0,0:01:17.51,0:01:22.65,Sample KM [Up],,0,0,0,karaoke,{\k31}I {\k29}need {\k38}your {\k72}help, {\k65}I {\k36}can't {\k38}fight {\k35}this {\k33}for{\k71}ev{\k66}er
+Comment: 0,0:01:23.04,0:01:25.21,Sample KM [Up],,0,0,0,karaoke,{\k34}I {\k35}know {\k37}you're {\k65}wat{\k46}ching
+Comment: 0,0:01:25.46,0:01:28.09,Sample KM [Up],,0,0,0,karaoke,{\k29}I {\k36}can {\k40}feel {\k34}you {\k69}out {\k55}there
+Comment: 0,0:01:28.19,0:01:30.59,Sample KM [Up],,0,0,0,karaoke,{\k74}Take {\k51}me {\k30}high {\k23}and {\k31}I'll {\k31}sing
+Comment: 0,0:01:30.66,0:01:36.36,Sample KM [Up],,0,0,0,karaoke,{\k35}Oh {\k69}you {\k53}make {\k30}e{\k21}ve{\k34}ry{\k36}thing {\k30}o{\k62}kay, {\k40}o{\k60}kay, {\k45}o{\k55}kay
+Comment: 0,0:01:36.56,0:01:39.11,Sample KM [Choir],,0,0,0,karaoke,{\k58}'Kay, {\k40}o{\k57}kay, {\k52}o{\k48}kay
+Comment: 0,0:01:39.33,0:01:41.71,Sample KM [Up],,0,0,0,karaoke,{\k69}We {\k53}are {\k32}one {\k19}and {\k32}the {\k33}same
+Comment: 0,0:01:41.77,0:01:47.52,Sample KM [Up],,0,0,0,karaoke,{\k32}Oh {\k69}you {\k54}take {\k34}all {\k18}of {\k34}the {\k35}pain {\k36}a{\k57}way, {\k45}a{\k57}way, {\k48}a{\k56}way
+Comment: 0,0:01:47.66,0:01:50.12,Sample KM [Choir],,0,0,0,karaoke,{\k56}Way, {\k48}a{\k51}way, {\k52}a{\k39}way
+Comment: 0,0:01:50.38,0:01:54.10,Sample KM [Up],,0,0,0,karaoke,{\k40}Save {\k69}me {\k38}if {\k66}I {\k29}be{\kf130}come
+Comment: 0,0:01:54.25,0:01:56.71,Sample KM [Up],,0,0,0,karaoke,{\k32}My {\k71}de{\kf143}mons
+Comment: 0,0:01:57.29,0:02:02.25,Sample KM [Up],,0,0,0,karaoke,{\k58}Take {\k54}me {\k68}o{\k70}ver {\k35}the {\k56}walls {\k48}be{\kf107}low
+Comment: 0,0:02:02.87,0:02:05.03,Sample KM [Up],,0,0,0,karaoke,{\k57}Fly {\k51}for{\k70}ev{\k38}er
+Comment: 0,0:02:05.31,0:02:07.67,Sample KM [Up],,0,0,0,karaoke,{\k38}Don't {\k52}let {\k48}me {\kf98}go
+Comment: 0,0:02:08.13,0:02:12.81,Sample KM [Up],,0,0,0,karaoke,{\k33}I {\k48}need {\k54}a {\k58}sa{\k20}vi{\k61}or {\k36}to {\k53}heal {\k51}my {\k54}pain
+Comment: 0,0:02:12.97,0:02:17.18,Sample KM [Up],,0,0,0,karaoke,{\k35}When {\k34}I {\k31}be{\k39}come {\k32}my {\k37}worst {\k34}e{\k36}ne{\kf143}my
+Comment: 0,0:02:17.48,0:02:20.80,Sample KM [Up],,0,0,0,karaoke,{\k34}The {\k35}e{\k35}ne{\kf228}my
+Comment: 0,0:02:20.92,0:02:23.42,Sample KM [Up],,0,0,0,karaoke,{\k76}Take {\k38}me {\k49}high {\k24}and {\k28}I'll {\k35}sing
+Comment: 0,0:02:23.73,0:02:27.40,Sample KM [Up],,0,0,0,karaoke,{\k73}You {\k51}make {\k24}e{\k19}ve{\k44}ry{\k31}thing {\k33}o{\k92}kay
+Comment: 0,0:02:32.06,0:02:34.51,Sample KM [Up],,0,0,0,karaoke,{\k69}We {\k62}are {\k25}one {\k24}and {\k27}the {\k38}same
+Comment: 0,0:02:34.85,0:02:38.17,Sample KM [Up],,0,0,0,karaoke,{\k66}You {\k53}take {\k36}all {\k19}of {\k32}the {\k38}pain {\k36}a{\k52}way
+Comment: 0,0:02:43.12,0:02:45.53,Sample KM [Up],,0,0,0,karaoke,{\k71}Take {\k53}me {\k29}high {\k22}and {\k33}I'll {\k33}sing
+Comment: 0,0:02:45.57,0:02:51.27,Sample KM [Up],,0,0,0,karaoke,{\k35}Oh {\k68}you {\k53}make {\k35}e{\k17}ve{\k35}ry{\k35}thing {\k30}o{\k61}kay, {\k43}o{\k56}kay, {\k48}o{\k54}kay
+Comment: 0,0:02:51.43,0:02:54.04,Sample KM [Choir],,0,0,0,karaoke,{\k63}'Kay, {\k45}o{\k52}kay, {\k46}o{\k55}kay
+Comment: 0,0:02:54.25,0:02:56.63,Sample KM [Up],,0,0,0,karaoke,{\k68}We {\k52}are {\k33}one {\k20}and {\k33}the {\k32}same
+Comment: 0,0:02:56.66,0:03:02.43,Sample KM [Up],,0,0,0,karaoke,{\k34}Oh {\k68}you {\k55}take {\k35}all {\k17}of {\k34}the {\k38}pain {\k30}a{\k56}way, {\k50}a{\k54}way, {\k48}a{\k58}way
+Comment: 0,0:03:02.58,0:03:05.20,Sample KM [Up],,0,0,0,karaoke,{\k56}Way, {\k46}a{\k52}way, {\k52}a{\k56}way
+Comment: 0,0:03:05.31,0:03:08.80,Sample KM [Up],,0,0,0,karaoke,{\k38}Save {\k69}me {\k34}if {\k70}I {\k29}be{\kf109}come
+Comment: 0,0:03:09.15,0:03:11.57,Sample KM [Up],,0,0,0,karaoke,{\k32}My {\k72}de{\kf138}mons
+Comment: 0,0:03:10.83,0:03:13.28,Sample KM [Up],,0,0,0,karaoke,{\k73}Take {\k54}me {\k27}high {\k24}and {\k33}I'll {\k34}sing
+Comment: 0,0:03:13.31,0:03:19.10,Sample KM [Up],,0,0,0,karaoke,{\k36}Oh {\k68}you {\k52}make {\k35}e{\k17}ve{\k35}ry{\k40}thing {\k27}o{\k66}kay, {\k41}o{\k56}kay, {\k43}o{\k63}kay
+Comment: 0,0:03:14.66,0:03:17.73,Sample KM [Up],,0,0,60,karaoke,{\k37}My {\k71}de{\kf199}mons
+Comment: 0,0:03:19.17,0:03:21.75,Sample KM [Choir],,0,0,0,karaoke,{\k56}'Kay, {\k52}o{\k52}kay, {\k50}o{\k48}kay
+Comment: 0,0:03:20.24,0:03:23.22,Sample KM [Up],,0,0,50,karaoke,{\k35}My {\k67}de{\kf196}mons
+Comment: 0,0:03:22.00,0:03:24.36,Sample KM [Up],,0,0,0,karaoke,{\k66}We {\k55}are {\k30}one {\k22}and {\k32}the {\k31}same
+Comment: 0,0:03:24.41,0:03:30.13,Sample KM [Up],,0,0,0,karaoke,{\k33}Oh {\k69}you {\k51}take {\k36}all {\k17}of {\k35}the {\k39}pain {\k32}a{\k62}way, {\k42}a{\k52}way, {\k48}a{\k56}way
+Comment: 0,0:03:25.79,0:03:28.68,Sample KM [Up],,0,0,60,karaoke,{\k36}My {\k67}de{\kf186}mons
+Comment: 0,0:03:30.31,0:03:32.95,Sample KM [Choir],,0,0,0,karaoke,{\k58}Way, {\k46}a{\k61}way, {\k41}a{\k58}way
+Comment: 0,0:03:31.35,0:03:34.39,Sample KM [Up],,0,0,50,karaoke,{\k34}My {\k63}de{\kf207}mons
+Comment: 0,0:03:33.05,0:03:36.58,Sample KM [Up],,0,0,0,karaoke,{\k38}Save {\k69}me {\k35}if {\k70}I {\k28}be{\kf113}come
+Comment: 0,0:03:36.87,0:03:39.39,Sample KM [Up],,0,0,0,karaoke,{\k35}My {\k71}de{\kf146}mons
+Dialogue: 0,0:00:10.35,0:00:13.12,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}May{\k36}day, {\k69}may{\k29}day
+Dialogue: 0,0:00:12.09,0:00:16.25,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}This {\k35}ship {\k34}is {\k35}slow{\k35}ly {\k68}sin{\k64}king
+Dialogue: 0,0:00:15.56,0:00:18.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}They {\k36}think {\k30}I'm {\k71}cra{\k33}zy
+Dialogue: 0,0:00:17.64,0:00:21.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}But {\k35}they {\k38}don't {\k34}know {\k34}the {\k69}fee{\k66}ling
+Dialogue: 0,0:00:21.09,0:00:24.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}They're {\k34}all {\k35}a{\k70}round {\k34}me
+Dialogue: 0,0:00:23.48,0:00:27.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k73}Circl{\k35}ing {\k34}like {\k70}vul{\k67}tures
+Dialogue: 0,0:00:26.64,0:00:32.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}They {\k36}wan{\k31}na {\k73}break {\k34}me {\k35}and {\k40}wash {\k29}a{\k34}way {\k35}my {\k70}co{\k66}lors
+Dialogue: 0,0:00:31.85,0:00:35.63,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}Wash {\k32}a{\k36}way {\k30}my {\k72}co{\k62}lors
+Dialogue: 0,0:00:34.56,0:00:38.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k74}Take {\k50}me {\k33}high {\k21}and {\k32}I'll {\k28}sing
+Dialogue: 0,0:00:37.05,0:00:43.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Oh {\k65}you {\k53}make {\k33}e{\k19}ve{\k34}ry{\k35}thing {\k29}o{\k63}kay, {\k41}o{\k57}kay, {\k47}o{\k62}kay
+Dialogue: 0,0:00:42.91,0:00:46.51,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k57}'Kay, {\k45}o{\k58}kay, {\k46}o{\k44}kay
+Dialogue: 0,0:00:45.61,0:00:49.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k80}We {\k52}are {\k26}one {\k26}and {\k33}the {\k18}same
+Dialogue: 0,0:00:48.15,0:00:54.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Oh {\k67}you {\k54}take {\k35}all {\k21}of {\k31}the {\k35}pain {\k35}a{\k58}way, {\k36}a{\k64}way, {\k49}a{\k45}way
+Dialogue: 0,0:00:54.04,0:00:57.65,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k52}Way, {\k44}a{\k60}way, {\k43}a{\k52}way
+Dialogue: 0,0:00:56.77,0:01:01.41,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}Save {\k69}me {\k40}if {\k65}I {\k28}be{\kf113}come
+Dialogue: 0,0:01:00.62,0:01:04.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}My {\k71}de{\kf144}mons
+Dialogue: 0,0:01:05.49,0:01:11.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}I {\k41}can{\k26}not {\k77}stop {\k69}this {\k36}sick{\k34}ness {\k30}ta{\k40}king {\k68}o{\k63}ver
+Dialogue: 0,0:01:11.03,0:01:17.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}It {\k35}takes {\k33}con{\k72}trol {\k58}and {\k47}drags {\k33}me {\k37}in{\k39}to {\k63}no{\k72}where
+Dialogue: 0,0:01:16.61,0:01:22.85,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k31}I {\k29}need {\k38}your {\k72}help, {\k65}I {\k36}can't {\k38}fight {\k35}this {\k33}for{\k71}ev{\k66}er
+Dialogue: 0,0:01:22.14,0:01:25.41,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}I {\k35}know {\k37}you're {\k65}wat{\k46}ching
+Dialogue: 0,0:01:24.56,0:01:28.29,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}I {\k36}can {\k40}feel {\k34}you {\k69}out {\k55}there
+Dialogue: 0,0:01:27.29,0:01:30.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k74}Take {\k51}me {\k30}high {\k23}and {\k31}I'll {\k31}sing
+Dialogue: 0,0:01:29.76,0:01:36.56,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}Oh {\k69}you {\k53}make {\k30}e{\k21}ve{\k34}ry{\k36}thing {\k30}o{\k62}kay, {\k40}o{\k60}kay, {\k45}o{\k55}kay
+Dialogue: 0,0:01:35.66,0:01:39.31,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k58}'Kay, {\k40}o{\k57}kay, {\k52}o{\k48}kay
+Dialogue: 0,0:01:38.43,0:01:41.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k69}We {\k53}are {\k32}one {\k19}and {\k32}the {\k33}same
+Dialogue: 0,0:01:40.87,0:01:47.72,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}Oh {\k69}you {\k54}take {\k34}all {\k18}of {\k34}the {\k35}pain {\k36}a{\k57}way, {\k45}a{\k57}way, {\k48}a{\k56}way
+Dialogue: 0,0:01:46.76,0:01:50.32,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k56}Way, {\k48}a{\k51}way, {\k52}a{\k39}way
+Dialogue: 0,0:01:49.48,0:01:54.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k40}Save {\k69}me {\k38}if {\k66}I {\k29}be{\kf130}come
+Dialogue: 0,0:01:53.35,0:01:56.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}My {\k71}de{\kf143}mons
+Dialogue: 0,0:01:56.39,0:02:02.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k58}Take {\k54}me {\k68}o{\k70}ver {\k35}the {\k56}walls {\k48}be{\kf107}low
+Dialogue: 0,0:02:01.97,0:02:05.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k57}Fly {\k51}for{\k70}ev{\k38}er
+Dialogue: 0,0:02:04.41,0:02:07.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Don't {\k52}let {\k48}me {\kf98}go
+Dialogue: 0,0:02:07.23,0:02:13.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}I {\k48}need {\k54}a {\k58}sa{\k20}vi{\k61}or {\k36}to {\k53}heal {\k51}my {\k54}pain
+Dialogue: 0,0:02:12.07,0:02:17.38,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}When {\k34}I {\k31}be{\k39}come {\k32}my {\k37}worst {\k34}e{\k36}ne{\kf143}my
+Dialogue: 0,0:02:16.58,0:02:21.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}The {\k35}e{\k35}ne{\kf228}my
+Dialogue: 0,0:02:20.02,0:02:23.62,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k76}Take {\k38}me {\k49}high {\k24}and {\k28}I'll {\k35}sing
+Dialogue: 0,0:02:22.83,0:02:27.60,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k73}You {\k51}make {\k24}e{\k19}ve{\k44}ry{\k31}thing {\k33}o{\k92}kay
+Dialogue: 0,0:02:31.16,0:02:34.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k69}We {\k62}are {\k25}one {\k24}and {\k27}the {\k38}same
+Dialogue: 0,0:02:33.95,0:02:38.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k66}You {\k53}take {\k36}all {\k19}of {\k32}the {\k38}pain {\k36}a{\k52}way
+Dialogue: 0,0:02:42.22,0:02:45.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k71}Take {\k53}me {\k29}high {\k22}and {\k33}I'll {\k33}sing
+Dialogue: 0,0:02:44.67,0:02:51.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}Oh {\k68}you {\k53}make {\k35}e{\k17}ve{\k35}ry{\k35}thing {\k30}o{\k61}kay, {\k43}o{\k56}kay, {\k48}o{\k54}kay
+Dialogue: 0,0:02:50.53,0:02:54.24,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k63}'Kay, {\k45}o{\k52}kay, {\k46}o{\k55}kay
+Dialogue: 0,0:02:53.35,0:02:56.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k68}We {\k52}are {\k33}one {\k20}and {\k33}the {\k32}same
+Dialogue: 0,0:02:55.76,0:03:02.63,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}Oh {\k68}you {\k55}take {\k35}all {\k17}of {\k34}the {\k38}pain {\k30}a{\k56}way, {\k50}a{\k54}way, {\k48}a{\k58}way
+Dialogue: 0,0:03:01.68,0:03:05.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k56}Way, {\k46}a{\k52}way, {\k52}a{\k56}way
+Dialogue: 0,0:03:04.41,0:03:09.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Save {\k69}me {\k34}if {\k70}I {\k29}be{\kf109}come
+Dialogue: 0,0:03:08.25,0:03:11.77,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k32}My {\k72}de{\kf138}mons
+Dialogue: 0,0:03:09.93,0:03:13.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k73}Take {\k54}me {\k27}high {\k24}and {\k33}I'll {\k34}sing
+Dialogue: 0,0:03:12.41,0:03:19.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}Oh {\k68}you {\k52}make {\k35}e{\k17}ve{\k35}ry{\k40}thing {\k27}o{\k66}kay, {\k41}o{\k56}kay, {\k43}o{\k63}kay
+Dialogue: 0,0:03:13.76,0:03:17.93,Sample KM [Up],,0,0,60,fx,{\k90\fad(300,200)}{\k37}My {\k71}de{\kf199}mons
+Dialogue: 0,0:03:18.27,0:03:21.95,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k56}'Kay, {\k52}o{\k52}kay, {\k50}o{\k48}kay
+Dialogue: 0,0:03:19.34,0:03:23.42,Sample KM [Up],,0,0,50,fx,{\k90\fad(300,200)}{\k35}My {\k67}de{\kf196}mons
+Dialogue: 0,0:03:21.10,0:03:24.56,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k66}We {\k55}are {\k30}one {\k22}and {\k32}the {\k31}same
+Dialogue: 0,0:03:23.51,0:03:30.33,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k33}Oh {\k69}you {\k51}take {\k36}all {\k17}of {\k35}the {\k39}pain {\k32}a{\k62}way, {\k42}a{\k52}way, {\k48}a{\k56}way
+Dialogue: 0,0:03:24.89,0:03:28.88,Sample KM [Up],,0,0,60,fx,{\k90\fad(300,200)}{\k36}My {\k67}de{\kf186}mons
+Dialogue: 0,0:03:29.41,0:03:33.15,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k58}Way, {\k46}a{\k61}way, {\k41}a{\k58}way
+Dialogue: 0,0:03:30.45,0:03:34.59,Sample KM [Up],,0,0,50,fx,{\k90\fad(300,200)}{\k34}My {\k63}de{\kf207}mons
+Dialogue: 0,0:03:32.15,0:03:36.78,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Save {\k69}me {\k35}if {\k70}I {\k28}be{\kf113}come
+Dialogue: 0,0:03:35.97,0:03:39.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k35}My {\k71}de{\kf146}mons
