@@ -1,0 +1,56 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 1920
+LayoutResY: 1080
+Title: arc jump'n to the sky
+Original Timing: Timmy Does
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.60,0:00:03.49,Sample KM [Up],,0,0,0,karaoke,{\k21}ma{\k17}yo{\k21}wa{\k17}na{\k22}i {\k57}DIVE! {\k20}yu{\k58}me! {\k20}PO{\k36}WER!
+Comment: 0,0:00:03.68,0:00:06.95,Sample KM [Up],,0,0,0,karaoke,{\k20}to{\k20}mo{\k17}ni {\k22}ha{\k20}shi{\k58}re {\k17}mi{\k59}ra{\k19}i {\k75}he
+Comment: 0,0:00:07.52,0:00:10.45,Sample KM [Up],,0,0,0,karaoke,{\k21}ki{\k18}mi {\k21}yo {\k19}ki{\k20}mi {\k18}no {\k12}ma{\k26}ma {\k41}GIM{\k18}ME {\k19}GIM{\k19}ME {\k41}FLY!
+Comment: 0,0:00:10.80,0:00:15.85,Sample KM [Up],,0,0,0,karaoke,{\k34}to{\k31}ki{\k30}ha{\k40}na{\k95}te {\k136}ARC, {\k19}JUMP{\k21}'N {\k15}TO {\k19}THE {\k65}SKY
+Comment: 0,0:00:30.80,0:00:33.81,Sample KM [Up],,0,0,0,karaoke,{\k39}FOL{\k20}DER {\k38}no {\k38}ka{\k39}ta{\k17}tsu{\k21}mi {\k19}no{\k19}ko{\k18}sa{\k21}re{\k12}ta
+Comment: 0,0:00:33.87,0:00:35.94,Sample KM [Up],,0,0,0,karaoke,{\k27}i{\k12}tsu{\k20}ka {\k39}no {\k38}PHO{\k71}TOS
+Comment: 0,0:00:36.89,0:00:39.94,Sample KM [Up],,0,0,0,karaoke,{\k27}u{\k11}tsu{\k27}ru {\k37}e{\k41}ga{\k38}o {\k18}wa{\k20}su{\k18}re {\k20}ka{\k18}ke{\k20}te{\k10}ta
+Comment: 0,0:00:40.02,0:00:41.82,Sample KM [Up],,0,0,0,karaoke,{\k22}ha{\k18}sha{\k20}gu {\k39}jou{\k38}ne{\k43}tsu
+Comment: 0,0:00:43.10,0:00:44.87,Sample KM [Up],,0,0,0,karaoke,{\k20}ta{\k18}ka{\k18}ku {\k22}to{\k17}o{\k20}ku {\k19}tsu{\k19}yo{\k24}ku
+Comment: 0,0:00:45.41,0:00:47.96,Sample KM [Up],,0,0,0,karaoke,{\k39}mot{\k38}to {\k18}ha{\k19}ya{\k17}ku {\k24}ko{\k18}e{\k20}ru {\k18}tsu{\k22}na{\k22}gu
+Comment: 0,0:00:48.68,0:00:55.34,Sample KM [Up],,0,0,0,karaoke,{\k20}ki{\k19}se{\k19}ki {\k38}e{\k20}ga{\k40}i{\k36}ta {\k22}hi{\k40}ka{\k37}ri {\k42}ga {\k33}yo{\k59}mi{\k56}ga{\k39}e{\kf146}ru
+Comment: 0,0:01:02.13,0:01:05.08,Sample KM [Up],,0,0,0,karaoke,{\k20}ma{\k20}yo{\k19}wa{\k18}na{\k20}i {\k58}DIVE! {\k20}yu{\k57}me! {\k19}PO{\k44}WER!
+Comment: 0,0:01:05.23,0:01:08.54,Sample KM [Up],,0,0,0,karaoke,{\k18}to{\k19}mo{\k21}ni {\k18}ha{\k19}shi{\k59}re {\k17}mi{\k59}ra{\k21}i {\k80}he
+Comment: 0,0:01:09.06,0:01:11.85,Sample KM [Up],,0,0,0,karaoke,{\k19}ki{\k21}mi {\k19}no {\k19}shi{\k19}a{\k20}wa{\k18}se {\k19}ma{\k38}mo{\k20}ru {\k20}ta{\k20}bi {\k27}ni
+Comment: 0,0:01:12.19,0:01:14.16,Sample KM [Up],,0,0,0,karaoke,{\k16}ki{\k19}ra{\k19}me{\k18}ku {\k19}yo {\k39}EN{\k20}ER{\k47}GY
+Comment: 0,0:01:14.44,0:01:17.38,Sample KM [Up],,0,0,0,karaoke,{\k20}ha{\k20}na{\k19}sa{\k19}na{\k16}i {\k61}CATCH! {\k21}yu{\k57}me! {\k18}WON{\k43}DER!
+Comment: 0,0:01:17.53,0:01:20.90,Sample KM [Up],,0,0,0,karaoke,{\k19}yo{\k20}ri{\k18}so{\k20}e{\k19}ru {\k58}yo {\k18}MY {\k60}HEART {\k18}YOUR {\k87}HEART
+Comment: 0,0:01:21.35,0:01:24.29,Sample KM [Up],,0,0,0,karaoke,{\k21}ki{\k20}mi {\k18}yo {\k22}ki{\k18}mi {\k19}no {\k18}ma{\k22}ma {\k39}GIM{\k17}ME {\k18}GIM{\k16}ME {\k46}LOVE!
+Comment: 0,0:01:24.64,0:01:29.68,Sample KM [Up],,0,0,0,karaoke,{\k39}to{\k20}ki{\k38}ha{\k38}na{\k96}te {\k136}ARC, {\k18}JUMP{\k21}'N {\k19}TO {\k16}THE {\k63}SKY
+Dialogue: 0,0:00:00.00,0:00:03.69,Sample KM [Up],,0,0,0,fx,{\k60\fad(600,200)}{\k21}ma{\k17}yo{\k21}wa{\k17}na{\k22}i {\k57}DIVE! {\k20}yu{\k58}me! {\k20}PO{\k36}WER!
+Dialogue: 0,0:00:02.78,0:00:07.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}to{\k20}mo{\k17}ni {\k22}ha{\k20}shi{\k58}re {\k17}mi{\k59}ra{\k19}i {\k75}he
+Dialogue: 0,0:00:06.62,0:00:10.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k18}mi {\k21}yo {\k19}ki{\k20}mi {\k18}no {\k12}ma{\k26}ma {\k41}GIM{\k18}ME {\k19}GIM{\k19}ME {\k41}FLY!
+Dialogue: 0,0:00:09.90,0:00:16.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k34}to{\k31}ki{\k30}ha{\k40}na{\k95}te {\k136}ARC, {\k19}JUMP{\k21}'N {\k15}TO {\k19}THE {\k65}SKY
+Dialogue: 0,0:00:29.90,0:00:34.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}FOL{\k20}DER {\k38}no {\k38}ka{\k39}ta{\k17}tsu{\k21}mi {\k19}no{\k19}ko{\k18}sa{\k21}re{\k12}ta
+Dialogue: 0,0:00:32.97,0:00:36.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}i{\k12}tsu{\k20}ka {\k39}no {\k38}PHO{\k71}TOS
+Dialogue: 0,0:00:35.99,0:00:40.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}u{\k11}tsu{\k27}ru {\k37}e{\k41}ga{\k38}o {\k18}wa{\k20}su{\k18}re {\k20}ka{\k18}ke{\k20}te{\k10}ta
+Dialogue: 0,0:00:39.12,0:00:42.02,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}ha{\k18}sha{\k20}gu {\k39}jou{\k38}ne{\k43}tsu
+Dialogue: 0,0:00:42.20,0:00:45.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ta{\k18}ka{\k18}ku {\k22}to{\k17}o{\k20}ku {\k19}tsu{\k19}yo{\k24}ku
+Dialogue: 0,0:00:44.51,0:00:48.16,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}mot{\k38}to {\k18}ha{\k19}ya{\k17}ku {\k24}ko{\k18}e{\k20}ru {\k18}tsu{\k22}na{\k22}gu
+Dialogue: 0,0:00:47.78,0:00:55.54,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ki{\k19}se{\k19}ki {\k38}e{\k20}ga{\k40}i{\k36}ta {\k22}hi{\k40}ka{\k37}ri {\k42}ga {\k33}yo{\k59}mi{\k56}ga{\k39}e{\kf146}ru
+Dialogue: 0,0:01:01.23,0:01:05.28,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ma{\k20}yo{\k19}wa{\k18}na{\k20}i {\k58}DIVE! {\k20}yu{\k57}me! {\k19}PO{\k44}WER!
+Dialogue: 0,0:01:04.33,0:01:08.74,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}to{\k19}mo{\k21}ni {\k18}ha{\k19}shi{\k59}re {\k17}mi{\k59}ra{\k21}i {\k80}he
+Dialogue: 0,0:01:08.16,0:01:12.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}ki{\k21}mi {\k19}no {\k19}shi{\k19}a{\k20}wa{\k18}se {\k19}ma{\k38}mo{\k20}ru {\k20}ta{\k20}bi {\k27}ni
+Dialogue: 0,0:01:11.29,0:01:14.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}ki{\k19}ra{\k19}me{\k18}ku {\k19}yo {\k39}EN{\k20}ER{\k47}GY
+Dialogue: 0,0:01:13.54,0:01:17.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ha{\k20}na{\k19}sa{\k19}na{\k16}i {\k61}CATCH! {\k21}yu{\k57}me! {\k18}WON{\k43}DER!
+Dialogue: 0,0:01:16.63,0:01:21.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}yo{\k20}ri{\k18}so{\k20}e{\k19}ru {\k58}yo {\k18}MY {\k60}HEART {\k18}YOUR {\k87}HEART
+Dialogue: 0,0:01:20.45,0:01:24.49,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ki{\k20}mi {\k18}yo {\k22}ki{\k18}mi {\k19}no {\k18}ma{\k22}ma {\k39}GIM{\k17}ME {\k18}GIM{\k16}ME {\k46}LOVE!
+Dialogue: 0,0:01:23.74,0:01:29.88,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k39}to{\k20}ki{\k38}ha{\k38}na{\k96}te {\k136}ARC, {\k18}JUMP{\k21}'N {\k19}TO {\k16}THE {\k63}SKY
