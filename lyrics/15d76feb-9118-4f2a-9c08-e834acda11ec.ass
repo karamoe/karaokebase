@@ -1,0 +1,58 @@
+﻿[Script Info]
+Title: OVERLAY OF HOPES
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 0
+LayoutResY: 0
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Shiny Colors,Arial,24,&H00FFBA8D,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Shiny Colors,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:15.48,0:00:22.09,Shiny Colors,,0,0,0,karaoke,{\k20}ko{\k27}to{\k24}ba {\k23}wo {\k23}a{\k69}mu {\k21}i{\k27}to {\k23}wo {\k21}ho{\k24}to{\k71}ku {\k21}ta{\k24}bi {\k25}ni {\k21}no{\k49}ko{\kf148}ru
+Comment: 0,0:00:22.92,0:00:29.72,Shiny Colors,,0,0,0,karaoke,{\k23}te{\k24}n {\k23}wo {\k24}mu{\k23}su{\k69}bu {\k22}e{\k26}n {\k24}wo {\k21}hi{\k23}ra{\k72}ku {\k23}so{\k22}shi{\k23}te {\k23}de{\k46}a{\kf169}u
+Comment: 0,0:00:30.29,0:00:37.16,Shiny Colors,,0,0,0,karaoke,{\k32}hi{\k18}bi {\k29}wo {\k21}u{\k25}tsu{\k67}su {\k25}hi{\k22}to{\k22}mi {\k23}wo {\k25}shi{\k72}ru {\k21}ho{\k24}do {\k24}ni {\k22}to{\k46}o{\kf169}ku
+Comment: 0,0:00:37.81,0:00:44.85,Shiny Colors,,0,0,0,karaoke,{\k21}nu{\k24}no {\k20}wo {\k28}ha{\k22}o{\k70}ru {\k19}to{\k27}ki {\k22}ni {\k24}ka{\k24}ku{\k71}su {\k22}yu{\k24}me {\k24}wa {\k24}yu{\k45}re{\kf193}ru
+Comment: 0,0:00:45.94,0:00:52.98,Shiny Colors,,0,0,0,karaoke,{\k25}wa{\kf160}ta{\k24}shi {\kf126}wa{\k38} {\k22}sa{\k69}da{\k25}ma{\k71}ra{\k23}na{\kf121}i
+Comment: 0,0:00:53.37,0:01:00.43,Shiny Colors,,0,0,0,karaoke,{\k24}da{\k46}ka{\kf119}ra {\k23}ma{\kf122}da{\k40} {\k24}shi{\k66}ru{\k25}shi{\k69}te {\k23}'na{\kf125}i
+Comment: 0,0:01:00.81,0:01:07.72,Shiny Colors,,0,0,0,karaoke,{\k24}ta{\kf164}da {\k24}ne{\kf116}ga{\k48}{\k21}i {\k69}wa {\k26}ta{\k65}e{\k26}na{\kf108}i
+Comment: 0,0:01:08.27,0:01:13.87,Shiny Colors,,0,0,0,karaoke,{\k24}a{\k24}za{\k45}ya{\k23}ka {\k68}na {\k26}ma{\kf126}ma{\k37} {\k22}u{\kf165}tai
+Comment: 0,0:01:14.08,0:01:16.17,Shiny Colors,,0,0,0,karaoke,{\k23}te {\k47}wo {\k46}no{\k46}ba{\k47}su
+Comment: 0,0:01:16.17,0:01:23.07,Shiny Colors,,0,0,0,karaoke,{\k47}ko{\k24}ko {\k69}ni {\k22}i{\k68}ru {\k32}ji{\k63}bun {\k24}to {\k68}iu {\k23}o{\k70}mo{\k23}i {\k24}wo{\kf133}~
+Comment: 0,0:01:21.55,0:01:24.59,Sample KM [Choir],,0,0,0,karaoke,{\k21}tsu{\k40}na{\k30}i{\k70}de {\k21}i{\kf122}kou
+Comment: 0,0:01:23.59,0:01:30.58,Shiny Colors,,0,0,0,karaoke,{\k45}ko{\k25}ko {\k72}ni {\k19}i{\k70}nai {\k27}ji{\k70}bu{\k22}n {\kf110}no{\k55} {\k21}i{\k69}tai {\k27}mi{\k67}rai
+Comment: 0,0:01:31.05,0:01:36.97,Shiny Colors,,0,0,0,karaoke,{\k46}i{\k24}ku{\k68}tsu {\k26}mo {\k69}no {\k24}mu{\k68}sou {\k25}wo {\k68}to{\k24}ji{\k73}ko{\k19}me{\k58}te
+Comment: 0,0:01:37.08,0:01:40.01,Shiny Colors,,0,0,0,karaoke,{\k24}shi{\k71}mat{\k24}te {\k22}mo{\kf152}~
+Comment: 0,0:01:38.26,0:01:41.38,Sample KM [Choir],,0,0,0,karaoke,{\k22}tsu{\k48}ku{\k26}ri{\k66}da{\k25}se{\kf125}nai
+Comment: 0,0:01:41.75,0:01:46.66,Shiny Colors,,0,0,0,karaoke,{\k26}so{\kf121}no{\k37} {\k27}yo{\k66}ha{\k29}ku {\k66}wo {\k24}ma{\kf95}ta
+Comment: 0,0:01:47.34,0:01:50.61,Shiny Colors,,0,0,0,karaoke,{\k23}ma{\kf105}dou{\k57} {\k24}ma{\kf118}ma
+Comment: 0,0:01:50.14,0:01:52.91,Sample KM [Choir],,0,0,0,karaoke,{\k20}u{\k72}tsu{\k21}ku{\k73}shii {\k22}ma{\k69}ma
+Comment: 0,0:01:52.93,0:01:57.69,Shiny Colors,,0,0,0,karaoke,{\k22}e{\kf100}ga{\k60}{\k25}i{\kf109}te{\k53} {\k24}mi{\k83}tai
+Dialogue: 0,0:00:14.58,0:00:22.29,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ko{\k27}to{\k24}ba {\k23}wo {\k23}a{\k69}mu {\k21}i{\k27}to {\k23}wo {\k21}ho{\k24}to{\k71}ku {\k21}ta{\k24}bi {\k25}ni {\k21}no{\k49}ko{\kf148}ru
+Dialogue: 0,0:00:22.02,0:00:29.92,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k23}te{\k24}n {\k23}wo {\k24}mu{\k23}su{\k69}bu {\k22}e{\k26}n {\k24}wo {\k21}hi{\k23}ra{\k72}ku {\k23}so{\k22}shi{\k23}te {\k23}de{\k46}a{\kf169}u
+Dialogue: 0,0:00:29.39,0:00:37.36,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k32}hi{\k18}bi {\k29}wo {\k21}u{\k25}tsu{\k67}su {\k25}hi{\k22}to{\k22}mi {\k23}wo {\k25}shi{\k72}ru {\k21}ho{\k24}do {\k24}ni {\k22}to{\k46}o{\kf169}ku
+Dialogue: 0,0:00:36.91,0:00:45.05,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k21}nu{\k24}no {\k20}wo {\k28}ha{\k22}o{\k70}ru {\k19}to{\k27}ki {\k22}ni {\k24}ka{\k24}ku{\k71}su {\k22}yu{\k24}me {\k24}wa {\k24}yu{\k45}re{\kf193}ru
+Dialogue: 0,0:00:45.04,0:00:53.18,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}wa{\kf160}ta{\k24}shi {\kf126}wa{\k38} {\k22}sa{\k69}da{\k25}ma{\k71}ra{\k23}na{\kf121}i
+Dialogue: 0,0:00:52.47,0:01:00.63,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}da{\k46}ka{\kf119}ra {\k23}ma{\kf122}da{\k40} {\k24}shi{\k66}ru{\k25}shi{\k69}te {\k23}'na{\kf125}i
+Dialogue: 0,0:00:59.91,0:01:07.92,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ta{\kf164}da {\k24}ne{\kf116}ga{\k48}{\k21}i {\k69}wa {\k26}ta{\k65}e{\k26}na{\kf108}i
+Dialogue: 0,0:01:07.37,0:01:14.07,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}a{\k24}za{\k45}ya{\k23}ka {\k68}na {\k26}ma{\kf126}ma{\k37} {\k22}u{\kf165}tai
+Dialogue: 0,0:01:13.18,0:01:16.37,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k23}te {\k47}wo {\k46}no{\k46}ba{\k47}su
+Dialogue: 0,0:01:15.27,0:01:23.27,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k47}ko{\k24}ko {\k69}ni {\k22}i{\k68}ru {\k32}ji{\k63}bun {\k24}to {\k68}iu {\k23}o{\k70}mo{\k23}i {\k24}wo{\kf133}~
+Dialogue: 0,0:01:20.65,0:01:24.79,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}tsu{\k40}na{\k30}i{\k70}de {\k21}i{\kf122}kou
+Dialogue: 0,0:01:22.69,0:01:30.78,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k45}ko{\k25}ko {\k72}ni {\k19}i{\k70}nai {\k27}ji{\k70}bu{\k22}n {\kf110}no{\k55} {\k21}i{\k69}tai {\k27}mi{\k67}rai
+Dialogue: 0,0:01:30.15,0:01:37.17,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k46}i{\k24}ku{\k68}tsu {\k26}mo {\k69}no {\k24}mu{\k68}sou {\k25}wo {\k68}to{\k24}ji{\k73}ko{\k19}me{\k58}te
+Dialogue: 0,0:01:36.18,0:01:40.21,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}shi{\k71}mat{\k24}te {\k22}mo{\kf152}~
+Dialogue: 0,0:01:37.36,0:01:41.58,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}tsu{\k48}ku{\k26}ri{\k66}da{\k25}se{\kf125}nai
+Dialogue: 0,0:01:40.85,0:01:46.86,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k26}so{\kf121}no{\k37} {\k27}yo{\k66}ha{\k29}ku {\k66}wo {\k24}ma{\kf95}ta
+Dialogue: 0,0:01:46.44,0:01:50.81,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k23}ma{\kf105}dou{\k57} {\k24}ma{\kf118}ma
+Dialogue: 0,0:01:49.24,0:01:53.11,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k20}u{\k72}tsu{\k21}ku{\k73}shii {\k22}ma{\k69}ma
+Dialogue: 0,0:01:52.03,0:01:57.89,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k22}e{\kf100}ga{\k60}{\k25}i{\kf109}te{\k53} {\k24}mi{\k83}tai
