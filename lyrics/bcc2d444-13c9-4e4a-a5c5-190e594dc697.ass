@@ -1,0 +1,131 @@
+﻿[Script Info]
+Title: Summer Night Paradise
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Shiny Colors,Arial,24,&H00FFFFFF,&H00FFBA8D,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Mano,Arial,24,&H00FFFFFF,&H00D8B9FC,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Mamimi,Arial,24,&H00FFFFFF,&H00FA4AA3,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Chiyuki,Arial,25,&H00FFFFFF,&H007C7C7C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Mei,Arial,25,&H00FFFFFF,&H00FF00FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Madoka,Arial,24,&H00FFFFFF,&H003E1EBE,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Mikoto,Arial,24,&H00FFFFFF,&H00483FC5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Hana,Arial,24,&H00FFFFFF,&H00C58DDD,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,0,0,20,1
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,40,1
+Style: Sample KM [Choir],Arial,24,&H001819FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,0,0,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Shiny Colors,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&HFFBA8D&}Shiny Colors{\c} | {\c&HD8B9FC&}Mano{\c} | {\c&HFA4AA3&}Mamimi{\c} | {\c&H67E690&}Natsuha{\c} | {\c&H7C7C7C&}Chiyuki{\c} | {\c&HFF00FF&}Mei{\c} | {\c&H3E1EBE&}Madoka{\c} | {\c&H483FC5&}Mikoto{\c} | {\c&HC58DDD&}Hana
+Comment: 0,0:00:09.42,0:00:10.19,Shiny Colors,,0,0,0,karaoke,{\k24}Oh {\k53}yeah
+Comment: 0,0:00:12.81,0:00:15.22,Shiny Colors,,0,0,0,karaoke,{\k24}Let's {\k13}set {\k12}it {\k23}off {\k11}Sum{\k15}mer {\k71}night {\k11}pa{\k14}ra{\k47}dise
+Comment: 0,0:00:16.63,0:00:19.81,Mikoto,,0,0,0,karaoke,{\k29}mi{\k16}a{\k31}ge{\k75}ta {\k23}na{\k37}tsu{\k35}zo{\k72}ra
+Comment: 0,0:00:20.68,0:00:23.86,Mikoto,,0,0,0,karaoke,{\k11}yu{\k12}bi {\k36}de {\k13}tsu{\k34}na{\k17}i{\k32}da {\k37}STAR {\k37}THAT'S {\k46}PER{\k43}FECT
+Comment: 0,0:00:24.44,0:00:27.49,Hana,,0,0,0,karaoke,{\k22}da{\k11}re {\k39}yo{\k72}ri {\k23}kyou {\k38}wo {\k35}zut{\k65}to
+Comment: 0,0:00:28.29,0:00:31.46,Hana,,0,0,0,karaoke,{\k24}hon{\k13}tou {\k36}wa {\k13}ma{\k34}chi{\k17}wa{\k33}bi{\k24}te {\k12}i{\k36}ta {\k45}nan{\k30}te
+Comment: 0,0:00:31.65,0:00:32.75,Shiny Colors,,0,0,0,karaoke,{\k49}I {\k25}can't {\k36}say
+Comment: 0,0:00:33.13,0:00:36.70,Madoka,,0,0,0,karaoke,{\k24}POO{\k25}L{\k23}SI{\k48}DE {\k23}no {\k26}yo{\k25}ne{\k26}tsu {\k24}na{\k45}ra {\k26}kit{\k42}to
+Comment: 0,0:00:36.98,0:00:40.56,Mamimi,,0,0,0,karaoke,{\k15}ha{\k11}ji{\k26}ma{\k23}ru {\k48}PAR{\k23}TY {\k26}no {\k24}ta{\k24}me {\k23}no {\k50}COUN{\k22}T{\k43}DOWN
+Comment: 0,0:00:40.39,0:00:43.72,Madoka,,0,0,0,karaoke,{\k22}wa{\k25}ra{\k13}i{\k24}go{\k13}e {\k50}mi{\k23}zu{\k22}shi{\k26}bu{\k25}ki {\k22}no {\k25}na{\k43}ka
+Comment: 0,0:00:43.78,0:00:46.43,Mamimi,,0,0,0,karaoke,{\k23}Al{\k24}right {\k24}it's {\k73}time {\k73}to {\k48}start
+Comment: 0,0:00:46.44,0:00:46.90,Madoka,,0,0,0,karaoke,{\k25}Let {\k21}me
+Comment: 0,0:00:46.90,0:00:47.37,Sample KM [Choir],,0,0,0,karaoke,{\k47}Dive
+Comment: 0,0:00:47.41,0:00:47.89,Mamimi,,0,0,0,karaoke,{\k20}Want {\k28}you
+Comment: 0,0:00:47.89,0:00:48.33,Sample KM [Choir],,0,0,0,karaoke,{\k44}Smile
+Comment: 0,0:00:48.33,0:00:51.90,Shiny Colors,,0,0,0,karaoke,{\k29}ko{\k24}re {\k24}i{\k24}jou {\k25}mou {\k23}ma{\k24}te{\k23}nai {\kf161}yo
+Comment: 0,0:00:52.21,0:00:54.31,Shiny Colors,,0,0,0,karaoke,{\k52}Light {\k46}up {\k26}Sum{\k13}mer {\k34}ni{\k39}~ght
+Comment: 0,0:00:54.40,0:00:58.12,Shiny Colors,,0,0,0,karaoke,{\k28}chot{\k21}to {\k26}dai{\k36}tan {\k55}ni {\k54}sei{\k46}za {\k27}no {\k13}shi{\k35}ta {\k31}de
+Comment: 0,0:00:58.29,0:00:59.93,Mei,,0,0,0,karaoke,{\k8}o{\k16}do{\k24}ri {\k25}dash'{\k24}tai {\k12}YOU {\k12}AND {\k43}I
+Comment: 0,0:00:59.97,0:01:02.01,Shiny Colors,,0,0,0,karaoke,{\k48}Yes {\k50}It's {\k25}pa{\k11}ra{\k37}di{\k33}~se
+Comment: 0,0:01:02.14,0:01:07.36,Shiny Colors,,0,0,0,karaoke,{\k25}kon{\k26}ya {\k23}da{\k35}ke {\k62}wa {\k46}zut{\k47}to {\k29}so{\k12}no {\k33}ma{\k50}ma {\k27}EYES {\k22}ON {\k85}ME
+Comment: 0,0:01:08.22,0:01:11.18,Chiyuki,,0,0,0,karaoke,{\k49}ko{\k23}to{\k23}ba {\k50}mo {\k17}na{\k15}ku{\k14}shi{\k33}chau {\k19}ho{\k53}do
+Comment: 0,0:01:12.06,0:01:15.11,Chiyuki,,0,0,0,karaoke,{\k48}hon{\k25}tou {\k27}wa {\k46}mou {\k19}su{\k17}de{\k12}ni {\k17}to{\k17}ri{\k17}ko {\k60}yo
+Comment: 0,0:01:15.45,0:01:17.53,Shiny Colors,,0,0,0,karaoke,{\k50}Shi{\k46}ning {\k27}su{\k13}per {\k34}bri{\k38}~ght
+Comment: 0,0:01:17.64,0:01:21.31,Shiny Colors,,0,0,0,karaoke,{\k25}yu{\k23}me {\k25}no {\k37}you {\k58}na {\k48}su{\k49}go{\k25}su {\k14}ji{\k35}kan {\k28}wa
+Comment: 0,0:01:21.50,0:01:23.13,Hana,,0,0,0,karaoke,{\k13}sa{\k11}me{\k25}nai {\k13}SUM{\k13}MER {\k24}NIGHT {\k11}PA{\k14}RA{\k39}DISE
+Comment: 0,0:01:23.42,0:01:25.14,Mikoto,,0,0,0,karaoke,{\k16}ki {\k12}ni {\k27}na{\k18}ru {\k50}DI{\k49}STANCE
+Comment: 0,0:01:25.40,0:01:26.99,Hana,,0,0,0,karaoke,{\k13}da{\k12}ke{\k21}do {\k28}I {\k22}WON'T {\k23}LOOK {\k40}BACK
+Comment: 0,0:01:27.32,0:01:31.07,Shiny Colors,,0,0,0,karaoke,{\k10}jo{\k15}jo {\k22}ni {\k27}chi{\k43}ka{\k26}zu{\k51}ke{\k23}ru {\k26}ka {\k22}na {\k25}HEART {\k24}TO {\k21}HEA{\k40}RT
+Comment: 0,0:01:31.18,0:01:33.95,Shiny Colors,,0,0,0,karaoke,{\k25}shi{\k48}sen {\k48}ga {\k23}ka{\k51}sa{\k24}na{\k26}re{\k32}ba
+Comment: 0,0:01:34.10,0:01:36.65,Shiny Colors,,0,0,0,karaoke,{\k25}Al{\k23}right {\k25}it's {\k71}time {\k73}to {\k38}start
+Comment: 0,0:01:36.74,0:01:37.24,Shiny Colors,,0,0,0,karaoke,{\k24}Let {\k26}me
+Comment: 0,0:01:37.25,0:01:37.64,Sample KM [Choir],,0,0,0,karaoke,{\k39}Dive
+Comment: 0,0:01:37.71,0:01:38.21,Shiny Colors,,0,0,0,karaoke,{\k24}Want {\k26}you
+Comment: 0,0:01:38.21,0:01:38.68,Sample KM [Choir],,0,0,0,karaoke,{\k47}Smile
+Comment: 0,0:01:38.68,0:01:40.77,Shiny Colors,,0,0,0,karaoke,{\k24}don{\k25}na {\k23}na{\k27}tsu {\k23}ni {\k24}na{\k22}ru {\k41}no
+Comment: 0,0:01:48.35,0:01:50.47,Shiny Colors,,0,0,0,karaoke,{\k52}Light {\k46}up {\k26}Sum{\k13}mer {\k34}ni{\k39}~ght
+Comment: 0,0:01:50.53,0:01:54.31,Shiny Colors,,0,0,0,karaoke,{\k28}chot{\k21}to {\k26}dai{\k36}tan {\k55}ni {\k54}sei{\k46}za {\k27}no {\k13}shi{\k35}ta {\k31}de
+Comment: 0,0:01:54.42,0:01:56.08,Shiny Colors,,0,0,0,karaoke,{\k8}o{\k16}do{\k24}ri {\k25}dash'{\k24}tai {\k12}YOU {\k12}AND {\k43}I
+Comment: 0,0:01:56.08,0:01:58.25,Shiny Colors,,0,0,0,karaoke,{\k48}Yes {\k50}It's {\k25}pa{\k11}ra{\k37}di{\k33}~se
+Comment: 0,0:01:58.30,0:02:03.39,Shiny Colors,,0,0,0,karaoke,{\k25}kon{\k26}ya {\k23}da{\k35}ke {\k62}wa {\k46}zut{\k47}to {\k27}so{\k14}no {\k33}ma{\k50}ma {\k26}EYES {\k23}ON {\k72}ME
+Comment: 0,0:02:04.32,0:02:07.34,Mei,,0,0,0,karaoke,{\k49}ko{\k23}to{\k23}ba {\k50}mo {\k17}na{\k15}ku{\k14}shi{\k21}cha{\k12}u {\k19}ho{\k59}do
+Comment: 0,0:02:08.21,0:02:11.10,Mano,,0,0,0,karaoke,{\k48}hon{\k25}tou {\k27}wa {\k46}mou {\k19}su{\k17}de{\k12}ni {\k17}to{\k17}ri{\k17}ko {\k60}yo
+Comment: 0,0:02:11.59,0:02:13.71,Shiny Colors,,0,0,0,karaoke,{\k48}Dance {\k49}Un{\k25}der {\k14}the {\k34}moon{\k42}light
+Comment: 0,0:02:13.80,0:02:18.37,Shiny Colors,,0,0,0,karaoke,{\k22}ko{\k24}no {\k20}na{\k40}tsu {\k60}ga {\k47}ei{\k49}en {\k26}ni {\k13}tsu{\k35}zu{\k49}ku {\k47}you {\k25}ni
+Comment: 0,0:02:18.61,0:02:23.30,Shiny Colors,,0,0,0,karaoke,{\k24}Take {\k23}my {\kf170}hand {\k24}oh {\kf228}oh
+Comment: 0,0:02:19.35,0:02:21.38,Shiny Colors,,0,0,0,karaoke,{\k47}Light {\k44}up {\k29}Fly {\k22}so {\k26}hi{\k35}~gh
+Comment: 0,0:02:21.52,0:02:25.16,Shiny Colors,,0,0,0,karaoke,{\k24}don{\k25}na {\k21}ba{\k50}sho {\k23}ni {\k48}dat{\k173}te
+Comment: 0,0:02:23.46,0:02:26.95,Shiny Colors,,0,0,0,karaoke,{\k13}zu{\k11}t{\k23}to {\k20}is{\k42}sho {\k34}ni {\k50}i{\k23}ra{\k25}re{\k25}ru {\k24}no {\k24}na{\k35}ra
+Comment: 0,0:02:27.05,0:02:29.14,Shiny Colors,,0,0,0,karaoke,{\k50}Shi{\k46}ning {\k27}su{\k13}per {\k34}bri{\k38}~ght
+Comment: 0,0:02:29.26,0:02:32.94,Shiny Colors,,0,0,0,karaoke,{\k25}yu{\k23}me {\k25}no {\k37}you {\k58}na {\k48}su{\k49}go{\k25}su {\k14}ji{\k35}kan {\k28}wa
+Comment: 0,0:02:33.13,0:02:34.92,Mikoto,,0,0,0,karaoke,{\k13}sa{\k11}me{\k25}nai {\k13}SUM{\k13}MER {\k23}NIGHT {\k12}PA{\k14}RA{\k55}DISE
+Dialogue: 0,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&HFFBA8D&}Shiny Colors{\c} | {\c&HD8B9FC&}Mano{\c} | {\c&HFA4AA3&}Mamimi{\c} | {\c&H67E690&}Natsuha{\c} | {\c&H7C7C7C&}Chiyuki{\c} | {\c&HFF00FF&}Mei{\c} | {\c&H3E1EBE&}Madoka{\c} | {\c&H483FC5&}Mikoto{\c} | {\c&HC58DDD&}Hana
+Dialogue: 0,0:00:08.52,0:00:10.39,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Oh {\k53}yeah
+Dialogue: 0,0:00:11.91,0:00:15.42,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Let's {\k13}set {\k12}it {\k23}off {\k11}Sum{\k15}mer {\k71}night {\k11}pa{\k14}ra{\k47}dise
+Dialogue: 0,0:00:15.73,0:00:20.01,Mikoto,,0,0,0,fx,{\k90\fad(300,200)}{\k29}mi{\k16}a{\k31}ge{\k75}ta {\k23}na{\k37}tsu{\k35}zo{\k72}ra
+Dialogue: 0,0:00:19.78,0:00:24.06,Mikoto,,0,0,0,fx,{\k90\fad(300,200)}{\k11}yu{\k12}bi {\k36}de {\k13}tsu{\k34}na{\k17}i{\k32}da {\k37}STAR {\k37}THAT'S {\k46}PER{\k43}FECT
+Dialogue: 0,0:00:23.54,0:00:27.69,Hana,,0,0,0,fx,{\k90\fad(300,200)}{\k22}da{\k11}re {\k39}yo{\k72}ri {\k23}kyou {\k38}wo {\k35}zut{\k65}to
+Dialogue: 0,0:00:27.39,0:00:31.66,Hana,,0,0,0,fx,{\k90\fad(300,200)}{\k24}hon{\k13}tou {\k36}wa {\k13}ma{\k34}chi{\k17}wa{\k33}bi{\k24}te {\k12}i{\k36}ta {\k45}nan{\k30}te
+Dialogue: 0,0:00:30.75,0:00:32.95,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k49}I {\k25}can't {\k36}say
+Dialogue: 0,0:00:32.23,0:00:36.90,Madoka,,0,0,0,fx,{\k90\fad(300,200)}{\k24}POO{\k25}L{\k23}SI{\k48}DE {\k23}no {\k26}yo{\k25}ne{\k26}tsu {\k24}na{\k45}ra {\k26}kit{\k42}to
+Dialogue: 0,0:00:36.08,0:00:40.76,Mamimi,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ha{\k11}ji{\k26}ma{\k23}ru {\k48}PAR{\k23}TY {\k26}no {\k24}ta{\k24}me {\k23}no {\k50}COUN{\k22}T{\k43}DOWN
+Dialogue: 0,0:00:39.49,0:00:43.92,Madoka,,0,0,0,fx,{\k90\fad(300,200)}{\k22}wa{\k25}ra{\k13}i{\k24}go{\k13}e {\k50}mi{\k23}zu{\k22}shi{\k26}bu{\k25}ki {\k22}no {\k25}na{\k43}ka
+Dialogue: 0,0:00:42.88,0:00:46.63,Mamimi,,0,0,0,fx,{\k90\fad(300,200)}{\k23}Al{\k24}right {\k24}it's {\k73}time {\k73}to {\k48}start
+Dialogue: 0,0:00:45.54,0:00:47.10,Madoka,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Let {\k21}me
+Dialogue: 0,0:00:46.00,0:00:47.57,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k47}Dive
+Dialogue: 0,0:00:46.51,0:00:48.09,Mamimi,,0,0,0,fx,{\k90\fad(300,200)}{\k20}Want {\k28}you
+Dialogue: 0,0:00:46.99,0:00:48.53,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Smile
+Dialogue: 0,0:00:47.43,0:00:52.10,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k29}ko{\k24}re {\k24}i{\k24}jou {\k25}mou {\k23}ma{\k24}te{\k23}nai {\kf161}yo
+Dialogue: 0,0:00:51.31,0:00:54.51,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k52}Light {\k46}up {\k26}Sum{\k13}mer {\k34}ni{\k39}~ght
+Dialogue: 0,0:00:53.50,0:00:58.32,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k28}chot{\k21}to {\k26}dai{\k36}tan {\k55}ni {\k54}sei{\k46}za {\k27}no {\k13}shi{\k35}ta {\k31}de
+Dialogue: 0,0:00:57.39,0:01:00.13,Mei,,0,0,0,fx,{\k90\fad(300,200)}{\k8}o{\k16}do{\k24}ri {\k25}dash'{\k24}tai {\k12}YOU {\k12}AND {\k43}I
+Dialogue: 0,0:00:59.07,0:01:02.21,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Yes {\k50}It's {\k25}pa{\k11}ra{\k37}di{\k33}~se
+Dialogue: 0,0:01:01.24,0:01:07.56,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}kon{\k26}ya {\k23}da{\k35}ke {\k62}wa {\k46}zut{\k47}to {\k29}so{\k12}no {\k33}ma{\k50}ma {\k27}EYES {\k22}ON {\k85}ME
+Dialogue: 0,0:01:07.32,0:01:11.38,Chiyuki,,0,0,0,fx,{\k90\fad(300,200)}{\k49}ko{\k23}to{\k23}ba {\k50}mo {\k17}na{\k15}ku{\k14}shi{\k33}chau {\k19}ho{\k53}do
+Dialogue: 0,0:01:11.16,0:01:15.31,Chiyuki,,0,0,0,fx,{\k90\fad(300,200)}{\k48}hon{\k25}tou {\k27}wa {\k46}mou {\k19}su{\k17}de{\k12}ni {\k17}to{\k17}ri{\k17}ko {\k60}yo
+Dialogue: 0,0:01:14.55,0:01:17.73,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k50}Shi{\k46}ning {\k27}su{\k13}per {\k34}bri{\k38}~ght
+Dialogue: 0,0:01:16.74,0:01:21.51,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}yu{\k23}me {\k25}no {\k37}you {\k58}na {\k48}su{\k49}go{\k25}su {\k14}ji{\k35}kan {\k28}wa
+Dialogue: 0,0:01:20.60,0:01:23.33,Hana,,0,0,0,fx,{\k90\fad(300,200)}{\k13}sa{\k11}me{\k25}nai {\k13}SUM{\k13}MER {\k24}NIGHT {\k11}PA{\k14}RA{\k39}DISE
+Dialogue: 0,0:01:22.52,0:01:25.34,Mikoto,,0,0,0,fx,{\k90\fad(300,200)}{\k16}ki {\k12}ni {\k27}na{\k18}ru {\k50}DI{\k49}STANCE
+Dialogue: 0,0:01:24.50,0:01:27.19,Hana,,0,0,0,fx,{\k90\fad(300,200)}{\k13}da{\k12}ke{\k21}do {\k28}I {\k22}WON'T {\k23}LOOK {\k40}BACK
+Dialogue: 0,0:01:26.42,0:01:31.27,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k10}jo{\k15}jo {\k22}ni {\k27}chi{\k43}ka{\k26}zu{\k51}ke{\k23}ru {\k26}ka {\k22}na {\k25}HEART {\k24}TO {\k21}HEA{\k40}RT
+Dialogue: 0,0:01:30.28,0:01:34.15,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}shi{\k48}sen {\k48}ga {\k23}ka{\k51}sa{\k24}na{\k26}re{\k32}ba
+Dialogue: 0,0:01:33.20,0:01:36.85,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Al{\k23}right {\k25}it's {\k71}time {\k73}to {\k38}start
+Dialogue: 0,0:01:35.84,0:01:37.44,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Let {\k26}me
+Dialogue: 0,0:01:36.35,0:01:37.84,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k39}Dive
+Dialogue: 0,0:01:36.81,0:01:38.41,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Want {\k26}you
+Dialogue: 0,0:01:37.31,0:01:38.88,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k47}Smile
+Dialogue: 0,0:01:37.78,0:01:40.97,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}don{\k25}na {\k23}na{\k27}tsu {\k23}ni {\k24}na{\k22}ru {\k41}no
+Dialogue: 0,0:01:47.45,0:01:50.67,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k52}Light {\k46}up {\k26}Sum{\k13}mer {\k34}ni{\k39}~ght
+Dialogue: 0,0:01:49.63,0:01:54.51,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k28}chot{\k21}to {\k26}dai{\k36}tan {\k55}ni {\k54}sei{\k46}za {\k27}no {\k13}shi{\k35}ta {\k31}de
+Dialogue: 0,0:01:53.52,0:01:56.28,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k8}o{\k16}do{\k24}ri {\k25}dash'{\k24}tai {\k12}YOU {\k12}AND {\k43}I
+Dialogue: 0,0:01:55.18,0:01:58.45,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Yes {\k50}It's {\k25}pa{\k11}ra{\k37}di{\k33}~se
+Dialogue: 0,0:01:57.40,0:02:03.59,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}kon{\k26}ya {\k23}da{\k35}ke {\k62}wa {\k46}zut{\k47}to {\k27}so{\k14}no {\k33}ma{\k50}ma {\k26}EYES {\k23}ON {\k72}ME
+Dialogue: 0,0:02:03.42,0:02:07.54,Mei,,0,0,0,fx,{\k90\fad(300,200)}{\k49}ko{\k23}to{\k23}ba {\k50}mo {\k17}na{\k15}ku{\k14}shi{\k21}cha{\k12}u {\k19}ho{\k59}do
+Dialogue: 0,0:02:07.31,0:02:11.30,Mano,,0,0,0,fx,{\k90\fad(300,200)}{\k48}hon{\k25}tou {\k27}wa {\k46}mou {\k19}su{\k17}de{\k12}ni {\k17}to{\k17}ri{\k17}ko {\k60}yo
+Dialogue: 0,0:02:10.69,0:02:13.91,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k48}Dance {\k49}Un{\k25}der {\k14}the {\k34}moon{\k42}light
+Dialogue: 0,0:02:12.90,0:02:18.57,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k22}ko{\k24}no {\k20}na{\k40}tsu {\k60}ga {\k47}ei{\k49}en {\k26}ni {\k13}tsu{\k35}zu{\k49}ku {\k47}you {\k25}ni
+Dialogue: 0,0:02:17.71,0:02:23.50,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}Take {\k23}my {\kf170}hand {\k24}oh {\kf228}oh
+Dialogue: 0,0:02:18.45,0:02:21.58,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k47}Light {\k44}up {\k29}Fly {\k22}so {\k26}hi{\k35}~gh
+Dialogue: 0,0:02:20.62,0:02:25.36,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k24}don{\k25}na {\k21}ba{\k50}sho {\k23}ni {\k48}dat{\k173}te
+Dialogue: 0,0:02:22.56,0:02:27.15,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k13}zu{\k11}t{\k23}to {\k20}is{\k42}sho {\k34}ni {\k50}i{\k23}ra{\k25}re{\k25}ru {\k24}no {\k24}na{\k35}ra
+Dialogue: 0,0:02:26.15,0:02:29.34,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k50}Shi{\k46}ning {\k27}su{\k13}per {\k34}bri{\k38}~ght
+Dialogue: 0,0:02:28.36,0:02:33.14,Shiny Colors,,0,0,0,fx,{\k90\fad(300,200)}{\k25}yu{\k23}me {\k25}no {\k37}you {\k58}na {\k48}su{\k49}go{\k25}su {\k14}ji{\k35}kan {\k28}wa
+Dialogue: 0,0:02:32.23,0:02:35.12,Mikoto,,0,0,0,fx,{\k90\fad(300,200)}{\k13}sa{\k11}me{\k25}nai {\k13}SUM{\k13}MER {\k23}NIGHT {\k12}PA{\k14}RA{\k55}DISE
