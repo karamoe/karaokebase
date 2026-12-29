@@ -1,0 +1,40 @@
+﻿[Script Info]
+Title: Going my way
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Original Timing: DaBi
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mei Izumi,Arial,25,&H00FF00FF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Mei Izumi,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:32.30,0:00:35.39,Mei Izumi,,0,0,0,karaoke,{\k41}mou {\k45}ma{\k23}yo{\k34}i {\k25}wa {\k43}na{\k40}i {\k58}yo
+Comment: 0,0:00:36.87,0:00:40.17,Mei Izumi,,0,0,0,karaoke,{\k13}ji{\k27}bun {\k40}de {\k29}ki{\k32}me{\k25}ta {\k41}mi{\k44}chi {\k79}ni
+Comment: 0,0:00:41.35,0:00:44.19,Mei Izumi,,0,0,0,karaoke,{\k17}me{\k27}zash'{\k41}ta {\k30}M{\k27}I{\k30}LES {\k36}TO{\k48}NE {\k28}ga
+Comment: 0,0:00:44.46,0:00:49.15,Mei Izumi,,0,0,0,karaoke,{\k30}ko{\k29}no {\k55}mu{\k56}ne {\k59}ni {\k55}a{\k58}ru{\k58}ka{\k69}ra
+Comment: 0,0:00:50.41,0:00:53.75,Mei Izumi,,0,0,0,karaoke,{\k19}do{\k24}n{\k43}na {\k28}mu{\k30}ka{\k27}i{\k43}ka{\k43}ze {\k77}mo
+Comment: 0,0:00:54.95,0:00:58.17,Mei Izumi,,0,0,0,karaoke,{\k15}ta{\k29}chi{\k39}mu{\k31}ka{\k29}t{\k28}te {\k34}i{\k48}ku {\k28}no {\k41}wa
+Comment: 0,0:00:58.60,0:01:07.96,Mei Izumi,,0,0,0,karaoke,{\k33}zet{\k85}tai {\k28}yu{\k37}zu{\k47}re{\k27}na{\k87}i {\k27}i{\k42}ji {\k44}ga {\k29}a{\kf112}ru{\k55}{\k58}ka{\kf225}ra
+Comment: 0,0:01:08.53,0:01:12.51,Mei Izumi,,0,0,0,karaoke,{\k42}I'm {\k44}go{\k27}ing {\k30}my {\k79}way {\k41}for {\k49}keep {\k23}on {\k32}shi{\k31}ning
+Comment: 0,0:01:13.06,0:01:16.55,Mei Izumi,,0,0,0,karaoke,{\k41}ko{\k44}ko{\k28}ro {\k31}tsu{\k25}ra{\k42}nu{\k42}ku {\kf96}yo
+Comment: 0,0:01:17.59,0:01:21.64,Mei Izumi,,0,0,0,karaoke,{\k14}Ne{\k27}ver {\k45}gon{\k26}na {\k31}give {\k81}up {\k18}I {\k27}don't {\k43}wan{\k26}na {\k22}re{\k45}gret
+Comment: 0,0:01:22.11,0:01:25.28,Mei Izumi,,0,0,0,karaoke,{\k42}da{\k46}re {\k26}ni {\k28}mo {\k24}ma{\k46}ke{\k45}na{\k60}i
+Comment: 0,0:01:25.82,0:01:32.84,Mei Izumi,,0,0,0,karaoke,{\k11}a{\k16}tsu{\k79}i {\k74}BEA{\k45}T {\k112}wo {\k29}ka{\k38}n{\k43}ji{\kf255}te
+Dialogue: 0,0:00:31.40,0:00:35.59,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k41}mou {\k45}ma{\k23}yo{\k34}i {\k25}wa {\k43}na{\k40}i {\k58}yo
+Dialogue: 0,0:00:35.97,0:00:40.37,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k13}ji{\k27}bun {\k40}de {\k29}ki{\k32}me{\k25}ta {\k41}mi{\k44}chi {\k79}ni
+Dialogue: 0,0:00:40.45,0:00:44.39,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k17}me{\k27}zash'{\k41}ta {\k30}M{\k27}I{\k30}LES {\k36}TO{\k48}NE {\k28}ga
+Dialogue: 0,0:00:43.56,0:00:49.35,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k30}ko{\k29}no {\k55}mu{\k56}ne {\k59}ni {\k55}a{\k58}ru{\k58}ka{\k69}ra
+Dialogue: 0,0:00:49.51,0:00:53.95,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k19}do{\k24}n{\k43}na {\k28}mu{\k30}ka{\k27}i{\k43}ka{\k43}ze {\k77}mo
+Dialogue: 0,0:00:54.05,0:00:58.37,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k15}ta{\k29}chi{\k39}mu{\k31}ka{\k29}t{\k28}te {\k34}i{\k48}ku {\k28}no {\k41}wa
+Dialogue: 0,0:00:57.70,0:01:08.16,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k33}zet{\k85}tai {\k28}yu{\k37}zu{\k47}re{\k27}na{\k87}i {\k27}i{\k42}ji {\k44}ga {\k29}a{\kf112}ru{\k55}{\k58}ka{\kf225}ra
+Dialogue: 0,0:01:07.63,0:01:12.71,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k42}I'm {\k44}go{\k27}ing {\k30}my {\k79}way {\k41}for {\k49}keep {\k23}on {\k32}shi{\k31}ning
+Dialogue: 0,0:01:12.16,0:01:16.75,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ko{\k44}ko{\k28}ro {\k31}tsu{\k25}ra{\k42}nu{\k42}ku {\kf96}yo
+Dialogue: 0,0:01:16.69,0:01:21.84,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k14}Ne{\k27}ver {\k45}gon{\k26}na {\k31}give {\k81}up {\k18}I {\k27}don't {\k43}wan{\k26}na {\k22}re{\k45}gret
+Dialogue: 0,0:01:21.21,0:01:25.48,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k42}da{\k46}re {\k26}ni {\k28}mo {\k24}ma{\k46}ke{\k45}na{\k60}i
+Dialogue: 0,0:01:24.92,0:01:33.04,Mei Izumi,,0,0,0,fx,{\k90\fad(300,200)}{\k11}a{\k16}tsu{\k79}i {\k74}BEA{\k45}T {\k112}wo {\k29}ka{\k38}n{\k43}ji{\kf255}te
