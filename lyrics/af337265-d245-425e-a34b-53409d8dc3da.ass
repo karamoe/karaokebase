@@ -1,0 +1,48 @@
+﻿[Script Info]
+Title: Conifer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Original Timing: TACHYON
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H000088EF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,0:00:00.20,0:00:00.20,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 1,0:00:08.90,0:00:15.45,Default,,0,0,0,karaoke,{\k41}sai{\k20}sho {\k83}no {\k41}ip{\k20}po {\k20}mi{\k83}tai {\k83}na {\k41}a{\k41}shi{\k41}do{\k20}ri {\k104}de
+Comment: 1,0:00:15.56,0:00:22.26,Default,,0,0,0,karaoke,{\k20}ha{\k20}ma{\k20}be {\k104}ni {\k20}sa{\k20}ku {\k20}ha{\k83}na {\k62}wo {\k20}mi{\k41}yo{\k41}u {\k41}to {\k41}shi{\k97}ta
+Comment: 1,0:00:22.23,0:00:28.86,Default,,0,0,0,karaoke,{\k20}ki{\k20}mi {\k20}ga {\k41}iu {\k41}tou{\k41}ri {\k20}wa{\k20}ta{\k83}shi {\k83}wa {\k41}yo{\k41}wa{\k41}mu{\k20}shi {\k111}de
+Comment: 1,0:00:28.69,0:00:34.34,Default,,0,0,0,karaoke,{\k20}i{\k20}ta{\k20}mi {\k20}wo {\k41}su{\k41}te{\k41}ra{\k41}re{\k305}nai
+Comment: 1,0:00:34.10,0:00:37.78,Default,,0,0,0,karaoke,{\k41}CO{\k20}NI{\k40}FER {\k31}FER {\k10}to{\k41}kei {\k20}no {\k20}ha{\k20}ri {\k125}ga
+Comment: 1,0:00:37.78,0:00:40.94,Default,,0,0,0,karaoke,{\k20}ki{\k41}zan{\k41}dek' {\k20}su{\k41}sun{\k153}dek'
+Comment: 1,0:00:40.77,0:00:47.68,Default,,0,0,0,karaoke,{\k41}dou {\k20}ni {\k40}ka {\k15}sh'{\k16}te {\k10}i{\k62}ta {\k20}to{\k31}ki {\k114}wo {\k40}ni{\k20}to{\k20}ji{\k20}te {\k20}su{\k41}sun{\k161}dek'
+Comment: 1,0:00:47.44,0:00:50.87,Default,,0,0,0,karaoke,{\k41}ta{\k20}ma{\k41}shii {\k20}no {\k20}o{\k20}ku {\k20}de {\k20}u{\k20}ka{\k20}bu {\k20}ka{\k20}ta{\k41}chi
+Comment: 1,0:00:50.77,0:00:54.34,Default,,0,0,0,karaoke,{\k41}ka{\k20}na{\k20}shi{\k20}mi {\k20}no {\k20}o{\k20}ku {\k20}de {\k20}u{\k20}ka{\k20}bu {\k20}a{\k20}sa{\k55}hi
+Comment: 1,0:00:54.31,0:00:57.60,Default,,0,0,0,karaoke,{\k41}da{\k62}re{\k31}ka {\k52}wo {\k20}ka{\k62}re{\k20}ra {\k41}wo
+Comment: 1,0:00:57.60,0:01:04.06,Default,,0,0,0,karaoke,{\k20}wa{\k41}kat{\k20}te {\k20}mi{\k62}tai {\k20}wat{\k41}ka{\k20}te {\k20}mi{\k52}ta{\k20}i {\k20}n {\k267}da
+Comment: 1,0:01:07.44,0:01:11.12,Default,,0,0,0,karaoke,{\k41}CO{\k20}NI{\k40}FER {\k31}FER {\k10}to{\k41}kei {\k20}no {\k20}ha{\k20}ri {\k125}ga
+Comment: 1,0:01:11.12,0:01:14.27,Default,,0,0,0,karaoke,{\k20}sa{\k41}sat{\k20}te {\k20}wa {\k20}su{\k41}sun{\k153}dek'
+Comment: 1,0:01:14.10,0:01:17.80,Default,,0,0,0,karaoke,{\k41}kou {\k20}e{\k31}ga{\k10}i{\k31}ta {\k10}i{\k62}ta {\k20}yu{\k31}me {\k114}wo
+Comment: 1,0:01:17.80,0:01:21.01,Default,,0,0,0,karaoke,{\k20}ku{\k20}chi {\k20}ni {\k20}da{\k20}sa{\k41}nak'{\k20}te {\k138}mo
+Comment: 1,0:01:20.98,0:01:24.36,Default,,0,0,0,karaoke,{\k40}ji{\k62}bu{\k20}n {\k62}wo {\k20}wa{\k62}ta{\k31}shi {\k41}wo
+Comment: 1,0:01:24.36,0:01:28.47,Default,,0,0,0,karaoke,{\k10}wa{\k41}kat{\k20}te {\k20}mi{\k62}tai {\k20}wa{\k41}kat{\k20}te {\k20}mi{\k52}ta{\k20}i {\k20}n {\k65}da
+Dialogue: 1,0:00:08.00,0:00:15.65,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}sai{\k20}sho {\k83}no {\k41}ip{\k20}po {\k20}mi{\k83}tai {\k83}na {\k41}a{\k41}shi{\k41}do{\k20}ri {\k104}de
+Dialogue: 1,0:00:14.66,0:00:22.46,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ha{\k20}ma{\k20}be {\k104}ni {\k20}sa{\k20}ku {\k20}ha{\k83}na {\k62}wo {\k20}mi{\k41}yo{\k41}u {\k41}to {\k41}shi{\k97}ta
+Dialogue: 1,0:00:21.33,0:00:29.06,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ki{\k20}mi {\k20}ga {\k41}iu {\k41}tou{\k41}ri {\k20}wa{\k20}ta{\k83}shi {\k83}wa {\k41}yo{\k41}wa{\k41}mu{\k20}shi {\k111}de
+Dialogue: 1,0:00:27.79,0:00:34.54,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}i{\k20}ta{\k20}mi {\k20}wo {\k41}su{\k41}te{\k41}ra{\k41}re{\k305}nai
+Dialogue: 1,0:00:33.20,0:00:37.98,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}CO{\k20}NI{\k40}FER {\k31}FER {\k10}to{\k41}kei {\k20}no {\k20}ha{\k20}ri {\k125}ga
+Dialogue: 1,0:00:36.88,0:00:41.14,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ki{\k41}zan{\k41}dek' {\k20}su{\k41}sun{\k153}dek'
+Dialogue: 1,0:00:39.87,0:00:47.88,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}dou {\k20}ni {\k40}ka {\k15}sh'{\k16}te {\k10}i{\k62}ta {\k20}to{\k31}ki {\k114}wo {\k40}ni{\k20}to{\k20}ji{\k20}te {\k20}su{\k41}sun{\k161}dek'
+Dialogue: 1,0:00:46.54,0:00:51.07,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ta{\k20}ma{\k41}shii {\k20}no {\k20}o{\k20}ku {\k20}de {\k20}u{\k20}ka{\k20}bu {\k20}ka{\k20}ta{\k41}chi
+Dialogue: 1,0:00:49.87,0:00:54.54,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}ka{\k20}na{\k20}shi{\k20}mi {\k20}no {\k20}o{\k20}ku {\k20}de {\k20}u{\k20}ka{\k20}bu {\k20}a{\k20}sa{\k55}hi
+Dialogue: 1,0:00:53.41,0:00:57.80,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}da{\k62}re{\k31}ka {\k52}wo {\k20}ka{\k62}re{\k20}ra {\k41}wo
+Dialogue: 1,0:00:56.70,0:01:04.26,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}wa{\k41}kat{\k20}te {\k20}mi{\k62}tai {\k20}wat{\k41}ka{\k20}te {\k20}mi{\k52}ta{\k20}i {\k20}n {\k267}da
+Dialogue: 1,0:01:06.54,0:01:11.32,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}CO{\k20}NI{\k40}FER {\k31}FER {\k10}to{\k41}kei {\k20}no {\k20}ha{\k20}ri {\k125}ga
+Dialogue: 1,0:01:10.22,0:01:14.47,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}sa{\k41}sat{\k20}te {\k20}wa {\k20}su{\k41}sun{\k153}dek'
+Dialogue: 1,0:01:13.20,0:01:18.00,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k41}kou {\k20}e{\k31}ga{\k10}i{\k31}ta {\k10}i{\k62}ta {\k20}yu{\k31}me {\k114}wo
+Dialogue: 1,0:01:16.90,0:01:21.21,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ku{\k20}chi {\k20}ni {\k20}da{\k20}sa{\k41}nak'{\k20}te {\k138}mo
+Dialogue: 1,0:01:20.08,0:01:24.56,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k40}ji{\k62}bu{\k20}n {\k62}wo {\k20}wa{\k62}ta{\k31}shi {\k41}wo
+Dialogue: 1,0:01:23.46,0:01:28.67,Default,,0,0,0,fx,{\k90\fad(300,200)}{\k10}wa{\k41}kat{\k20}te {\k20}mi{\k62}tai {\k20}wa{\k41}kat{\k20}te {\k20}mi{\k52}ta{\k20}i {\k20}n {\k65}da
