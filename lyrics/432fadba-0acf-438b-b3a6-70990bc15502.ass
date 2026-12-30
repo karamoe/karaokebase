@@ -1,0 +1,69 @@
+﻿[Script Info]
+Title: LARP ("SPIN" Parody)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+Original Timing: StrangeQuark
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:21.04,0:00:23.08,Sample KM [Up],,0,0,0,karaoke,{\k37}I {\k40}don't {\k22}care {\k30}for {\k75}plot
+Comment: 0,0:00:23.08,0:00:26.38,Sample KM [Up],,0,0,0,karaoke,{\k19}I {\k24}don't {\k77}even {\k45}care {\k17}if {\k19}it's {\k26}not {\k28}a {\k75}lot
+Comment: 0,0:00:27.18,0:00:31.73,Sample KM [Up],,0,0,0,karaoke,{\k43}Bro, {\k37}I {\k37}don't {\k57}even {\k66}know {\k45}who {\k40}this {\k41}man {\kf89}is
+Comment: 0,0:00:33.89,0:00:36.20,Sample KM [Up],,0,0,0,karaoke,{\k27}But {\k35}I'll {\k28}act {\k40}like {\k34}I {\k67}know
+Comment: 0,0:00:36.20,0:00:39.48,Sample KM [Up],,0,0,0,karaoke,{\k50}'Cause {\k35}who {\k35}gon' {\k45}tell {\k48}me {\k15}if {\k29}I {\k71}don't?
+Comment: 0,0:00:40.24,0:00:42.81,Sample KM [Up],,0,0,0,karaoke,{\k44}Who {\k49}cares {\k14}if {\k16}I {\k31}skip {\k33}this {\k70}part
+Comment: 0,0:00:42.81,0:00:45.07,Sample KM [Up],,0,0,0,karaoke,{\k21}I {\k19}just {\k35}live {\k25}how {\k16}I {\k110}live
+Comment: 0,0:00:47.00,0:00:49.12,Sample KM [Up],,0,0,0,karaoke,{\k52}Yo, {\k46}where's {\k14}the {\k18}need {\k22}for {\k60}literacy?
+Comment: 0,0:00:49.12,0:00:50.83,Sample KM [Up],,0,0,0,karaoke,{\k11}I {\k28}skip {\k11}the {\k29}plot {\k18}at {\k28}record {\k46}speed
+Comment: 0,0:00:50.83,0:00:52.66,Sample KM [Up],,0,0,0,karaoke,{\k30}What {\k14}does {\k30}this {\k19}mean? {\k22}What {\k18}does {\k27}that {\k23}mean?
+Comment: 0,0:00:52.66,0:00:54.12,Sample KM [Up],,0,0,0,karaoke,{\k14}Who {\k18}these {\k21}people {\k24}all {\k17}on {\k8}the {\k44}screen?
+Comment: 0,0:00:54.29,0:00:54.88,Sample KM [Up],,0,0,0,karaoke,{\k14}On {\k11}the {\k34}highest
+Comment: 0,0:00:55.14,0:00:55.94,Sample KM [Up],,0,0,0,karaoke,{\k12}I {\k12}don't {\k18}need {\k7}the {\k31}source
+Comment: 0,0:00:55.94,0:00:56.78,Sample KM [Up],,0,0,0,karaoke,{\k14}I {\k20}just {\k12}keep {\k5}it {\k33}short
+Comment: 0,0:00:56.78,0:00:57.61,Sample KM [Up],,0,0,0,karaoke,{\k15}I {\k14}just {\k12}skip {\k16}the {\k26}plot
+Comment: 0,0:00:57.61,0:00:59.15,Sample KM [Up],,0,0,0,karaoke,{\k21}Time {\k7}to {\k20}shoot {\k7}the {\k39}shot, {\k25}let's {\k35}larp
+Comment: 0,0:01:00.76,0:01:01.68,Sample KM [Up],,0,0,0,karaoke,{\k48}Lar{\k44}ping
+Comment: 0,0:01:01.68,0:01:03.05,Sample KM [Up],,0,0,0,karaoke,{\k38}Lar{\kf99}ping
+Comment: 0,0:01:03.05,0:01:06.32,Sample KM [Up],,0,0,0,karaoke,{\k23}All {\k24}this {\k40}larp {\k23}is {\k33}going {\k23}straight {\k21}to {\k36}my {\kf104}brain
+Comment: 0,0:01:06.32,0:01:09.60,Sample KM [Up],,0,0,0,karaoke,{\k40}Wanna {\k43}larp {\k24}with {\k27}me {\k21}and {\k12}all {\k33}my {\kf128}friends?
+Comment: 0,0:01:09.60,0:01:13.80,Sample KM [Up],,0,0,0,karaoke,{\k20}It's {\k20}so {\k47}fun, {\k19}I {\k23}hope {\k19}it {\k73}never {\k68}e-{\kf131}ends.
+Comment: 0,0:01:13.88,0:01:14.76,Sample KM [Up],,0,0,0,karaoke,{\k48}Lar{\k40}ping
+Comment: 0,0:01:14.76,0:01:16.20,Sample KM [Up],,0,0,0,karaoke,{\k44}Lar{\kf100}ping
+Comment: 0,0:01:16.20,0:01:19.56,Sample KM [Up],,0,0,0,karaoke,{\k21}Aint {\k18}it {\k64}fun {\k23}just {\k16}to {\k28}play {\k36}pre{\k35}te-{\kf95}end
+Comment: 0,0:01:19.56,0:01:22.72,Sample KM [Up],,0,0,0,karaoke,{\k19}I {\k18}don't {\k38}want {\k26}this {\k23}fun {\k16}to {\k56}ever {\kf120}end
+Comment: 0,0:01:22.72,0:01:26.78,Sample KM [Up],,0,0,0,karaoke,{\k25}We {\k22}can {\k41}larp {\k64}together {\k26}til' {\k41}we're {\kf187}dead!
+Dialogue: 0,0:00:20.14,0:00:23.28,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k37}I {\k40}don't {\k22}care {\k30}for {\k75}plot
+Dialogue: 0,0:00:22.18,0:00:26.58,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}I {\k24}don't {\k77}even {\k45}care {\k17}if {\k19}it's {\k26}not {\k28}a {\k75}lot
+Dialogue: 0,0:00:26.28,0:00:31.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Bro, {\k37}I {\k37}don't {\k57}even {\k66}know {\k45}who {\k40}this {\k41}man {\k89}is
+Dialogue: 0,0:00:32.99,0:00:36.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}But {\k35}I'll {\k28}act {\k40}like {\k34}I {\k67}know
+Dialogue: 0,0:00:35.30,0:00:39.68,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k50}'Cause {\k35}who {\k35}gon' {\k45}tell {\k48}me {\k15}if {\k29}I {\k71}don't?
+Dialogue: 0,0:00:39.34,0:00:43.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Who {\k49}cares {\k14}if {\k16}I {\k31}skip {\k33}this {\k70}part
+Dialogue: 0,0:00:41.91,0:00:45.27,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}I {\k19}just {\k35}live {\k25}how {\k16}I {\k110}live
+Dialogue: 0,0:00:46.10,0:00:49.32,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k52}Yo, {\k46}where's {\k14}the {\k18}need {\k22}for {\k60}literacy?
+Dialogue: 0,0:00:48.22,0:00:51.03,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}I {\k28}skip {\k11}the {\k29}plot {\k18}at {\k28}record {\k46}speed
+Dialogue: 0,0:00:49.93,0:00:52.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k30}What {\k14}does {\k30}this {\k19}mean? {\k22}What {\k18}does {\k27}that {\k23}mean?
+Dialogue: 0,0:00:51.76,0:00:54.32,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}Who {\k18}these {\k21}people {\k24}all {\k17}on {\k8}the {\k44}screen?
+Dialogue: 0,0:00:53.39,0:00:55.08,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}On {\k11}the {\k34}highest
+Dialogue: 0,0:00:54.24,0:00:56.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k12}I {\k12}don't {\k18}need {\k7}the {\k31}source
+Dialogue: 0,0:00:55.04,0:00:56.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}I {\k20}just {\k12}keep {\k5}it {\k33}short
+Dialogue: 0,0:00:55.88,0:00:57.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}I {\k14}just {\k12}skip {\k16}the {\k26}plot
+Dialogue: 0,0:00:56.71,0:00:59.35,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Time {\k7}to {\k20}shoot {\k7}the {\k39}shot, {\k25}let's {\k35}larp
+Dialogue: 0,0:00:59.86,0:01:01.88,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Lar{\k44}ping
+Dialogue: 0,0:01:00.78,0:01:03.25,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Lar{\kf99}ping
+Dialogue: 0,0:01:02.15,0:01:06.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}All {\k24}this {\k40}larp {\k23}is {\k33}going {\k23}straight {\k21}to {\k36}my {\kf104}brain
+Dialogue: 0,0:01:05.42,0:01:09.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k40}Wanna {\k43}larp {\k24}with {\k27}me {\k21}and {\k12}all {\k33}my {\kf128}friends?
+Dialogue: 0,0:01:08.70,0:01:14.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}It's {\k20}so {\k47}fun, {\k19}I {\k23}hope {\k19}it {\k73}never {\k68}e-{\kf131}ends.
+Dialogue: 0,0:01:12.98,0:01:14.96,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Lar{\k40}ping
+Dialogue: 0,0:01:13.86,0:01:16.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Lar{\kf100}ping
+Dialogue: 0,0:01:15.30,0:01:19.76,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Aint {\k18}it {\k64}fun {\k23}just {\k16}to {\k28}play {\k36}pre{\k35}te-{\kf95}end
+Dialogue: 0,0:01:18.66,0:01:22.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}I {\k18}don't {\k38}want {\k26}this {\k23}fun {\k16}to {\k56}ever {\kf120}end
+Dialogue: 0,0:01:21.82,0:01:26.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}We {\k22}can {\k41}larp {\k64}together {\k26}til' {\k41}we're {\kf187}dead!
