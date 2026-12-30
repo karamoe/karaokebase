@@ -1,0 +1,190 @@
+﻿[Script Info]
+Title: yuruyuru SAMBA
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+Original Timing: ShinRan
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main Voice,Arial,24,&H00FFFFFF,&H000079FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,5,5,10,1
+Style: Other Voice,Arial,24,&H00FFFFFF,&H005A00FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,2,20,20,125,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:01.19,0:00:05.03,Main Voice,,0,0,0,karaoke,{\k41}O{\k39}LE {\k35}O{\k38}LE {\k41}SAM{\k28}BA {\k22}te{\k11}a{\k23}shi {\k26}do{\k21}ta{\k32}ba{\k27}ta
+Comment: 0,0:00:05.07,0:00:07.40,Main Voice,,0,0,0,karaoke,{\k21}o{\k20}do{\k19}re {\k19}o{\k19}do{\k32}ccha{\kf103}ou
+Comment: 0,0:00:06.77,0:00:07.48,Other Voice,,0,0,0,karaoke,{\kf71}yeah
+Comment: 0,0:00:07.69,0:00:13.23,Main Voice,,0,0,0,karaoke,{\k37}O{\k45}LE {\k36}O{\k47}LE {\k28}mi{\k6}n{\k28}na {\k18}ma{\k24}da {\k19}ma{\k21}da {\k13}o{\k39}wa{\k49}ra{\k43}na{\k39}i {\k62}yo
+Comment: 0,0:00:12.59,0:00:14.22,Main Voice,,0,0,0,karaoke,{\k19}na{\k8}n{\k13}de{\k26}mo {\k32}SAM{\k65}BA
+Comment: 0,0:00:14.00,0:00:14.24,Other Voice,,0,0,0,karaoke,{\k24}ooh
+Comment: 0,0:00:14.24,0:00:14.86,Main Voice,,0,0,0,karaoke,{\k31}SAM{\k31}BA
+Comment: 0,0:00:15.07,0:00:16.47,Main Voice,,0,0,0,karaoke,{\k18}ma{\k21}i {\k17}ni{\k24}chi {\k39}SAM{\k21}BA
+Comment: 0,0:00:16.46,0:00:16.86,Other Voice,,0,0,0,karaoke,{\k40}un
+Comment: 0,0:00:16.67,0:00:19.77,Main Voice,,0,0,0,karaoke,{\be1}{\k19}u{\k20}ma {\k17}u{\k22}ma {\k39}SAM{\k42}BA{\k41} SAM{\k41}BA {\k41}SAM{\k28}BA
+Comment: 0,0:00:19.83,0:00:20.68,Other Voice,,0,0,0,karaoke,{\k18}u{\k16}ma {\k29}SAM{\k46}BA
+Comment: 0,0:00:20.68,0:00:21.39,Main Voice,,0,0,0,karaoke,{\k38}SAM{\k33}BA
+Comment: 0,0:00:21.44,0:00:22.96,Main Voice,,0,0,0,karaoke,{\k19}do{\k23}cha{\k18}bi{\k16}koo {\k45}SAM{\k31}BA
+Comment: 0,0:00:22.86,0:00:23.21,Other Voice,,0,0,0,karaoke,{\k35}nn
+Comment: 0,0:00:23.06,0:00:26.17,Main Voice,,0,0,0,karaoke,{\k17}wa{\k15}cha{\k25}gu{\k21}cha {\k43}SAM{\k39}BA {\k40}SAM{\k40}BA {\k38}SAM{\k33}BA
+Comment: 0,0:00:26.16,0:00:27.27,Other Voice,,0,0,0,karaoke,{\k25}ii {\k13}ka{\k13}ra {\k19}ii{\k11} ka{\k35}ra
+Comment: 0,0:00:27.07,0:00:27.74,Main Voice,,0,0,0,karaoke,{\k40}SAM{\k27}BA
+Comment: 0,0:00:27.87,0:00:29.36,Main Voice,,0,0,0,karaoke,{\k17}fu{\k25}wa{\k14}fu{\k16}wa {\k47}SAM{\k30}BA
+Comment: 0,0:00:29.31,0:00:29.71,Other Voice,,0,0,0,karaoke,{\k40}hoo
+Comment: 0,0:00:29.52,0:00:30.93,Main Voice,,0,0,0,karaoke,{\k16}mi{\k15}mi {\k18}na{\k15}ka {\k11}ni {\k47}SAM{\k19}BA
+Comment: 0,0:00:30.61,0:00:31.12,Other Voice,,0,0,0,karaoke,{\k30}un {\k21}un
+Comment: 0,0:00:31.18,0:00:32.64,Main Voice,,0,0,0,karaoke,{\k11}ka{\k9}ra{\k12}da {\k8}mo {\k15}ka{\k16}tte {\k15}ni {\k38}SAM{\k26}BA
+Comment: 0,0:00:33.59,0:00:34.20,Main Voice,,0,0,0,karaoke,{\k37}SAM{\k24}BA
+Comment: 0,0:00:34.40,0:00:35.83,Main Voice,,0,0,0,karaoke,{\k18}SAM{\k8}BA {\k23}shin{\k13}sha {\k16}de {\k37}SAM{\k28}B'
+Comment: 0,0:00:35.82,0:00:36.22,Other Voice,,0,0,0,karaoke,{\k40}eh?
+Comment: 0,0:00:35.82,0:00:37.23,Main Voice,,0,0,0,karaoke,{\k20}tte {\k18}ka {\k15}ko{\k18}re {\k20}MAM{\k17}BO {\k14} ja{\k19} nee
+Comment: 0,0:00:40.12,0:00:41.53,Other Voice,,0,0,0,karaoke,{\k14}i{\k9}k{\k13}ku {\kf105}yo~~
+Comment: 0,0:00:41.72,0:00:43.38,Other Voice,,0,0,0,karaoke,{\k18}yu{\k13}ru{\k14}yu{\k33}ru {\k24}SAM{\k64}BA
+Comment: 0,0:00:43.38,0:00:47.21,Main Voice,,0,0,0,karaoke,{\k40}O{\k39}LE {\k41}O{\k34}LE {\k40}SAM{\k29}BA {\k21}te{\k12}a{\k30}shi {\k20}do{\k21}ta{\k31}ba{\k25}ta
+Comment: 0,0:00:47.26,0:00:49.88,Main Voice,,0,0,0,karaoke,{\k21}o{\k20}do{\k19}re {\k23}o{\k17}do{\k33}ccha{\kf129}ou
+Comment: 0,0:00:48.86,0:00:49.86,Other Voice,,0,0,0,karaoke,{\kf100}huu~
+Comment: 0,0:00:49.91,0:00:55.94,Main Voice,,0,0,0,karaoke,{\k32}O{\k49}LE {\k36}O{\k46}LE {\k22}mi{\k11}n{\k28}na {\k20}mi{\k16}gi {\k25}hi{\k23}da{\k19}ri {\k41}te {\k41}wo {\k39}fu{\k42}t{\kf113}te
+Comment: 0,0:00:54.80,0:00:55.93,Other Voice,,0,0,0,karaoke,{\k22}te {\k12}wo {\k21}fu{\k58}tte
+Comment: 0,0:00:56.42,0:01:00.30,Main Voice,,0,0,0,karaoke,{\k40}O{\k44}LE {\k32}O{\k48}LE {\k32}u{\k29}ma {\k17}ha{\k26}cha {\k20}de {\k17}me{\k18}cha {\k38}SAM{\k27}BA
+Comment: 0,0:01:00.32,0:01:02.30,Main Voice,,0,0,0,karaoke,{\k19}u{\k39}tai {\k25}tsu{\k18}zu{\k31}ke {\k66}yo
+Comment: 0,0:01:01.94,0:01:02.68,Other Voice,,0,0,0,karaoke,{\k19}ya{\k55}tta
+Comment: 0,0:01:02.96,0:01:05.14,Main Voice,,0,0,0,karaoke,{\k40}UN {\k38}DOS {\k45}TRES {\k37}de {\k34}i{\k24}ke
+Comment: 0,0:01:05.23,0:01:08.82,Main Voice,,0,0,0,karaoke,{\k19}ma{\k21}da {\k20}ma{\k21}da {\k18}o{\k44}wa{\k41}ra{\k40}na{\k39}i {\k96}yo
+Comment: 0,0:01:08.56,0:01:09.64,Main Voice,,0,0,0,karaoke,{\k30}SAM{\k78}BA
+Comment: 0,0:01:09.90,0:01:11.21,Main Voice,,0,0,0,karaoke,{\k12}go{\k11}cha {\k8}go{\k8}cha {\k25}su{\k20}ru {\k47}ne
+Comment: 0,0:01:11.49,0:01:12.79,Main Voice,,0,0,0,karaoke,{\k16}sha{\k9}ka {\k9}sha{\k13}ka {\k19}u{\k21}go{\k43}ku
+Comment: 0,0:01:13.17,0:01:16.13,Main Voice,,0,0,0,karaoke,{\k13}RHY{\k10}TH{\k8}M {\k10}ni {\k23}no{\k21}t{\k32}te {\k38}o{\k31}do{\k20}re {\k39}SAM{\k51}BA
+Comment: 0,0:01:16.41,0:01:17.74,Main Voice,,0,0,0,karaoke,{\k13}chi{\k11}ka {\k9}chi{\k7}ka {\k24}shi{\k21}te {\k48}mo
+Comment: 0,0:01:18.05,0:01:19.40,Main Voice,,0,0,0,karaoke,{\k10}fu{\k13}ra {\k8}fu{\k7}ra {\k27}shi{\k20}te {\k50}mo
+Comment: 0,0:01:19.69,0:01:22.21,Main Voice,,0,0,0,karaoke,{\k10}a{\k15}sa {\k9}ma{\k9}de {\k22}zu{\k19}t{\k39}to {\k33}o{\k28}do{\k20}re {\k48}yo
+Comment: 0,0:01:22.55,0:01:26.22,Main Voice,,0,0,0,karaoke,{\k15}a{\k29}se {\k18}nan{\k20}ka {\k24}yu{\k19}re {\k19}nan{\k16}ka {\k27}ma{\k15}da {\k25}ma{\k18}da {\k23}ta{\k22}ri{\k22}na{\k18}i {\k37}yo
+Comment: 0,0:01:26.44,0:01:29.01,Main Voice,,0,0,0,karaoke,{\k19}don{\k34}chan {\k28}sa{\k15}wa{\k8}i{\k77}de {\k41}O{\k35}K
+Comment: 0,0:01:29.10,0:01:30.72,Main Voice,,0,0,0,karaoke,{\k11}a{\k29}shi{\k19}mo{\k21}to {\k41}don{\k41}don
+Comment: 0,0:01:30.72,0:01:32.38,Main Voice,,0,0,0,karaoke,{\k20}te{\k19}byo{\k15}u{\k26}shi {\k44}pan{\k42}pan
+Comment: 0,0:01:32.38,0:01:34.15,Other Voice,,0,0,0,karaoke,{\kf177}wooh
+Comment: 0,0:01:34.31,0:01:36.20,Other Voice,,0,0,0,karaoke,{\k16}yu{\k17}ru{\k16}yu{\k9}ru {\k10}i{\k13}ki{\k11}ma{\k14}su {\k12}wa {\kf71}yo~~
+Comment: 0,0:01:36.57,0:01:40.19,Main Voice,,0,0,0,karaoke,{\k34}CO{\k49}RRE {\k32}CO{\k67}RRE {\k50}u{\k27}ma {\k53}CHI{\k50}CA
+Comment: 0,0:01:40.02,0:01:41.31,Other Voice,,0,0,0,karaoke,{\k18}ha{\k17}shi{\kf94}reii~
+Comment: 0,0:01:41.79,0:01:45.80,Main Voice,,0,0,0,karaoke,{\k35}CO{\k47}RRE {\k35}CO{\k60}RRE {\k52}u{\k28}ma {\k85}CHI{\k59}CA
+Comment: 0,0:01:45.56,0:01:47.03,Other Voice,,0,0,0,karaoke,{\k18}mi{\k12}n{\k18}na {\k14}de {\k7}i{\k14}ku{\k18}ssu {\k46}yo
+Comment: 0,0:01:47.01,0:01:47.79,Other Voice,,0,0,0,karaoke,{\k26}su{\k41}go{\k11}i~
+Comment: 0,0:01:56.10,0:01:58.22,Main Voice,,0,0,0,karaoke,{\k27}i{\k39}chi {\k30}ni {\k26}de {\k58}SAM{\k32}BA
+Comment: 0,0:01:58.36,0:02:00.35,Main Voice,,0,0,0,karaoke,{\k43}Yu{\k25}ru{\k19}ri{\k9}t{\k24}to {\k54}SAM{\k25}BA
+Comment: 0,0:02:00.57,0:02:04.26,Main Voice,,0,0,0,karaoke,{\k23}cho{\k9}t{\k24}to {\k22}zu{\k22}tsu {\k54}SAM{\k36}BA {\k57}SAM{\k36}BA {\k56}SAM{\k30}BA
+Comment: 0,0:02:04.40,0:02:05.94,Main Voice,,0,0,0,karaoke,{\k20}mo{\k4}t{\k22}to {\k14}mo{\k7}t{\k9}to {\k52}SAM{\k26}BA
+Comment: 0,0:02:06.10,0:02:07.63,Main Voice,,0,0,0,karaoke,{\k25}a{\k19}to {\k16}cho{\k5}t{\k13}to {\k50}SAM{\k25}BA
+Comment: 0,0:02:07.80,0:02:12.38,Main Voice,,0,0,0,karaoke,{\k23}mou {\k18}i{\k19}chi{\k24}do {\k39}SAM{\k31}BA {\k48}SAM{\k32}BA {\k49}SAM{\k33}BA {\k49}SAM{\k93}BA
+Comment: 0,0:02:11.78,0:02:13.24,Other Voice,,0,0,0,karaoke,{\k30}mou {\k14}i{\k8}k{\kf94}ka~i
+Comment: 0,0:02:13.52,0:02:15.13,Other Voice,,0,0,0,karaoke,{\k12}yu{\k12}ru{\k11}yu{\k29}ru {\k40}SAM{\k57}BA
+Comment: 0,0:02:15.13,0:02:18.99,Main Voice,,0,0,0,karaoke,{\k36}O{\k44}LE {\k35}O{\k38}LE {\k44}SAM{\k28}BA {\k19}te{\k14}a{\k30}shi {\k19}do{\k22}ta{\k30}ba{\k27}ta
+Comment: 0,0:02:19.02,0:02:21.25,Main Voice,,0,0,0,karaoke,{\k21}o{\k20}do{\k19}re {\k19}o{\k19}do{\k32}ccha{\kf103}ou
+Comment: 0,0:02:20.63,0:02:21.68,Other Voice,,0,0,0,karaoke,{\kf105}huu~
+Comment: 0,0:02:21.68,0:02:27.71,Main Voice,,0,0,0,karaoke,{\k32}O{\k49}LE {\k34}O{\k48}LE {\k22}mi{\k11}n{\k28}na {\k20}mi{\k16}gi {\k25}hi{\k23}da{\k19}ri {\k41}te {\k41}wo {\k39}fu{\k42}t{\kf113}te
+Comment: 0,0:02:26.58,0:02:28.20,Other Voice,,0,0,0,karaoke,{\k36}te {\k23}fu{\k18}re {\kf85}yo~
+Comment: 0,0:02:28.20,0:02:32.06,Main Voice,,0,0,0,karaoke,{\k40}O{\k44}LE {\k32}O{\k48}LE {\k32}u{\k29}ma {\k17}ha{\k26}cha {\k20}de {\k17}me{\k18}cha {\k38}SAM{\k27}BA
+Comment: 0,0:02:32.08,0:02:34.35,Main Voice,,0,0,0,karaoke,{\k19}u{\k39}tai {\k25}tsu{\k18}zu{\k31}ke {\k66}yo
+Comment: 0,0:02:33.61,0:02:34.66,Other Voice,,0,0,0,karaoke,{\k20}ya{\k13}t{\k72}ta~
+Comment: 0,0:02:34.73,0:02:36.92,Main Voice,,0,0,0,karaoke,{\k40}UN {\k38}DOS {\k45}TRES {\k37}de {\k34}i{\k25}ke
+Comment: 0,0:02:36.99,0:02:40.60,Main Voice,,0,0,0,karaoke,{\k19}ma{\k21}da {\k20}ma{\k21}da {\k18}o{\k44}wa{\k41}ra{\k40}na{\k39}i {\k98}yo
+Comment: 0,0:02:39.60,0:02:41.00,Other Voice,,0,0,0,karaoke,{\k35}SAM{\k27}BA {\k20}sai{\k58}kou
+Comment: 0,0:02:52.66,0:02:54.05,Other Voice,,0,0,0,karaoke,{\k21}na{\k6}n{\k11}de{\k19}mo {\k29}SAM{\k53}BA
+Comment: 0,0:02:54.34,0:02:54.94,Main Voice,,0,0,0,karaoke,{\k40}SAM{\k20}BA
+Comment: 0,0:02:55.14,0:02:56.52,Main Voice,,0,0,0,karaoke,{\k18}ma{\k21}i {\k17}ni{\k24}chi {\k39}SAM{\k21}BA
+Comment: 0,0:02:56.53,0:02:56.76,Other Voice,,0,0,0,karaoke,{\k23}un
+Comment: 0,0:02:56.76,0:02:59.85,Main Voice,,0,0,0,karaoke,{\k17}u{\k21}ma {\k19}u{\k21}ma {\k40}SAM{\k37}BA {\k42}SAM{\k40}BA {\k41}SAM{\k31}BA
+Comment: 0,0:02:59.85,0:03:01.00,Other Voice,,0,0,0,karaoke,{\k26}u{\k21}ma {\k20}SAM{\k48}BA
+Comment: 0,0:03:00.73,0:03:01.43,Main Voice,,0,0,0,karaoke,{\k35}SAM{\k35}BA {\k0}
+Comment: 0,0:03:01.45,0:03:02.61,Main Voice,,0,0,0,karaoke,{\k13}mo{\k7}t{\k14}to {\k11}ha{\k8}ya{\k16}ku {\k34}SAM{\k13}BA
+Comment: 0,0:03:02.66,0:03:03.44,Other Voice,,0,0,0,karaoke,{\k78}he?
+Comment: 0,0:03:02.83,0:03:06.82,Main Voice,,0,0,0,karaoke,{\k19}ma{\k15}da {\k18}ma{\k12}da {\k30}SAM{\k38}BA {\k39}SAM{\k33}BA {\k29}SAM{\k35}BA {\k35}SAM{\kf96}BA
+Comment: 0,0:03:04.32,0:03:05.89,Other Voice,,0,0,0,karaoke,{\k14}ha{\k30}ya {\k23}su{\kf90}gii~
+Comment: 0,0:03:06.30,0:03:08.93,Other Voice,,0,0,0,karaoke,{\k18}yu{\k14}ru{\k20}yu{\k36}ru {\k27}SAM{\k148}BA
+Dialogue: 0,0:00:00.29,0:00:05.23,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k41}O{\k39}LE {\k35}O{\k38}LE {\k41}SAM{\k28}BA {\k22}te{\k11}a{\k23}shi {\k26}do{\k21}ta{\k32}ba{\k27}ta
+Dialogue: 0,0:00:04.17,0:00:07.60,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k21}o{\k20}do{\k19}re {\k19}o{\k19}do{\k32}ccha{\kf103}ou
+Dialogue: 0,0:00:05.87,0:00:07.68,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\kf71}yeah
+Dialogue: 0,0:00:06.79,0:00:13.43,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k37}O{\k45}LE {\k36}O{\k47}LE {\k28}mi{\k6}n{\k28}na {\k18}ma{\k24}da {\k19}ma{\k21}da {\k13}o{\k39}wa{\k49}ra{\k43}na{\k39}i {\k62}yo
+Dialogue: 0,0:00:11.69,0:00:14.42,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}na{\k8}n{\k13}de{\k26}mo {\k32}SAM{\k65}BA
+Dialogue: 0,0:00:13.10,0:00:14.44,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k24}ooh
+Dialogue: 0,0:00:13.34,0:00:15.06,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k31}SAM{\k31}BA
+Dialogue: 0,0:00:14.17,0:00:16.67,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ma{\k21}i {\k17}ni{\k24}chi {\k39}SAM{\k21}BA
+Dialogue: 0,0:00:15.56,0:00:17.06,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}un
+Dialogue: 0,0:00:15.77,0:00:19.97,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\be1}{\k19}u{\k20}ma {\k17}u{\k22}ma {\k39}SAM{\k42}BA{\k41} SAM{\k41}BA {\k41}SAM{\k28}BA
+Dialogue: 0,0:00:18.93,0:00:20.88,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}u{\k16}ma {\k29}SAM{\k46}BA
+Dialogue: 0,0:00:19.78,0:00:21.59,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k38}SAM{\k33}BA
+Dialogue: 0,0:00:20.54,0:00:23.16,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}do{\k23}cha{\k18}bi{\k16}koo {\k45}SAM{\k31}BA
+Dialogue: 0,0:00:21.96,0:00:23.41,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k35}nn
+Dialogue: 0,0:00:22.16,0:00:26.37,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k17}wa{\k15}cha{\k25}gu{\k21}cha {\k43}SAM{\k39}BA {\k40}SAM{\k40}BA {\k38}SAM{\k33}BA
+Dialogue: 0,0:00:25.26,0:00:27.47,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k25}ii {\k13}ka{\k13}ra {\k19}ii{\k11} ka{\k35}ra
+Dialogue: 0,0:00:26.17,0:00:27.94,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}SAM{\k27}BA
+Dialogue: 0,0:00:26.97,0:00:29.56,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k17}fu{\k25}wa{\k14}fu{\k16}wa {\k47}SAM{\k30}BA
+Dialogue: 0,0:00:28.41,0:00:29.91,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}hoo
+Dialogue: 0,0:00:28.62,0:00:31.13,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k16}mi{\k15}mi {\k18}na{\k15}ka {\k11}ni {\k47}SAM{\k19}BA
+Dialogue: 0,0:00:29.71,0:00:31.32,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k30}un {\k21}un
+Dialogue: 0,0:00:30.28,0:00:32.84,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k11}ka{\k9}ra{\k12}da {\k8}mo {\k15}ka{\k16}tte {\k15}ni {\k38}SAM{\k26}BA
+Dialogue: 0,0:00:32.69,0:00:34.40,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k37}SAM{\k24}BA
+Dialogue: 0,0:00:33.50,0:00:36.03,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}SAM{\k8}BA {\k23}shin{\k13}sha {\k16}de {\k37}SAM{\k28}B'
+Dialogue: 0,0:00:34.92,0:00:36.42,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}eh?
+Dialogue: 0,0:00:34.92,0:00:37.43,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k20}tte {\k18}ka {\k15}ko{\k18}re {\k20}MAM{\k17}BO {\k14} ja{\k19} nee
+Dialogue: 0,0:00:39.22,0:00:41.73,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k14}i{\k9}k{\k13}ku {\kf105}yo~~
+Dialogue: 0,0:00:40.82,0:00:43.58,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}yu{\k13}ru{\k14}yu{\k33}ru {\k24}SAM{\k64}BA
+Dialogue: 0,0:00:42.48,0:00:47.41,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}O{\k39}LE {\k41}O{\k34}LE {\k40}SAM{\k29}BA {\k21}te{\k12}a{\k30}shi {\k20}do{\k21}ta{\k31}ba{\k25}ta
+Dialogue: 0,0:00:46.36,0:00:50.08,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k21}o{\k20}do{\k19}re {\k23}o{\k17}do{\k33}ccha{\kf129}ou
+Dialogue: 0,0:00:47.96,0:00:50.06,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\kf100}huu~
+Dialogue: 0,0:00:49.01,0:00:56.14,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k32}O{\k49}LE {\k36}O{\k46}LE {\k22}mi{\k11}n{\k28}na {\k20}mi{\k16}gi {\k25}hi{\k23}da{\k19}ri {\k41}te {\k41}wo {\k39}fu{\k42}t{\kf113}te
+Dialogue: 0,0:00:53.90,0:00:56.13,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k22}te {\k12}wo {\k21}fu{\k58}tte
+Dialogue: 0,0:00:55.52,0:01:00.50,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}O{\k44}LE {\k32}O{\k48}LE {\k32}u{\k29}ma {\k17}ha{\k26}cha {\k20}de {\k17}me{\k18}cha {\k38}SAM{\k27}BA
+Dialogue: 0,0:00:59.42,0:01:02.50,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}u{\k39}tai {\k25}tsu{\k18}zu{\k31}ke {\k66}yo
+Dialogue: 0,0:01:01.04,0:01:02.88,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ya{\k55}tta
+Dialogue: 0,0:01:02.06,0:01:05.34,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}UN {\k38}DOS {\k45}TRES {\k37}de {\k34}i{\k24}ke
+Dialogue: 0,0:01:04.33,0:01:09.02,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k21}da {\k20}ma{\k21}da {\k18}o{\k44}wa{\k41}ra{\k40}na{\k39}i {\k96}yo
+Dialogue: 0,0:01:07.66,0:01:09.84,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k30}SAM{\k78}BA
+Dialogue: 0,0:01:09.00,0:01:11.41,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k12}go{\k11}cha {\k8}go{\k8}cha {\k25}su{\k20}ru {\k47}ne
+Dialogue: 0,0:01:10.59,0:01:12.99,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k16}sha{\k9}ka {\k9}sha{\k13}ka {\k19}u{\k21}go{\k43}ku
+Dialogue: 0,0:01:12.27,0:01:16.33,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k13}RHY{\k10}TH{\k8}M {\k10}ni {\k23}no{\k21}t{\k32}te {\k38}o{\k31}do{\k20}re {\k39}SAM{\k51}BA
+Dialogue: 0,0:01:15.51,0:01:17.94,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k13}chi{\k11}ka {\k9}chi{\k7}ka {\k24}shi{\k21}te {\k48}mo
+Dialogue: 0,0:01:17.15,0:01:19.60,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k10}fu{\k13}ra {\k8}fu{\k7}ra {\k27}shi{\k20}te {\k50}mo
+Dialogue: 0,0:01:18.79,0:01:22.41,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k10}a{\k15}sa {\k9}ma{\k9}de {\k22}zu{\k19}t{\k39}to {\k33}o{\k28}do{\k20}re {\k48}yo
+Dialogue: 0,0:01:21.65,0:01:26.42,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k15}a{\k29}se {\k18}nan{\k20}ka {\k24}yu{\k19}re {\k19}nan{\k16}ka {\k27}ma{\k15}da {\k25}ma{\k18}da {\k23}ta{\k22}ri{\k22}na{\k18}i {\k37}yo
+Dialogue: 0,0:01:25.54,0:01:29.21,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}don{\k34}chan {\k28}sa{\k15}wa{\k8}i{\k77}de {\k41}O{\k35}K
+Dialogue: 0,0:01:28.20,0:01:30.92,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k11}a{\k29}shi{\k19}mo{\k21}to {\k41}don{\k41}don
+Dialogue: 0,0:01:29.82,0:01:32.58,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k20}te{\k19}byo{\k15}u{\k26}shi {\k44}pan{\k42}pan
+Dialogue: 0,0:01:31.48,0:01:34.35,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\kf177}wooh
+Dialogue: 0,0:01:33.41,0:01:36.40,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k16}yu{\k17}ru{\k16}yu{\k9}ru {\k10}i{\k13}ki{\k11}ma{\k14}su {\k12}wa {\kf71}yo~~
+Dialogue: 0,0:01:35.67,0:01:40.39,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k34}CO{\k49}RRE {\k32}CO{\k67}RRE {\k50}u{\k27}ma {\k53}CHI{\k50}CA
+Dialogue: 0,0:01:39.12,0:01:41.51,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ha{\k17}shi{\kf94}reii~
+Dialogue: 0,0:01:40.89,0:01:46.00,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k35}CO{\k47}RRE {\k35}CO{\k60}RRE {\k52}u{\k28}ma {\k85}CHI{\k59}CA
+Dialogue: 0,0:01:44.66,0:01:47.23,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}mi{\k12}n{\k18}na {\k14}de {\k7}i{\k14}ku{\k18}ssu {\k46}yo
+Dialogue: 0,0:01:46.11,0:01:47.99,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k26}su{\k41}go{\k11}i~
+Dialogue: 0,0:01:55.20,0:01:58.42,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k27}i{\k39}chi {\k30}ni {\k26}de {\k58}SAM{\k32}BA
+Dialogue: 0,0:01:57.46,0:02:00.55,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k43}Yu{\k25}ru{\k19}ri{\k9}t{\k24}to {\k54}SAM{\k25}BA
+Dialogue: 0,0:01:59.67,0:02:04.46,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k23}cho{\k9}t{\k24}to {\k22}zu{\k22}tsu {\k54}SAM{\k36}BA {\k57}SAM{\k36}BA {\k56}SAM{\k30}BA
+Dialogue: 0,0:02:03.50,0:02:06.14,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k20}mo{\k4}t{\k22}to {\k14}mo{\k7}t{\k9}to {\k52}SAM{\k26}BA
+Dialogue: 0,0:02:05.20,0:02:07.83,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k25}a{\k19}to {\k16}cho{\k5}t{\k13}to {\k50}SAM{\k25}BA
+Dialogue: 0,0:02:06.90,0:02:12.58,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k23}mou {\k18}i{\k19}chi{\k24}do {\k39}SAM{\k31}BA {\k48}SAM{\k32}BA {\k49}SAM{\k33}BA {\k49}SAM{\k93}BA
+Dialogue: 0,0:02:10.88,0:02:13.44,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k30}mou {\k14}i{\k8}k{\kf94}ka~i
+Dialogue: 0,0:02:12.62,0:02:15.33,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k12}yu{\k12}ru{\k11}yu{\k29}ru {\k40}SAM{\k57}BA
+Dialogue: 0,0:02:14.23,0:02:19.19,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k36}O{\k44}LE {\k35}O{\k38}LE {\k44}SAM{\k28}BA {\k19}te{\k14}a{\k30}shi {\k19}do{\k22}ta{\k30}ba{\k27}ta
+Dialogue: 0,0:02:18.12,0:02:21.45,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k21}o{\k20}do{\k19}re {\k19}o{\k19}do{\k32}ccha{\kf103}ou
+Dialogue: 0,0:02:19.73,0:02:21.88,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\kf105}huu~
+Dialogue: 0,0:02:20.78,0:02:27.91,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k32}O{\k49}LE {\k34}O{\k48}LE {\k22}mi{\k11}n{\k28}na {\k20}mi{\k16}gi {\k25}hi{\k23}da{\k19}ri {\k41}te {\k41}wo {\k39}fu{\k42}t{\kf113}te
+Dialogue: 0,0:02:25.68,0:02:28.40,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k36}te {\k23}fu{\k18}re {\kf85}yo~
+Dialogue: 0,0:02:27.30,0:02:32.26,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}O{\k44}LE {\k32}O{\k48}LE {\k32}u{\k29}ma {\k17}ha{\k26}cha {\k20}de {\k17}me{\k18}cha {\k38}SAM{\k27}BA
+Dialogue: 0,0:02:31.18,0:02:34.55,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}u{\k39}tai {\k25}tsu{\k18}zu{\k31}ke {\k66}yo
+Dialogue: 0,0:02:32.71,0:02:34.86,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k20}ya{\k13}t{\k72}ta~
+Dialogue: 0,0:02:33.83,0:02:37.12,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}UN {\k38}DOS {\k45}TRES {\k37}de {\k34}i{\k25}ke
+Dialogue: 0,0:02:36.09,0:02:40.80,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k21}da {\k20}ma{\k21}da {\k18}o{\k44}wa{\k41}ra{\k40}na{\k39}i {\k98}yo
+Dialogue: 0,0:02:38.70,0:02:41.20,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k35}SAM{\k27}BA {\k20}sai{\k58}kou
+Dialogue: 0,0:02:51.76,0:02:54.25,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k21}na{\k6}n{\k11}de{\k19}mo {\k29}SAM{\k53}BA
+Dialogue: 0,0:02:53.44,0:02:55.14,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k40}SAM{\k20}BA
+Dialogue: 0,0:02:54.24,0:02:56.72,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}ma{\k21}i {\k17}ni{\k24}chi {\k39}SAM{\k21}BA
+Dialogue: 0,0:02:55.63,0:02:56.96,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k23}un
+Dialogue: 0,0:02:55.86,0:03:00.05,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k17}u{\k21}ma {\k19}u{\k21}ma {\k40}SAM{\k37}BA {\k42}SAM{\k40}BA {\k41}SAM{\k31}BA
+Dialogue: 0,0:02:58.95,0:03:01.20,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k26}u{\k21}ma {\k20}SAM{\k48}BA
+Dialogue: 0,0:02:59.83,0:03:01.63,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k35}SAM{\k35}BA {\k0}
+Dialogue: 0,0:03:00.55,0:03:02.81,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k13}mo{\k7}t{\k14}to {\k11}ha{\k8}ya{\k16}ku {\k34}SAM{\k13}BA
+Dialogue: 0,0:03:01.76,0:03:03.64,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k78}he?
+Dialogue: 0,0:03:01.93,0:03:07.02,Main Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k19}ma{\k15}da {\k18}ma{\k12}da {\k30}SAM{\k38}BA {\k39}SAM{\k33}BA {\k29}SAM{\k35}BA {\k35}SAM{\kf96}BA
+Dialogue: 0,0:03:03.42,0:03:06.09,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k14}ha{\k30}ya {\k23}su{\kf90}gii~
+Dialogue: 0,0:03:05.40,0:03:09.13,Other Voice,,0,0,0,fx,{\k90\fad(300,200)}{\k18}yu{\k14}ru{\k20}yu{\k36}ru {\k27}SAM{\k148}BA
