@@ -1,0 +1,153 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: Chanter
+Original Timing: NikoNikoD
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:14.33,0:00:18.57,Sample KM [Up],,0,0,0,karaoke,{\k72}Chan{\kf94}ter{\k45} {\k14}pour {\k16}ou{\k28}bli{\k26}er {\k28}ses {\kf101}peines
+Comment: 0,0:00:20.00,0:00:22.81,Sample KM [Up],,0,0,0,karaoke,{\k20}Pour {\k25}ber{\k21}cer {\k22}un {\k24}en{\k96}fant {\k37}chan{\k36}ter
+Comment: 0,0:00:23.59,0:00:25.72,Sample KM [Up],,0,0,0,karaoke,{\k20}Pour {\k16}pou{\k28}voir {\k25}dire {\k22}je {\kf102}t'aime
+Comment: 0,0:00:27.15,0:00:28.97,Sample KM [Up],,0,0,0,karaoke,{\k17}Mais {\k26}chan{\k19}ter {\k26}tout {\k19}le {\k75}temps
+Comment: 0,0:00:30.75,0:00:33.73,Sample KM [Up],,0,0,0,karaoke,{\k18}Pour {\k22}im{\k21}plo{\k27}rer {\k40}le {\k51}ciel {\k43}en{\k76}semble
+Comment: 0,0:00:34.33,0:00:36.62,Sample KM [Up],,0,0,0,karaoke,{\k21}En {\k18}une {\k28}seule {\k22}et {\k20}même {\k24}é{\kf96}glise
+Comment: 0,0:00:37.88,0:00:40.72,Sample KM [Up],,0,0,0,karaoke,{\k19}Re{\k25}trou{\k22}ver {\k19}l'es{\k27}sen{\kf96}tiel {\k16}et {\k60}faire
+Comment: 0,0:00:41.46,0:00:43.75,Sample KM [Up],,0,0,0,karaoke,{\k13}Que {\k19}les {\k27}si{\k35}len{\k19}ces {\k18}se {\kf98}brisent
+Comment: 0,0:00:45.03,0:00:47.18,Sample KM [Up],,0,0,0,karaoke,{\k25}En {\k20}haut {\k20}des {\k22}bar{\k19}ri{\kf109}cades
+Comment: 0,0:00:48.62,0:00:50.68,Sample KM [Up],,0,0,0,karaoke,{\k23}Les {\k21}pieds {\k22}et {\k26}poings {\k26}li{\k88}és
+Comment: 0,0:00:52.24,0:00:54.10,Sample KM [Up],,0,0,0,karaoke,{\k21}Cou{\k25}vrant {\k18}les {\k22}fu{\k24}sil{\k76}lades
+Comment: 0,0:00:55.76,0:00:57.84,Sample KM [Up],,0,0,0,karaoke,{\k27}Chan{\k20}ter {\k25}sans {\k24}s'ar{\k23}rê{\k89}ter
+Comment: 0,0:00:59.40,0:01:01.77,Sample KM [Up],,0,0,0,karaoke,{\k20}Et {\k28}faire {\k16}s'u{\k26}nir {\k26}nos {\kf121}voix
+Comment: 0,0:01:02.96,0:01:05.45,Sample KM [Up],,0,0,0,karaoke,{\k20}Au{\k26}tour {\k20}du {\k24}vin {\k22}qui {\k24}en{\kf113}nivre
+Comment: 0,0:01:06.53,0:01:08.77,Sample KM [Up],,0,0,0,karaoke,{\k27}Chan{\k19}ter {\k22}quel{\k25}qu'un {\k22}qui {\k31}s'en {\k78}va
+Comment: 0,0:01:09.91,0:01:12.32,Sample KM [Up],,0,0,0,karaoke,{\k24}Pour {\k19}ne {\k23}pas {\k20}ces{\k27}ser {\k19}de {\kf109}vivre
+Comment: 0,0:01:20.90,0:01:22.66,Sample KM [Up],,0,0,0,karaoke,{\k15}Pour {\k23}quel{\k24}qu'un {\k21}qui {\k26}s'en {\k67}va
+Comment: 0,0:01:24.24,0:01:26.61,Sample KM [Up],,0,0,0,karaoke,{\k23}Pour {\k20}ne {\k21}pas {\k21}ces{\k27}ser {\k20}de {\kf105}vivre
+Comment: 0,0:01:25.96,0:01:27.53,Sample KM [Up],,0,0,0,karaoke,{\k71}Chan{\k86}ter
+Comment: 0,0:01:28.03,0:01:30.97,Sample KM [Up],,0,0,0,karaoke,{\k20}Ce{\k23}lui {\k19}qui {\k29}vient {\k23}au {\k85}monde {\k27}l'ai{\k68}mer
+Comment: 0,0:01:31.64,0:01:34.24,Sample KM [Up],,0,0,0,karaoke,{\k18}Ne {\k21}lui {\k23}ap{\k49}pren{\k18}dre {\k24}que {\k23}l'a{\k84}mour
+Comment: 0,0:01:35.20,0:01:37.97,Sample KM [Up],,0,0,0,karaoke,{\k24}En {\k16}ne {\k27}for{\k45}mant {\k24}qu'une {\k23}mê{\k18}me {\kf100}ronde
+Comment: 0,0:01:38.77,0:01:40.99,Sample KM [Up],,0,0,0,karaoke,{\k25}Chan{\k19}ter {\k22}en{\k25}core {\k19}et {\k20}tou{\k92}jours
+Comment: 0,0:01:42.34,0:01:44.71,Sample KM [Up],,0,0,0,karaoke,{\k25}Un {\k20}nou{\k19}veau {\k23}jour {\k29}vient {\k18}d'é{\kf103}clore
+Comment: 0,0:01:45.96,0:01:48.43,Sample KM [Up],,0,0,0,karaoke,{\k20}Pou{\k21}voir {\k22}en{\k23}core {\k22}s'en {\k21}é{\k27}mer{\k23}veil{\k68}ler
+Comment: 0,0:01:49.51,0:01:50.80,Sample KM [Up],,0,0,0,karaoke,{\k25}Chan{\k21}ter {\k19}mal{\k26}gré {\k38}tout
+Comment: 0,0:01:50.84,0:01:52.66,Sample KM [Up],,0,0,0,karaoke,{\k24}Tou{\k28}jours {\k32}plus {\kf98}fort
+Comment: 0,0:01:53.08,0:01:55.41,Sample KM [Up],,0,0,0,karaoke,{\k23}Je {\k21}n'sais {\k48}faire {\k32}que {\k47}chan{\k62}ter
+Comment: 0,0:01:56.65,0:01:58.93,Sample KM [Up],,0,0,0,karaoke,{\k21}Et {\k26}faire {\k16}s'u{\k30}nir {\k24}nos {\kf111}voix
+Comment: 0,0:02:00.28,0:02:02.75,Sample KM [Up],,0,0,0,karaoke,{\k18}Au{\k25}tour {\k21}du {\k24}vin {\k26}qui {\k20}en{\kf113}nivre
+Comment: 0,0:02:03.81,0:02:05.95,Sample KM [Up],,0,0,0,karaoke,{\k25}Chan{\k22}ter {\k22}quel{\k23}qu'un {\k21}qui {\k25}s'en {\k76}va
+Comment: 0,0:02:07.19,0:02:09.60,Sample KM [Up],,0,0,0,karaoke,{\k24}Pour {\k21}ne {\k20}pas {\k21}ces{\k29}ser {\k20}de {\kf106}vivre
+Comment: 0,0:02:11.92,0:02:13.14,Sample KM [Choir],,0,0,0,karaoke,{\k25}Oh {\k27}oh {\k70}oh
+Comment: 0,0:02:14.61,0:02:17.84,Sample KM [Up],,0,0,0,karaoke,{\k36}Je {\k28}n'sais {\k47}faire {\k40}que {\k72}chan{\kf100}ter
+Comment: 0,0:02:18.21,0:02:20.14,Sample KM [Up],,0,0,0,karaoke,{\k19}Pour {\k22}quel{\k22}qu'un {\k21}qui {\k26}s'en {\k83}va
+Comment: 0,0:02:21.34,0:02:24.87,Sample KM [Up],,0,0,0,karaoke,{\k41}Pour {\k18}ne {\k23}pas {\k22}ces{\k29}ser {\k21}de {\kf199}vivre
+Comment: 0,0:02:23.30,0:02:24.71,Sample KM [Choir],,0,0,0,karaoke,{\k70}Chan{\k71}ter
+Comment: 0,0:02:24.42,0:02:27.67,Sample KM [Up],,0,0,0,karaoke,{\k44}Chan{\k47}ter {\k20}pour {\k19}ou{\k29}bli{\k20}er {\k27}ses {\kf119}peines
+Comment: 0,0:02:28.04,0:02:29.05,Sample KM [Choir],,0,0,0,karaoke,{\k24}Oh {\k22}oh {\k55}oh
+Comment: 0,0:02:28.92,0:02:31.88,Sample KM [Up],,0,0,0,karaoke,{\k21}Pour {\k25}ber{\k23}cer {\k20}un {\k20}en{\k91}fant {\k31}chan{\k65}ter
+Comment: 0,0:02:32.49,0:02:34.70,Sample KM [Up],,0,0,0,karaoke,{\k23}Pour {\k13}pou{\k29}voir {\k27}dire {\k20}je {\kf109}t'aime
+Comment: 0,0:02:34.49,0:02:35.43,Sample KM [Choir],,0,0,0,karaoke,{\k22}Je {\k72}t'aime
+Comment: 0,0:02:36.08,0:02:37.86,Sample KM [Up],,0,0,0,karaoke,{\k17}Et {\k25}chan{\k20}ter {\k27}tout {\k18}le {\k71}temps
+Comment: 0,0:02:37.86,0:02:39.65,Sample KM [Choir],,0,0,0,karaoke,{\k22}Tout {\k21}le {\kf136}temps
+Comment: 0,0:02:39.65,0:02:41.89,Sample KM [Up],,0,0,0,karaoke,{\k25}En {\k19}haut {\k22}des {\k24}bar{\k18}ri{\kf116}cades
+Comment: 0,0:02:41.46,0:02:42.60,Sample KM [Choir],,0,0,0,karaoke,{\k25}Oh {\k22}oh {\k67}oh
+Comment: 0,0:02:43.25,0:02:45.28,Sample KM [Up],,0,0,0,karaoke,{\k22}Les {\k23}pieds {\k19}et {\k25}poings {\k21}li{\k93}és
+Comment: 0,0:02:45.48,0:02:46.63,Sample KM [Choir],,0,0,0,karaoke,{\k53}Chan{\k62}ter
+Comment: 0,0:02:46.83,0:02:48.88,Sample KM [Up],,0,0,0,karaoke,{\k19}Cou{\k23}vrant {\k21}les {\k23}fu{\k22}sil{\kf97}lades
+Comment: 0,0:02:48.61,0:02:50.00,Sample KM [Choir],,0,0,0,karaoke,{\k37}Je {\k30}n'sais {\k72}faire
+Comment: 0,0:02:50.38,0:02:52.64,Sample KM [Up],,0,0,0,karaoke,{\k26}Chan{\k18}ter {\k25}sans {\k24}s'ar{\k20}rê{\kf113}ter
+Comment: 0,0:02:51.94,0:02:53.36,Sample KM [Choir],,0,0,0,karaoke,{\k70}Chan{\k72}ter
+Comment: 0,0:02:54.00,0:02:56.34,Sample KM [Up],,0,0,0,karaoke,{\k20}Et {\k27}faire {\k18}s'u{\k29}nir {\k29}nos {\kf111}voix
+Comment: 0,0:02:56.70,0:02:57.76,Sample KM [Choir],,0,0,0,karaoke,{\k22}Oh {\k23}oh {\k61}oh
+Comment: 0,0:02:57.60,0:03:00.06,Sample KM [Up],,0,0,0,karaoke,{\k16}Au{\k26}tour {\k20}du {\k25}vin {\k25}qui {\k21}en{\kf113}nivre
+Comment: 0,0:02:59.83,0:03:01.06,Sample KM [Choir],,0,0,0,karaoke,{\k49}Chan{\k74}ter
+Comment: 0,0:03:01.15,0:03:03.20,Sample KM [Up],,0,0,0,karaoke,{\k24}Chan{\k20}ter {\k21}quel{\k24}qu'un {\k18}qui {\k26}s'en {\k72}va
+Comment: 0,0:03:02.96,0:03:04.09,Sample KM [Choir],,0,0,0,karaoke,{\k17}Qui {\k27}s'en {\k69}va
+Comment: 0,0:03:04.50,0:03:07.67,Sample KM [Up],,0,0,0,karaoke,{\k25}Pour {\k19}ne {\k21}pas {\k21}ces{\k29}ser {\k15}de {\kf187}vivre
+Comment: 0,0:03:06.23,0:03:08.56,Sample KM [Choir],,0,0,0,karaoke,{\k27}Ces{\k31}ser {\k17}de {\kf158}vivre
+Comment: 0,0:03:09.19,0:03:10.55,Sample KM [Choir],,0,0,0,karaoke,{\k25}Oh {\k24}oh {\k87}oh
+Comment: 0,0:03:11.89,0:03:15.10,Sample KM [Up],,0,0,0,karaoke,{\k38}Je {\k25}n'sais {\k46}faire {\k41}que {\k67}chan{\kf104}ter
+Comment: 0,0:03:15.49,0:03:17.27,Sample KM [Up],,0,0,0,karaoke,{\k21}Pour {\k22}quel{\k23}qu'un {\k19}qui {\k26}s'en {\k67}va
+Comment: 0,0:03:17.27,0:03:19.16,Sample KM [Choir],,0,0,0,karaoke,{\k16}Qui {\k30}s'en {\k43}va {\k19}qui {\k25}s'en {\k56}va
+Comment: 0,0:03:18.62,0:03:22.23,Sample KM [Up],,0,0,0,karaoke,{\k41}Pour {\k25}ne {\k20}pas {\k21}ces{\k27}ser {\k20}de {\kf207}vivre
+Comment: 0,0:03:20.59,0:03:22.23,Sample KM [Choir],,0,0,0,karaoke,{\k71}Chan{\k93}ter
+Comment: 0,0:03:23.58,0:03:24.70,Sample KM [Choir],,0,0,0,karaoke,{\k22}Oh {\k22}oh {\k68}oh
+Comment: 0,0:03:27.16,0:03:28.29,Sample KM [Choir],,0,0,0,karaoke,{\k23}Oh {\k22}oh {\k68}oh
+Dialogue: 0,0:00:13.43,0:00:18.77,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k72}Chan{\kf94}ter{\k45} {\k14}pour {\k16}ou{\k28}bli{\k26}er {\k28}ses {\kf101}peines
+Dialogue: 0,0:00:19.10,0:00:23.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Pour {\k25}ber{\k21}cer {\k22}un {\k24}en{\k96}fant {\k37}chan{\k36}ter
+Dialogue: 0,0:00:22.69,0:00:25.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Pour {\k16}pou{\k28}voir {\k25}dire {\k22}je {\kf102}t'aime
+Dialogue: 0,0:00:26.25,0:00:29.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Mais {\k26}chan{\k19}ter {\k26}tout {\k19}le {\k75}temps
+Dialogue: 0,0:00:29.85,0:00:33.93,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Pour {\k22}im{\k21}plo{\k27}rer {\k40}le {\k51}ciel {\k43}en{\k76}semble
+Dialogue: 0,0:00:33.43,0:00:36.82,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}En {\k18}une {\k28}seule {\k22}et {\k20}même {\k24}é{\kf96}glise
+Dialogue: 0,0:00:36.98,0:00:40.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Re{\k25}trou{\k22}ver {\k19}l'es{\k27}sen{\kf96}tiel {\k16}et {\k60}faire
+Dialogue: 0,0:00:40.56,0:00:43.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Que {\k19}les {\k27}si{\k35}len{\k19}ces {\k18}se {\kf98}brisent
+Dialogue: 0,0:00:44.13,0:00:47.38,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}En {\k20}haut {\k20}des {\k22}bar{\k19}ri{\kf109}cades
+Dialogue: 0,0:00:47.72,0:00:50.88,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Les {\k21}pieds {\k22}et {\k26}poings {\k26}li{\k88}és
+Dialogue: 0,0:00:51.34,0:00:54.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Cou{\k25}vrant {\k18}les {\k22}fu{\k24}sil{\k76}lades
+Dialogue: 0,0:00:54.86,0:00:58.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Chan{\k20}ter {\k25}sans {\k24}s'ar{\k23}rê{\k89}ter
+Dialogue: 0,0:00:58.50,0:01:01.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Et {\k28}faire {\k16}s'u{\k26}nir {\k26}nos {\kf121}voix
+Dialogue: 0,0:01:02.06,0:01:05.65,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Au{\k26}tour {\k20}du {\k24}vin {\k22}qui {\k24}en{\kf113}nivre
+Dialogue: 0,0:01:05.63,0:01:08.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Chan{\k19}ter {\k22}quel{\k25}qu'un {\k22}qui {\k31}s'en {\k78}va
+Dialogue: 0,0:01:09.01,0:01:12.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Pour {\k19}ne {\k23}pas {\k20}ces{\k27}ser {\k19}de {\kf109}vivre
+Dialogue: 0,0:01:20.00,0:01:22.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}Pour {\k23}quel{\k24}qu'un {\k21}qui {\k26}s'en {\k67}va
+Dialogue: 0,0:01:23.34,0:01:26.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Pour {\k20}ne {\k21}pas {\k21}ces{\k27}ser {\k20}de {\kf105}vivre
+Dialogue: 0,0:01:25.06,0:01:27.73,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k71}Chan{\k86}ter
+Dialogue: 0,0:01:27.13,0:01:31.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Ce{\k23}lui {\k19}qui {\k29}vient {\k23}au {\k85}monde {\k27}l'ai{\k68}mer
+Dialogue: 0,0:01:30.74,0:01:34.44,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Ne {\k21}lui {\k23}ap{\k49}pren{\k18}dre {\k24}que {\k23}l'a{\k84}mour
+Dialogue: 0,0:01:34.30,0:01:38.17,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}En {\k16}ne {\k27}for{\k45}mant {\k24}qu'une {\k23}mê{\k18}me {\kf100}ronde
+Dialogue: 0,0:01:37.87,0:01:41.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Chan{\k19}ter {\k22}en{\k25}core {\k19}et {\k20}tou{\k92}jours
+Dialogue: 0,0:01:41.44,0:01:44.91,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Un {\k20}nou{\k19}veau {\k23}jour {\k29}vient {\k18}d'é{\kf103}clore
+Dialogue: 0,0:01:45.06,0:01:48.63,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Pou{\k21}voir {\k22}en{\k23}core {\k22}s'en {\k21}é{\k27}mer{\k23}veil{\k68}ler
+Dialogue: 0,0:01:48.61,0:01:51.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Chan{\k21}ter {\k19}mal{\k26}gré {\k38}tout
+Dialogue: 0,0:01:49.94,0:01:52.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Tou{\k28}jours {\k32}plus {\kf98}fort
+Dialogue: 0,0:01:52.18,0:01:55.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Je {\k21}n'sais {\k48}faire {\k32}que {\k47}chan{\k62}ter
+Dialogue: 0,0:01:55.75,0:01:59.13,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Et {\k26}faire {\k16}s'u{\k30}nir {\k24}nos {\kf111}voix
+Dialogue: 0,0:01:59.38,0:02:02.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Au{\k25}tour {\k21}du {\k24}vin {\k26}qui {\k20}en{\kf113}nivre
+Dialogue: 0,0:02:02.91,0:02:06.15,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Chan{\k22}ter {\k22}quel{\k23}qu'un {\k21}qui {\k25}s'en {\k76}va
+Dialogue: 0,0:02:06.29,0:02:09.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Pour {\k21}ne {\k20}pas {\k21}ces{\k29}ser {\k20}de {\kf106}vivre
+Dialogue: 0,0:02:11.02,0:02:13.34,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Oh {\k27}oh {\k70}oh
+Dialogue: 0,0:02:13.71,0:02:18.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k36}Je {\k28}n'sais {\k47}faire {\k40}que {\k72}chan{\kf100}ter
+Dialogue: 0,0:02:17.31,0:02:20.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Pour {\k22}quel{\k22}qu'un {\k21}qui {\k26}s'en {\k83}va
+Dialogue: 0,0:02:20.44,0:02:25.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}Pour {\k18}ne {\k23}pas {\k22}ces{\k29}ser {\k21}de {\kf199}vivre
+Dialogue: 0,0:02:22.40,0:02:24.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k70}Chan{\k71}ter
+Dialogue: 0,0:02:23.52,0:02:27.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Chan{\k47}ter {\k20}pour {\k19}ou{\k29}bli{\k20}er {\k27}ses {\kf119}peines
+Dialogue: 0,0:02:27.14,0:02:29.25,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Oh {\k22}oh {\k55}oh
+Dialogue: 0,0:02:28.02,0:02:32.08,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Pour {\k25}ber{\k23}cer {\k20}un {\k20}en{\k91}fant {\k31}chan{\k65}ter
+Dialogue: 0,0:02:31.59,0:02:34.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Pour {\k13}pou{\k29}voir {\k27}dire {\k20}je {\kf109}t'aime
+Dialogue: 0,0:02:33.59,0:02:35.63,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Je {\k72}t'aime
+Dialogue: 0,0:02:35.18,0:02:38.06,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Et {\k25}chan{\k20}ter {\k27}tout {\k18}le {\k71}temps
+Dialogue: 0,0:02:36.96,0:02:39.85,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Tout {\k21}le {\kf136}temps
+Dialogue: 0,0:02:38.75,0:02:42.09,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}En {\k19}haut {\k22}des {\k24}bar{\k18}ri{\kf116}cades
+Dialogue: 0,0:02:40.56,0:02:42.80,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Oh {\k22}oh {\k67}oh
+Dialogue: 0,0:02:42.35,0:02:45.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Les {\k23}pieds {\k19}et {\k25}poings {\k21}li{\k93}és
+Dialogue: 0,0:02:44.58,0:02:46.83,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k53}Chan{\k62}ter
+Dialogue: 0,0:02:45.93,0:02:49.08,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Cou{\k23}vrant {\k21}les {\k23}fu{\k22}sil{\kf97}lades
+Dialogue: 0,0:02:47.71,0:02:50.20,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k37}Je {\k30}n'sais {\k72}faire
+Dialogue: 0,0:02:49.48,0:02:52.84,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k26}Chan{\k18}ter {\k25}sans {\k24}s'ar{\k20}rê{\kf113}ter
+Dialogue: 0,0:02:51.04,0:02:53.56,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k70}Chan{\k72}ter
+Dialogue: 0,0:02:53.10,0:02:56.54,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Et {\k27}faire {\k18}s'u{\k29}nir {\k29}nos {\kf111}voix
+Dialogue: 0,0:02:55.80,0:02:57.96,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Oh {\k23}oh {\k61}oh
+Dialogue: 0,0:02:56.70,0:03:00.26,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Au{\k26}tour {\k20}du {\k25}vin {\k25}qui {\k21}en{\kf113}nivre
+Dialogue: 0,0:02:58.93,0:03:01.26,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k49}Chan{\k74}ter
+Dialogue: 0,0:03:00.25,0:03:03.40,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Chan{\k20}ter {\k21}quel{\k24}qu'un {\k18}qui {\k26}s'en {\k72}va
+Dialogue: 0,0:03:02.06,0:03:04.29,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Qui {\k27}s'en {\k69}va
+Dialogue: 0,0:03:03.60,0:03:07.87,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Pour {\k19}ne {\k21}pas {\k21}ces{\k29}ser {\k15}de {\kf187}vivre
+Dialogue: 0,0:03:05.33,0:03:08.76,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Ces{\k31}ser {\k17}de {\kf158}vivre
+Dialogue: 0,0:03:08.29,0:03:10.75,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k25}Oh {\k24}oh {\k87}oh
+Dialogue: 0,0:03:10.99,0:03:15.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k38}Je {\k25}n'sais {\k46}faire {\k41}que {\k67}chan{\kf104}ter
+Dialogue: 0,0:03:14.59,0:03:17.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Pour {\k22}quel{\k23}qu'un {\k19}qui {\k26}s'en {\k67}va
+Dialogue: 0,0:03:16.37,0:03:19.36,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Qui {\k30}s'en {\k43}va {\k19}qui {\k25}s'en {\k56}va
+Dialogue: 0,0:03:17.72,0:03:22.43,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k41}Pour {\k25}ne {\k20}pas {\k21}ces{\k27}ser {\k20}de {\kf207}vivre
+Dialogue: 0,0:03:19.69,0:03:22.43,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k71}Chan{\k93}ter
+Dialogue: 0,0:03:22.68,0:03:24.90,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Oh {\k22}oh {\k68}oh
+Dialogue: 0,0:03:26.26,0:03:28.49,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Oh {\k22}oh {\k68}oh
