@@ -1,0 +1,69 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+Title: lights and any more
+Original Timing: NikoNikoD
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005050E2,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:19.34,0:00:22.02,Sample KM [Up],,0,0,0,karaoke,{\k21}ka{\k27}sa{\k21}na{\k21}ri{\k36}au {\k32}BEE{\k22}R {\k21}no {\k22}ka{\k23}ge {\k22}wa
+Comment: 0,0:00:22.23,0:00:25.54,Sample KM [Up],,0,0,0,karaoke,{\k20}ya{\k22}sa{\k43}shi{\k27}sa {\k18}wo {\k21}mo{\k25}chi{\k22}yo{\k17}ri {\k24}sa{\k25}so{\k22}u {\k21}DOO{\k24}R
+Comment: 0,0:00:26.42,0:00:29.26,Sample KM [Up],,0,0,0,karaoke,{\k23}me {\k22}ni {\k19}u{\k24}tsu{\k20}ru {\k13}su{\k33}be{\k22}te {\k22}no {\k23}mo{\k21}no {\k42}ga
+Comment: 0,0:00:29.29,0:00:32.81,Sample KM [Up],,0,0,0,karaoke,{\k23}ko{\k19}no {\k46}tsu{\k22}ki{\k23}yo {\k21}no {\k22}yo {\k45}ni {\k22}o{\k23}wa{\k20}t{\k23}te {\k43}mo
+Comment: 0,0:00:33.71,0:00:35.14,Sample KM [Up],,0,0,0,karaoke,{\k20}MOVE {\k46}AND {\k11}LOOK {\k22}A{\k44}HEAD
+Comment: 0,0:00:35.25,0:00:36.79,Sample KM [Up],,0,0,0,karaoke,{\k9}i{\k13}ki{\k12}ba {\k9}wo {\k9}u{\k12}shi{\k23}nau {\k11}ma{\k12}e {\k11}ni {\k33}sou
+Comment: 0,0:00:37.02,0:00:38.55,Sample KM [Up],,0,0,0,karaoke,{\k7}mi{\k11}ra{\k10}i {\k12}to {\k20}iu {\k14}so{\k11}no {\k12}kuu{\k25}kan {\k31}wa
+Comment: 0,0:00:38.72,0:00:40.47,Sample KM [Up],,0,0,0,karaoke,{\k11}ko{\k9}no {\k10}te {\k14}de {\k27}ko{\k13}so {\k10}hi{\k12}ra{\k10}ku {\k31}mo{\k28}no
+Comment: 0,0:00:40.52,0:00:43.75,Sample KM [Up],,0,0,0,karaoke,{\k24}tsu{\k22}mo{\k23}ru {\k21}a{\k13}su {\k21}to {\k34}iu {\k38}ho{\k26}shi {\k24}fu{\k21}ri {\k11}ha{\k23}ji{\k22}me
+Comment: 0,0:00:44.05,0:00:47.59,Sample KM [Up],,0,0,0,karaoke,{\k25}ZE{\k22}RO {\k21}ma{\k23}wa{\k12}ru {\k19}ko{\k34}ro {\k45}da{\k22}re {\k21}no {\k22}i{\k22}ki{\k23}ka{\k22}ta {\k21}mo
+Comment: 0,0:00:47.59,0:00:50.84,Sample KM [Up],,0,0,0,karaoke,{\k23}to{\k23}ke{\k22}i {\k21}no {\k11}ha{\k23}ri {\k33}no {\k44}to{\k18}ka{\k25}su {\k22}ko{\k13}o{\k20}ri {\k27}ga
+Comment: 0,0:00:51.14,0:00:54.66,Sample KM [Up],,0,0,0,karaoke,{\k21}o{\k17}to{\k28}shi{\k21}ta {\k10}mo{\k21}no {\k36}wa {\k43}MA{\k23}NU{\k20}A{\k24}L {\k22}na{\k22}do {\k22}na{\k22}i
+Comment: 0,0:00:54.66,0:00:55.14,Sample KM [Choir],,0,0,0,karaoke,{\k48}DEEP
+Comment: 0,0:00:55.29,0:00:57.80,Sample KM [Up],,0,0,0,karaoke,{\k25}ka{\k19}na{\k26}shi{\k21}mi {\k22}no {\k34}ta{\k33}bi {\k71}ni
+Comment: 0,0:00:58.19,0:00:58.71,Sample KM [Choir],,0,0,0,karaoke,{\k52}NEEDS
+Comment: 0,0:00:58.85,0:01:01.50,Sample KM [Up],,0,0,0,karaoke,{\k18}u{\k27}shi{\k22}na{\k22}t{\k21}ta {\k32}mo{\k32}no {\k91}ga
+Comment: 0,0:01:01.69,0:01:02.22,Sample KM [Choir],,0,0,0,karaoke,{\k53}KEEP
+Comment: 0,0:01:02.36,0:01:06.04,Sample KM [Up],,0,0,0,karaoke,{\k23}ka{\k23}so{\k21}ku {\k24}su{\k22}ru {\k33}hi{\k33}bi {\k44}ni {\k21}WHERE'S {\k23}THE {\k41}AC{\k60}TION
+Comment: 0,0:01:06.35,0:01:08.78,Sample KM [Up],,0,0,0,karaoke,{\k21}do{\k22}ko {\k87}ka {\k25}tsu{\k21}zu{\k23}i{\k22}te{\k22}ru
+Comment: 0,0:01:08.78,0:01:10.53,Sample KM [Choir],,0,0,0,karaoke,{\k43}LIGHTS {\k44}AND {\k23}A{\k11}NY{\k54}MORE
+Comment: 0,0:01:10.77,0:01:12.31,Sample KM [Up],,0,0,0,karaoke,{\k20}ha{\k21}na{\k12}ya{\k33}gu {\k21}RHY{\k26}TH{\k21}M
+Comment: 0,0:01:12.31,0:01:13.83,Sample KM [Choir],,0,0,0,karaoke,{\k44}LIGHTS {\k42}AND {\k25}A{\k10}NY{\k31}MORE
+Comment: 0,0:01:13.83,0:01:15.39,Sample KM [Up],,0,0,0,karaoke,{\k45}ka{\k22}ke{\k24}te {\k21}mi{\k44}ru
+Comment: 0,0:01:15.83,0:01:17.55,Sample KM [Choir],,0,0,0,karaoke,{\k43}LIGHTS {\k44}AND {\k24}A{\k12}NY{\k49}MORE
+Comment: 0,0:01:17.83,0:01:22.01,Sample KM [Up],,0,0,0,karaoke,{\k20}A{\k24}QU{\k21}A {\k23}i{\k44}ro {\kf133}no {\k22}hi{\k22}ka{\k21}ri {\k88}he
+Comment: 0,0:01:19.37,0:01:20.92,Sample KM [Choir],,0,0,0,karaoke,{\k42}LIGHTS {\k46}AND {\k21}A{\k14}NY{\k32}MORE
+Dialogue: 0,0:00:18.44,0:00:22.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}ka{\k27}sa{\k21}na{\k21}ri{\k36}au {\k32}BEE{\k22}R {\k21}no {\k22}ka{\k23}ge {\k22}wa
+Dialogue: 0,0:00:21.33,0:00:25.74,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ya{\k22}sa{\k43}shi{\k27}sa {\k18}wo {\k21}mo{\k25}chi{\k22}yo{\k17}ri {\k24}sa{\k25}so{\k22}u {\k21}DOO{\k24}R
+Dialogue: 0,0:00:25.52,0:00:29.46,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}me {\k22}ni {\k19}u{\k24}tsu{\k20}ru {\k13}su{\k33}be{\k22}te {\k22}no {\k23}mo{\k21}no {\k42}ga
+Dialogue: 0,0:00:28.39,0:00:33.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}ko{\k19}no {\k46}tsu{\k22}ki{\k23}yo {\k21}no {\k22}yo {\k45}ni {\k22}o{\k23}wa{\k20}t{\k23}te {\k43}mo
+Dialogue: 0,0:00:32.81,0:00:35.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}MOVE {\k46}AND {\k11}LOOK {\k22}A{\k44}HEAD
+Dialogue: 0,0:00:34.35,0:00:36.99,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k9}i{\k13}ki{\k12}ba {\k9}wo {\k9}u{\k12}shi{\k23}nau {\k11}ma{\k12}e {\k11}ni {\k33}sou
+Dialogue: 0,0:00:36.12,0:00:38.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k7}mi{\k11}ra{\k10}i {\k12}to {\k20}iu {\k14}so{\k11}no {\k12}kuu{\k25}kan {\k31}wa
+Dialogue: 0,0:00:37.82,0:00:40.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}ko{\k9}no {\k10}te {\k14}de {\k27}ko{\k13}so {\k10}hi{\k12}ra{\k10}ku {\k31}mo{\k28}no
+Dialogue: 0,0:00:39.62,0:00:43.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}tsu{\k22}mo{\k23}ru {\k21}a{\k13}su {\k21}to {\k34}iu {\k38}ho{\k26}shi {\k24}fu{\k21}ri {\k11}ha{\k23}ji{\k22}me
+Dialogue: 0,0:00:43.15,0:00:47.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}ZE{\k22}RO {\k21}ma{\k23}wa{\k12}ru {\k19}ko{\k34}ro {\k45}da{\k22}re {\k21}no {\k22}i{\k22}ki{\k23}ka{\k22}ta {\k21}mo
+Dialogue: 0,0:00:46.69,0:00:51.04,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}to{\k23}ke{\k22}i {\k21}no {\k11}ha{\k23}ri {\k33}no {\k44}to{\k18}ka{\k25}su {\k22}ko{\k13}o{\k20}ri {\k27}ga
+Dialogue: 0,0:00:50.24,0:00:54.86,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}o{\k17}to{\k28}shi{\k21}ta {\k10}mo{\k21}no {\k36}wa {\k43}MA{\k23}NU{\k20}A{\k24}L {\k22}na{\k22}do {\k22}na{\k22}i
+Dialogue: 0,0:00:53.76,0:00:55.34,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k48}DEEP
+Dialogue: 0,0:00:54.39,0:00:58.00,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k25}ka{\k19}na{\k26}shi{\k21}mi {\k22}no {\k34}ta{\k33}bi {\k71}ni
+Dialogue: 0,0:00:57.29,0:00:58.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k52}NEEDS
+Dialogue: 0,0:00:57.95,0:01:01.70,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}u{\k27}shi{\k22}na{\k22}t{\k21}ta {\k32}mo{\k32}no {\k91}ga
+Dialogue: 0,0:01:00.79,0:01:02.42,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k53}KEEP
+Dialogue: 0,0:01:01.46,0:01:06.24,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}ka{\k23}so{\k21}ku {\k24}su{\k22}ru {\k33}hi{\k33}bi {\k44}ni {\k21}WHERE'S {\k23}THE {\k41}AC{\k60}TION
+Dialogue: 0,0:01:05.45,0:01:08.98,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}do{\k22}ko {\k87}ka {\k25}tsu{\k21}zu{\k23}i{\k22}te{\k22}ru
+Dialogue: 0,0:01:07.88,0:01:10.73,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k43}LIGHTS {\k44}AND {\k23}A{\k11}NY{\k54}MORE
+Dialogue: 0,0:01:09.87,0:01:12.51,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}ha{\k21}na{\k12}ya{\k33}gu {\k21}RHY{\k26}TH{\k21}M
+Dialogue: 0,0:01:11.41,0:01:14.03,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k44}LIGHTS {\k42}AND {\k25}A{\k10}NY{\k31}MORE
+Dialogue: 0,0:01:12.93,0:01:15.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k45}ka{\k22}ke{\k24}te {\k21}mi{\k44}ru
+Dialogue: 0,0:01:14.93,0:01:17.75,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k43}LIGHTS {\k44}AND {\k24}A{\k12}NY{\k49}MORE
+Dialogue: 0,0:01:16.93,0:01:22.21,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}A{\k24}QU{\k21}A {\k23}i{\k44}ro {\kf133}no {\k22}hi{\k22}ka{\k21}ri {\k88}he
+Dialogue: 0,0:01:18.47,0:01:21.12,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k42}LIGHTS {\k46}AND {\k21}A{\k14}NY{\k32}MORE
