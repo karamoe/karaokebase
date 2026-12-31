@@ -1,3 +1,306 @@
+# December 2026
+
+Kara count: 31 676
+
+Contributors: 
+
+- Aeden
+- Amo
+- Azurys
+- Cygfir
+- DaBi
+- Demoto
+- Flore
+- Hanaku
+- HayatoKurokami
+- Himbeeerchen
+- IvannAkiyama
+- Kijinkutaka
+- Kirihum
+- Kuro_Yuki_
+- Kylian
+- Lasagna
+- Louis Royer
+- M.C.K/Fox
+- MiKao
+- Naruse
+- Nemesise
+- NikoNikoD
+- Nyxxe
+- Rinchama
+- ShinRan
+- Shlaky
+- Sodachi
+- Spotty Len
+- StrangeQuark
+- TACHYON
+- TenmaWorks
+- TheMio
+- Timmy Does
+- Tnight
+- Uwhipa
+- Xashy
+- XxoT_Yue
+- YoruNoHikage
+- balloonfish5
+- beatle
+- clockingoutontime
+- fabthehedgehog
+- natsumi
+- ono3000
+- tchm
+
+## Added
+
+New songs : 246
+
+- CHI - Zhāng Jié - AUDIO - Tiān Xià (Kijinkutaka)
+- COR - The Changing Room - MV - Gwrello Glaw (YoruNoHikage)
+- ENG - Example - MV - Changed the Way You Kiss Me (NikoNikoD)
+- ENG - Faouzia - MV - UNETHICAL (NikoNikoD)
+- ENG - Friends: Mononoke Shima no Naki - MOVIE ED - SMILE (HayatoKurokami)
+- ENG - Fûto Tantei - OP - Private Eye (NikoNikoD)
+- ENG - GODDESS OF VICTORY: NIKKE - GAME MV - Call My Name, Again (Hanaku)
+- ENG - GROTESQQQUE - MOVIE IN - Hikari (HayatoKurokami)
+- ENG - Hololive Dreams - GAME AUDIO - NEVERLAND \~ Full Vers (Uwhipa)
+- ENG - Hololive Dreams - GAME MV - NEVERLAND (Uwhipa)
+- ENG - Jujutsu Kaisen - AUDIO IN - Remember \~ Full Vers (M.C.K/Fox)
+- ENG - Meitantei Conan: Seikimatsu no Majutsushi - MOVIE IN - I'll be there (Kylian)
+- ENG - Miku Hatsune - MV - shrimp miku (fabthehedgehog)
+- ENG - Murder Drones - MV - BITE ME (Himbeeerchen)
+- ENG - Persona 4 Revival - GAME MV - Prime Time Golden Hour Show (tchm)
+- ENG - South Park - IN - The Lonely Jew on Christmas (ono3000)
+- ENG - South Park - OP - It's Butters! (ono3000)
+- ENG - Starset - MV - My Demons (XxoT_Yue)
+- ENG - Steel Ball Run: JoJo no Kimyô na Bôken - OP - LARP \~ Cover Vers (StrangeQuark)
+- ENG - Superbus - AUDIO - Just Like The Old Days (NikoNikoD)
+- ENG - Uchiage Hanabi Shita kara Miru ka? Yoko kara Miru ka? - MOVIE IN - Forever Friends (Kylian)
+- ENG - WWE - AMV - Written In My Face (NikoNikoD)
+- ENG, JPN - Baelz Hakos - MV - My Horizon \~ Short Vers (Uwhipa)
+- ENG, JPN - HANA, TAKARA - MV - hurry back again (Nemesise)
+- ENG, JPN - Love Live! Nijigasaki Gakuen School Idol Dôkôkai - MV - Toy Doll \~ Setsuna Vers. \~ Alternative Cover Vers (DaBi)
+- ENG, JPN - Meitantei Conan: Tengoku he no Countdown - MOVIE ED - always (Kylian)
+- ENG, JPN - One Piece: Adventure of Nebulandia - SPECIAL ED - Black Make Up (HayatoKurokami)
+- ENG, JPN - Professeur Layton et le Nouveau Monde à vapeur - GAME PC AUDIO - The New World (Azurys)
+- ENG, JPN - THE iDOLM@STER Shiny Colors - GAME MV - Summer Night Paradise (DaBi)
+- ENG, JPN - THE iDOLM@STER Shiny Colors - MV - Break Chain (DaBi)
+- ENG, JPN - THE iDOLM@STER Shiny Colors - MV - Fly and Fly (DaBi)
+- ENG, JPN - THE iDOLM@STER Shiny Colors - MV - Forbidden Paradise (DaBi)
+- ENG, JPN - Tank Chair - OP - DALALA (Naruse)
+- ENG, JPN - Tetsuryô! Meet with Tetsudô Musume - OP - GO! GO! RAILWAY!! (HayatoKurokami)
+- ENG, JPN - Uchû Kyoudai - ED2 - Kokuhaku (HayatoKurokami)
+- FRE - Bambou, Marc Lavoine - MV - Dis-moi que l'amour (NikoNikoD)
+- FRE - Charles Aznavour - LIVE - La Bohème (NikoNikoD)
+- FRE - Florent Pagny - MV - Chanter (NikoNikoD)
+- FRE - Michel Vedette - MV - Comme un aigle \~ Cover Vers (Lasagna)
+- FRE - Mylène Farmer - MV - C'est une belle journée (NikoNikoD)
+- FRE - Renoi Sans Eau - MV - Logobi Pignouf 1 (Nyxxe)
+- FRE - Renoi Sans Eau - MV - Logobi Pignouf 2 (Nyxxe)
+- FRE - South Park - IN - Comme c'est dur d'être juif à Noël (ono3000)
+- GER - SpongeBob SquarePants - IN - Gary komm Heim (Kirihum)
+- JPN - 18if - ED10 - Factor Word (A-kichi Studio remix) (Nemesise)
+- JPN - 18if - ED11 - Salvation (Nemesise)
+- JPN - 18if - ED12 - Hakuchou wa Nemuru (Nemesise)
+- JPN - 18if - ED13 - if (Nemesise)
+- JPN - 18if - ED2 - Break The Doors (Nemesise)
+- JPN - 18if - ED3 - Yume Koibana (Nemesise)
+- JPN - 18if - ED4 - ANGELNOIR (Nemesise)
+- JPN - 18if - ED5 - Plumeria (Nemesise)
+- JPN - 18if - ED6 - Yukue Shirezu (Nemesise)
+- JPN - 18if - ED7 - too late (Nemesise)
+- JPN - 18if - ED8 - Sora no Oto (Nemesise)
+- JPN - 18if - ED9 - Tsubasa (Nemesise)
+- JPN - AnythingBecomeMoe - MV - YARARARA (Himbeeerchen)
+- JPN - Aokiro! - MV - Confession of a Narcissus (balloonfish5)
+- JPN - Asobi ni Iku yo! - ED1 - Kokoro no Madobe nite (HayatoKurokami)
+- JPN - Baelz Hakos - AUDIO - Full Bloom (Uwhipa)
+- JPN - BanG Dream! Ave Mujica prima aurora - MOVIE IN - A Song Of Romance (IvannAkiyama)
+- JPN - BanG Dream! Ave Mujica prima aurora - MOVIE IN - BADDY BADDY (IvannAkiyama)
+- JPN - BanG Dream! Ave Mujica prima aurora - MOVIE IN - Kami no Na wo (ShinRan, IvannAkiyama)
+- JPN - BanG Dream! Ave Mujica prima aurora - MOVIE MV - BADDY BADDY (IvannAkiyama)
+- JPN - BanG Dream! MyGO!!!!! // Ave Mujica - OP - Vertigo (Naruse)
+- JPN - BanG Dream! Our Notes - MV - Shômeisanka (Timmy Does)
+- JPN - Baribari Densetsu - OVA ED2 - NONSTOP DANCER (HayatoKurokami)
+- JPN - Bocchi the Rock! - STREAM - Seishun Complex \~ Cover Full Vers (Sodachi)
+- JPN - CRYMELIGHT - GAME SWITCH 2 OP - Love and Guilt (Nemesise)
+- JPN - Caladrius Blaze - GAME SWITCH OP - Shuuen no Kou Kyou Kyoku ≪SYMPHONIA≫ (IvannAkiyama)
+- JPN - Canvas 2: Nijiiro no Sketch - ED - NA NA IRO (NikoNikoD)
+- JPN - Canvas 2: Nijiiro no Sketch - OP - Plastic Smile (NikoNikoD)
+- JPN - Cardfight!! Vanguard: Divinez Unmei Seisen-hen - ED - Escape (HayatoKurokami)
+- JPN - Cat's Eye - AUDIO - CAT'S EYE (NEW TAKE) \~ Alternative Full Off Vocal Vers (Louis Royer)
+- JPN - Chitose-kun wa Ramune Bin no Naka - MV - Kiseki \~ Cover Vers (Kuro_Yuki_, Rinchama)
+- JPN - Chô Gekijôban Keroro Gunsô 4: Gekishin Dragon Warriors de Arimasu! - MOVIE ED - Minna Anata wo Aishiteru (HayatoKurokami)
+- JPN - Cielo - MV - Caravel (Kylian)
+- JPN - Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta. - ED - Suki Kirai mo Oikoshite (Kylian)
+- JPN - Dreamland - ED - dream catcher (HayatoKurokami)
+- JPN - Eiga Doraemon: Nobita no Ningyo Daikaisen - MOVIE ED - Kaeru Basho (HayatoKurokami)
+- JPN - Eiga PriPara: Mi\~nna no Akogare♪ Let's Go☆PriPari - MOVIE ED - Chicken LINE (HayatoKurokami)
+- JPN - Eiga Sumikko Gurashi: Sora no Ôkoku to Futari no Ko - MOVIE ED - Kimi no Kasa (HayatoKurokami)
+- JPN - Eir Aoi - MV - Iris \~ Full Vers (Kylian)
+- JPN - Fool Night - ONA ED - Iki (Nemesise)
+- JPN - Futari Solo Camp - ED - Futari Camp (NikoNikoD)
+- JPN - Futari Solo Camp - OP1 - Akari wa Tooku (NikoNikoD)
+- JPN - Futari Solo Camp - OP2 - Futari de iyou ka (NikoNikoD)
+- JPN - GROTESQQQUE - MOVIE ED3 - TINY LUCK (HayatoKurokami)
+- JPN - GROTESQQQUE - MOVIE IN - Love Culture (HayatoKurokami)
+- JPN - Gakuen iDOLM@STER - AUDIO - Crossfire (DaBi)
+- JPN - Gakuen iDOLM@STER - AUDIO - Dôkoku no Concerto (Nemesise)
+- JPN - Gakuen iDOLM@STER - AUDIO - Dôkoku no Concerto \~ Off Vocal Vers (Nemesise)
+- JPN - Gakuen iDOLM@STER - AUDIO - FANTASTIC GATHERING! (DaBi)
+- JPN - Gakuen iDOLM@STER - AUDIO - Kami Kawaii (Sodachi)
+- JPN - Gakuen iDOLM@STER - AUDIO - Nurebairo no Hakumei (Sodachi)
+- JPN - Gakuen iDOLM@STER - GAME MV - White Night! White Wish! \~ Off Vocal Vers (Nemesise)
+- JPN - Gakuen iDOLM@STER - LIVE - NAIWA (Sodachi)
+- JPN - Gakuen iDOLM@STER - LIVE - Unhappy Light \~ Acoustic Vers (Sodachi)
+- JPN - Gakuen iDOLM@STER - LIVE - Yukidoke ni \~ Full Vers (MiKao, Sodachi)
+- JPN - Gakuen iDOLM@STER - MV - Fighting My Way \~ Off Vocal Vers (Xashy)
+- JPN - Gakuen iDOLM@STER - MV - Kamurogiku \~ Off Vocal Vers (Nemesise)
+- JPN - Gakuen iDOLM@STER - MV - Metamorphose (Sodachi)
+- JPN - Gakuen iDOLM@STER - MV - Roar (Sodachi)
+- JPN - Gakuen iDOLM@STER - MV - Sekaiichi kawaii watashi \~ Off Vocal Vers (Xashy)
+- JPN - Gakuen iDOLM@STER - MV - Tame-Lie-One-Step \~ Off Vocal Vers (Nemesise)
+- JPN - Gakuen iDOLM@STER - MV - Unbalance (Sodachi)
+- JPN - Gekijôban Shimajirô no Wow!: Shimajirô to Niji no Oasis - MOVIE IN - Bôken no Dadada (HayatoKurokami)
+- JPN - Gekijôban Tensei shitara Slime Datta Ken: Sôkai no Namida-hen - MOVIE IN - Renai No (HayatoKurokami)
+- JPN - Girls Band Cry: First Riff - MV - Kawaranai Sekai to Uta (Sodachi)
+- JPN - Girls Band Cry: First Riff - MV - Kizuna (Sodachi)
+- JPN - Hachimitsu to Clover II - IN - Honoho (HayatoKurokami)
+- JPN - Idaten Jump - ED2 - Sha La La (HayatoKurokami)
+- JPN - Ikizu Live! LOVE LIVE! BLUEBIRD - AUDIO - Seishun Soda (Sodachi)
+- JPN - Ikizu Live! LOVE LIVE! BLUEBIRD - LIVE - Kurari to Bright \~ Aurora & Shion Vers. (DaBi)
+- JPN - Ikizu Live! LOVE LIVE! BLUEBIRD - LIVE - Magical♡Recipe・S'il Vous Plaît! (DaBi)
+- JPN - Ikizu Live! LOVE LIVE! BLUEBIRD - MV - Zenryoku Calling!! I LOVE YOU!! (Sodachi)
+- JPN - Kai Byoui Ramune - OP - SHAKE! SHAKE! SHAKE! (NikoNikoD)
+- JPN - Kamitsubaki-shi Kensetsu-chû. - ED8 - Dennô sinka ver (Nemesise)
+- JPN - Kanojo, Okarishimasu - PV - Mami Rap (ShinRan)
+- JPN - Kids War 3 \~Zaken na yo\~ - OP - secret base ～Kimi ga Kureta Mono～ (Nemesise)
+- JPN - Kijin Gentô Shô - ED - Tsuburasuzu (Aeden, beatle)
+- JPN - Kimi no Iru Machi: Tasogare Kôsaten - OVA ED - Tasogare Kôsaten (HayatoKurokami)
+- JPN - Koi to Producer: EVOLxLOVE - ED - Maiorite Kita Yuki (NikoNikoD)
+- JPN - Koi to Producer: EVOLxLOVE - OP - Nibiiro no Yoake (NikoNikoD)
+- JPN - Kore Kaite Shine - AMV - Isho \~ Full Vers (TACHYON, Spotty Len)
+- JPN - Kore Kaite Shine - ED - Conifer (TACHYON)
+- JPN - Kusuriya no Hitorigoto: Bôhi no Hihô - MOVIE MV - Haru ga Tomori (Nemesise)
+- JPN - Link! Like! Love Live! - AUDIO - Garando Flash (Sodachi)
+- JPN - Link! Like! Love Live! - AUDIO - Joou no Isu (Sodachi)
+- JPN - Link! Like! Love Live! - LIVE - Trick & Cute \~ Love Live! Fest Vers. \~ Short Vers (DaBi)
+- JPN - Little Goody Two Shoes - GAME PS5 OP - Ruby Red Shoes (Nemesise)
+- JPN - Love Live! Nijigasaki Gakuen School Idol Dôkôkai - MV - Aion no Uta \~ Kanata Vers. \~ Short Vers (DaBi)
+- JPN - Love Live! Nijigasaki Gakuen School Idol Dôkôkai - MV - Anata no Risô no Heroine \~ Shioriko Vers. \~ Short Vers (DaBi, Xashy)
+- JPN - Love Live! Superstar!! - AUDIO - Senro no Saki mo Kyô no Sora (Azurys)
+- JPN - Love Live! Superstar!! - AUDIO - Songbirds (DaBi)
+- JPN - Love Live! Superstar!! - AUDIO - Target:01 (DaBi)
+- JPN - Love Live! Superstar!! 2nd Season - LIVE - WE WILL!! \~ Love Live! Fest Vers. \~ Short Vers (DaBi)
+- JPN - Luna Haruna - MV - Kimi-iro Signal \~ Full Vers (Kylian)
+- JPN - Luna Haruna - MV - Startear \~ Full Vers (Kylian)
+- JPN - METALVERSE - MV - OMIKUJI (IvannAkiyama)
+- JPN - Major (2009) - ED1 - Stay with me (HayatoKurokami)
+- JPN - Matsushita - MV - Check Check Check One Two! \~ Cover Vers (Shlaky, Tnight)
+- JPN - Meitantei Conan - AUDIO - ZERO kara Hajimete \~ Full Vers (Kylian)
+- JPN - Meitantei Conan - OP61 - Heaven Knows (Kylian)
+- JPN - Meitantei Conan: Halloween no Hanayome - MOVIE ED - Chronostasis (Kylian)
+- JPN - Meitantei Conan: Hitomi no Naka no Ansatsusha - MOVIE ED - Anata ga Iru kara (Kylian)
+- JPN - Meitantei Conan: Seikimatsu no Majutsushi - MOVIE ED - ONE (Kylian)
+- JPN - Meitantei Conan: Seikimatsu no Majutsushi - MOVIE IN - Ai wa Itsumo (Kylian)
+- JPN - Meitantei Conan: Seikimatsu no Majutsushi - MOVIE IN - Kimi ga Ireba (Kylian)
+- JPN - Meitantei Conan: Suihei Senjô no Strategy - MOVIE ED - Natsu wo Matsu Sail no Yô ni (HayatoKurokami)
+- JPN - Meitantei Precure! - IN - BEST OF MY LIFE (HayatoKurokami)
+- JPN - Mio Ookami - MV - Hikari no Tsubute (Cygfir)
+- JPN - Miyu Kumagawa - AUDIO - Celeste (Sodachi)
+- JPN - Miyu Kumagawa - MV - Sakura (Sodachi)
+- JPN - Monster Farm - ED1 - flame of love (HayatoKurokami)
+- JPN - Mugendai Mewtype - MV - Komyu Chakka Fire! \~ Full Vers (ShinRan)
+- JPN - Mulasaki Ima - AUDIO - Shelter (Nemesise)
+- JPN - MyGO!!!!! - MV - Ichijitsusenshu (HayatoKurokami)
+- JPN - Obocchama-kun - ED5 - Mûnna Kimochi wa Osenchi (HayatoKurokami)
+- JPN - PINK BITCH CLUB - MV - Chojeonbagsal uili GAL! (natsumi)
+- JPN - PINK BITCH CLUB - MV - OTOMEROID (natsumi)
+- JPN - PINK BITCH CLUB - MV - OTOMEROID \~ Off Vocal Vers (natsumi)
+- JPN - PINK BITCH CLUB - MV - Ochiru mangetsu  ✞ \~Chi no squi\~ (natsumi)
+- JPN - Park Chanyeol - MV - Song For You (NikoNikoD)
+- JPN - Princess-Session Orchestra - AUDIO - Innocent Call -Mirai Himesaki Ver.- (Naruse, Timmy Does)
+- JPN - Princess-Session Orchestra - AUDIO - OVER THE BLAZE (Full-Ten Heart Arrangement) (Timmy Does, TenmaWorks)
+- JPN - Princess-Session Orchestra - AUDIO CS - Gekkô It's ME! (Full-Ten Heart Arrangement) (Nemesise, Timmy Does)
+- JPN - Princess-Session Orchestra - IN - Escort Diamond (Timmy Does)
+- JPN - Project SEKAI: Colorful Stage! feat. Hatsune Miku - GAME MV - Kokuhaku \~ Cover Vers (Sodachi)
+- JPN - ROBOMASTERS THE ANIMATED SERIES - OP - super nova (NikoNikoD)
+- JPN - Regal Lily - MV - Conifer \~ Full Off Vocal Vers (TACHYON)
+- JPN - Regal Lily - MV - Conifer \~ Full Vers (TACHYON)
+- JPN - Rifle Is Beautiful - ED - Yuuyake Friends (NikoNikoD)
+- JPN - Rifle Is Beautiful - OP - Let's Go! Rifling 4!!!! (NikoNikoD)
+- JPN - Riona Isaki - MV - Reverberate (Cygfir)
+- JPN - Roboco-san - MV - Utsushiyo Alice (Cygfir)
+- JPN - Ryômin 0-nin Start no Henkyô Ryôshu-sama - OP - Wonder (NikoNikoD)
+- JPN - Saenai Heroine no Sodatekata - AUDIO - Colorful. \~ Full Off Vocal Vers (Kylian)
+- JPN - Saenai Heroine no Sodatekata - AUDIO - Colorful. \~ Full Vers (Kylian)
+- JPN - Saenai Heroine no Sodatekata - IN - M♭ (Kylian)
+- JPN - Saenai Heroine no Sodatekata Fine - MOVIE ED - glory days (Kylian)
+- JPN - Saenai Heroine no Sodatekata Fine - MOVIE IN - DREAM TEAM TRIANGLE (Kylian)
+- JPN - Saenai Heroine no Sodatekata Fine - MOVIE IN - ULTIMATE♭ (Kylian)
+- JPN - Saenai Heroine no Sodatekata Fine - MOVIE OP - icy tail YO! (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - ED1 - 365-iro Palette (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - ED2 - Sakura-iro Diary \~ Alternative Vers (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - ED3 - Seishun Prologue (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - IN - DOUBLE RAINBOW DREAMS (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - IN - ETERNAL♭ (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - IN - GLISTENING♭ (Kylian)
+- JPN - Saenai Heroine no Sodatekata ♭ - OP - Stella Breeze \~ Alternative Vers (Kylian)
+- JPN - Saki Hazuki - MV - Miraizu (Nemesise)
+- JPN - Sally Amaki - GAME MV - Cubibibibism (balloonfish5)
+- JPN - Sando Aoi, Yoru - MV - Watariboshi (DaBi)
+- JPN - Sangatsu no Phantasia - MV - Amanojaku Hero \~ Full Vers (Kylian)
+- JPN - Sangatsu no Phantasia - MV - Kaze no Naka wa Hashirukkyanai! \~ Full Vers (Kylian)
+- JPN - Shigatsu wa Kimi no Uso - AUDIO - Nanairo Symphony \~ Full Vers (Kylian)
+- JPN - Shigatsu wa Kimi no Uso - AUDIO - Orange \~ Full Vers (Kylian)
+- JPN - Shimajirô no Wow! - IN - Chôdai HAPPY! (HayatoKurokami)
+- JPN - Shin Seiki Evangelion - AUDIO - Zankoku na Tenshi no These \~ Ave Mujica Vers. \~ Cover Full Vers (ShinRan)
+- JPN - Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otôto Sodatemasu - OP - Kuchinaoshi (NikoNikoD)
+- JPN - Sono Bisque Doll wa Koi wo Suru (Season 2) - AMV - Ao to Kirameki \~ Full Vers (NikoNikoD)
+- JPN - Soreyuke! Uchû Senkan Yamamoto Yohko II - OVA ED2 - FLY TO MY"S" (HayatoKurokami)
+- JPN - Spirit Circle - OP - ZendaiMimon (Naruse)
+- JPN - Suisei Hoshimachi - MV - Datte Boku wa (Sodachi)
+- JPN - Suzuhara Nozomi - LIVE - Fansa \~ Cover Vers (DaBi)
+- JPN - Suzuhara Nozomi - LIVE - Seishun Complex \~ Cover Vers (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - AUDIO - 24:00 Lazy Blue (Sodachi)
+- JPN - THE iDOLM@STER Shiny Colors - AUDIO - KAERIMIZU (Nemesise)
+- JPN - THE iDOLM@STER Shiny Colors - AUDIO - Niji ni Nare (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME LIVE - Happy Funny Lucky (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Catch the Breeze (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Going my way (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Happier (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Kudaranai ya \~ Short Vers (Azurys, DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Look up to the sky (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Muku (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - OVERLAY OF HOPES (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - GAME MV - Tokosaki no Niwa (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - MV - Machikado Melancholy (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - MV - My time (DaBi)
+- JPN - THE iDOLM@STER Shiny Colors - MV - Naraku (DaBi)
+- JPN - Takeaki Wada - MV - Chururira・Chururira・Daddadda! \~ Cover Vers (Amo, clockingoutontime, Tnight)
+- JPN - Tokyo Mew Mew - IN - Umi wo Miteita (HayatoKurokami)
+- JPN - Tomodachi no Imôto ga Ore ni dake Uzai - ED - Hoshi no Kodô (Kylian)
+- JPN - Touhou - MV - Houraira (Spotty Len)
+- JPN - Tsukuyomi - MV - Ai ga yue ni (Sodachi)
+- JPN - Tsukuyomi - MV - Neko to Yuri (Sodachi)
+- JPN - Ultraman Arc - OP - arc jump'n to the sky (Timmy Does)
+- JPN - Ultraman Decker - OP - Wake up Decker! (Timmy Does)
+- JPN - Ultraman Teo - OP - LINK HEARTS (Timmy Does)
+- JPN - Umayuru: Full Gate! - AUDIO2 - yuruyuru SAMBA \~ Full Vers (ShinRan)
+- JPN - V.W.P - MV - Dennô \~ Full Off Vocal Vers (Nemesise)
+- JPN - V.W.P - MV - Dennô \~ Full Vers (Nemesise)
+- JPN - V.W.P - MV - Henshin (Nemesise)
+- JPN - V.W.P - MV - Henshin \~ Off Vocal Vers (Nemesise)
+- JPN - Wangan Midnight - ED - Talkin' bout good days (NikoNikoD)
+- JPN - Wangan Midnight - OP - lights and any more (NikoNikoD)
+- JPN - Watashi ga Motenai no wa Dô Kangaete mo Omaera ga Warui! - AUDIO - Natsumatsuri \~ Cover Full Vers (Flore, clockingoutontime)
+- JPN - Wolf Guy - OVA ED - Ai no Tame ni Boku ga Dekiru Koto (HayatoKurokami)
+- JPN - YOASOBI - MV - KILLA (Himbeeerchen)
+- JPN - hololive production - MV - Hyper Jumpin' (Cygfir)
+- JPN - litmus*,Conyabata - MV - rusty rotten heart (Himbeeerchen)
+- JPN - nayuta - MV - Hajimete no Koi Ga Owaru toki \~ Cover Vers (HayatoKurokami)
+- JPN - rubens - MV - Toge Toge (Demoto, TheMio)
+- JPN - yourness - MV - Bug Mitai no Nokotteru (Sodachi)
+
 # November 2026
 
 Kara count: 31 431
