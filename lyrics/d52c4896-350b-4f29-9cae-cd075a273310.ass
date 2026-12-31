@@ -1,0 +1,55 @@
+﻿[Script Info]
+Title: Logobi Pignouf 2
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 0
+PlayResY: 0
+LayoutResX: 0
+LayoutResY: 0
+Original Timing: Nyxxe
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:02.74,0:00:03.81,Sample KM [Up],,0,0,0,karaoke,{\k21}La {\k13}pi{\k24}gnouf {\k18}en{\k31}core
+Comment: 0,0:00:04.54,0:00:05.32,Sample KM [Up],,0,0,0,karaoke,{\k15}En{\k25}core {\k15}en{\k23}core
+Comment: 0,0:00:05.67,0:00:06.63,Sample KM [Up],,0,0,0,karaoke,{\k12}Lo{\k11}go{\k18}bi {\k12}pi{\k29}gnouf {\k14}deux
+Comment: 0,0:00:07.23,0:00:08.29,Sample KM [Up],,0,0,0,karaoke,{\k20}Lo{\k13}go{\k17}bi {\k14}pi{\k27}gnouf {\k15}deux
+Comment: 0,0:00:13.23,0:00:14.91,Sample KM [Up],,0,0,0,karaoke,{\k23}J'ai {\k27}mon {\k37}t-{\k31}shirt {\k11}de {\k23}One {\k16}Piece
+Comment: 0,0:00:14.93,0:00:16.49,Sample KM [Up],,0,0,0,karaoke,{\k18}Et {\k20}mon {\k39}cale{\k29}çon {\k14}fa{\k21}vo{\k15}ris
+Comment: 0,0:00:16.53,0:00:18.09,Sample KM [Up],,0,0,0,karaoke,{\k20}Vingt {\k17}deux {\k34}heures {\k29}j'suis {\k21}sur {\k19}l'or{\k16}di
+Comment: 0,0:00:18.13,0:00:19.70,Sample KM [Up],,0,0,0,karaoke,{\k20}Et {\k21}ma {\k38}main {\k23}est {\k16}dans {\k13}mon {\k26}slip
+Comment: 0,0:00:19.76,0:00:21.28,Sample KM [Up],,0,0,0,karaoke,{\k16}Il {\k20}est {\k41}bien{\k24}tôt {\k12}mi{\k24}nuit {\k15}pile
+Comment: 0,0:00:21.31,0:00:22.90,Sample KM [Up],,0,0,0,karaoke,{\k18}Et {\k23}j'suis {\k36}tou{\k31}jours {\k14}pas {\k15}au {\k22}lit
+Comment: 0,0:00:24.51,0:00:26.10,Sample KM [Up],,0,0,0,karaoke,{\k13}Et {\k28}j'suis {\k35}tou{\k32}jours {\k14}pas {\k18}au {\k19}lit
+Comment: 0,0:00:26.43,0:00:28.10,Sample KM [Up],,0,0,0,karaoke,{\k27}Ma{\k23}tin {\k18}mi{\k18}di {\k21}soir {\k21}c'est {\k16}pi{\k23}gnouf
+Comment: 0,0:00:28.16,0:00:29.69,Sample KM [Up],,0,0,0,karaoke,{\k16}Ma{\k20}tin {\k20}mi{\k21}di {\k22}soir {\k21}c'est {\k15}pi{\k18}gnouf
+Comment: 0,0:00:29.72,0:00:31.29,Sample KM [Up],,0,0,0,karaoke,{\k21}Ma{\k26}tin {\k15}mi{\k18}di {\k21}soir {\k20}c'est {\k14}pi{\k22}gnouf
+Comment: 0,0:00:32.91,0:00:34.51,Sample KM [Up],,0,0,0,karaoke,{\k17}Ma{\k27}tin {\k14}mi{\k19}di {\k24}soir {\k20}c'est {\k15}pi{\k24}gnouf
+Comment: 0,0:00:34.56,0:00:36.14,Sample KM [Up],,0,0,0,karaoke,{\k17}Ma{\k20}tin {\k17}mi{\k22}di {\k23}soir {\k20}c'est {\k17}pi{\k22}gnouf
+Comment: 0,0:00:36.17,0:00:37.70,Sample KM [Up],,0,0,0,karaoke,{\k16}Ma{\k23}tin {\k14}mi{\k21}di {\k20}soir {\k22}c'est {\k20}pi{\k17}gnouf
+Comment: 0,0:00:41.74,0:00:42.03,Sample KM [Up],,0,0,0,karaoke,{\k29}Hey
+Dialogue: 0,0:00:01.84,0:00:04.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}La {\k13}pi{\k24}gnouf {\k18}en{\k31}core
+Dialogue: 0,0:00:03.64,0:00:05.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}En{\k25}core {\k15}en{\k23}core
+Dialogue: 0,0:00:04.77,0:00:06.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k12}Lo{\k11}go{\k18}bi {\k12}pi{\k29}gnouf {\k14}deux
+Dialogue: 0,0:00:06.33,0:00:08.49,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Lo{\k13}go{\k17}bi {\k14}pi{\k27}gnouf {\k15}deux
+Dialogue: 0,0:00:12.33,0:00:15.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}J'ai {\k27}mon {\k37}t-{\k31}shirt {\k11}de {\k23}One {\k16}Piece
+Dialogue: 0,0:00:14.03,0:00:16.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Et {\k20}mon {\k39}cale{\k29}çon {\k14}fa{\k21}vo{\k15}ris
+Dialogue: 0,0:00:15.63,0:00:18.29,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Vingt {\k17}deux {\k34}heures {\k29}j'suis {\k21}sur {\k19}l'or{\k16}di
+Dialogue: 0,0:00:17.23,0:00:19.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Et {\k21}ma {\k38}main {\k23}est {\k16}dans {\k13}mon {\k26}slip
+Dialogue: 0,0:00:18.86,0:00:21.48,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Il {\k20}est {\k41}bien{\k24}tôt {\k12}mi{\k24}nuit {\k15}pile
+Dialogue: 0,0:00:20.41,0:00:23.10,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Et {\k23}j'suis {\k36}tou{\k31}jours {\k14}pas {\k15}au {\k22}lit
+Dialogue: 0,0:00:23.61,0:00:26.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Et {\k28}j'suis {\k35}tou{\k32}jours {\k14}pas {\k18}au {\k19}lit
+Dialogue: 0,0:00:25.53,0:00:28.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}Ma{\k23}tin {\k18}mi{\k18}di {\k21}soir {\k21}c'est {\k16}pi{\k23}gnouf
+Dialogue: 0,0:00:27.26,0:00:29.89,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Ma{\k20}tin {\k20}mi{\k21}di {\k22}soir {\k21}c'est {\k15}pi{\k18}gnouf
+Dialogue: 0,0:00:28.82,0:00:31.49,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Ma{\k26}tin {\k15}mi{\k18}di {\k21}soir {\k20}c'est {\k14}pi{\k22}gnouf
+Dialogue: 0,0:00:32.01,0:00:34.71,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Ma{\k27}tin {\k14}mi{\k19}di {\k24}soir {\k20}c'est {\k15}pi{\k24}gnouf
+Dialogue: 0,0:00:33.66,0:00:36.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Ma{\k20}tin {\k17}mi{\k22}di {\k23}soir {\k20}c'est {\k17}pi{\k22}gnouf
+Dialogue: 0,0:00:35.27,0:00:37.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Ma{\k23}tin {\k14}mi{\k21}di {\k20}soir {\k22}c'est {\k20}pi{\k17}gnouf
+Dialogue: 0,0:00:40.84,0:00:42.23,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}Hey
