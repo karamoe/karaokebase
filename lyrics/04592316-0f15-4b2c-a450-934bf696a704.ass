@@ -15,8 +15,6 @@ Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:06.40,0:00:06.40,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
-Comment: 0,0:02:35.69,0:02:37.27,Sample KM [Up],,0,0,0,karaoke,{\k14}ko{\k19}no {\k18}ki{\k21}mo{\k10}chi {\k76}wa
-Comment: 0,0:02:40.09,0:02:42.61,Sample KM [Up],,0,0,0,karaoke,{\k16}da{\k17}re {\k13}ni {\k31}mo {\k17}i{\k15}e{\k14}na{\kf129}i
 Comment: 0,0:00:16.80,0:00:19.32,Sample KM [Up],,0,0,0,karaoke,{\k15}tsu{\k16}go{\k15}u {\k48}ii {\k29}ri{\k30}so{\k18}u {\k33}bak{\k45}ka
 Comment: 0,0:00:19.32,0:00:22.77,Sample KM [Up],,0,0,0,karaoke,{\k16}na{\k16}ra{\k14}be{\k28}tat{\k16}te {\k34}ge{\k28}n{\k16}ji{\k35}tsu {\k22}wa {\k7}ku{\k113}rai
 Comment: 0,0:00:26.80,0:00:29.39,Sample KM [Up],,0,0,0,karaoke,{\k14}ki{\k16}zu{\k16}tsu{\k22}ku {\k26}no {\k30}ga {\k17}ku{\k17}se {\k17}ni {\k29}nat{\k55}ter'
@@ -65,8 +63,6 @@ Comment: 0,0:03:25.66,0:03:31.52,Sample KM [Up],,0,0,0,karaoke,{\k34}ka{\k31}ga{
 Comment: 0,0:03:31.95,0:03:35.40,Sample KM [Up],,0,0,0,karaoke,{\k30}i{\k19}no{\k30}chi {\k18}wo {\k28}mo{\k29}ya{\k41}su {\kf150}no
 Comment: 0,0:03:43.17,0:03:44.50,Sample KM [Up],,0,0,0,karaoke,{\k17}ko{\k16}no {\k17}ki{\k37}moch' {\k46}wa
 Comment: 0,0:03:47.57,0:03:49.67,Sample KM [Up],,0,0,0,karaoke,{\k17}da{\k17}re {\k17}ni {\k28}mo {\k18}i{\k44}e{\k69}nai
-Dialogue: 0,0:02:34.79,0:02:37.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}ko{\k19}no {\k18}ki{\k21}mo{\k10}chi {\k76}wa
-Dialogue: 0,0:02:39.19,0:02:42.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}da{\k17}re {\k13}ni {\k31}mo {\k17}i{\k15}e{\k14}na{\kf129}i
 Dialogue: 0,0:00:15.90,0:00:19.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}tsu{\k16}go{\k15}u {\k48}ii {\k29}ri{\k30}so{\k18}u {\k33}bak{\k45}ka
 Dialogue: 0,0:00:18.42,0:00:22.97,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}na{\k16}ra{\k14}be{\k28}tat{\k16}te {\k34}ge{\k28}n{\k16}ji{\k35}tsu {\k22}wa {\k7}ku{\k113}rai
 Dialogue: 0,0:00:25.90,0:00:29.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}ki{\k16}zu{\k16}tsu{\k22}ku {\k26}no {\k30}ga {\k17}ku{\k17}se {\k17}ni {\k29}nat{\k55}ter'
