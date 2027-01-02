@@ -1,0 +1,143 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 0
+LayoutResY: 0
+Title: Raspoutine
+Original Timing: Pyrospower
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM [Up],Arial,24,&H00008AFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H005757FF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM [Up],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:05.82,0:00:06.98,Sample KM [Choir],,0,0,0,karaoke,{\k30}Jan{\k14}go {\k25}on {\k24}this {\k23}one
+Comment: 0,0:00:13.54,0:00:15.17,Sample KM [Up],,0,0,0,karaoke,{\k14}J'ai {\k20}dix {\k21}phone{\k15}-tels {\k14}et {\k13}j'ai {\k19}dix {\k25}codes {\k22}PIN
+Comment: 0,0:00:15.37,0:00:16.82,Sample KM [Up],,0,0,0,karaoke,{\k8}Zi{\k11}-A{\k18}K{\k26}-4{\k15}7, {\k24}Ras{\k20}pou{\k23}tine
+Comment: 0,0:00:17.00,0:00:18.55,Sample KM [Up],,0,0,0,karaoke,{\k23}Trouve {\k20}des {\k17}ients{\k23}-cli {\k21}à {\k21}la {\k19}sau{\k11}vette
+Comment: 0,0:00:18.64,0:00:20.11,Sample KM [Up],,0,0,0,karaoke,{\k11}Tu {\k12}sais {\k18}pas {\k25}quoi {\k18}faire {\k10}dans {\k11}la {\k23}cui{\k19}sine
+Comment: 0,0:00:20.31,0:00:21.72,Sample KM [Up],,0,0,0,karaoke,{\k16}Toutes {\k21}les {\k19}s'maines {\k24}j'dois {\k12}cou{\k8}per {\k19}ma {\k22}ligne
+Comment: 0,0:00:21.72,0:00:23.41,Sample KM [Up],,0,0,0,karaoke,{\k22}J'ai {\k25}d'l'ar{\k15}se{\k24}nic {\k17}pour {\k12}cou{\k12}per {\k19}ta {\k23\i1}lean{\i0}
+Comment: 0,0:00:23.76,0:00:25.16,Sample KM [Up],,0,0,0,karaoke,{\k23}Le {\k17}rap {\k14}fran{\k19}çais {\k14}fait {\k19}des {\k22}cour{\k12}bettes
+Comment: 0,0:00:25.20,0:00:26.72,Sample KM [Up],,0,0,0,karaoke,{\k13}J'vais {\k10}les {\k23}cho{\k19}quer {\k23}comme {\k18}Kim {\k23}Jong {\k23}Il
+Comment: 0,0:00:26.77,0:00:28.32,Sample KM [Up],,0,0,0,karaoke,{\k15}Un {\k22}bon {\k20}enne{\k20}mi, {\k6}c'est {\k15}un {\k20}enne{\k22}mi {\k15\i1}dead{\i0}
+Comment: 0,0:00:28.37,0:00:28.72,Sample KM [Choir],,0,0,0,karaoke,{\k17}Uh {\k18}huh
+Comment: 0,0:00:28.72,0:00:29.92,Sample KM [Up],,0,0,0,karaoke,{\k24}J'aime {\k12}bien {\k12}quand {\k13}tu {\k23}m'suces {\k25}la {\k11}bite
+Comment: 0,0:00:30.03,0:00:31.59,Sample KM [Up],,0,0,0,karaoke,{\k10}Mais {\k31}j'pré{\k18}fère {\k10}quand {\k5}y {\k8}a {\k19}ta {\k21}pote {\k20}qui {\k14}t'aide
+Comment: 0,0:00:31.85,0:00:33.25,Sample KM [Up],,0,0,0,karaoke,{\k19}Choi{\k6}sis {\k19}le {\k22\i1}gun{\i0} {\k20}a{\k16}vec {\k21}la {\k17}LED
+Comment: 0,0:00:33.50,0:00:33.87,Sample KM [Choir],,0,0,0,karaoke,{\k37}Hurr
+Comment: 0,0:00:33.76,0:00:34.93,Sample KM [Up],,0,0,0,karaoke,{\k18}C'est {\k21}pé{\k18}ché {\k16}d'cri{\k7}er {\k20}"à {\k17}l'aide"
+Comment: 0,0:00:35.31,0:00:36.10,Sample KM [Up],,0,0,0,karaoke,{\k27}J'fais {\k12}pleu{\k13}rer {\k19}des {\k8}mères
+Comment: 0,0:00:36.19,0:00:37.02,Sample KM [Up],,0,0,0,karaoke,{\k5}C'est {\k19}le {\k9}ba{\k13}veux {\k19}qui {\k18}plaide
+Comment: 0,0:00:37.02,0:00:38.25,Sample KM [Up],,0,0,0,karaoke,{\k18}Le {\k26\i1}man{\i0} {\k19}est {\k19}tou{\k19}jours {\k22}scred
+Comment: 0,0:00:38.46,0:00:38.68,Sample KM [Choir],,0,0,0,karaoke,{\k22}Gang
+Comment: 0,0:00:39.12,0:00:39.55,Sample KM [Choir],,0,0,0,karaoke,{\k19}Et {\k24}gang
+Comment: 0,0:00:39.72,0:00:40.00,Sample KM [Choir],,0,0,0,karaoke,{\k16}Pu{\k12}to
+Comment: 0,0:00:40.54,0:00:41.58,Sample KM [Up],,0,0,0,karaoke,{\k14}Pé{\k21}tasse {\k9}j'suis {\k21}pas {\k19}sur {\k20}Snap
+Comment: 0,0:00:41.79,0:00:42.02,Sample KM [Choir],,0,0,0,karaoke,{\k23}Gang
+Comment: 0,0:00:42.47,0:00:43.59,Sample KM [Up],,0,0,0,karaoke,{\k14}J'ai {\k26}bos{\k19}sé {\k18}tou{\k9}te {\k14}la {\k12}nuit
+Comment: 0,0:00:43.59,0:00:44.91,Sample KM [Up],,0,0,0,karaoke,{\k27}J'roule {\k10}a{\k12}vec {\k19}un {\k20}joint {\k21}qui {\k23}tape
+Comment: 0,0:00:45.10,0:00:46.55,Sample KM [Up],,0,0,0,karaoke,{\k23}Tu {\k18}vas {\k12}pleu{\k12}rer {\k16}les {\k22}tiens {\k20}qui {\k22}jactent
+Comment: 0,0:00:47.48,0:00:48.79,Sample KM [Up],,0,0,0,karaoke,{\k11}J'ai {\k20}pas {\k10}la {\k31}r'cette {\k24}du {\k18}mil{\k17}lion
+Comment: 0,0:00:48.85,0:00:49.85,Sample KM [Up],,0,0,0,karaoke,{\k8}J'ai {\k12}la {\k21}re{\k18}cette {\k20}du {\k21}crack
+Comment: 0,0:00:50.48,0:00:51.49,Sample KM [Up],,0,0,0,karaoke,{\k9}Je {\k12}sais {\k24}quoi {\k20}faire {\k21}du {\k15}sac
+Comment: 0,0:00:51.75,0:00:53.11,Sample KM [Up],,0,0,0,karaoke,{\k19}Pé{\k22}tasse {\k7}tu {\k13}sais {\k12}qui {\k26}c'est {\k15}le {\k22}mac
+Comment: 0,0:00:53.60,0:00:54.87,Sample KM [Up],,0,0,0,karaoke,{\k17}C'est {\k23}pas {\k19}un {\k13}jeu {\k12}vi{\k21}dé{\k22}o
+Comment: 0,0:00:55.25,0:00:56.59,Sample KM [Up],,0,0,0,karaoke,{\k22}Fils {\k20}de {\k19}pute, {\k10}j'ai {\k10}vu {\k24}des {\k29}choses
+Comment: 0,0:00:56.70,0:00:56.94,Sample KM [Choir],,0,0,0,karaoke,{\k24}Bang
+Comment: 0,0:00:56.84,0:00:58.15,Sample KM [Up],,0,0,0,karaoke,{\k29}J'em{\k11}balle, {\k27}j'dis{\k14}tri{\k10}bue {\k18}des {\k22}doses
+Comment: 0,0:00:58.15,0:00:59.81,Sample KM [Up],,0,0,0,karaoke,{\k19}J'te {\k23}plante {\k20}dans {\k22}l'cœur, {\k17}j'pleure {\k14}pour {\k5}le {\k24}man{\k22}teau
+Comment: 0,0:00:59.96,0:01:00.20,Sample KM [Choir],,0,0,0,karaoke,{\k24}Ziak
+Comment: 0,0:01:00.22,0:01:01.47,Sample KM [Up],,0,0,0,karaoke,{\k22}J'suis {\k13}tou{\k25}jours {\k9}dans {\k11}la {\k23}même {\k22}piaule
+Comment: 0,0:01:01.47,0:01:03.14,Sample KM [Up],,0,0,0,karaoke,{\k21}Ou {\k20}si{\k17}non {\k13}j'ar{\k18}rache {\k12}sur {\k24}Place {\k20}Ven{\k22}dôme
+Comment: 0,0:01:03.31,0:01:03.55,Sample KM [Choir],,0,0,0,karaoke,{\k24}Gang
+Comment: 0,0:01:03.76,0:01:04.70,Sample KM [Up],,0,0,0,karaoke,{\k11}Com{\k17}bien {\k11}d'tes {\k23}potes {\k18}sont {\k14}morts
+Comment: 0,0:01:04.70,0:01:06.39,Sample KM [Up],,0,0,0,karaoke,{\k27}J'es{\k22}père {\k21}pour {\k21}toi {\k19}qu'tu {\k9}parles {\k14}aux {\k20}fan{\k16}tômes
+Comment: 0,0:01:06.39,0:01:08.19,Sample KM [Up],,0,0,0,karaoke,{\k11}T'es {\k14}qu'une {\k22}sa{\k20}lope, {\k14}tu {\k8}se{\k23}ras {\k18}ja{\k22}mais {\k28}gang
+Comment: 0,0:01:08.30,0:01:08.51,Sample KM [Choir],,0,0,0,karaoke,{\k21}Gang
+Comment: 0,0:01:08.51,0:01:09.81,Sample KM [Up],,0,0,0,karaoke,{\k10}Tu {\k11}vas {\k12}ca{\k11}va{\k18}ler {\k10}de{\k11}vant {\k20}le {\k27}bang
+Comment: 0,0:01:09.94,0:01:10.18,Sample KM [Choir],,0,0,0,karaoke,{\k24}Bang
+Comment: 0,0:01:10.29,0:01:11.75,Sample KM [Up],,0,0,0,karaoke,{\k15}J'ai {\k9}de {\k21}la {\k23}blanche {\k21}ex{\k21}cep{\k20}tion{\k16}nelle
+Comment: 0,0:01:11.79,0:01:13.00,Sample KM [Up],,0,0,0,karaoke,{\k16}Comme {\k28}la {\k19}fille {\k22}d'E{\k21}mi{\k15}nem
+Comment: 0,0:01:13.06,0:01:14.41,Sample KM [Up],,0,0,0,karaoke,{\k28}J'rem{\k13}plis {\k21}le {\k20}zen {\k21}des {\k18}bo {\k14}et...
+Comment: 0,0:01:15.12,0:01:16.39,Sample KM [Up],,0,0,0,karaoke,{\k7}Et {\k12}le {\k22}cœur {\k22}de {\k18}ceux {\k18}qui {\k28}m'aiment
+Comment: 0,0:01:16.45,0:01:17.99,Sample KM [Up],,0,0,0,karaoke,{\k17}J'leur {\k13}ai {\k24}d'jà {\k20}fait {\k22}telle{\k20}ment {\k19}de {\k19}peine
+Comment: 0,0:01:17.99,0:01:19.60,Sample KM [Up],,0,0,0,karaoke,{\k13}Toi, {\k18}tu {\k14}peux {\k21}fi{\k17}nir {\k21}au {\k19}fond {\k23}d'la {\k15}Seine
+Comment: 0,0:01:19.65,0:01:20.07,Sample KM [Choir],,0,0,0,karaoke,{\k21}Par{\k21}don
+Comment: 0,0:01:20.27,0:01:21.27,Sample KM [Up],,0,0,0,karaoke,{\k8}Com{\k17}ment {\k18}sau{\k18}ver {\k19}mon {\k20}âme
+Comment: 0,0:01:21.31,0:01:22.99,Sample KM [Up],,0,0,0,karaoke,{\k13}Le {\k11}dé{\k18}mon {\k13}dans {\k22}l'mi{\k14}roir {\k14}est {\k19}plus {\k15}beau {\k9}qu'{\k20}oi-m
+Comment: 0,0:01:23.21,0:01:24.61,Sample KM [Up],,0,0,0,karaoke,{\k16}Tape {\k20}le {\k23}crâne {\k7}à {\k16}la {\k20}frappe {\k21}de {\k17}'Dam
+Comment: 0,0:01:24.62,0:01:26.37,Sample KM [Up],,0,0,0,karaoke,{\k24}Fils {\k20}de {\k21}pu{\k10}tain, {\k10}moi, {\k26}j're{\k16}viens {\k20}des {\k28}flammes
+Comment: 0,0:01:26.27,0:01:26.71,Sample KM [Choir],,0,0,0,karaoke,{\k22}Du {\k22}feu
+Comment: 0,0:01:26.50,0:01:27.98,Sample KM [Up],,0,0,0,karaoke,{\k22}H{\k20}2{\k18}4 {\k22}je {\k23}tâte {\k22}ma {\k21}lame
+Comment: 0,0:01:28.12,0:01:29.63,Sample KM [Up],,0,0,0,karaoke,{\k12}Je {\k13}vise {\k20}le {\k21}ple{\k21}xus {\k22}comme {\k19}Zi{\k23}dane
+Comment: 0,0:01:30.02,0:01:31.31,Sample KM [Up],,0,0,0,karaoke,{\k19}Et {\k12}j'suis {\k12}pas {\k19}l'homme {\k21}de {\k19}ces {\k27}dames
+Comment: 0,0:01:31.48,0:01:32.94,Sample KM [Up],,0,0,0,karaoke,{\k20}Suce{\k20}-moi {\k21}vite, {\k21}prends {\k20}pas {\k21}mon {\k23\i1}time{\i0}
+Dialogue: 0,0:00:04.92,0:00:07.18,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k30}Jan{\k14}go {\k25}on {\k24}this {\k23}one
+Dialogue: 0,0:00:12.64,0:00:15.37,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}J'ai {\k20}dix {\k21}phone{\k15}-tels {\k14}et {\k13}j'ai {\k19}dix {\k25}codes {\k22}PIN
+Dialogue: 0,0:00:14.47,0:00:17.02,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k8}Zi{\k11}-A{\k18}K{\k26}-4{\k15}7, {\k24}Ras{\k20}pou{\k23}tine
+Dialogue: 0,0:00:16.10,0:00:18.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Trouve {\k20}des {\k17}ients{\k23}-cli {\k21}à {\k21}la {\k19}sau{\k11}vette
+Dialogue: 0,0:00:17.74,0:00:20.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}Tu {\k12}sais {\k18}pas {\k25}quoi {\k18}faire {\k10}dans {\k11}la {\k23}cui{\k19}sine
+Dialogue: 0,0:00:19.41,0:00:21.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Toutes {\k21}les {\k19}s'maines {\k24}j'dois {\k12}cou{\k8}per {\k19}ma {\k22}ligne
+Dialogue: 0,0:00:20.82,0:00:23.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}J'ai {\k25}d'l'ar{\k15}se{\k24}nic {\k17}pour {\k12}cou{\k12}per {\k19}ta {\k23\i1}lean{\i0}
+Dialogue: 0,0:00:22.86,0:00:25.36,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Le {\k17}rap {\k14}fran{\k19}çais {\k14}fait {\k19}des {\k22}cour{\k12}bettes
+Dialogue: 0,0:00:24.30,0:00:26.92,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}J'vais {\k10}les {\k23}cho{\k19}quer {\k23}comme {\k18}Kim {\k23}Jong {\k23}Il
+Dialogue: 0,0:00:25.87,0:00:28.52,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}Un {\k22}bon {\k20}enne{\k20}mi, {\k6}c'est {\k15}un {\k20}enne{\k22}mi {\k15\i1}dead{\i0}
+Dialogue: 0,0:00:27.47,0:00:28.92,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k17}Uh {\k18}huh
+Dialogue: 0,0:00:27.82,0:00:30.12,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}J'aime {\k12}bien {\k12}quand {\k13}tu {\k23}m'suces {\k25}la {\k11}bite
+Dialogue: 0,0:00:29.13,0:00:31.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k10}Mais {\k31}j'pré{\k18}fère {\k10}quand {\k5}y {\k8}a {\k19}ta {\k21}pote {\k20}qui {\k14}t'aide
+Dialogue: 0,0:00:30.95,0:00:33.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Choi{\k6}sis {\k19}le {\k22\i1}gun{\i0} {\k20}a{\k16}vec {\k21}la {\k17}LED
+Dialogue: 0,0:00:32.60,0:00:34.07,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k37}Hurr
+Dialogue: 0,0:00:32.86,0:00:35.13,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}C'est {\k21}pé{\k18}ché {\k16}d'cri{\k7}er {\k20}"à {\k17}l'aide"
+Dialogue: 0,0:00:34.41,0:00:36.30,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}J'fais {\k12}pleu{\k13}rer {\k19}des {\k8}mères
+Dialogue: 0,0:00:35.29,0:00:37.22,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k5}C'est {\k19}le {\k9}ba{\k13}veux {\k19}qui {\k18}plaide
+Dialogue: 0,0:00:36.12,0:00:38.45,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k18}Le {\k26\i1}man{\i0} {\k19}est {\k19}tou{\k19}jours {\k22}scred
+Dialogue: 0,0:00:37.56,0:00:38.88,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Gang
+Dialogue: 0,0:00:38.22,0:00:39.75,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Et {\k24}gang
+Dialogue: 0,0:00:38.82,0:00:40.20,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Pu{\k12}to
+Dialogue: 0,0:00:39.64,0:00:41.78,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}Pé{\k21}tasse {\k9}j'suis {\k21}pas {\k19}sur {\k20}Snap
+Dialogue: 0,0:00:40.89,0:00:42.22,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Gang
+Dialogue: 0,0:00:41.57,0:00:43.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k14}J'ai {\k26}bos{\k19}sé {\k18}tou{\k9}te {\k14}la {\k12}nuit
+Dialogue: 0,0:00:42.69,0:00:45.11,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}J'roule {\k10}a{\k12}vec {\k19}un {\k20}joint {\k21}qui {\k23}tape
+Dialogue: 0,0:00:44.20,0:00:46.75,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k23}Tu {\k18}vas {\k12}pleu{\k12}rer {\k16}les {\k22}tiens {\k20}qui {\k22}jactent
+Dialogue: 0,0:00:46.58,0:00:48.99,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}J'ai {\k20}pas {\k10}la {\k31}r'cette {\k24}du {\k18}mil{\k17}lion
+Dialogue: 0,0:00:47.95,0:00:50.05,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k8}J'ai {\k12}la {\k21}re{\k18}cette {\k20}du {\k21}crack
+Dialogue: 0,0:00:49.58,0:00:51.69,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k9}Je {\k12}sais {\k24}quoi {\k20}faire {\k21}du {\k15}sac
+Dialogue: 0,0:00:50.85,0:00:53.31,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Pé{\k22}tasse {\k7}tu {\k13}sais {\k12}qui {\k26}c'est {\k15}le {\k22}mac
+Dialogue: 0,0:00:52.70,0:00:55.07,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}C'est {\k23}pas {\k19}un {\k13}jeu {\k12}vi{\k21}dé{\k22}o
+Dialogue: 0,0:00:54.35,0:00:56.79,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Fils {\k20}de {\k19}pute, {\k10}j'ai {\k10}vu {\k24}des {\k29}choses
+Dialogue: 0,0:00:55.80,0:00:57.14,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Bang
+Dialogue: 0,0:00:55.94,0:00:58.35,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k29}J'em{\k11}balle, {\k27}j'dis{\k14}tri{\k10}bue {\k18}des {\k22}doses
+Dialogue: 0,0:00:57.25,0:01:00.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}J'te {\k23}plante {\k20}dans {\k22}l'cœur, {\k17}j'pleure {\k14}pour {\k5}le {\k24}man{\k22}teau
+Dialogue: 0,0:00:59.06,0:01:00.40,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Ziak
+Dialogue: 0,0:00:59.32,0:01:01.67,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}J'suis {\k13}tou{\k25}jours {\k9}dans {\k11}la {\k23}même {\k22}piaule
+Dialogue: 0,0:01:00.57,0:01:03.34,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Ou {\k20}si{\k17}non {\k13}j'ar{\k18}rache {\k12}sur {\k24}Place {\k20}Ven{\k22}dôme
+Dialogue: 0,0:01:02.41,0:01:03.75,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Gang
+Dialogue: 0,0:01:02.86,0:01:04.90,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}Com{\k17}bien {\k11}d'tes {\k23}potes {\k18}sont {\k14}morts
+Dialogue: 0,0:01:03.80,0:01:06.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k27}J'es{\k22}père {\k21}pour {\k21}toi {\k19}qu'tu {\k9}parles {\k14}aux {\k20}fan{\k16}tômes
+Dialogue: 0,0:01:05.49,0:01:08.39,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k11}T'es {\k14}qu'une {\k22}sa{\k20}lope, {\k14}tu {\k8}se{\k23}ras {\k18}ja{\k22}mais {\k28}gang
+Dialogue: 0,0:01:07.40,0:01:08.71,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Gang
+Dialogue: 0,0:01:07.61,0:01:10.01,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k10}Tu {\k11}vas {\k12}ca{\k11}va{\k18}ler {\k10}de{\k11}vant {\k20}le {\k27}bang
+Dialogue: 0,0:01:09.04,0:01:10.38,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Bang
+Dialogue: 0,0:01:09.39,0:01:11.95,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k15}J'ai {\k9}de {\k21}la {\k23}blanche {\k21}ex{\k21}cep{\k20}tion{\k16}nelle
+Dialogue: 0,0:01:10.89,0:01:13.20,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Comme {\k28}la {\k19}fille {\k22}d'E{\k21}mi{\k15}nem
+Dialogue: 0,0:01:12.16,0:01:14.61,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k28}J'rem{\k13}plis {\k21}le {\k20}zen {\k21}des {\k18}bo {\k14}et...
+Dialogue: 0,0:01:14.22,0:01:16.59,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k7}Et {\k12}le {\k22}cœur {\k22}de {\k18}ceux {\k18}qui {\k28}m'aiment
+Dialogue: 0,0:01:15.55,0:01:18.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k17}J'leur {\k13}ai {\k24}d'jà {\k20}fait {\k22}telle{\k20}ment {\k19}de {\k19}peine
+Dialogue: 0,0:01:17.09,0:01:19.80,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Toi, {\k18}tu {\k14}peux {\k21}fi{\k17}nir {\k21}au {\k19}fond {\k23}d'la {\k15}Seine
+Dialogue: 0,0:01:18.75,0:01:20.27,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k21}Par{\k21}don
+Dialogue: 0,0:01:19.37,0:01:21.47,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k8}Com{\k17}ment {\k18}sau{\k18}ver {\k19}mon {\k20}âme
+Dialogue: 0,0:01:20.41,0:01:23.19,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k13}Le {\k11}dé{\k18}mon {\k13}dans {\k22}l'mi{\k14}roir {\k14}est {\k19}plus {\k15}beau {\k9}qu'{\k20}oi-m
+Dialogue: 0,0:01:22.31,0:01:24.81,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k16}Tape {\k20}le {\k23}crâne {\k7}à {\k16}la {\k20}frappe {\k21}de {\k17}'Dam
+Dialogue: 0,0:01:23.72,0:01:26.57,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Fils {\k20}de {\k21}pu{\k10}tain, {\k10}moi, {\k26}j're{\k16}viens {\k20}des {\k28}flammes
+Dialogue: 0,0:01:25.37,0:01:26.91,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\k22}Du {\k22}feu
+Dialogue: 0,0:01:25.60,0:01:28.18,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k22}H{\k20}2{\k18}4 {\k22}je {\k23}tâte {\k22}ma {\k21}lame
+Dialogue: 0,0:01:27.22,0:01:29.83,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k12}Je {\k13}vise {\k20}le {\k21}ple{\k21}xus {\k22}comme {\k19}Zi{\k23}dane
+Dialogue: 0,0:01:29.12,0:01:31.51,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k19}Et {\k12}j'suis {\k12}pas {\k19}l'homme {\k21}de {\k19}ces {\k27}dames
+Dialogue: 0,0:01:30.58,0:01:33.14,Sample KM [Up],,0,0,0,fx,{\k90\fad(300,200)}{\k20}Suce{\k20}-moi {\k21}vite, {\k21}prends {\k20}pas {\k21}mon {\k23\i1}time{\i0}
