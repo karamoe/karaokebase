@@ -1,0 +1,107 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 0
+PlayResY: 0
+ScaledBorderAndShadow: yes
+LayoutResX: 0
+LayoutResY: 0
+Title: Night Train to Nowhere
+Original Timing: Pyrospower
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sample KM Duo [Moona],Arial,24,&H00FFFFFF,&H00F089AA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM Duo [Kim Yeji],Arial,24,&H00FFFFFF,&H00FFAD3C,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM Duo [Moona & Kim Yeji],Arial,24,&H00FFFFFF,&H00B578F0,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,20,1
+Style: Sample KM [Choir],Arial,24,&H00FF843C,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,2,2,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.00,0:00:00.00,Sample KM Duo [Moona],,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:33.17,0:00:36.16,Sample KM Duo [Moona],,0,0,0,karaoke,{\k37}Ne{\k27}on {\k38}runs {\k15}a{\k28}cross {\k14}the {\k30}win{\k33}dow {\k77}glass
+Comment: 0,0:00:36.42,0:00:39.44,Sample KM Duo [Moona],,0,0,0,karaoke,{\k43}Eve{\k41}ry {\k41}town {\k32}is {\k34}slip{\k34}ping {\k77}past
+Comment: 0,0:00:39.67,0:00:42.46,Sample KM Duo [Moona],,0,0,0,karaoke,{\k43}I {\k40}don't {\k41}ask {\k39}where {\k25}this {\k37}line {\k54}goes
+Comment: 0,0:00:42.51,0:00:46.17,Sample KM Duo [Moona],,0,0,0,karaoke,{\k18}I {\k24}just {\k39}let {\k21}the {\k34}en{\k43}gine {\k43}pull {\k38}me {\k45}clo{\k61}~se
+Comment: 0,0:00:46.17,0:00:49.17,Sample KM Duo [Moona],,0,0,0,karaoke,{\k42}Cold {\k40}air {\k38}shak{\k41}ing {\k23}in {\k38}my {\k78}chest
+Comment: 0,0:00:49.41,0:00:52.47,Sample KM Duo [Moona],,0,0,0,karaoke,{\k39}Suit{\k45}case {\k19}full {\k19}of {\k35}what's {\k29}left {\k33}un{\k87}said
+Comment: 0,0:00:52.65,0:00:55.63,Sample KM Duo [Moona],,0,0,0,karaoke,{\k43}Same {\k40}dark {\k41}sky {\k39}a{\k25}bove {\k36}my {\k74}seat
+Comment: 0,0:00:55.90,0:00:59.11,Sample KM Duo [Moona],,0,0,0,karaoke,{\k42}Same {\k37}old {\k22}rhy{\k42}thm {\k42}un{\k36}der {\k42}my {\k58}feet
+Comment: 0,0:00:59.14,0:01:02.26,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k41}No {\k16}di{\k41}rec{\k67}tion, {\k41}no {\k32}re{\k74}turn
+Comment: 0,0:01:02.37,0:01:05.53,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k48}Eve{\k19}ry {\k41}bridge {\k52}is {\k49}left {\k38}to {\k69}burn
+Comment: 0,0:01:05.63,0:01:08.73,Sample KM Duo [Moona],,0,0,0,karaoke,{\k39}Hear {\k20}the {\k43}rails {\k58}be{\k38}gin {\k46}to {\k66}cry
+Comment: 0,0:01:08.81,0:01:11.64,Sample KM Duo [Moona],,0,0,0,karaoke,{\k46}Like {\k41}they {\k40}know {\k41}the {\k21}rea{\k37}son {\k57}why
+Comment: 0,0:01:12.07,0:01:14.70,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k44}Please {\k21}let {\k18}me {\k38}know {\k25}the {\k36}rea{\k44}son {\k37}why
+Comment: 0,0:01:14.70,0:01:18.23,Sample KM Duo [Moona],,0,0,0,karaoke,{\k25}This {\k41}night {\k61}train {\k60}cuts {\k19}a{\k43}cross {\k40}the {\k64}dark
+Comment: 0,0:01:18.60,0:01:21.80,Sample KM Duo [Moona],,0,0,0,karaoke,{\k20}We {\k41}ig{\k40}nite {\k21}eve{\k39}ry {\k26}dy{\k36}ing {\k39}spa{\k58}~rk
+Comment: 0,0:01:21.80,0:01:24.66,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k65}Two {\k61}sides {\k23}drawn {\k17}by {\k24}the {\k34}same {\k62}arc
+Comment: 0,0:01:25.09,0:01:27.92,Sample KM Duo [Moona],,0,0,0,karaoke,{\k40}Pulled {\k39}by {\k43}fate, {\k20}we {\k40}leave {\k37}our {\k64}mark
+Comment: 0,0:01:27.72,0:01:31.17,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k21}If {\k40}the {\k61}world {\k60}tries {\k21}tear{\k20}ing {\k20}us {\k39}a{\k63}part
+Comment: 0,0:01:31.56,0:01:34.79,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k22}We {\k39}rise {\k40}loud{\k23}er {\k20}than {\k19}the {\k29}fear {\k32}we {\k40}spa{\k59}~rked
+Comment: 0,0:01:34.79,0:01:37.82,Sample KM Duo [Moona],,0,0,0,karaoke,{\k60}Night {\k65}train {\k38}to {\k61}no{\k79}where
+Comment: 0,0:01:37.97,0:01:41.49,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\k50}Still {\k40}we {\k39}shine {\k42}like {\k22}bur{\k30}ning {\k50}sta{\k79}~rs
+Comment: 0,0:02:07.65,0:02:10.49,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k16}If {\k23}you {\k43}fail, {\k18}if {\k13}you {\k50}fall, {\k20}we {\k20}all {\k41}go {\k40}down
+Comment: 0,0:02:10.90,0:02:13.83,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k21}If {\k20}you {\k40}burn {\k20}us {\k19}a{\k42}live, {\k21}we'll {\k19}be {\k41}star{\k50}light
+Comment: 0,0:02:14.10,0:02:16.48,Sample KM Duo [Moona],,0,0,0,karaoke,{\k24}Let {\k23}the {\k39}heav{\k38}ens {\k45}twist {\k41}and {\k28}shake
+Comment: 0,0:02:16.57,0:02:20.52,Sample KM Duo [Moona],,0,0,0,karaoke,{\k39}'Til {\k63}the {\k60}ground {\k60}be{\k63}neath {\k40}us {\k70}breaks
+Comment: 0,0:02:20.27,0:02:22.32,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k38}No {\k21}di{\k38}rec{\k108}tion
+Comment: 0,0:02:23.44,0:02:26.69,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k64}No, {\k59}no, {\k64}no, {\k62}no, {\k76}no
+Comment: 0,0:02:26.69,0:02:28.35,Sample KM Duo [Moona],,0,0,0,karaoke,{\k45}No {\k21}di{\k39}rec{\k61}tion
+Comment: 0,0:02:31.35,0:02:32.09,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\k23}We've {\k51}lost
+Comment: 0,0:02:32.57,0:02:36.16,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k20}This {\k42}night {\k59}train {\k66}cuts {\k19}a{\k41}cross {\k40}the {\k72}dark
+Comment: 0,0:02:36.44,0:02:39.66,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k25}We {\k39}ig{\k37}nite {\k23}eve{\k38}ry {\k31}dy{\k30}ing {\k99}spark
+Comment: 0,0:02:39.66,0:02:42.57,Sample KM Duo [Moona],,0,0,0,karaoke,{\k64}Two {\k59}sides {\k22}drawn {\k20}by {\k21}the {\k41}same {\k64}arc
+Comment: 0,0:02:42.96,0:02:46.17,Sample KM Duo [Kim Yeji],,0,0,0,karaoke,{\k37}Bound {\k45}by {\k41}fate, {\k17}we {\k40}leave {\k37}our {\kf104}mark
+Comment: 0,0:02:46.15,0:02:52.56,Sample KM [Choir],,0,0,0,karaoke,{\kf159}Wo{\kf166}-a{\kf316}-h
+Comment: 0,0:02:45.52,0:02:49.19,Sample KM Duo [Moona],,0,0,0,karaoke,{\k20}If {\k45}the {\k60}world {\k61}tries {\k21}tear{\k20}ing {\k26}us {\k34}a{\k80}part
+Comment: 0,0:02:49.40,0:02:52.56,Sample KM Duo [Moona],,0,0,0,karaoke,{\k37}We'll {\k40}turn {\k46}ru{\k33}in {\k28}in{\k41}to {\k35}a{\k56}~rt
+Comment: 0,0:02:52.61,0:02:55.50,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\k67}Night {\k58}train {\k39}to {\k62}no{\k63}where
+Comment: 0,0:02:55.93,0:02:59.08,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\k37}We {\k41}both {\k40}shine {\k41}like {\k22}bur{\k38}ning {\k41}sta{\k55}~rs
+Comment: 0,0:02:59.75,0:03:02.18,Sample KM Duo [Moona],,0,0,0,karaoke,{\kf243}Ah
+Comment: 0,0:03:02.33,0:03:05.36,Sample KM Duo [Moona],,0,0,0,karaoke,{\kf303}Ah
+Comment: 0,0:03:05.62,0:03:08.50,Sample KM Duo [Moona],,0,0,0,karaoke,{\k62}I'll {\k101}let, {\kf125}ah
+Comment: 0,0:03:08.85,0:03:15.14,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\kf629}Oh
+Comment: 0,0:03:15.35,0:03:18.23,Sample KM Duo [Moona & Kim Yeji],,0,0,0,karaoke,{\k61}Night {\k61}train {\k20}to {\k36}no{\k110}where
+Dialogue: 0,0:00:32.27,0:00:36.36,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k37}Ne{\k27}on {\k38}runs {\k15}a{\k28}cross {\k14}the {\k30}win{\k33}dow {\k77}glass
+Dialogue: 0,0:00:35.52,0:00:39.64,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Eve{\k41}ry {\k41}town {\k32}is {\k34}slip{\k34}ping {\k77}past
+Dialogue: 0,0:00:38.77,0:00:42.66,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k43}I {\k40}don't {\k41}ask {\k39}where {\k25}this {\k37}line {\k54}goes
+Dialogue: 0,0:00:41.61,0:00:46.37,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k18}I {\k24}just {\k39}let {\k21}the {\k34}en{\k43}gine {\k43}pull {\k38}me {\k45}clo{\k61}~se
+Dialogue: 0,0:00:45.27,0:00:49.37,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k42}Cold {\k40}air {\k38}shak{\k41}ing {\k23}in {\k38}my {\k78}chest
+Dialogue: 0,0:00:48.51,0:00:52.67,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k39}Suit{\k45}case {\k19}full {\k19}of {\k35}what's {\k29}left {\k33}un{\k87}said
+Dialogue: 0,0:00:51.75,0:00:55.83,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k43}Same {\k40}dark {\k41}sky {\k39}a{\k25}bove {\k36}my {\k74}seat
+Dialogue: 0,0:00:55.00,0:00:59.31,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k42}Same {\k37}old {\k22}rhy{\k42}thm {\k42}un{\k36}der {\k42}my {\k58}feet
+Dialogue: 0,0:00:58.24,0:01:02.46,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k41}No {\k16}di{\k41}rec{\k67}tion, {\k41}no {\k32}re{\k74}turn
+Dialogue: 0,0:01:01.47,0:01:05.73,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k48}Eve{\k19}ry {\k41}bridge {\k52}is {\k49}left {\k38}to {\k69}burn
+Dialogue: 0,0:01:04.73,0:01:08.93,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k39}Hear {\k20}the {\k43}rails {\k58}be{\k38}gin {\k46}to {\k66}cry
+Dialogue: 0,0:01:07.91,0:01:11.84,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k46}Like {\k41}they {\k40}know {\k41}the {\k21}rea{\k37}son {\k57}why
+Dialogue: 0,0:01:11.17,0:01:14.90,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k44}Please {\k21}let {\k18}me {\k38}know {\k25}the {\k36}rea{\k44}son {\k37}why
+Dialogue: 0,0:01:13.80,0:01:18.43,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k25}This {\k41}night {\k61}train {\k60}cuts {\k19}a{\k43}cross {\k40}the {\k64}dark
+Dialogue: 0,0:01:17.70,0:01:22.00,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k20}We {\k41}ig{\k40}nite {\k21}eve{\k39}ry {\k26}dy{\k36}ing {\k39}spa{\k58}~rk
+Dialogue: 0,0:01:20.90,0:01:24.86,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k65}Two {\k61}sides {\k23}drawn {\k17}by {\k24}the {\k34}same {\k62}arc
+Dialogue: 0,0:01:24.19,0:01:28.12,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k40}Pulled {\k39}by {\k43}fate, {\k20}we {\k40}leave {\k37}our {\k64}mark
+Dialogue: 0,0:01:26.82,0:01:31.37,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k21}If {\k40}the {\k61}world {\k60}tries {\k21}tear{\k20}ing {\k20}us {\k39}a{\k63}part
+Dialogue: 0,0:01:30.66,0:01:34.99,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k22}We {\k39}rise {\k40}loud{\k23}er {\k20}than {\k19}the {\k29}fear {\k32}we {\k40}spa{\k59}~rked
+Dialogue: 0,0:01:33.89,0:01:38.02,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k60}Night {\k65}train {\k38}to {\k61}no{\k79}where
+Dialogue: 0,0:01:37.07,0:01:41.69,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k50}Still {\k40}we {\k39}shine {\k42}like {\k22}bur{\k30}ning {\k50}sta{\k79}~rs
+Dialogue: 0,0:02:06.75,0:02:10.69,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k16}If {\k23}you {\k43}fail, {\k18}if {\k13}you {\k50}fall, {\k20}we {\k20}all {\k41}go {\k40}down
+Dialogue: 0,0:02:10.00,0:02:14.03,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k21}If {\k20}you {\k40}burn {\k20}us {\k19}a{\k42}live, {\k21}we'll {\k19}be {\k41}star{\k50}light
+Dialogue: 0,0:02:13.20,0:02:16.68,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k24}Let {\k23}the {\k39}heav{\k38}ens {\k45}twist {\k41}and {\k28}shake
+Dialogue: 0,0:02:15.67,0:02:20.72,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k39}'Til {\k63}the {\k60}ground {\k60}be{\k63}neath {\k40}us {\k70}breaks
+Dialogue: 0,0:02:19.37,0:02:22.52,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k38}No {\k21}di{\k38}rec{\k108}tion
+Dialogue: 0,0:02:22.54,0:02:26.89,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k64}No, {\k59}no, {\k64}no, {\k62}no, {\k76}no
+Dialogue: 0,0:02:25.79,0:02:28.55,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k45}No {\k21}di{\k39}rec{\k61}tion
+Dialogue: 0,0:02:30.45,0:02:32.29,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k23}We've {\k51}lost
+Dialogue: 0,0:02:31.67,0:02:36.36,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k20}This {\k42}night {\k59}train {\k66}cuts {\k19}a{\k41}cross {\k40}the {\k72}dark
+Dialogue: 0,0:02:35.54,0:02:39.86,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k25}We {\k39}ig{\k37}nite {\k23}eve{\k38}ry {\k31}dy{\k30}ing {\k99}spark
+Dialogue: 0,0:02:38.76,0:02:42.77,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k64}Two {\k59}sides {\k22}drawn {\k20}by {\k21}the {\k41}same {\k64}arc
+Dialogue: 0,0:02:42.06,0:02:46.37,Sample KM Duo [Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k37}Bound {\k45}by {\k41}fate, {\k17}we {\k40}leave {\k37}our {\kf104}mark
+Dialogue: 0,0:02:45.25,0:02:52.76,Sample KM [Choir],,0,0,0,fx,{\k90\fad(300,200)}{\kf159}Wo{\kf166}-a{\kf316}-h
+Dialogue: 0,0:02:44.62,0:02:49.39,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k20}If {\k45}the {\k60}world {\k61}tries {\k21}tear{\k20}ing {\k26}us {\k34}a{\k80}part
+Dialogue: 0,0:02:48.50,0:02:52.76,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k37}We'll {\k40}turn {\k46}ru{\k33}in {\k28}in{\k41}to {\k35}a{\k56}~rt
+Dialogue: 0,0:02:51.71,0:02:55.70,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k67}Night {\k58}train {\k39}to {\k62}no{\k63}where
+Dialogue: 0,0:02:55.03,0:02:59.28,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k37}We {\k41}both {\k40}shine {\k41}like {\k22}bur{\k38}ning {\k41}sta{\k55}~rs
+Dialogue: 0,0:02:58.85,0:03:02.38,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\kf243}Ah
+Dialogue: 0,0:03:01.43,0:03:05.56,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\kf303}Ah
+Dialogue: 0,0:03:04.72,0:03:08.70,Sample KM Duo [Moona],,0,0,0,fx,{\k90\fad(300,200)}{\k62}I'll {\k101}let, {\kf125}ah
+Dialogue: 0,0:03:07.95,0:03:15.34,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\kf629}Oh
+Dialogue: 0,0:03:14.45,0:03:18.43,Sample KM Duo [Moona & Kim Yeji],,0,0,0,fx,{\k90\fad(300,200)}{\k61}Night {\k61}train {\k20}to {\k36}no{\k110}where
