@@ -1,0 +1,115 @@
+﻿[Script Info]
+Title: Dear Theodosia
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 0
+PlayResY: 0
+Original Timing: ono3000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: COLOR CODE,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,2,15,15,60,1
+Style: Burr,Arial,24,&H00FFFFFF,&H00EB4DC1,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,15,15,20,1
+Style: Hamilton,Arial,24,&H00FFFFFF,&H0057B857,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,15,15,20,1
+Style: Duo,Arial,24,&H00FFFFFF,&H00008AFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.5,0,8,15,15,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,0:00:00.00,0:00:00.00,Default,,0,0,0,template pre-line all keeptags,!retime("line",$start < 900 and -$start or -900,200)!{!$start < 900 and "\\k" .. ($start/10) or "\\k90"!\fad(!$start < 900 and $start or 300!,200)}
+Comment: 0,0:00:00.00,0:00:10.00,COLOR CODE,,0,0,0,karaoke,{\c&HEB4DC1&}Burr {\c}| {\c&H57B857&}Hamilton {\c}| {\c&H008AFF&\i1}Duo
+Comment: 1,0:00:09.05,0:00:13.44,Burr,,0,0,0,karaoke,{\k57}Dear {\k17}The{\k27}o{\k37}do{\k28}sia, {\k40}what {\k44}to {\k57}say {\k24}to {\kf108}you?
+Comment: 1,0:00:13.82,0:00:15.34,Burr,,0,0,0,karaoke,{\k15}You {\k26}have {\k44}my {\k67}eyes
+Comment: 1,0:00:15.50,0:00:17.29,Burr,,0,0,0,karaoke,{\k25}You {\k34}have {\k23}your {\k17}moth{\k22}er’s {\k58}name
+Comment: 1,0:00:17.48,0:00:21.09,Burr,,0,0,0,karaoke,{\k26}When {\k28}you {\k28}came {\k27}in{\k28}to {\k13}the {\k43}world, {\k49}you {\kf119}cried
+Comment: 1,0:00:21.12,0:00:23.44,Burr,,0,0,0,karaoke,{\k13}And {\k16}it {\k39}broke {\kf96}my {\k68}heart
+Comment: 1,0:00:27.02,0:00:31.34,Burr,,0,0,0,karaoke,{\k56}I’m {\k19}ded{\k19}i{\k43}ca{\k28}ting {\k26}eve{\k62}ry{\k55}day {\k23}to {\kf101}you
+Comment: 1,0:00:31.76,0:00:35.43,Burr,,0,0,0,karaoke,{\k15}Do{\k31}mes{\k36}tic {\k89}life {\k24}was {\k20}nev{\k26}er {\k27}quite {\k32}my {\k67}style
+Comment: 1,0:00:35.44,0:00:37.11,Burr,,0,0,0,karaoke,{\k31}When {\k39}you {\kf97}smile
+Comment: 1,0:00:38.65,0:00:41.14,Burr,,0,0,0,karaoke,{\k11}You {\k29}knock {\k18}me {\k38}out, {\k27}I {\k30}fall {\k25}a{\k71}part
+Comment: 1,0:00:41.32,0:00:43.94,Burr,,0,0,0,karaoke,{\k13}And {\k13}I {\k19}thought {\k26}I {\k35}was {\k54}so {\kf102}smart
+Comment: 1,0:00:44.41,0:00:47.99,Burr,,0,0,0,karaoke,{\k21}You {\k25}will {\k20}come {\k18}of {\k55}age {\k27}with {\k42}our {\k42}young {\k52}na{\k56}tion
+Comment: 1,0:00:48.61,0:00:50.49,Burr,,0,0,0,karaoke,{\k24}We’ll {\k28}bleed {\k28}and {\k30}fight {\k12}for {\k66}you
+Comment: 1,0:00:50.86,0:00:52.64,Burr,,0,0,0,karaoke,{\k25}We’ll {\k30}make {\k23}it {\k29}right {\k15}for {\k56}you
+Comment: 1,0:00:53.38,0:00:56.94,Burr,,0,0,0,karaoke,{\k24}If {\k30}we {\k24}lay {\k30}a {\k30}strong {\k15}e{\k38}nough {\k59}foun{\k55}da{\k51}tion
+Comment: 1,0:00:57.59,0:00:59.49,Burr,,0,0,0,karaoke,{\k23}We’ll {\k31}pass {\k27}it {\k31}on {\k10}to {\k68}you
+Comment: 1,0:00:59.79,0:01:01.35,Burr,,0,0,0,karaoke,{\k33}We’ll {\k27}give {\k22}the {\k33}world {\k13}to {\k28}you
+Comment: 1,0:01:01.35,0:01:03.49,Burr,,0,0,0,karaoke,{\k15}And {\k23}you’ll {\k32}blow {\k30}us {\k30}all {\k15}a{\k69}way
+Comment: 1,0:01:04.00,0:01:09.43,Burr,,0,0,0,karaoke,{\kf115}Some{\kf109}day, {\kf144}some{\kf175}day
+Comment: 1,0:01:10.19,0:01:12.44,Burr,,0,0,0,karaoke,{\k28}Yeah, {\k23}you’ll {\k30}blow {\k27}us {\k30}all {\k17}a{\k70}way
+Comment: 1,0:01:12.96,0:01:18.59,Burr,,0,0,0,karaoke,{\kf115}Some{\kf110}day, {\kf142}some{\kf196}day
+Comment: 1,0:01:21.10,0:01:25.99,Hamilton,,0,0,0,karaoke,{\kf200}Oh, {\k14}Phil{\k26}lip, {\k28}when {\k32}you {\k47}smile {\k25}I {\k26}am {\k51}un{\k40}done
+Comment: 1,0:01:27.02,0:01:28.34,Hamilton,,0,0,0,karaoke,{\k77}My {\k55}son
+Comment: 1,0:01:28.95,0:01:30.63,Hamilton,,0,0,0,karaoke,{\k25}Look {\k30}at {\k46}my {\k67}son
+Comment: 1,0:01:32.04,0:01:34.43,Hamilton,,0,0,0,karaoke,{\k42}Pride {\k25}is {\k27}not {\k12}the {\k32}word {\k30}I’m {\k11}look{\k31}ing {\k29}for
+Comment: 1,0:01:35.44,0:01:38.37,Hamilton,,0,0,0,karaoke,{\k28}There {\k24}is {\k26}so {\k29}much {\k33}more {\k26}in{\k34}side {\k44}me {\k49}now
+Comment: 1,0:01:39.35,0:01:43.89,Hamilton,,0,0,0,karaoke,{\kf167}Oh, {\k19}Phil{\k23}lip, {\k29}you {\k34}out{\k50}shine {\k11}the {\k29}mor{\k52}ning {\k40}sun
+Comment: 1,0:01:44.95,0:01:46.13,Hamilton,,0,0,0,karaoke,{\k79}My {\k39}son
+Comment: 1,0:01:47.21,0:01:48.74,Hamilton,,0,0,0,karaoke,{\k27}When {\k51}you {\k75}smile
+Comment: 1,0:01:50.84,0:01:52.64,Hamilton,,0,0,0,karaoke,{\k26}I {\k42}fall {\k45}a{\k67}part
+Comment: 1,0:01:53.10,0:01:55.44,Hamilton,,0,0,0,karaoke,{\k8}And {\k21}I {\k20}thought {\k23}I {\k31}was {\k57}so {\k74}smart
+Comment: 1,0:01:57.02,0:02:00.64,Hamilton,,0,0,0,karaoke,{\k21}My {\k38}fa{\k26}ther {\k31}was{\k26}n’t {\k27}a{\kf193}round
+Comment: 1,0:01:59.26,0:02:01.46,Burr,,0,0,0,karaoke,{\k22}My {\k36}fa{\k31}ther {\k26}was{\k25}n’t {\k31}a{\k49}round
+Comment: 1,0:02:01.47,0:02:05.69,Hamilton,,0,0,0,karaoke,{\k25}I {\k43}swear {\k24}that {\k31}I’ll {\k28}be {\k26}a{\kf104}round {\kf86}for {\k55}you
+Comment: 1,0:02:02.39,0:02:06.84,Burr,,0,0,0,karaoke,{\k31}I’ll {\k28}be {\k26}a{\kf104}round {\kf86}for {\kf170}you
+Comment: 1,0:02:05.98,0:02:09.75,Hamilton,,0,0,0,karaoke,{\k24}I’ll {\k29}do {\k32}what{\k33}ev{\k27}er {\k26}it {\kf206}takes
+Comment: 1,0:02:08.24,0:02:10.29,Burr,,0,0,0,karaoke,{\k28}I’ll {\k27}make {\k27}a {\k29}mil{\k24}lion {\k32}mis{\k38}takes
+Comment: 1,0:02:10.50,0:02:16.53,Duo,,0,0,0,karaoke,{\k27}I’ll {\k28}make {\k25}the {\k39}world {\k29}safe {\k25}and {\kf104}sound {\kf90}for {\kf236}you
+Comment: 1,0:02:16.58,0:02:19.84,Duo,,0,0,0,karaoke,{\k12}You {\k16}will {\k19}come {\k12}of {\k59}age {\k28}with {\k31}our {\k51}young {\k48}na{\k50}tion
+Comment: 1,0:02:20.55,0:02:22.14,Duo,,0,0,0,karaoke,{\k24}We’ll {\k30}bleed {\k26}and {\k32}fight {\k13}for {\k34}you
+Comment: 1,0:02:22.79,0:02:24.44,Duo,,0,0,0,karaoke,{\k27}We’ll {\k28}make {\k25}it {\k32}right {\k13}for {\k40}you
+Comment: 1,0:02:25.32,0:02:28.79,Duo,,0,0,0,karaoke,{\k27}If {\k29}we {\k24}lay {\k24}a {\k39}strong {\k14}e{\k35}nough {\k59}foun{\k54}da{\k42}tion
+Comment: 1,0:02:29.52,0:02:31.24,Duo,,0,0,0,karaoke,{\k25}We’ll {\k29}pass {\k30}it {\k27}on {\k15}to {\k46}you
+Comment: 1,0:02:31.78,0:02:33.29,Duo,,0,0,0,karaoke,{\k28}We’ll {\k28}give {\k23}the {\k34}world {\k12}to {\k26}you
+Comment: 1,0:02:33.33,0:02:35.24,Duo,,0,0,0,karaoke,{\k12}And {\k26}you’ll {\k30}blow {\k29}us {\k27}all {\k13}a{\k54}way
+Comment: 1,0:02:35.95,0:02:41.27,Duo,,0,0,0,karaoke,{\kf115}Some{\kf120}day, {\kf150}some{\kf147}day
+Comment: 1,0:02:42.49,0:02:44.83,Duo,,0,0,0,karaoke,{\k32}Yeah, {\k28}you’ll {\k36}blow {\k38}us {\k32}all {\k13}a{\k55}way
+Comment: 1,0:02:45.62,0:02:53.19,Duo,,0,0,0,karaoke,{\kf130}Some{\kf133}day, {\kf173}some{\kf321}day
+Dialogue: 1,0:00:00.00,0:00:10.20,COLOR CODE,,0,0,0,fx,{\k0\fad(0,200)}{\c&HEB4DC1&}Burr {\c}| {\c&H57B857&}Hamilton {\c}| {\c&H008AFF&\i1}Duo
+Dialogue: 1,0:00:08.15,0:00:13.64,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k57}Dear {\k17}The{\k27}o{\k37}do{\k28}sia, {\k40}what {\k44}to {\k57}say {\k24}to {\kf108}you?
+Dialogue: 1,0:00:12.92,0:00:15.54,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k15}You {\k26}have {\k44}my {\k67}eyes
+Dialogue: 1,0:00:14.60,0:00:17.49,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k25}You {\k34}have {\k23}your {\k17}moth{\k22}er’s {\k58}name
+Dialogue: 1,0:00:16.58,0:00:21.29,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k26}When {\k28}you {\k28}came {\k27}in{\k28}to {\k13}the {\k43}world, {\k49}you {\kf119}cried
+Dialogue: 1,0:00:20.22,0:00:23.64,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k13}And {\k16}it {\k39}broke {\kf96}my {\k68}heart
+Dialogue: 1,0:00:26.12,0:00:31.54,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k56}I’m {\k19}ded{\k19}i{\k43}ca{\k28}ting {\k26}eve{\k62}ry{\k55}day {\k23}to {\kf101}you
+Dialogue: 1,0:00:30.86,0:00:35.63,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k15}Do{\k31}mes{\k36}tic {\k89}life {\k24}was {\k20}nev{\k26}er {\k27}quite {\k32}my {\k67}style
+Dialogue: 1,0:00:34.54,0:00:37.31,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k31}When {\k39}you {\kf97}smile
+Dialogue: 1,0:00:37.75,0:00:41.34,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k11}You {\k29}knock {\k18}me {\k38}out, {\k27}I {\k30}fall {\k25}a{\k71}part
+Dialogue: 1,0:00:40.42,0:00:44.14,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k13}And {\k13}I {\k19}thought {\k26}I {\k35}was {\k54}so {\kf102}smart
+Dialogue: 1,0:00:43.51,0:00:48.19,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k21}You {\k25}will {\k20}come {\k18}of {\k55}age {\k27}with {\k42}our {\k42}young {\k52}na{\k56}tion
+Dialogue: 1,0:00:47.71,0:00:50.69,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k24}We’ll {\k28}bleed {\k28}and {\k30}fight {\k12}for {\k66}you
+Dialogue: 1,0:00:49.96,0:00:52.84,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k25}We’ll {\k30}make {\k23}it {\k29}right {\k15}for {\k56}you
+Dialogue: 1,0:00:52.48,0:00:57.14,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k24}If {\k30}we {\k24}lay {\k30}a {\k30}strong {\k15}e{\k38}nough {\k59}foun{\k55}da{\k51}tion
+Dialogue: 1,0:00:56.69,0:00:59.69,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k23}We’ll {\k31}pass {\k27}it {\k31}on {\k10}to {\k68}you
+Dialogue: 1,0:00:58.89,0:01:01.55,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k33}We’ll {\k27}give {\k22}the {\k33}world {\k13}to {\k28}you
+Dialogue: 1,0:01:00.45,0:01:03.69,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k15}And {\k23}you’ll {\k32}blow {\k30}us {\k30}all {\k15}a{\k69}way
+Dialogue: 1,0:01:03.10,0:01:09.63,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\kf115}Some{\kf109}day, {\kf144}some{\kf175}day
+Dialogue: 1,0:01:09.29,0:01:12.64,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k28}Yeah, {\k23}you’ll {\k30}blow {\k27}us {\k30}all {\k17}a{\k70}way
+Dialogue: 1,0:01:12.06,0:01:18.79,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\kf115}Some{\kf110}day, {\kf142}some{\kf196}day
+Dialogue: 1,0:01:20.20,0:01:26.19,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\kf200}Oh, {\k14}Phil{\k26}lip, {\k28}when {\k32}you {\k47}smile {\k25}I {\k26}am {\k51}un{\k40}done
+Dialogue: 1,0:01:26.12,0:01:28.54,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k77}My {\k55}son
+Dialogue: 1,0:01:28.05,0:01:30.83,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k25}Look {\k30}at {\k46}my {\k67}son
+Dialogue: 1,0:01:31.14,0:01:34.63,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k42}Pride {\k25}is {\k27}not {\k12}the {\k32}word {\k30}I’m {\k11}look{\k31}ing {\k29}for
+Dialogue: 1,0:01:34.54,0:01:38.57,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k28}There {\k24}is {\k26}so {\k29}much {\k33}more {\k26}in{\k34}side {\k44}me {\k49}now
+Dialogue: 1,0:01:38.45,0:01:44.09,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\kf167}Oh, {\k19}Phil{\k23}lip, {\k29}you {\k34}out{\k50}shine {\k11}the {\k29}mor{\k52}ning {\k40}sun
+Dialogue: 1,0:01:44.05,0:01:46.33,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k79}My {\k39}son
+Dialogue: 1,0:01:46.31,0:01:48.94,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k27}When {\k51}you {\k75}smile
+Dialogue: 1,0:01:49.94,0:01:52.84,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k26}I {\k42}fall {\k45}a{\k67}part
+Dialogue: 1,0:01:52.20,0:01:55.64,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k8}And {\k21}I {\k20}thought {\k23}I {\k31}was {\k57}so {\k74}smart
+Dialogue: 1,0:01:56.12,0:02:00.84,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k21}My {\k38}fa{\k26}ther {\k31}was{\k26}n’t {\k27}a{\kf193}round
+Dialogue: 1,0:01:58.36,0:02:01.66,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k22}My {\k36}fa{\k31}ther {\k26}was{\k25}n’t {\k31}a{\k49}round
+Dialogue: 1,0:02:00.57,0:02:05.89,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k25}I {\k43}swear {\k24}that {\k31}I’ll {\k28}be {\k26}a{\kf104}round {\kf86}for {\k55}you
+Dialogue: 1,0:02:01.49,0:02:07.04,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k31}I’ll {\k28}be {\k26}a{\kf104}round {\kf86}for {\kf170}you
+Dialogue: 1,0:02:05.08,0:02:09.95,Hamilton,,0,0,0,fx,{\k90\fad(300,200)}{\k24}I’ll {\k29}do {\k32}what{\k33}ev{\k27}er {\k26}it {\kf206}takes
+Dialogue: 1,0:02:07.34,0:02:10.49,Burr,,0,0,0,fx,{\k90\fad(300,200)}{\k28}I’ll {\k27}make {\k27}a {\k29}mil{\k24}lion {\k32}mis{\k38}takes
+Dialogue: 1,0:02:09.60,0:02:16.73,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k27}I’ll {\k28}make {\k25}the {\k39}world {\k29}safe {\k25}and {\kf104}sound {\kf90}for {\kf236}you
+Dialogue: 1,0:02:15.68,0:02:20.04,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k12}You {\k16}will {\k19}come {\k12}of {\k59}age {\k28}with {\k31}our {\k51}young {\k48}na{\k50}tion
+Dialogue: 1,0:02:19.65,0:02:22.34,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k24}We’ll {\k30}bleed {\k26}and {\k32}fight {\k13}for {\k34}you
+Dialogue: 1,0:02:21.89,0:02:24.64,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k27}We’ll {\k28}make {\k25}it {\k32}right {\k13}for {\k40}you
+Dialogue: 1,0:02:24.42,0:02:28.99,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k27}If {\k29}we {\k24}lay {\k24}a {\k39}strong {\k14}e{\k35}nough {\k59}foun{\k54}da{\k42}tion
+Dialogue: 1,0:02:28.62,0:02:31.44,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k25}We’ll {\k29}pass {\k30}it {\k27}on {\k15}to {\k46}you
+Dialogue: 1,0:02:30.88,0:02:33.49,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k28}We’ll {\k28}give {\k23}the {\k34}world {\k12}to {\k26}you
+Dialogue: 1,0:02:32.43,0:02:35.44,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k12}And {\k26}you’ll {\k30}blow {\k29}us {\k27}all {\k13}a{\k54}way
+Dialogue: 1,0:02:35.05,0:02:41.47,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\kf115}Some{\kf120}day, {\kf150}some{\kf147}day
+Dialogue: 1,0:02:41.59,0:02:45.03,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\k32}Yeah, {\k28}you’ll {\k36}blow {\k38}us {\k32}all {\k13}a{\k55}way
+Dialogue: 1,0:02:44.72,0:02:53.39,Duo,,0,0,0,fx,{\k90\fad(300,200)}{\kf130}Some{\kf133}day, {\kf173}some{\kf321}day
